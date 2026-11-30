@@ -1,0 +1,74 @@
+name: Chiltern Tunnel
+slug: chiltern-tunnel
+programme: hs2
+type: tunnel
+status: structurally-complete
+location: Buckinghamshire (M25 to South Heath / Wendover)
+contractor: Align JV (Bouygues Travaux Publics, Sir Robert McAlpine, VolkerFitzpatrick)
+date: 2026-01-30
+target_window: "2027–2030 (vent shaft headhouses & rail systems)"
+flagship: true
+rank: 3
+sources:
+  - label: HS2 Building HS2 — Chiltern Tunnel
+    url: https://www.hs2.org.uk/building-hs2/
+  - label: Wikipedia — Chiltern Tunnel
+    url: https://en.wikipedia.org/wiki/Chiltern_tunnel
+specs:
+  length_km: 16.0
+  tbms:
+    - Florence
+    - Cecilia
+  key_metrics:
+    - label: Configuration
+      value: "10-mile (16 km) twin-bore deep tunnel"
+    - label: Ventilation Shafts
+      value: "5 deep vent & emergency access shafts"
+    - label: Portal Treatment
+      value: "Porous concrete portal extensions (sonic-boom mitigation)"
+milestones:
+  - date: "2021-05"
+    label: TBM Florence launches from South Portal near the M25
+    status: completed
+  - date: "2024-02-27"
+    label: TBM Florence completes 10-mile drive at North Portal (South Heath)
+    status: completed
+  - date: "2024-03-21"
+    label: TBM Cecilia breaks through, completing twin-bore excavation
+    status: completed
+  - date: "2025-04"
+    label: Southern porous portal extensions completed
+    status: completed
+  - date: "2026-01"
+    label: All five ventilation shafts and underground civil engineering completed ahead of schedule
+    status: completed
+  - date: "2027–2030"
+    label: Architectural headhouses above the five vent shafts and handover for slab track & M&E fit-out
+    status: upcoming
+description: >
+  <p>At <strong>10 miles (16 km)</strong>, the twin-bore <strong>Chiltern
+  Tunnel</strong> is the longest tunnel on HS2 and Britain's longest railway
+  tunnel, carrying the high-speed line deep beneath the Chiltern Hills Area of
+  Outstanding Natural Beauty in Buckinghamshire. Built by <strong>Align JV</strong>
+  under Package C1 alongside the adjacent
+  <a href="/projects/hs2/colne-valley-viaduct">Colne Valley Viaduct</a>, the
+  twin bores were excavated by Herrenknecht variable-density TBMs
+  <em>Florence</em> and <em>Cecilia</em> between May 2021 and March 2024.</p>
+
+  <p>Heavy underground civil engineering — including porous portal extensions
+  to prevent pressure-wave sonic booms and all <strong>five deep ventilation
+  and access shafts</strong> (Chalfont St Peter, Chalfont St Giles, Amersham,
+  Little Missenden, and Chesham Road) — finished in <strong>January 2026</strong>
+  ahead of schedule. During <strong>2027&ndash;2030</strong>, work concentrates
+  on surface headhouse buildings at the five shafts and preparing the completed
+  bores for slab track, overhead catenary, and signalling installation.</p>
+tags:
+  - flagship
+  - tunnel
+  - tbm
+  - buckinghamshire
+  - structurally-complete
+related:
+  - colne-valley-viaduct
+  - green-tunnels-programme
+  - northolt-tunnels

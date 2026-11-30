@@ -1,0 +1,92 @@
+---
+import Layout from '../components/Layout.astro';
+import { buildChangelog } from '../data/changelog';
+import { formatDate } from '../utils';
+
+const events = buildChangelog('6 months ago');
+const byDate = new Map<string, typeof events>();
+for (const e of events) {
+  if (!byDate.has(e.date)) byDate.set(e.date, []);
+  byDate.get(e.date)!.push(e);
+}
+---
+
+<Layout title="What's New">
+  <div style="margin-bottom:1.25rem;">
+    <h1 style="font-size:1.55rem;letter-spacing:-0.02em;">What's New</h1>
+    <p class="muted">Structured changelog built directly from git history over <code>data/</code>.</p>
+  </div>
+
+  {events.length === 0 ? (
+    <div class="card muted">No committed data changes in git history yet.</div>
+  ) : (
+    [...byDate.entries()].map(([date, list]) => (
+      <section style="margin-bottom:1.5rem;">
+        <h2 style="font-size:0.95rem;color:var(--text-muted);margin-bottom:0.5rem;">{formatDate(date)}</h2>
+        <ul class="card ch-list">
+          {list.map((ev) => (
+            <li>
+              <span class={`ch-kind ch-${ev.kind}`}>{ev.kind}</span>
+              <div style="flex:1;min-width:0;">
+                {ev.href ? <a href={ev.href}><strong>{ev.subject}</strong></a> : <strong>{ev.subject}</strong>}
+                <span class="muted" style="font-size:0.78rem;"> ({ev.commitSha})</span>
+                {ev.fields && ev.fields.length > 0 && (
+                  <ul class="ch-fields">
+                    {ev.fields.map((f) => (
+                      <li>
+                        <code>{f.path}</code>:{' '}
+                        {f.op === 'added' ? (
+                          <span>+ {f.after}</span>
+                        ) : f.op === 'removed' ? (
+                          <span>− {f.before}</span>
+                        ) : (
+                          <span>{f.before} &rarr; {f.after}</span>
+                        )}
+                      </li>
+                    ))}
+                  </ul>
+                )}
+              </div>
+            </li>
+          ))}
+        </ul>
+      </section>
+    ))
+  )}
+</Layout>
+
+<style>
+  .ch-list {
+    list-style: none;
+    padding: 0.4rem 1rem;
+  }
+  .ch-list > li {
+    display: flex;
+    gap: 0.75rem;
+    padding: 0.6rem 0;
+    border-bottom: 1px solid var(--border);
+    align-items: baseline;
+  }
+  .ch-list > li:last-child {
+    border-bottom: none;
+  }
+  .ch-kind {
+    font-size: 0.7rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    padding: 0.12rem 0.45rem;
+    border-radius: 4px;
+    width: 68px;
+    text-align: center;
+    flex-shrink: 0;
+  }
+  .ch-added { color: #047857; background: #d1fae5; }
+  .ch-changed { color: #1d4ed8; background: #dbeafe; }
+  .ch-removed { color: #b91c1c; background: #fee2e2; }
+  .ch-fields {
+    list-style: none;
+    padding: 0.3rem 0 0;
+    font-size: 0.82rem;
+    color: var(--text-muted);
+  }
+</style>

@@ -1,0 +1,66 @@
+name: Handsacre Junction & Northern Spur
+slug: handsacre-junction-northern-spur
+programme: hs2
+type: junction
+status: deferred
+location: Staffordshire (Curdworth / Delta Junction to Handsacre WCML tie-in)
+contractor: Balfour Beatty VINCI (BBV — Package N2)
+date: 2026-05-19
+target_window: "Deferred until 2030 (opening 2040–2043)"
+flagship: false
+rank: 11
+sources:
+  - label: DfT HS2 Six-Monthly Report (May 2026)
+    url: https://www.gov.uk/government/speeches/hs2-6-monthly-report-to-parliament-may-2026
+  - label: HS2 Building HS2 — Staffordshire
+    url: https://www.hs2.org.uk/building-hs2/
+specs:
+  length_km: 29.0
+  key_metrics:
+    - label: Corridor Role
+      value: "18-mile northern spur linking Delta Junction to West Coast Main Line"
+    - label: Destinations Served
+      value: "Manchester, Liverpool, Preston, and Glasgow via WCML"
+    - label: Deferral Status
+      value: "4-year deferral extension announced Oct 2025; main build paused until ~2030"
+milestones:
+  - date: "2023-03"
+    label: Initial pause on non-essential works north of Delta Junction
+    status: completed
+  - date: "2025-10"
+    label: HS2 Ltd announces 4-year extension of Handsacre link deferral to focus capital on Old Oak Common–Curzon Street
+    status: completed
+  - date: "2026–2029"
+    label: Only essential utility diversions and already-committed road/rail crossings proceed
+    status: deferred
+  - date: "2030+"
+    label: Resumption of main civil construction for the 18-mile Staffordshire spur
+    status: deferred
+  - date: "2040–2043"
+    label: Full-scheme opening window including Handsacre WCML connection
+    status: upcoming
+description: >
+  <p>The <strong>18-mile (~29 km) northern spur</strong> between
+  <a href="/projects/hs2/delta-junction-viaducts">Delta Junction</a> (Curdworth)
+  and <strong>Handsacre Junction</strong> in Staffordshire is the critical
+  connection that links HS2's dedicated high-speed track onto the existing West
+  Coast Main Line (WCML), enabling classic-compatible HS2 trains to run onward
+  to Manchester, Liverpool, the North West, and Glasgow.</p>
+
+  <p>Under HS2's phased delivery reset, major construction on Package N2 north
+  of Delta Junction was initially slowed in 2023 and then subjected to a
+  <strong>four-year deferral extension announced in October 2025</strong>,
+  effectively pushing main build resumption to <strong>~2030</strong> so
+  resources concentrate first on opening the core Old Oak Common&ndash;Birmingham
+  Curzon Street railway. Only essential utility diversions and critical
+  road/rail crossing structures already underway continue in the interim, with
+  Handsacre services scheduled in the May 2026 reset's full-scheme window
+  (<strong>May 2040&ndash;December 2043</strong>).</p>
+tags:
+  - junction
+  - staffordshire
+  - deferred
+  - wcml
+related:
+  - delta-junction-viaducts
+  - birmingham-curzon-street-station

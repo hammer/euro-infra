@@ -1,0 +1,263 @@
+---
+import '../styles/global.css';
+import SearchDropdown from './SearchDropdown.astro';
+
+interface Props {
+  title: string;
+  description?: string;
+}
+
+const { title, description = 'Open tracker of major European infrastructure programmes, civil works, budgets, and delivery milestones.' } = Astro.props;
+const path = Astro.url.pathname;
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="description" content={description} />
+    <title>{title} | Euro Infra Index</title>
+  </head>
+  <body>
+    <header class="nav">
+      <div class="container nav-inner">
+        <a href="/" class="nav-brand">
+          <span class="brand-mark" aria-hidden="true">EU</span>
+          <span>Euro Infra Index</span>
+        </a>
+        <nav class="nav-links" aria-label="Main navigation">
+          <a href="/" class={path === '/' ? 'active' : ''}>Programmes</a>
+          <a href="/projects" class={path.startsWith('/projects') ? 'active' : ''}>Works</a>
+          <a href="/timeline" class={path.startsWith('/timeline') ? 'active' : ''}>Timeline</a>
+          <a href="/whats-new" class={path.startsWith('/whats-new') ? 'active' : ''}>What's New</a>
+          <button id="nav-search-btn" class="nav-search-btn" type="button" title="Search (/)" aria-label="Search">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"></circle><path d="m21 21-4.3-4.3"></path></svg>
+            <kbd class="kbd-only">/</kbd>
+          </button>
+          <button id="nav-menu-btn" class="nav-menu-btn" type="button" aria-label="Menu" aria-expanded="false">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>
+          </button>
+        </nav>
+      </div>
+    </header>
+
+    <div id="nav-menu-backdrop" class="nav-menu-backdrop" hidden></div>
+    <nav id="nav-menu-panel" class="nav-menu-panel" hidden aria-label="Mobile navigation">
+      <a href="/">Programmes</a>
+      <a href="/projects">Works</a>
+      <a href="/timeline">Timeline</a>
+      <a href="/whats-new">What's New</a>
+    </nav>
+
+    <SearchDropdown />
+
+    <main class="container main-content">
+      <slot />
+    </main>
+
+    <footer class="footer">
+      <div class="container footer-inner">
+        <span><strong>Euro Infra Index</strong> &mdash; Open tracker of European infrastructure megaprojects.</span>
+        <span class="muted">YAML-backed &middot; Zod-validated &middot; <a href="https://github.com/hammer/euro-infra">GitHub</a></span>
+      </div>
+    </footer>
+  </body>
+</html>
+
+<style>
+  .nav {
+    position: sticky;
+    top: 0;
+    z-index: 50;
+    height: 52px;
+    background: rgba(255, 255, 255, 0.94);
+    backdrop-filter: blur(8px);
+    border-bottom: 1px solid var(--border);
+  }
+  .nav-inner {
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+  }
+  .nav-brand {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    color: var(--text);
+    font-weight: 700;
+    font-size: 0.98rem;
+    letter-spacing: -0.01em;
+    white-space: nowrap;
+  }
+  .nav-brand:hover {
+    text-decoration: none;
+  }
+  .brand-mark {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 24px;
+    height: 24px;
+    border-radius: 6px;
+    background: #1e3a8a;
+    color: #fef08a;
+    font-size: 0.72rem;
+    font-weight: 800;
+    letter-spacing: 0.02em;
+  }
+  .nav-links {
+    display: flex;
+    align-items: center;
+    gap: 1.15rem;
+  }
+  .nav-links a {
+    color: var(--text-muted);
+    font-size: 0.88rem;
+    font-weight: 500;
+    white-space: nowrap;
+  }
+  .nav-links a:hover,
+  .nav-links a.active {
+    color: var(--text);
+    text-decoration: none;
+  }
+  .nav-search-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.35rem;
+    border: 1px solid var(--border-strong);
+    background: var(--bg);
+    color: var(--text-muted);
+    border-radius: 6px;
+    padding: 0.28rem 0.5rem;
+    cursor: pointer;
+    font-size: 0.8rem;
+  }
+  .nav-search-btn:hover {
+    color: var(--text);
+    border-color: #9ca3af;
+  }
+  .nav-search-btn kbd {
+    font-family: inherit;
+    font-size: 0.72rem;
+    color: var(--text-muted);
+  }
+  .nav-menu-btn {
+    display: none;
+    background: transparent;
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    padding: 0.35rem;
+    cursor: pointer;
+    color: var(--text);
+  }
+  .nav-menu-backdrop {
+    position: fixed;
+    inset: 0;
+    background: rgba(17, 24, 39, 0.35);
+    z-index: 180;
+  }
+  .nav-menu-panel {
+    position: fixed;
+    top: 52px;
+    left: 0;
+    right: 0;
+    background: var(--surface);
+    border-bottom: 1px solid var(--border);
+    padding: 0.75rem 1rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.25rem;
+    z-index: 185;
+  }
+  .nav-menu-panel[hidden],
+  .nav-menu-backdrop[hidden] {
+    display: none;
+  }
+  .nav-menu-panel a {
+    padding: 0.6rem 0.5rem;
+    color: var(--text);
+    font-weight: 500;
+    border-radius: 6px;
+  }
+  .main-content {
+    padding-top: 1.75rem;
+    padding-bottom: 3.5rem;
+    min-height: calc(100vh - 120px);
+  }
+  .footer {
+    border-top: 1px solid var(--border);
+    padding: 1.25rem 0;
+    font-size: 0.82rem;
+    background: var(--surface);
+  }
+  .footer-inner {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 0.5rem;
+  }
+  @media (max-width: 600px) {
+    .nav-links a {
+      display: none;
+    }
+    .nav-menu-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+    }
+  }
+</style>
+
+<script>
+  const searchBtn = document.getElementById('nav-search-btn');
+  searchBtn?.addEventListener('click', () => {
+    window.dispatchEvent(new CustomEvent('open-global-search'));
+  });
+
+  const menuBtn = document.getElementById('nav-menu-btn');
+  const menuPanel = document.getElementById('nav-menu-panel');
+  const menuBackdrop = document.getElementById('nav-menu-backdrop');
+
+  function closeMenu() {
+    if (!menuPanel || menuPanel.hidden) return;
+    menuPanel.hidden = true;
+    if (menuBackdrop) menuBackdrop.hidden = true;
+    menuBtn?.setAttribute('aria-expanded', 'false');
+  }
+  function openMenu() {
+    if (!menuPanel) return;
+    menuPanel.hidden = false;
+    if (menuBackdrop) menuBackdrop.hidden = false;
+    menuBtn?.setAttribute('aria-expanded', 'true');
+  }
+
+  menuBtn?.addEventListener('click', () => (menuPanel?.hidden ? openMenu() : closeMenu()));
+  menuBackdrop?.addEventListener('click', closeMenu);
+  window.addEventListener('open-global-search', closeMenu);
+
+  // Keyboard chord navigation: g h (home), g w (works), g t (timeline), g n (whats-new)
+  let waitingG = false;
+  let gTimer: ReturnType<typeof setTimeout> | null = null;
+  document.addEventListener('keydown', (e) => {
+    if (e.target instanceof HTMLInputElement || e.target instanceof HTMLTextAreaElement || e.target instanceof HTMLSelectElement) return;
+    if (e.ctrlKey || e.metaKey || e.altKey) return;
+    if (e.key === 'g') {
+      waitingG = true;
+      if (gTimer) clearTimeout(gTimer);
+      gTimer = setTimeout(() => { waitingG = false; }, 500);
+      return;
+    }
+    if (waitingG) {
+      waitingG = false;
+      if (gTimer) clearTimeout(gTimer);
+      if (e.key === 'h') window.location.href = '/';
+      else if (e.key === 'w') window.location.href = '/projects';
+      else if (e.key === 't') window.location.href = '/timeline';
+      else if (e.key === 'n') window.location.href = '/whats-new';
+    }
+  });
+</script>

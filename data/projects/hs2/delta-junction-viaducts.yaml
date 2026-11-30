@@ -1,0 +1,70 @@
+name: Delta Junction Viaducts
+slug: delta-junction-viaducts
+programme: hs2
+type: viaduct
+status: structurally-complete
+location: North Warwickshire (Water Orton / Coleshill)
+contractor: Balfour Beatty VINCI (BBV; design by Mott MacDonald SYSTRA DJV)
+date: 2026-10-30
+target_window: "2027–2029 (finishing, parapets & embankments)"
+flagship: true
+rank: 7
+sources:
+  - label: HS2 Building HS2 — Delta Junction
+    url: https://www.hs2.org.uk/building-hs2/
+  - label: DfT HS2 Six-Monthly Report (May 2026)
+    url: https://www.gov.uk/government/speeches/hs2-6-monthly-report-to-parliament-may-2026
+specs:
+  structures_count: 13
+  key_metrics:
+    - label: Viaduct Network
+      value: "13 interconnected viaducts in a 1.5 km triangular junction"
+    - label: Precast Segments
+      value: "2,742 segments cast at Kingsbury / Lea Marston factory"
+    - label: Major Crossings
+      value: "M42, M6 (twin ~320 m viaducts), Rivers Cole, Blythe & Tame, rail lines"
+milestones:
+  - date: "2025"
+    label: M6 South east composite viaduct completed
+    status: completed
+  - date: "2026-09"
+    label: Final two spans of Water Orton Viaduct 2 installed
+    status: completed
+  - date: "2026-10"
+    label: Final section of M6 South west viaduct hydraulically launched across M6 motorway
+    status: completed
+  - date: "2026-11"
+    label: All 2,742 precast concrete viaduct segments placed; Kingsbury factory transitions to Curzon Approaches
+    status: completed
+  - date: "2027–2029"
+    label: Deck finishing, parapets, embankments, drainage, and M&E preparation ahead of track laying
+    status: in-progress
+description: >
+  <p>The <strong>Delta Junction</strong> in North Warwickshire is HS2's most
+  complex civil interchange — a 1.5 km triangular network of <strong>13
+  interconnected viaducts</strong> carrying high-speed tracks over the M42 and
+  M6 motorways, the A446, existing Network Rail lines, and the floodplains of
+  the Rivers Cole, Blythe, and Tame. Designed by Mott MacDonald SYSTRA DJV and
+  built by <strong>Balfour Beatty VINCI (BBV)</strong>, the junction splits
+  trains heading into central Birmingham from those continuing north toward the
+  (currently deferred) <a href="/projects/hs2/handsacre-junction-northern-spur">Handsacre
+  Junction spur</a>.</p>
+
+  <p>Major milestones closed out across 2026: final spans of Water Orton
+  Viaduct 2 were placed in <strong>September 2026</strong>, the final launch of
+  the M6 South west weathering-steel viaduct crossed the motorway in
+  <strong>October 2026</strong>, and all <strong>2,742 precast segmental
+  viaduct units</strong> reached structural completion by late 2026. Between
+  <strong>2027 and 2029</strong>, BBV completes finishing decks, parapets,
+  connecting embankments, and trackbed drainage.</p>
+tags:
+  - flagship
+  - viaduct
+  - warwickshire
+  - west-midlands
+  - 2027-2030
+related:
+  - curzon-approaches
+  - handsacre-junction-northern-spur
+  - washwood-heath-depot
+  - colne-valley-viaduct

@@ -1,0 +1,165 @@
+import { z } from 'zod';
+
+// --- Shared schemas ---
+
+export const LinkSchema = z.object({
+  label: z.string(),
+  url: z.string().url(),
+});
+
+export const PersonSchema = z.object({
+  name: z.string(),
+  slug: z.string().regex(/^[a-z0-9-]+$/).optional(),
+  url: z.string().url().optional(),
+  urls: z.array(LinkSchema).optional(),
+  role: z.string().optional(),
+  formerly: z.string().optional(),
+  description: z.string().optional(),
+});
+
+export const NewsItemSchema = z.object({
+  title: z.string(),
+  url: z.string(),
+  source: z.string().optional(),
+  date: z.string().regex(/^\d{4}-\d{2}-\d{2}$/, 'Date must be YYYY-MM-DD'),
+});
+
+export const ContractorSchema = z.object({
+  name: z.string(),
+  role: z.string(),
+  members: z.array(z.string()).optional(),
+  section: z.string().optional(),
+  contract_value: z.string().optional(),
+  url: z.string().url().optional(),
+});
+
+export const BudgetSchema = z.object({
+  amount: z.string(),
+  currency: z.enum(['GBP', 'EUR', 'CHF', 'NOK', 'SEK', 'DKK', 'PLN', 'USD']).optional(),
+  price_base: z.string().optional(), // e.g. "2019 prices", "2024 outturn", "Nominal"
+  date: z.string().regex(/^\d{4}-\d{2}$/, 'Date must be YYYY-MM'),
+  note: z.string().optional(),
+});
+
+// --- Programme schema (top-level megaproject / corridor) ---
+
+export const ProgrammeStatusEnum = z.enum([
+  'planned',
+  'under-construction',
+  'partial-operation',
+  'operational',
+  'paused',
+  'cancelled',
+]);
+
+export const SectorEnum = z.enum([
+  'rail',
+  'transit',
+  'bridge-tunnel',
+  'energy',
+  'grid',
+  'water',
+  'port-airport',
+  'digital',
+]);
+
+export const ProgrammeSchema = z.object({
+  name: z.string(),
+  slug: z.string().regex(/^[a-z0-9-]+$/, 'Slug must be lowercase alphanumeric with hyphens'),
+  url: z.string().url().optional(),
+  wikipedia: z.string().url().optional(),
+  country: z.string(), // e.g. uk, france, germany, cross-border
+  region: z.string(),  // e.g. uk-ireland, western-europe, nordics, central-europe, southern-europe
+  sector: SectorEnum,
+  status: ProgrammeStatusEnum,
+  sponsor: z.string().optional(),   // e.g. UK Department for Transport
+  operator: z.string().optional(),  // e.g. HS2 Ltd
+  announced: z.string().regex(/^\d{4}(-\d{2})?$/, 'Must be YYYY or YYYY-MM').optional(),
+  construction_start: z.string().regex(/^\d{4}(-\d{2})?$/, 'Must be YYYY or YYYY-MM').optional(),
+  target_opening: z.string().optional(), // e.g. "2033–2036"
+  length_km: z.number().optional(),
+  budget: BudgetSchema.optional(),
+  description: z.string().optional(),
+  contractors: z.array(ContractorSchema).optional(),
+  people: z.array(PersonSchema).optional(),
+  news: z.array(NewsItemSchema).optional(),
+  tags: z.array(z.string()).optional(),
+  notes: z.string().optional(),
+});
+
+// --- Project / Civil Work schema (sub-projects, landmarks, work packages) ---
+
+export const ProjectTypeEnum = z.enum([
+  'station',
+  'tunnel',
+  'green-tunnel',
+  'viaduct',
+  'bridge',
+  'depot',
+  'junction',
+  'earthworks',
+  'rail-systems',
+  'rolling-stock',
+  'power',
+  'other',
+]);
+
+export const ProjectStatusEnum = z.enum([
+  'planned',
+  'under-construction',
+  'structurally-complete',
+  'fit-out',
+  'testing',
+  'operational',
+  'deferred',
+  'cancelled',
+]);
+
+export const MilestoneSchema = z.object({
+  date: z.string(), // YYYY, YYYY-MM, YYYY-MM-DD, or window like "2027–2028"
+  label: z.string(),
+  status: z.enum(['completed', 'in-progress', 'upcoming', 'deferred']).optional(),
+});
+
+export const KeyMetricSchema = z.object({
+  label: z.string(),
+  value: z.string(),
+});
+
+export const ProjectSpecsSchema = z.object({
+  length_km: z.number().optional(),
+  cost: z.string().optional(),
+  platforms: z.number().optional(),
+  area_ha: z.number().optional(),
+  structures_count: z.number().optional(),
+  tbms: z.array(z.string()).optional(),
+  key_metrics: z.array(KeyMetricSchema).optional(),
+});
+
+export const ProjectSchema = z.object({
+  name: z.string(),
+  slug: z.string().regex(/^[a-z0-9-]+$/, 'Slug must be lowercase alphanumeric with hyphens'),
+  programme: z.union([z.string(), z.array(z.string())]),
+  type: ProjectTypeEnum,
+  status: ProjectStatusEnum,
+  location: z.string(),
+  contractor: z.string().optional(),
+  date: z.string().regex(/^\d{4}-\d{2}-\d{2}$/, 'Date must be YYYY-MM-DD'), // latest milestone or report date
+  target_window: z.string().optional(), // e.g. "2027–2030", "2027–2028", "Deferred until 2030"
+  flagship: z.boolean().optional(),
+  rank: z.number().int().positive().optional(), // optional ordering rank within programme
+  sources: z.array(LinkSchema).min(1, 'At least one primary source URL is required'),
+  specs: ProjectSpecsSchema.optional(),
+  milestones: z.array(MilestoneSchema).optional(),
+  description: z.string(),
+  tags: z.array(z.string()).optional(),
+  related: z.array(z.string()).optional(),
+});
+
+export type Programme = z.infer<typeof ProgrammeSchema>;
+export type Project = z.infer<typeof ProjectSchema>;
+export type Person = z.infer<typeof PersonSchema>;
+export type NewsItem = z.infer<typeof NewsItemSchema>;
+export type ProjectType = z.infer<typeof ProjectTypeEnum>;
+export type ProjectStatus = z.infer<typeof ProjectStatusEnum>;
+export type ProgrammeStatus = z.infer<typeof ProgrammeStatusEnum>;

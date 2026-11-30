@@ -1,0 +1,93 @@
+import { readFileSync } from 'fs';
+import { glob } from 'glob';
+import { parse } from 'yaml';
+import { ProgrammeSchema, ProjectSchema } from './schema.js';
+
+async function main() {
+  let errors = 0;
+  const programmes = new Map<string, string>();
+  const projects = new Map<string, string>();
+
+  // --- Validate programmes ---
+  const programmeFiles = (await glob('data/programmes/*.yaml')).sort();
+  for (const file of programmeFiles) {
+    const content = parse(readFileSync(file, 'utf-8'));
+    const result = ProgrammeSchema.safeParse(content);
+    if (!result.success) {
+      console.error(`❌ ${file}:`);
+      for (const issue of result.error.issues) {
+        console.error(`   ${issue.path.join('.')}: ${issue.message}`);
+      }
+      errors++;
+    } else {
+      if (programmes.has(result.data.slug)) {
+        console.error(`❌ ${file}: duplicate programme slug "${result.data.slug}"`);
+        errors++;
+      }
+      programmes.set(result.data.slug, file);
+
+      // Check reverse-chronological news ordering
+      const news = result.data.news ?? [];
+      for (let i = 1; i < news.length; i++) {
+        if (news[i]!.date > news[i - 1]!.date) {
+          console.error(
+            `❌ ${file}: news out of reverse-chronological order (${news[i - 1]!.date} before ${news[i]!.date})`
+          );
+          errors++;
+        }
+      }
+    }
+  }
+
+  // --- Validate projects ---
+  const projectFiles = (await glob('data/projects/**/*.yaml')).sort();
+  const deferredRelated: Array<{ file: string; related: string[] }> = [];
+
+  for (const file of projectFiles) {
+    const content = parse(readFileSync(file, 'utf-8'));
+    const result = ProjectSchema.safeParse(content);
+    if (!result.success) {
+      console.error(`❌ ${file}:`);
+      for (const issue of result.error.issues) {
+        console.error(`   ${issue.path.join('.')}: ${issue.message}`);
+      }
+      errors++;
+    } else {
+      if (projects.has(result.data.slug)) {
+        console.error(`❌ ${file}: duplicate project slug "${result.data.slug}" (also in ${projects.get(result.data.slug)})`);
+        errors++;
+      }
+      projects.set(result.data.slug, file);
+
+      const refs = Array.isArray(result.data.programme) ? result.data.programme : [result.data.programme];
+      for (const ref of refs) {
+        if (!programmes.has(ref)) {
+          console.error(`❌ ${file}: references unknown programme "${ref}"`);
+          errors++;
+        }
+      }
+      if (result.data.related?.length) {
+        deferredRelated.push({ file, related: result.data.related });
+      }
+    }
+  }
+
+  // --- Check related slugs ---
+  for (const { file, related } of deferredRelated) {
+    for (const slug of related) {
+      if (!projects.has(slug)) {
+        console.error(`❌ ${file}: related slug "${slug}" does not exist`);
+        errors++;
+      }
+    }
+  }
+
+  console.log(`\n${programmes.size} programmes, ${projects.size} projects validated`);
+  if (errors > 0) {
+    console.error(`❌ ${errors} validation error(s)`);
+    process.exit(1);
+  }
+  console.log('✅ All valid!');
+}
+
+main();

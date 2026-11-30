@@ -1,0 +1,75 @@
+name: Old Oak Common Station
+slug: old-oak-common-station
+programme: hs2
+type: station
+status: fit-out
+location: West London (Ealing / Hammersmith & Fulham)
+contractor: BBVS JV (Balfour Beatty, VINCI Construction UK, SYSTRA)
+date: 2026-11-20
+target_window: "2027–2030"
+flagship: true
+rank: 1
+sources:
+  - label: HS2 Old Oak Common Station
+    url: https://www.hs2.org.uk/stations/old-oak-common/
+  - label: Wikipedia — Old Oak Common Station
+    url: https://en.wikipedia.org/wiki/Old_Oak_Common_station
+  - label: DfT HS2 Six-Monthly Report (May 2026)
+    url: https://www.gov.uk/government/speeches/hs2-6-monthly-report-to-parliament-may-2026
+specs:
+  cost: "~£1.0B (station management & construction contract)"
+  platforms: 14
+  key_metrics:
+    - label: Underground HS2 Box
+      value: "850 m long × 20 m deep (6 × 450 m platforms)"
+    - label: Surface Platforms
+      value: "8 conventional (Elizabeth line, GWML, Heathrow Express)"
+    - label: Platform Slabs
+      value: "1,946 precast concrete slabs (4–5 t each)"
+milestones:
+  - date: "2021-06"
+    label: Permanent station box construction begins
+    status: completed
+  - date: "2024"
+    label: Main 850 m underground station box excavation completed
+    status: completed
+  - date: "2026-08"
+    label: All six 450 m underground HS2 platforms structurally complete
+    status: completed
+  - date: "2026-11"
+    label: Twin 360 m mined tunnels from Victoria Road crossover break through into station box
+    status: completed
+  - date: "2027–2030"
+    label: Vast roof canopy, 8 conventional surface platforms, concourse steelwork, and internal MEP fit-out
+    status: in-progress
+  - date: "2036–2039"
+    label: Opens as initial London terminus for HS2 Phase 1 services to Birmingham
+    status: upcoming
+description: >
+  <p><strong>Old Oak Common Station</strong> is a 14-platform West London
+  transport superhub that will serve as HS2's initial London terminus while
+  London Euston is completed. Built by the <strong>BBVS JV</strong> (Balfour
+  Beatty, VINCI Construction UK, SYSTRA), the station combines <strong>six
+  underground 450 m HS2 platforms</strong> arranged as three island blocks
+  inside an 850 m-long, 20 m-deep diaphragm-walled box with <strong>eight
+  surface conventional platforms</strong> serving the Elizabeth line (with
+  confirmed level, step-free boarding), Great Western Main Line, and Heathrow
+  Express.</p>
+
+  <p>In <strong>August 2026</strong>, all six underground HS2 platforms reached
+  structural completion using 1,946 precast slabs — the first finished HS2
+  platforms on the network — followed in <strong>November 2026</strong> by the
+  breakthrough of twin 360 m sprayed-concrete mined tunnels from the Victoria
+  Road crossover box directly into the station box. Between <strong>2027 and
+  2030</strong>, crews focus on erecting the sweeping station roof canopy,
+  completing the eight surface rail platforms, installing escalators/lifts and
+  equipment rooms, and preparing the underground trackbed for rail systems.</p>
+tags:
+  - flagship
+  - station
+  - london
+  - 2027-2030
+related:
+  - northolt-tunnels
+  - euston-tunnels-and-approaches
+  - birmingham-curzon-street-station

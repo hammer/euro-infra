@@ -1,0 +1,71 @@
+name: Birmingham Curzon Street Station
+slug: birmingham-curzon-street-station
+programme: hs2
+type: station
+status: under-construction
+location: Central Birmingham (Eastside)
+contractor: Mace Dragados JV (with Keltbray piling)
+date: 2026-06-25
+target_window: "2027–2030"
+flagship: true
+rank: 2
+sources:
+  - label: HS2 Birmingham Curzon Street Station
+    url: https://www.hs2.org.uk/stations/birmingham-curzon-street/
+  - label: Wikipedia — Birmingham Curzon Street Station
+    url: https://en.wikipedia.org/wiki/Birmingham_Curzon_Street_railway_station
+  - label: DfT HS2 Six-Monthly Report (May 2026)
+    url: https://www.gov.uk/government/speeches/hs2-6-monthly-report-to-parliament-may-2026
+specs:
+  cost: "Up to £570M (design & build contract)"
+  platforms: 7
+  key_metrics:
+    - label: Platform Length & Deck
+      value: "7 elevated platforms, ~450 m long (13,370 m² deck)"
+    - label: Foundations
+      value: "2,011 concrete piles (6 m–24 m deep)"
+    - label: Superstructure Beams
+      value: "Precast U-beams & L-beams up to 58 t and 34 m long"
+milestones:
+  - date: "2024-01"
+    label: Main 5-year station construction contract begins under Mace Dragados JV
+    status: completed
+  - date: "2026-03"
+    label: All 2,011 concrete foundation piles completed
+    status: completed
+  - date: "2026-06"
+    label: Transition to superstructure; lifting of 58-tonne precast U-beams and L-beams begins
+    status: completed
+  - date: "2027–2030"
+    label: Main concourse construction, elevated viaduct deck completion, and arched timber-and-steel roof superstructure
+    status: in-progress
+  - date: "2036–2039"
+    label: Opens as West Midlands terminus for HS2 Phase 1
+    status: upcoming
+description: >
+  <p><strong>Birmingham Curzon Street Station</strong> is the first brand-new
+  intercity terminus station built in Britain since the 19th century, serving
+  as the northern anchor of HS2's initial Old Oak Common&ndash;Birmingham
+  service. Delivered by the <strong>Mace Dragados JV</strong> under a contract
+  worth up to £570M, the elevated station features <strong>seven high-speed
+  platforms</strong> up to 450 m long beneath a sweeping arched timber-and-steel
+  roof canopy, spanning space underneath for the West Midlands Metro Eastside
+  tram extension.</p>
+
+  <p>Following completion of all <strong>2,011 foundation piles in March
+  2026</strong>, construction transitioned above ground in June 2026 with the
+  lifting of massive 34 m, 58-tonne precast concrete U-beams and L-beams to
+  form the 13,370 m² platform deck. Through <strong>2027&ndash;2030</strong>,
+  work centers on erecting the main concourse, tying into the
+  <a href="/projects/hs2/curzon-approaches">Curzon Approaches</a> elevated
+  viaduct decks, assembling the arched roof superstructure, and building out
+  passenger facilities and MEP systems.</p>
+tags:
+  - flagship
+  - station
+  - birmingham
+  - 2027-2030
+related:
+  - curzon-approaches
+  - washwood-heath-depot
+  - old-oak-common-station

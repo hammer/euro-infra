@@ -1,0 +1,179 @@
+---
+import Layout from '../components/Layout.astro';
+import StatusBadge from '../components/StatusBadge.astro';
+import TypeBadge from '../components/TypeBadge.astro';
+import { getProgrammes, getProjects } from '../data/loader';
+import { formatDate } from '../utils';
+
+const programmes = getProgrammes();
+const projects = getProjects();
+const progNames = new Map(programmes.map((p) => [p.slug, p.name]));
+
+interface TimelineItem {
+  date: string;
+  kind: 'work' | 'news';
+  programme: string;
+  programmeName: string;
+  title: string;
+  href: string;
+  external?: boolean;
+  type?: string;
+  status?: string;
+  meta?: string;
+}
+
+const items: TimelineItem[] = [];
+
+for (const w of projects) {
+  items.push({
+    date: w.date,
+    kind: 'work',
+    programme: w.primaryProgramme,
+    programmeName: progNames.get(w.primaryProgramme) ?? w.primaryProgramme,
+    title: w.name,
+    href: `/projects/${w.primaryProgramme}/${w.slug}`,
+    type: w.type,
+    status: w.status,
+    meta: `${w.location}${w.target_window ? ` · ${w.target_window}` : ''}`,
+  });
+}
+
+for (const p of programmes) {
+  for (const n of p.news ?? []) {
+    items.push({
+      date: n.date,
+      kind: 'news',
+      programme: p.slug,
+      programmeName: p.name,
+      title: n.title,
+      href: n.url,
+      external: true,
+      meta: n.source,
+    });
+  }
+}
+
+items.sort((a, b) => b.date.localeCompare(a.date));
+---
+
+<Layout title="Timeline">
+  <div style="margin-bottom:1.25rem;">
+    <h1 style="font-size:1.55rem;letter-spacing:-0.02em;">Infrastructure Timeline</h1>
+    <p class="muted">Interleaved civil milestones, project updates, and programme news across Europe.</p>
+  </div>
+
+  <div class="filter-bar">
+    <select id="tl-kind" aria-label="Filter kind">
+      <option value="">All entries</option>
+      <option value="work">Works &amp; Structures</option>
+      <option value="news">Programme News</option>
+    </select>
+    <select id="tl-prog" aria-label="Filter programme">
+      <option value="">All programmes</option>
+      {programmes.map((p) => <option value={p.slug}>{p.name}</option>)}
+    </select>
+    <span id="tl-count" class="filter-count">{items.length} entries</span>
+  </div>
+
+  <ul class="tl-list card" id="tl-list">
+    {items.map((item) => (
+      <li data-kind={item.kind} data-prog={item.programme}>
+        <span class="tl-date num">{formatDate(item.date)}</span>
+        <div class="tl-body">
+          <div class="tl-badges">
+            <a href={`/programmes/${item.programme}`} class="tag">{item.programmeName}</a>
+            {item.kind === 'news' ? (
+              <span class="badge" style="color:#0e7490;background:#ecfeff;">News</span>
+            ) : (
+              <>
+                {item.type && <TypeBadge type={item.type} />}
+                {item.status && <StatusBadge status={item.status} />}
+              </>
+            )}
+          </div>
+          <a
+            href={item.href}
+            target={item.external ? '_blank' : undefined}
+            rel={item.external ? 'noopener' : undefined}
+            class="tl-title"
+          >
+            {item.title}{item.external ? ' ↗' : ''}
+          </a>
+          {item.meta && <div class="muted" style="font-size:0.8rem;">{item.meta}</div>}
+        </div>
+      </li>
+    ))}
+  </ul>
+</Layout>
+
+<style>
+  .tl-list {
+    list-style: none;
+    padding: 0.4rem 1.15rem;
+  }
+  .tl-list li {
+    display: flex;
+    gap: 1rem;
+    padding: 0.85rem 0;
+    border-bottom: 1px solid var(--border);
+  }
+  .tl-list li:last-child {
+    border-bottom: none;
+  }
+  .tl-date {
+    width: 102px;
+    flex-shrink: 0;
+    font-size: 0.82rem;
+    color: var(--text-muted);
+    padding-top: 0.15rem;
+  }
+  .tl-body {
+    flex: 1;
+    min-width: 0;
+  }
+  .tl-badges {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.35rem;
+    margin-bottom: 0.25rem;
+  }
+  .tl-title {
+    font-weight: 600;
+    color: var(--text);
+    display: block;
+    overflow-wrap: anywhere;
+  }
+  .tl-title:hover {
+    color: var(--accent);
+  }
+  @media (max-width: 600px) {
+    .tl-list li {
+      flex-direction: column;
+      gap: 0.25rem;
+    }
+  }
+</style>
+
+<script>
+  const k = document.getElementById('tl-kind') as HTMLSelectElement | null;
+  const p = document.getElementById('tl-prog') as HTMLSelectElement | null;
+  const c = document.getElementById('tl-count');
+  const list = document.getElementById('tl-list');
+
+  function apply() {
+    if (!list) return;
+    const kv = k?.value ?? '';
+    const pv = p?.value ?? '';
+    const rows = Array.from(list.querySelectorAll('li'));
+    let n = 0;
+    for (const r of rows) {
+      const show = (!kv || r.dataset.kind === kv) && (!pv || r.dataset.prog === pv);
+      r.hidden = !show;
+      if (show) n++;
+    }
+    if (c) c.textContent = `${n} of ${rows.length} entries`;
+  }
+
+  k?.addEventListener('change', apply);
+  p?.addEventListener('change', apply);
+</script>

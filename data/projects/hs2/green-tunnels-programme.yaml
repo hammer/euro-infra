@@ -1,0 +1,66 @@
+name: Remaining Cut-and-Cover Green Tunnels (Wendover, Chipping Warden, Burton Green & Copthall)
+slug: green-tunnels-programme
+programme: hs2
+type: green-tunnel
+status: fit-out
+location: Hillingdon, Buckinghamshire, Northamptonshire & Warwickshire
+contractor: EKFB JV (Wendover, Chipping Warden), BBV (Burton Green), SCS JV (Copthall)
+date: 2026-10-05
+target_window: "2027–2029 (portals, backfilling & landscaping)"
+flagship: false
+rank: 13
+sources:
+  - label: HS2 Building HS2 — Green Tunnels
+    url: https://www.hs2.org.uk/building-hs2/
+  - label: DfT HS2 Six-Monthly Report (May 2026)
+    url: https://www.gov.uk/government/speeches/hs2-6-monthly-report-to-parliament-may-2026
+specs:
+  length_km: 5.5
+  structures_count: 4
+  key_metrics:
+    - label: Chipping Warden (EKFB)
+      value: "2.5 km (5,020 segments — structurally complete mid-2026)"
+    - label: Wendover (EKFB)
+      value: "1.4 km (~2,740 segments — shell joined Oct 5, 2026)"
+    - label: Copthall (SCS) & Burton Green (BBV)
+      value: "880 m & 700 m (both structurally complete Jul 2026)"
+milestones:
+  - date: "2026-06"
+    label: Chipping Warden Green Tunnel (2.5 km, 5,020 segments) structurally complete
+    status: completed
+  - date: "2026-07"
+    label: Copthall Tunnel (880 m) and Burton Green Tunnel (700 m) reach structural completion
+    status: completed
+  - date: "2026-10-05"
+    label: Wendover Green Tunnel (1.4 km) central structural shell joined
+    status: completed
+  - date: "2027–2029"
+    label: Tunnel portals, cross-passages, internal floor slabs, drainage, road reinstatements (incl. A361 & Kenilworth Greenway), and mass earth backfilling
+    status: in-progress
+description: >
+  <p>Alongside the 2.7 km <a href="/projects/hs2/greatworth-green-tunnel">Greatworth
+  Green Tunnel</a>, HS2 includes four additional cut-and-cover green tunnels
+  built by excavating surface cuttings, assembling precast concrete arch or box
+  segments, and burying the structures beneath soil and native habitats:</p>
+
+  <ul>
+    <li><strong>Chipping Warden (2.5 km, Northamptonshire, EKFB):</strong> 5,020 precast concrete segments; structurally completed mid-2026, progressing waterproofing, internal floor slabs, backfilling, and A361 realignment.</li>
+    <li><strong>Wendover (1.4 km, Buckinghamshire, EKFB):</strong> ~2,740 precast segments; central structural shell joined on <strong>5 October 2026</strong>, transitioning to portals and road reinstatements.</li>
+    <li><strong>Copthall (880 m, Hillingdon, SCS):</strong> First green tunnel on HS2 to complete structural civils (<strong>July 2026</strong>), backfilled with spoil from the adjacent <a href="/projects/hs2/northolt-tunnels">Northolt Tunnels</a>.</li>
+    <li><strong>Burton Green (700 m, Warwickshire, BBV):</strong> Twin-box structure completed <strong>July 2026</strong>, advancing a 500 m green roof and reinstatement of the Kenilworth Greenway.</li>
+  </ul>
+
+  <p>Through <strong>2027&ndash;2029</strong>, teams finish portals, safety
+  cross-passages, internal slabs, drainage, local road reinstatements, and
+  millions of tonnes of earth backfilling and ecological landscaping.</p>
+tags:
+  - green-tunnel
+  - buckinghamshire
+  - northamptonshire
+  - warwickshire
+  - 2027-2030
+related:
+  - greatworth-green-tunnel
+  - central-earthworks-and-bridges
+  - northolt-tunnels
+  - chiltern-tunnel

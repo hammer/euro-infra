@@ -1,0 +1,120 @@
+---
+import Layout from '../../components/Layout.astro';
+import StatusBadge from '../../components/StatusBadge.astro';
+import TypeBadge from '../../components/TypeBadge.astro';
+import { getProgrammes, getProjects } from '../../data/loader';
+import { TYPE_LABELS, STATUS_LABELS } from '../../utils';
+
+const programmes = getProgrammes();
+const projects = getProjects();
+const types = [...new Set(projects.map((p) => p.type))].sort();
+const statuses = [...new Set(projects.map((p) => p.status))].sort();
+const progMap = new Map(programmes.map((p) => [p.slug, p]));
+---
+
+<Layout title="All Works & Civil Projects">
+  <div class="page-head">
+    <h1>Tracked Works &amp; Civil Packages</h1>
+    <p class="muted">Individual tunnels, viaducts, stations, depots, earthworks, and rail systems across all tracked European programmes.</p>
+  </div>
+
+  <div class="filter-bar">
+    <input type="search" id="p-search" placeholder="Search works, contractors, locations, TBMs…" />
+    <select id="p-prog" aria-label="Programme">
+      <option value="">All programmes</option>
+      {programmes.map((p) => <option value={p.slug}>{p.name}</option>)}
+    </select>
+    <select id="p-type" aria-label="Type">
+      <option value="">All types</option>
+      {types.map((t) => <option value={t}>{TYPE_LABELS[t] ?? t}</option>)}
+    </select>
+    <select id="p-status" aria-label="Status">
+      <option value="">All statuses</option>
+      {statuses.map((s) => <option value={s}>{STATUS_LABELS[s] ?? s}</option>)}
+    </select>
+    <span id="p-count" class="filter-count">{projects.length} works</span>
+  </div>
+
+  <table class="data-table" id="all-works-table">
+    <thead>
+      <tr>
+        <th class="col-hide-sm">#</th>
+        <th>Work / Structure</th>
+        <th>Type</th>
+        <th class="col-hide-md">Location</th>
+        <th>Status</th>
+        <th class="col-hide-sm">Target Window</th>
+        <th class="col-hide-md">Contractor</th>
+      </tr>
+    </thead>
+    <tbody>
+      {projects.map((w) => (
+        <tr
+          data-prog={w.programmeSlugs.join(',')}
+          data-type={w.type}
+          data-status={w.status}
+          data-search={`${w.name} ${w.location} ${w.contractor ?? ''} ${w.target_window ?? ''} ${(w.specs?.tbms ?? []).join(' ')} ${(w.tags ?? []).join(' ')}`.toLowerCase()}
+        >
+          <td class="col-hide-sm num muted">{w.rank ?? '·'}</td>
+          <td>
+            <a href={`/projects/${w.primaryProgramme}/${w.slug}`} style="font-weight:600;color:var(--text);">{w.name}</a>
+            <div class="muted" style="font-size:0.78rem;">
+              <a href={`/programmes/${w.primaryProgramme}`}>{progMap.get(w.primaryProgramme)?.name ?? w.primaryProgramme}</a>
+              {w.specs?.length_km ? ` · ${w.specs.length_km} km` : ''}
+              {w.specs?.cost ? ` · ${w.specs.cost}` : ''}
+            </div>
+          </td>
+          <td><TypeBadge type={w.type} /></td>
+          <td class="col-hide-md">{w.location}</td>
+          <td><StatusBadge status={w.status} /></td>
+          <td class="col-hide-sm" style="white-space:nowrap;">{w.target_window ?? '—'}</td>
+          <td class="col-hide-md" style="font-size:0.84rem;">{w.contractor ?? '—'}</td>
+        </tr>
+      ))}
+    </tbody>
+  </table>
+</Layout>
+
+<style>
+  .page-head {
+    margin-bottom: 1.25rem;
+  }
+  .page-head h1 {
+    font-size: 1.55rem;
+    letter-spacing: -0.02em;
+  }
+</style>
+
+<script>
+  const s = document.getElementById('p-search') as HTMLInputElement | null;
+  const pr = document.getElementById('p-prog') as HTMLSelectElement | null;
+  const ty = document.getElementById('p-type') as HTMLSelectElement | null;
+  const st = document.getElementById('p-status') as HTMLSelectElement | null;
+  const cnt = document.getElementById('p-count');
+  const tbody = document.querySelector('#all-works-table tbody');
+
+  function run() {
+    if (!tbody) return;
+    const q = (s?.value ?? '').trim().toLowerCase();
+    const prog = pr?.value ?? '';
+    const type = ty?.value ?? '';
+    const status = st?.value ?? '';
+    const rows = Array.from(tbody.querySelectorAll('tr'));
+    let n = 0;
+    for (const r of rows) {
+      const ok =
+        (!q || (r.dataset.search ?? '').includes(q)) &&
+        (!prog || (r.dataset.prog ?? '').split(',').includes(prog)) &&
+        (!type || r.dataset.type === type) &&
+        (!status || r.dataset.status === status);
+      r.hidden = !ok;
+      if (ok) n++;
+    }
+    if (cnt) cnt.textContent = `${n} of ${rows.length} works`;
+  }
+
+  s?.addEventListener('input', run);
+  pr?.addEventListener('change', run);
+  ty?.addEventListener('change', run);
+  st?.addEventListener('change', run);
+</script>

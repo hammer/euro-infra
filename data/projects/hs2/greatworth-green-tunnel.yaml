@@ -1,0 +1,57 @@
+name: Greatworth Green Tunnel
+slug: greatworth-green-tunnel
+programme: hs2
+type: green-tunnel
+status: under-construction
+location: West Northamptonshire (near Brackley / Greatworth)
+contractor: EKFB JV (Eiffage, Kier, Ferrovial Construction, BAM Nuttall)
+date: 2026-11-15
+target_window: "2027–2028"
+flagship: true
+rank: 10
+sources:
+  - label: HS2 Building HS2 — Central Section & Green Tunnels
+    url: https://www.hs2.org.uk/building-hs2/
+  - label: DfT HS2 Six-Monthly Report (May 2026)
+    url: https://www.gov.uk/government/speeches/hs2-6-monthly-report-to-parliament-may-2026
+specs:
+  length_km: 2.7
+  key_metrics:
+    - label: Scale
+      value: "1.7 miles (2.7 km) — longest of HS2's five green tunnels"
+    - label: Structural Design
+      value: "Factory-cast 'M'-shaped precast concrete arch segments (Stanton Precast)"
+    - label: Carbon Reduction
+      value: "~50% embodied carbon reduction vs in-situ cast box design"
+milestones:
+  - date: "2025–2026"
+    label: B4525 road realignment and ramp-up of precast arch assembly to 5–6 segments/day
+    status: completed
+  - date: "2027–2028"
+    label: Completion of remaining precast arch segments, tunnel portals, drainage, earth backfilling, and native woodland landscaping
+    status: in-progress
+description: >
+  <p>At <strong>1.7 miles (2.7 km)</strong>, the <strong>Greatworth Green
+  Tunnel</strong> in West Northamptonshire is the longest of HS2's five
+  cut-and-cover "green tunnels". Built by <strong>EKFB JV</strong> using
+  modular, factory-made 'M'-shaped precast concrete arch segments supplied by
+  Stanton Precast (cutting embodied carbon by roughly half compared with
+  traditional cast-in-situ concrete boxes), the structure is assembled inside a
+  deep excavated cutting and then buried beneath soil and native woodland to
+  blend into the Northamptonshire countryside.</p>
+
+  <p>While HS2's other four green tunnels
+  (<a href="/projects/hs2/green-tunnels-programme">Chipping Warden, Wendover,
+  Burton Green, and Copthall</a>) completed structural shell assembly in 2026,
+  Greatworth remains in heavy civil construction through <strong>2028</strong>
+  for remaining precast segment assembly, portal construction, local road
+  realignments (including the B4525), drainage, and mass earth backfilling.</p>
+tags:
+  - flagship
+  - green-tunnel
+  - northamptonshire
+  - 2027-2030
+related:
+  - green-tunnels-programme
+  - central-earthworks-and-bridges
+  - chiltern-tunnel

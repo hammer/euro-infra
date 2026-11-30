@@ -1,0 +1,67 @@
+name: Curzon Approaches (5 Viaducts & Saltley Viaduct)
+slug: curzon-approaches
+programme: hs2
+type: viaduct
+status: under-construction
+location: East Birmingham (Washwood Heath to Curzon Street)
+contractor: Balfour Beatty VINCI (BBV)
+date: 2026-11-20
+target_window: "2027–2028 (peak deck installation)"
+flagship: true
+rank: 8
+sources:
+  - label: HS2 Building HS2 — Birmingham Curzon Approaches
+    url: https://www.hs2.org.uk/building-hs2/
+  - label: HS2 Media Centre
+    url: https://mediacentre.hs2.org.uk/
+specs:
+  length_km: 1.5
+  structures_count: 6
+  key_metrics:
+    - label: Elevated Gateway
+      value: "5 HS2 viaducts (Duddeston Jct, Curzon 1, 2, 3, Lawley Middleway) + replacement Saltley Viaduct"
+    - label: Deck Slabs
+      value: ">1,500 precast concrete slabs placed by 125-tonne gantry crane"
+    - label: Height Record
+      value: "Curzon 2 Viaduct (~25 m high, tallest bridge on HS2)"
+milestones:
+  - date: "2026-05-10"
+    label: Original Saltley Viaduct (B4114) closed and demolished for 18-month higher/wider replacement
+    status: completed
+  - date: "2026-08"
+    label: First 55 m steel span of replacement Saltley Viaduct slid over Birmingham–Derby railway via SPMTs
+    status: completed
+  - date: "2026-11"
+    label: 125-tonne bridge gantry crane lifted onto Lawley Middleway Viaduct to begin 18-month deck installation
+    status: completed
+  - date: "2027–2028"
+    label: 18-month sequential placement of >1,500 deck slabs across Lawley Middleway, Curzon 2, Curzon 1, and Duddeston Junction; Saltley Viaduct reopens Nov 2027
+    status: in-progress
+description: >
+  <p>To carry high-speed trains into central Birmingham above existing commuter
+  and freight railways, roads, and canals without disrupting live services,
+  <strong>Balfour Beatty VINCI (BBV)</strong> is building a <strong>1.5 km
+  elevated gateway</strong> composed of five interconnected viaducts —
+  <strong>Duddeston Junction</strong>, <strong>Curzon 1</strong> (over the
+  River Rea), <strong>Curzon 2</strong> (~25 m high, the tallest bridge on
+  HS2), <strong>Lawley Middleway</strong> (over the A4540 ring road), and
+  <strong>Curzon 3</strong> (widening from one deck into four entering
+  <a href="/projects/hs2/birmingham-curzon-street-station">Curzon Street
+  Station</a>) — alongside the 183 m replacement <strong>Saltley Viaduct</strong>.</p>
+
+  <p><strong>2027&ndash;2028 is peak construction</strong> for the approaches.
+  Following the <strong>November 2026 lift of a 125-tonne gantry crane</strong>
+  above Lawley Middleway, engineers are spending roughly 18 months laying more
+  than 1,500 precast concrete deck slabs outward across Lawley Middleway,
+  Curzon 2, Curzon 1, and Duddeston Junction while pushing remaining spans over
+  live Network Rail lines and completing the taller replacement Saltley Viaduct
+  (scheduled to reopen November 2027).</p>
+tags:
+  - flagship
+  - viaduct
+  - birmingham
+  - 2027-2030
+related:
+  - birmingham-curzon-street-station
+  - washwood-heath-depot
+  - delta-junction-viaducts

@@ -1,0 +1,248 @@
+---
+import Layout from '../../../components/Layout.astro';
+import StatusBadge from '../../../components/StatusBadge.astro';
+import TypeBadge from '../../../components/TypeBadge.astro';
+import { getProjects, getProgrammeBySlug, getProjectBySlug } from '../../../data/loader';
+import { formatDate } from '../../../utils';
+
+export function getStaticPaths() {
+  const paths = [];
+  for (const project of getProjects()) {
+    for (const progSlug of project.programmeSlugs) {
+      paths.push({
+        params: { programme: progSlug, slug: project.slug },
+        props: { project, programmeSlug: progSlug },
+      });
+    }
+  }
+  return paths;
+}
+
+const { project, programmeSlug } = Astro.props;
+const programme = getProgrammeBySlug(programmeSlug);
+const relatedProjects = (project.related ?? [])
+  .map((s) => getProjectBySlug(s))
+  .filter((p): p is NonNullable<typeof p> => Boolean(p));
+---
+
+<Layout title={`${project.name} — ${programme?.name ?? programmeSlug}`}>
+  <div class="crumb">
+    <a href="/">Programmes</a> /
+    <a href={`/programmes/${programmeSlug}`}>{programme?.name ?? programmeSlug}</a> /
+    {project.name}
+  </div>
+
+  <header class="proj-head">
+    <h1>{project.name}</h1>
+    <div class="meta-row">
+      <TypeBadge type={project.type} />
+      <StatusBadge status={project.status} />
+      <span class="tag">{project.location}</span>
+      {project.target_window && <span class="tag">Window: {project.target_window}</span>}
+      <span class="muted" style="font-size:0.82rem;">Updated {formatDate(project.date)}</span>
+    </div>
+  </header>
+
+  <section class="specs-grid">
+    {project.contractor && (
+      <div class="spec card">
+        <span class="spec-k">Contractor / JV</span>
+        <strong class="spec-v">{project.contractor}</strong>
+      </div>
+    )}
+    {project.specs?.length_km && (
+      <div class="spec card">
+        <span class="spec-k">Length</span>
+        <strong class="spec-v num">{project.specs.length_km} km</strong>
+        <span class="spec-sub">~{(project.specs.length_km * 0.621371).toFixed(1)} miles</span>
+      </div>
+    )}
+    {project.specs?.cost && (
+      <div class="spec card">
+        <span class="spec-k">Disclosed Cost</span>
+        <strong class="spec-v num">{project.specs.cost}</strong>
+      </div>
+    )}
+    {project.specs?.platforms && (
+      <div class="spec card">
+        <span class="spec-k">Platforms</span>
+        <strong class="spec-v num">{project.specs.platforms}</strong>
+      </div>
+    )}
+    {project.specs?.area_ha && (
+      <div class="spec card">
+        <span class="spec-k">Site Area</span>
+        <strong class="spec-v num">{project.specs.area_ha} ha</strong>
+      </div>
+    )}
+    {project.specs?.tbms && project.specs.tbms.length > 0 && (
+      <div class="spec card">
+        <span class="spec-k">Tunnel Boring Machines</span>
+        <strong class="spec-v">{project.specs.tbms.join(', ')}</strong>
+      </div>
+    )}
+    {project.specs?.key_metrics?.map((m) => (
+      <div class="spec card">
+        <span class="spec-k">{m.label}</span>
+        <strong class="spec-v">{m.value}</strong>
+      </div>
+    ))}
+  </section>
+
+  <section class="card prose" style="margin-top:1.25rem;" set:html={project.description} />
+
+  {project.milestones && project.milestones.length > 0 && (
+    <>
+      <div class="section-header">
+        <h2>Delivery Milestones</h2>
+      </div>
+      <ol class="milestones card">
+        {project.milestones.map((m) => (
+          <li class={`ms-${m.status ?? 'upcoming'}`}>
+            <span class="ms-dot" aria-hidden="true"></span>
+            <span class="ms-date num">{m.date}</span>
+            <span class="ms-label">{m.label}</span>
+          </li>
+        ))}
+      </ol>
+    </>
+  )}
+
+  <div class="section-header">
+    <h2>Primary Sources</h2>
+  </div>
+  <ul class="sources-list card">
+    {project.sources.map((s) => (
+      <li>
+        <a href={s.url} target="_blank" rel="noopener">{s.label} ↗</a>
+        <span class="muted" style="font-size:0.78rem;overflow-wrap:anywhere;"> ({s.url})</span>
+      </li>
+    ))}
+  </ul>
+
+  {relatedProjects.length > 0 && (
+    <>
+      <div class="section-header">
+        <h2>Related Corridor Works</h2>
+      </div>
+      <div class="related-grid">
+        {relatedProjects.map((r) => (
+          <a href={`/projects/${r.primaryProgramme}/${r.slug}`} class="card related-card">
+            <strong>{r.name}</strong>
+            <div style="display:flex;gap:0.4rem;margin-top:0.35rem;flex-wrap:wrap;">
+              <TypeBadge type={r.type} />
+              <StatusBadge status={r.status} />
+            </div>
+          </a>
+        ))}
+      </div>
+    </>
+  )}
+
+  {project.tags && project.tags.length > 0 && (
+    <div class="tag-list" style="margin-top:1.5rem;">
+      {project.tags.map((t) => <span class="tag">#{t}</span>)}
+    </div>
+  )}
+</Layout>
+
+<style>
+  .crumb {
+    font-size: 0.84rem;
+    color: var(--text-muted);
+    margin-bottom: 0.75rem;
+  }
+  .proj-head h1 {
+    font-size: 1.7rem;
+    letter-spacing: -0.02em;
+  }
+  .meta-row {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.45rem 0.6rem;
+    margin-top: 0.5rem;
+  }
+  .specs-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(190px, 1fr));
+    gap: 0.7rem;
+    margin-top: 1.25rem;
+  }
+  .spec {
+    padding: 0.8rem 0.95rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.15rem;
+  }
+  .spec-k {
+    font-size: 0.72rem;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    color: var(--text-muted);
+    font-weight: 600;
+  }
+  .spec-v {
+    font-size: 0.98rem;
+  }
+  .spec-sub {
+    font-size: 0.76rem;
+    color: var(--text-muted);
+  }
+  .milestones {
+    list-style: none;
+    padding: 0.75rem 1.25rem;
+  }
+  .milestones li {
+    display: flex;
+    align-items: baseline;
+    gap: 0.75rem;
+    padding: 0.5rem 0;
+    border-bottom: 1px solid var(--border);
+  }
+  .milestones li:last-child {
+    border-bottom: none;
+  }
+  .ms-dot {
+    width: 9px;
+    height: 9px;
+    border-radius: 50%;
+    flex-shrink: 0;
+    background: #9ca3af;
+  }
+  .ms-completed .ms-dot { background: #059669; }
+  .ms-in-progress .ms-dot { background: #d97706; }
+  .ms-upcoming .ms-dot { background: #2563eb; }
+  .ms-deferred .ms-dot { background: #b91c1c; }
+  .ms-date {
+    width: 105px;
+    flex-shrink: 0;
+    font-size: 0.82rem;
+    font-weight: 600;
+    color: var(--text-muted);
+  }
+  .sources-list {
+    list-style: none;
+    padding: 0.6rem 1.15rem;
+  }
+  .sources-list li {
+    padding: 0.45rem 0;
+    border-bottom: 1px solid var(--border);
+  }
+  .sources-list li:last-child {
+    border-bottom: none;
+  }
+  .related-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+    gap: 0.7rem;
+  }
+  .related-card {
+    color: var(--text);
+    transition: border-color 0.15s;
+  }
+  .related-card:hover {
+    text-decoration: none;
+    border-color: var(--accent);
+  }
+</style>

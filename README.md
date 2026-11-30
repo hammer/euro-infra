@@ -1,0 +1,65 @@
+# Euro Infra Index
+
+**An open, structured tracker of European infrastructure megaprojects, major civil works, budgets, and delivery milestones.**
+
+## What This Is
+
+Euro Infra Index tracks large-scale public and cross-border infrastructure programmes across Europe — high-speed rail corridors, alpine base tunnels, fixed links, urban transit networks, energy interconnectors, and power/water megaprojects — down to their individual civil engineering structures (tunnels, viaducts, stations, depots, earthworks, and rail-systems packages).
+
+Every **programme** has a profile with official budget (and price base), corridor length, target opening window, sponsor/operator, main works contractor joint ventures, leadership roster, and reverse-chronological news. Every **civil work / package** has structured technical specs (length, cost, TBMs, platforms, site area), delivery milestones, primary-source links, and cross-links to related structures along the corridor.
+
+The **Timeline** interleaves civil milestones with programme news, **Works** provides a multi-facet filterable index across structures and statuses, and **What's New** renders a structured git-backed changelog directly from YAML history.
+
+### First Tracked Programme: HS2 (United Kingdom)
+
+The index launches with **High Speed 2 (HS2) Phase 1** — the 140-mile (~225 km) high-speed rail corridor between London and Birmingham — tracking its 2026 programme reset (£87.7B–£102.7B official cost range, 320 km/h design cap, May 2036–Oct 2039 initial Old Oak Common–Curzon Street opening) alongside the **10 largest civil engineering landmarks**, the **remaining cut-and-cover green tunnels**, **central corridor earthworks and bridges**, and the **deferred Handsacre Junction northern spur** across the critical **2027–2030 construction window**.
+
+## Quick Start
+
+```bash
+npm install
+npm run dev          # local dev server at http://localhost:4321 (YAML edits hot-reload)
+```
+
+Common commands:
+
+```bash
+npm run validate           # Zod-validate every programme and project YAML + cross-references
+npm run inventory          # Print counts and status breakdown by programme
+npm run test:changelog     # Unit + git-history regression check for /whats-new
+npm run test:sweep-ledger  # Candidate-ledger disposition gate tests
+npm run build              # Build static site -> dist/ (run AFTER git commit for /whats-new)
+npm run preview            # Preview the built static site locally
+```
+
+## Architecture
+
+Static-first [Astro 5](https://astro.build/) site with TypeScript and [Zod](https://zod.dev/)-validated YAML data. No runtime database required; deploys cleanly to Cloudflare Pages, GitHub Pages, or any static host.
+
+```text
+data/programmes/*.yaml              One file per megaproject programme (profile, budget, contractors, people, news)
+data/projects/<programme>/*.yaml    One file per civil structure, station, depot, or work package
+src/schema.ts                       Zod schemas for programmes, projects, budgets, milestones, people, news
+src/data/loader.ts                  Typed YAML loader
+src/data/changelog.ts               Git-log structured diff engine powering /whats-new
+src/pages/                          Astro routes (/, /projects, /programmes/[slug], /projects/[programme]/[slug], /people/[slug], /timeline, /whats-new)
+scripts/                            Inventory and sweep-ledger tooling
+tests/                              Unit tests for changelog rendering and sweep-ledger checks
+.agents/skills/                     Reusable Agent Skills for adding/updating programmes, works, budgets, people, news, and sweeps
+```
+
+## Contributing & Agent Workflow
+
+See [AGENTS.md](./AGENTS.md) for the inclusion gate, price-base budget discipline, primary-source verification rules, and development workflow. Reusable task skills live under `.agents/skills/`:
+
+- `add-programme` — Onboard or update a European infrastructure megaproject programme
+- `add-project` — Add or update an individual civil structure, station, tunnel, viaduct, or work package
+- `add-person` — Add or update leadership and key engineering figures
+- `add-news` — Log official updates, parliamentary reports, contract awards, and milestone announcements
+- `sweep-infrastructure` — Periodic sweep of official programme portals, transport ministries, and trade press
+- `sync-budgets` — Audit official cost estimates, price-base years, and target-opening revisions
+- `ui-change` — Responsive layout, table, and accessibility conventions
+
+## License
+
+Data and code in this repository are published for research, journalism, and educational use.

@@ -1,0 +1,78 @@
+name: Euston Tunnels & Approaches
+slug: euston-tunnels-and-approaches
+programme: hs2
+type: tunnel
+status: under-construction
+location: Central London (Old Oak Common to Euston)
+contractor: SCS Railways JV (Skanska UK, Costain, STRABAG)
+date: 2026-11-20
+target_window: "2027–2030"
+flagship: true
+rank: 5
+sources:
+  - label: HS2 London Euston Station & Tunnels
+    url: https://www.hs2.org.uk/stations/london-euston/
+  - label: DfT HS2 Six-Monthly Report (May 2026)
+    url: https://www.gov.uk/government/speeches/hs2-6-monthly-report-to-parliament-may-2026
+  - label: HS2 Media Centre
+    url: https://mediacentre.hs2.org.uk/
+specs:
+  length_km: 7.2
+  tbms:
+    - Madeleine
+    - Karen
+  key_metrics:
+    - label: Configuration
+      value: "4.5-mile (7.2 km) twin-bore deep tunnel"
+    - label: Precast Lining
+      value: "48,294 concrete segments (manufactured in Hartlepool)"
+    - label: TBM Weight & Advance
+      value: "1,624-tonne Herrenknecht TBMs (~16 m/day)"
+milestones:
+  - date: "2026-01"
+    label: TBM Madeleine launches from Old Oak Common toward Euston
+    status: completed
+  - date: "2026-03"
+    label: TBM Karen (11th and final HS2 TBM) launches on second bore
+    status: completed
+  - date: "2026-11"
+    label: Madeleine and Karen pass halfway mark beneath West Hampstead / Kilburn High Road
+    status: completed
+  - date: "2027"
+    label: Completion of 4.5-mile twin-bore excavation into Euston underground cavern
+    status: in-progress
+  - date: "2027–2030"
+    label: Cross-passages, ventilation shafts, tunnel lining, and Euston cavern/approach civils
+    status: upcoming
+  - date: "2040–2043"
+    label: Target full-scheme opening into London Euston terminus
+    status: upcoming
+description: >
+  <p>The <strong>Euston Tunnels</strong> are the final deep-bored tunnel drives
+  on HS2, extending the railway <strong>4.5 miles (7.2 km)</strong> eastward
+  from <a href="/projects/hs2/old-oak-common-station">Old Oak Common</a> to
+  Central London. Driven by <strong>SCS Railways JV</strong> (Package S1) using
+  two 1,624-tonne Herrenknecht TBMs — <em>Madeleine</em> (launched January 2026)
+  and <em>Karen</em> (HS2's 11th and final TBM, launched March 2026) — the twin
+  bores will install 48,294 precast concrete segments and excavate roughly
+  1.5 million tonnes of London Clay.</p>
+
+  <p>By <strong>late November 2026</strong>, both machines passed the halfway
+  mark beneath West Hampstead and Kilburn High Road. Excavation is scheduled to
+  complete in <strong>2027</strong>, after which crews spend
+  <strong>2027&ndash;2030</strong> building cross-passages, ventilation shafts,
+  and the Euston cavern and approaches. Meanwhile, the UK Department for
+  Transport established the <strong>Euston Delivery Company (EDC)</strong> to
+  coordinate HS2 Ltd, Network Rail, TfL, Camden Council, and Lendlease,
+  launching early-2026 market engagement for a privately financed DBFM model
+  for the Euston station terminal (targeted for opening in the
+  <strong>May 2040&ndash;December 2043</strong> full-scheme window).</p>
+tags:
+  - flagship
+  - tunnel
+  - tbm
+  - london
+  - 2027-2030
+related:
+  - old-oak-common-station
+  - northolt-tunnels

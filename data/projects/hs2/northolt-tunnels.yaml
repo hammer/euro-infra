@@ -1,0 +1,75 @@
+name: Northolt Tunnels
+slug: northolt-tunnels
+programme: hs2
+type: tunnel
+status: structurally-complete
+location: West London (Old Oak Common to West Ruislip)
+contractor: SCS Railways JV (Skanska UK, Costain, STRABAG)
+date: 2026-04-30
+target_window: "2027–2030 (vent shafts, portals & fit-out prep)"
+flagship: true
+rank: 4
+sources:
+  - label: HS2 Building HS2 — London Tunnels
+    url: https://www.hs2.org.uk/building-hs2/
+  - label: DfT HS2 Six-Monthly Report (May 2026)
+    url: https://www.gov.uk/government/speeches/hs2-6-monthly-report-to-parliament-may-2026
+specs:
+  length_km: 13.5
+  tbms:
+    - Sushila
+    - Caroline
+    - Emily
+    - Anne
+  key_metrics:
+    - label: Configuration
+      value: "8.4-mile (13.5 km) twin-bore urban tunnel"
+    - label: Cross Passages
+      value: "34 sprayed-concrete-lined (SCL) safety passages"
+milestones:
+  - date: "2022-10"
+    label: TBM Sushila launches from West Ruislip portal
+    status: completed
+  - date: "2024-12-19"
+    label: TBM Sushila completes 5-mile western drive to Green Park Way
+    status: completed
+  - date: "2025-04-03"
+    label: TBM Caroline completes second 5-mile western drive
+    status: completed
+  - date: "2025-06-27"
+    label: TBM Anne breaks through (following Emily on June 6), completing all 8.4 miles of twin-bore excavation
+    status: completed
+  - date: "2026-04"
+    label: All 34 safety cross passages completed
+    status: completed
+  - date: "2027–2030"
+    label: Ventilation shaft headhouses, secondary collars, portal finishing, and rail-systems handover
+    status: in-progress
+description: >
+  <p>The <strong>Northolt Tunnels</strong> form an <strong>8.4-mile (13.5 km)</strong>
+  twin-bore underground corridor carrying HS2 beneath suburban West London
+  between <a href="/projects/hs2/old-oak-common-station">Old Oak Common
+  Station</a> and the West Ruislip portal. Built by <strong>SCS Railways JV</strong>
+  (Package S2), excavation was split into two drives using four TBMs —
+  <em>Sushila</em> and <em>Caroline</em> boring 5 miles eastward from West
+  Ruislip, and <em>Emily</em> and <em>Anne</em> boring 3.4 miles westward from
+  Victoria Road / North Acton to meet at Green Park Way shaft.</p>
+
+  <p>All four TBM drives finished by <strong>June 2025</strong>, and all
+  <strong>34 sprayed-concrete-lined safety cross passages</strong> were
+  completed in <strong>April 2026</strong>. Across <strong>2027&ndash;2030</strong>,
+  crews complete secondary concrete collars, ventilation shaft headhouses, and
+  portal structures at West Ruislip (connecting directly into the
+  <a href="/projects/hs2/green-tunnels-programme">Copthall Green Tunnel</a>)
+  ahead of track and systems installation.</p>
+tags:
+  - flagship
+  - tunnel
+  - tbm
+  - london
+  - structurally-complete
+related:
+  - old-oak-common-station
+  - euston-tunnels-and-approaches
+  - colne-valley-viaduct
+  - green-tunnels-programme

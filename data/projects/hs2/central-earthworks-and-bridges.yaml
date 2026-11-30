@@ -1,0 +1,62 @@
+name: Central Corridor Earthworks, Cuttings, Embankments & Bridges
+slug: central-earthworks-and-bridges
+programme: hs2
+type: earthworks
+status: under-construction
+location: Buckinghamshire, Oxfordshire, Northamptonshire & Warwickshire (80 km rural central section + West Midlands)
+contractor: EKFB JV (C2/C3) & Balfour Beatty VINCI (N1/N2)
+date: 2026-11-20
+target_window: "2027–2029"
+flagship: false
+rank: 12
+sources:
+  - label: HS2 Building HS2 — Central Section
+    url: https://www.hs2.org.uk/building-hs2/
+  - label: DfT HS2 Six-Monthly Report (May 2026)
+    url: https://www.gov.uk/government/speeches/hs2-6-monthly-report-to-parliament-may-2026
+specs:
+  length_km: 80.0
+  key_metrics:
+    - label: Cuttings & Embankments
+      value: "35+ cuttings (30+ km; ~13% left) & 66 embankments (33+ km; ~23% left)"
+    - label: Bridging Structures
+      value: "500+ total bridges (~22% remaining as of late 2026)"
+    - label: Central Excavation Volume
+      value: "~30 million m³ across EKFB's 80 km rural section"
+milestones:
+  - date: "2026-11"
+    label: Calvert Cutting (3.4 km, 1.6M m³ earth moved, 5 bridges) excavation completed
+    status: completed
+  - date: "2026-11"
+    label: Oxford Canal Viaduct (62.5 m, clad in ~2,000 local ironstone blocks) structurally completed
+    status: completed
+  - date: "2027–2029"
+    label: Final formation grading, settlement stabilization, trackbed drainage, and remaining ~22% of local overbridges (incl. Coventry Road & A43 crossings)
+    status: in-progress
+description: >
+  <p>Across the <strong>80 km rural central section</strong> (Buckinghamshire,
+  Oxfordshire, Northamptonshire, and Warwickshire, delivered by
+  <strong>EKFB JV</strong>) and the West Midlands approaches
+  (<strong>BBV</strong>), heavy earthworks and bridging structures represent
+  the highest volume of remaining civil engineering needed to form a
+  continuous, settlement-stabilized corridor ready for track-laying in 2030.</p>
+
+  <p>As of late 2026, roughly <strong>13% of HS2's 35+ cuttings</strong>
+  (30+ km total), <strong>23% of its 66 embankments</strong> (33+ km total),
+  and <strong>~22% of its 500+ bridging structures</strong> still require
+  completion. Recent late-2026 milestones include completion of excavation at
+  the 3.4 km <strong>Calvert Cutting</strong> (1.6 million m³ moved) and
+  structural completion of the ironstone-clad <strong>Oxford Canal
+  Viaduct</strong>, while 2027&ndash;2029 crews finish formation grading,
+  trackbed drainage, and local road overbridges such as Coventry Road near
+  Bickenhill and A43 crossings near Brackley.</p>
+tags:
+  - earthworks
+  - bridges
+  - central-section
+  - 2027-2030
+related:
+  - greatworth-green-tunnel
+  - green-tunnels-programme
+  - delta-junction-viaducts
+  - chiltern-tunnel

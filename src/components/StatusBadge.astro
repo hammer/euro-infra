@@ -1,0 +1,30 @@
+---
+import { STATUS_LABELS } from '../utils';
+
+interface Props {
+  status: string;
+}
+
+const { status } = Astro.props;
+const label = STATUS_LABELS[status] ?? status;
+
+const COLORS: Record<string, { fg: string; bg: string }> = {
+  'under-construction': { fg: '#b45309', bg: '#fef3c7' },
+  'structurally-complete': { fg: '#047857', bg: '#d1fae5' },
+  'fit-out': { fg: '#1d4ed8', bg: '#dbeafe' },
+  testing: { fg: '#6d28d9', bg: '#ede9fe' },
+  'partial-operation': { fg: '#0f766e', bg: '#ccfbf1' },
+  operational: { fg: '#065f46', bg: '#a7f3d0' },
+  planned: { fg: '#4b5563', bg: '#f3f4f6' },
+  deferred: { fg: '#b91c1c', bg: '#fee2e2' },
+  paused: { fg: '#4b5563', bg: '#e5e7eb' },
+  cancelled: { fg: '#991b1b', bg: '#fecaca' },
+};
+
+const style = COLORS[status] ?? { fg: '#374151', bg: '#f3f4f6' };
+---
+
+<span class="badge" style={`color:${style.fg};background:${style.bg};`}>
+  <span class="badge-dot"></span>
+  {label}
+</span>

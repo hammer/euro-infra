@@ -1,0 +1,31 @@
+---
+import { TYPE_LABELS } from '../utils';
+
+interface Props {
+  type: string;
+}
+
+const { type } = Astro.props;
+const label = TYPE_LABELS[type] ?? type;
+
+const COLORS: Record<string, { fg: string; bg: string }> = {
+  station: { fg: '#6d28d9', bg: '#f3e8ff' },
+  tunnel: { fg: '#1e40af', bg: '#dbeafe' },
+  'green-tunnel': { fg: '#047857', bg: '#d1fae5' },
+  viaduct: { fg: '#0e7490', bg: '#cffafe' },
+  bridge: { fg: '#0369a1', bg: '#e0f2fe' },
+  depot: { fg: '#92400e', bg: '#fef3c7' },
+  junction: { fg: '#a21caf', bg: '#fae8ff' },
+  earthworks: { fg: '#3f6212', bg: '#ecfccb' },
+  'rail-systems': { fg: '#c2410c', bg: '#ffedd5' },
+  'rolling-stock': { fg: '#3730a3', bg: '#e0e7ff' },
+  power: { fg: '#854d0e', bg: '#fef9c3' },
+  other: { fg: '#374151', bg: '#f3f4f6' },
+};
+
+const style = COLORS[type] ?? { fg: '#374151', bg: '#f3f4f6' };
+---
+
+<span class="badge" style={`color:${style.fg};background:${style.bg};`}>
+  {label}
+</span>

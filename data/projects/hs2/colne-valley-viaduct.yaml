@@ -1,0 +1,65 @@
+name: Colne Valley Viaduct
+slug: colne-valley-viaduct
+programme: hs2
+type: viaduct
+status: structurally-complete
+location: Hillingdon / Buckinghamshire (Colne Valley lakes & Grand Union Canal)
+contractor: Align JV (Bouygues Travaux Publics, Sir Robert McAlpine, VolkerFitzpatrick)
+date: 2025-09-30
+target_window: "2027–2030 (slab track & rail systems)"
+flagship: true
+rank: 6
+sources:
+  - label: HS2 Building HS2 — Colne Valley Viaduct
+    url: https://www.hs2.org.uk/building-hs2/
+  - label: Wikipedia — Colne Valley Viaduct
+    url: https://en.wikipedia.org/wiki/Colne_Valley_Viaduct
+specs:
+  length_km: 3.4
+  key_metrics:
+    - label: Span Record
+      value: "2.1 miles (3.4 km) — UK's longest railway bridge"
+    - label: Deck Assembly
+      value: "1,000 uniquely shaped precast concrete deck segments"
+    - label: Piers
+      value: "56 piers across lakes and the Grand Union Canal"
+milestones:
+  - date: "2021-03"
+    label: Viaduct foundation and piling construction starts
+    status: completed
+  - date: "2024-09"
+    label: 1,000th and final precast concrete deck segment lowered into place
+    status: completed
+  - date: "2025-09"
+    label: Full civil and structural completion (parapets, noise barriers, waterproofing, drainage)
+    status: completed
+  - date: "2027–2030"
+    label: Handover and slab track, overhead electrification, and signalling installation
+    status: upcoming
+description: >
+  <p>Stretching <strong>2.1 miles (3.4 km)</strong> across a chain of lakes and
+  the Grand Union Canal on the northwestern edge of Greater London, the
+  <strong>Colne Valley Viaduct</strong> is the longest railway bridge in the
+  United Kingdom, surpassing Scotland's Tay Bridge. Delivered by
+  <strong>Align JV</strong> (Package C1) immediately south of the
+  <a href="/projects/hs2/chiltern-tunnel">Chiltern Tunnel</a>, the curved
+  viaduct rests on 56 sculptural piers and was assembled from <strong>1,000
+  individually profiled precast concrete deck segments</strong> cast on site
+  and placed via an overhead launching gantry.</p>
+
+  <p>The 1,000th deck segment was placed in <strong>September 2024</strong>,
+  and full civil engineering — including acoustic noise barriers, parapets,
+  deck waterproofing, drainage, and structural health monitoring — completed in
+  <strong>September 2025</strong>. During <strong>2027&ndash;2030</strong>, the
+  structurally complete viaduct awaits slab track laying and overhead line
+  equipment installation as rail systems roll out along the corridor.</p>
+tags:
+  - flagship
+  - viaduct
+  - london
+  - buckinghamshire
+  - structurally-complete
+related:
+  - chiltern-tunnel
+  - northolt-tunnels
+  - delta-junction-viaducts

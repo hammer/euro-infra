@@ -1,0 +1,171 @@
+name: High Speed 2 (HS2 Phase 1)
+slug: hs2
+url: https://www.hs2.org.uk/
+wikipedia: https://en.wikipedia.org/wiki/High_Speed_2
+country: uk
+region: uk-ireland
+sector: rail
+status: under-construction
+sponsor: UK Department for Transport (DfT)
+operator: High Speed Two (HS2) Ltd
+announced: "2009"
+construction_start: "2017"
+target_opening: "May 2036 – Oct 2039 (initial); 2040 – 2043 (full)"
+length_km: 225
+budget:
+  amount: "£87.7B–£102.7B"
+  currency: GBP
+  price_base: "2025 prices (£70.9B–£82.2B in 2019 prices)"
+  date: "2026-05"
+  note: "May 2026 Six-Monthly Report to Parliament following Mark Wild's programme reset"
+description: >
+  <p><strong>High Speed 2 (HS2)</strong> is the United Kingdom's flagship
+  high-speed railway programme, constructing a dedicated 140-mile (~225 km)
+  corridor between London and the West Midlands (Phase 1), comprising 32 miles
+  of twin-bore deep tunnels, five cut-and-cover green tunnels, over 50 major
+  viaducts, more than 500 bridging structures, and four major stations.</p>
+
+  <p>Following the cancellation of Phase 2 in 2023 and a comprehensive
+  programme reset led by CEO <a href="/people/mark-wild">Mark Wild</a> (joined
+  December 2024) and Chair <a href="/people/mike-brown">Mike Brown</a> (joined
+  July 2025), the UK Department for Transport's May 2026 Six-Monthly Report to
+  Parliament established an updated total cost range of
+  <strong>£87.7B&ndash;£102.7B</strong> in 2025 prices (£70.9B&ndash;£82.2B in
+  2019 prices), reduced maximum operating speed from 360 km/h to
+  <strong>320 km/h (200 mph)</strong> to save up to £2.5B in system complexity,
+  and revised the phased opening schedule to <strong>May 2036&ndash;October
+  2039</strong> for the core Old Oak Common&ndash;Birmingham Curzon Street
+  service and <strong>May 2040&ndash;December 2043</strong> for the full scheme
+  including London Euston and the Handsacre Junction tie-in to the West Coast
+  Main Line.</p>
+
+  <p>With all deep-bore tunnelling between West London and Birmingham finished
+  and anchor megastructures such as the
+  <a href="/projects/hs2/chiltern-tunnel">Chiltern Tunnel</a> and
+  <a href="/projects/hs2/colne-valley-viaduct">Colne Valley Viaduct</a>
+  structurally complete, the <strong>2027&ndash;2030 construction window</strong>
+  shifts focus to closing the remaining gaps along the 140-mile corridor:
+  urban approach viaducts into Birmingham, cut-and-cover green tunnels, heavy
+  rural earthworks and road/rail crossings, station superstructures, the
+  £856M Washwood Heath rolling stock depot and Network Integrated Control
+  Centre, and Euston tunnel excavation/fit-out ahead of track-laying in 2030.</p>
+contractors:
+  - name: SCS Railways JV
+    role: Main Works Civils (Packages S1 & S2)
+    members:
+      - Skanska UK
+      - Costain
+      - STRABAG
+    section: London Euston – Old Oak Common – West Ruislip (Euston & Northolt Tunnels, Copthall Tunnel)
+    url: https://www.hs2.org.uk/building-hs2/
+  - name: Align JV
+    role: Main Works Civils (Package C1)
+    members:
+      - Bouygues Travaux Publics
+      - Sir Robert McAlpine
+      - VolkerFitzpatrick
+    section: Colne Valley Viaduct & Chiltern Tunnel (21.6 km)
+    url: https://www.hs2.org.uk/building-hs2/
+  - name: EKFB JV
+    role: Main Works Civils (Packages C2 & C3)
+    members:
+      - Eiffage
+      - Kier
+      - Ferrovial Construction
+      - BAM Nuttall
+    section: 80 km Central Rural Section (Chiltern North Portal to Long Itchington Wood; Greatworth, Chipping Warden & Wendover Green Tunnels)
+    url: https://www.hs2.org.uk/building-hs2/
+  - name: Balfour Beatty VINCI (BBV)
+    role: Main Works Civils (Packages N1 & N2)
+    members:
+      - Balfour Beatty
+      - VINCI Construction
+    section: West Midlands, Delta Junction, Curzon Approaches, Bromford & Long Itchington Wood Tunnels, Handsacre Spur
+    url: https://www.hs2.org.uk/building-hs2/
+  - name: BBVS JV
+    role: Station Construction Partner
+    members:
+      - Balfour Beatty
+      - VINCI Construction UK
+      - SYSTRA
+    section: Old Oak Common Station
+    contract_value: "~£1.0B"
+    url: https://www.hs2.org.uk/stations/old-oak-common/
+  - name: Mace Dragados JV
+    role: Station Construction Partner
+    members:
+      - Mace
+      - Dragados
+    section: Birmingham Curzon Street Station
+    contract_value: "Up to £570M"
+    url: https://www.hs2.org.uk/stations/birmingham-curzon-street/
+  - name: Taylor Woodrow / Aureos JV (TWA)
+    role: Depot & Control Centre Design-Build
+    members:
+      - Taylor Woodrow (VINCI)
+      - Aureos Rail
+    section: Washwood Heath Rolling Stock Maintenance Depot & NICC
+    contract_value: "£856M"
+    url: https://www.hs2.org.uk/building-hs2/
+people:
+  - name: Mark Wild
+    role: Chief Executive Officer, HS2 Ltd (appointed Dec 2024)
+    formerly: CEO of Crossrail / Elizabeth line (2018–2022); CEO of SGN; Managing Director of London Underground
+    urls:
+      - label: HS2 Leadership Team
+        url: https://www.hs2.org.uk/about-us/leadership-team/
+    description: >
+      <p>Appointed Chief Executive Officer of HS2 Ltd in December 2024 to lead
+      a comprehensive commercial and schedule reset of Phase 1, drawing on his
+      turnaround delivery of London's Crossrail / Elizabeth line.</p>
+  - name: Mike Brown
+    role: Chair, HS2 Ltd (appointed Jul 2025)
+    formerly: Commissioner of Transport for London (2015–2020); Managing Director of London Underground
+    urls:
+      - label: HS2 Leadership Team
+        url: https://www.hs2.org.uk/about-us/leadership-team/
+    description: >
+      <p>Former Transport for London Commissioner appointed Chair of HS2 Ltd in
+      July 2025 to oversee governance reform and commercial contract
+      renegotiations alongside CEO Mark Wild.</p>
+  - name: Rachel McLean
+    role: Chief Financial Officer, HS2 Ltd (joined Mar 2026)
+    formerly: Senior finance leadership in UK transport and infrastructure
+    urls:
+      - label: HS2 Leadership Team
+        url: https://www.hs2.org.uk/about-us/leadership-team/
+  - name: Emma Head
+    role: Chief Railway Officer, HS2 Ltd
+    urls:
+      - label: HS2 Leadership Team
+        url: https://www.hs2.org.uk/about-us/leadership-team/
+news:
+  - title: "Euston Tunnel TBMs Karen and Madeleine Pass Halfway Mark Beneath London; Mined Tunnels Break Through Into Old Oak Common Box and 125-Tonne Gantry Crane Lifted at Lawley Middleway"
+    url: https://mediacentre.hs2.org.uk/
+    source: HS2 Media Centre
+    date: 2026-11-20
+  - title: "All Six 450m Underground HS2 Platforms Structurally Completed at Old Oak Common Station"
+    url: https://www.hs2.org.uk/stations/old-oak-common/
+    source: HS2 Ltd
+    date: 2026-08-20
+  - title: "HS2 Six-Monthly Report to Parliament (May 2026): Reset Sets £87.7B–£102.7B Cost Range (2025 Prices), 320 km/h Speed Cap, and Revised Opening Windows (2036–2039 Initial, 2040–2043 Full)"
+    url: https://www.gov.uk/government/speeches/hs2-6-monthly-report-to-parliament-may-2026
+    source: UK Department for Transport
+    date: 2026-05-19
+  - title: "HS2 Awards £856M Washwood Heath Rolling Stock Depot and Network Integrated Control Centre Contract to Taylor Woodrow / Aureos Joint Venture"
+    url: https://www.hs2.org.uk/building-hs2/
+    source: HS2 Ltd
+    date: 2026-05-12
+  - title: "HS2 Six-Monthly Report to Parliament (March 2026): Interim Reset Review, Civil Progress, and Specification Review"
+    url: https://www.gov.uk/government/speeches/hs2-6-monthly-report-to-parliament-march-2026
+    source: UK Department for Transport
+    date: 2026-03-19
+  - title: "HS2 Six-Monthly Report to Parliament (July 2025): Programme Reset Launched, Governance Reforms, and £40.5B Spend Through April 2025"
+    url: https://www.gov.uk/government/speeches/hs2-6-monthly-report-to-parliament-july-2025
+    source: UK Department for Transport
+    date: 2025-07-17
+tags:
+  - high-speed-rail
+  - uk
+  - megaproject
+  - 2027-2030

@@ -1,0 +1,62 @@
+name: Washwood Heath Depot & NICC
+slug: washwood-heath-depot
+programme: hs2
+type: depot
+status: under-construction
+location: East Birmingham (Washwood Heath)
+contractor: Taylor Woodrow / Aureos Rail JV (TWA JV)
+date: 2026-05-12
+target_window: "2027–2030 (peak construction)"
+flagship: true
+rank: 9
+sources:
+  - label: HS2 Building HS2 — Washwood Heath Depot
+    url: https://www.hs2.org.uk/building-hs2/
+  - label: DfT HS2 Six-Monthly Report (May 2026)
+    url: https://www.gov.uk/government/speeches/hs2-6-monthly-report-to-parliament-may-2026
+specs:
+  cost: "£856M (design, build, test & commission contract)"
+  area_ha: 70
+  key_metrics:
+    - label: Maintenance Building
+      value: "40,000 m² Rolling Stock Maintenance Building"
+    - label: Control Centre
+      value: "Network Integrated Control Centre (NICC)"
+    - label: Stabling & Ops
+      value: "14 overnight stabling sidings, test track, carriage wash (~1,000 operational jobs)"
+milestones:
+  - date: "2024–2026"
+    label: Site clearance, brownfield remediation, and enabling earthworks across 70-hectare former LDV / Metro-Cammell works
+    status: completed
+  - date: "2026-05"
+    label: £856M main design-and-build contract awarded to Taylor Woodrow / Aureos Rail JV (TWA)
+    status: completed
+  - date: "2027–2030"
+    label: Peak construction of 40,000 m² maintenance shed, Network Integrated Control Centre, stabling sidings, and inspection facilities
+    status: in-progress
+description: >
+  <p>Located on a <strong>70-hectare</strong> former industrial brownfield site
+  in east Birmingham (the historic Metro-Cammell / LDV works), the
+  <strong>Washwood Heath Rolling Stock Maintenance Depot &amp; Network Integrated
+  Control Centre (NICC)</strong> will serve as the operational nerve centre and
+  primary fleet maintenance hub for the entire HS2 railway.</p>
+
+  <p>Following multi-year site remediation and enabling earthworks, HS2 Ltd
+  awarded the <strong>£856 million</strong> main design, build, test, and
+  commission contract to the 50/50 <strong>Taylor Woodrow / Aureos Rail joint
+  venture (TWA JV)</strong> in <strong>May 2026</strong>. Between
+  <strong>2027 and 2030</strong>, construction ramps up to deliver the
+  <strong>40,000 m² train maintenance facility</strong>, the standalone NICC
+  signalling and operations complex, 14 overnight stabling sidings, automatic
+  vehicle inspection building, carriage wash, and test track — supporting roughly
+  500 construction jobs and ~1,000 permanent operational roles.</p>
+tags:
+  - flagship
+  - depot
+  - control-centre
+  - birmingham
+  - 2027-2030
+related:
+  - curzon-approaches
+  - birmingham-curzon-street-station
+  - delta-junction-viaducts
