@@ -1,0 +1,64 @@
+name: Salaspils Combined Road-Rail Daugava Bridge & Intermodal Terminal
+slug: salaspils-daugava-bridge-and-intermodal
+programme: rail-baltica
+country: latvia
+type: bridge
+status: planned
+location: Salaspils / Ķekava (Daugava River, South of Riga), Latvia
+contractor: Design by DB Engineering & Consulting, Egis & Olimps; construction under E.R.B. Rail / future tenders
+date: 2026-09-24
+target_window: "2028–2034"
+rank: 9
+sources:
+  - label: RB Rail AS — Combined Road-Rail Bridge Over the Daugava River
+    url: https://www.railbaltica.org/news/combined-road-rail-bridge-over-the-daugava-river/
+  - label: LSM — Baltic States Extend Rail Baltica Deadline Into 2028–2034 EU MFF (Sep 2026)
+    url: https://eng.lsm.lv/article/economy/transport/24.09.2026-rail-balticas-deadline-officially-extended-by-all-baltic-states.a664539/
+specs:
+  key_metrics:
+    - label: Structure Type
+      value: "Dual-level combined high-speed rail (lower deck) & A4 highway bypass (upper deck)"
+    - label: Strategic Role
+      value: "Primary cross-border Daugava crossing for Phase 1 mainline bypassing central Riga"
+    - label: Freight Hub
+      value: "Salaspils Intermodal Logistics Centre (1,435 mm / 1,520 mm dual-gauge transfer)"
+milestones:
+  - date: "2023–2025"
+    label: Technical engineering design advanced for dual-deck bridge and multi-level A4 / P85 bank junctions
+    status: completed
+  - date: "2026"
+    label: Bridge and Salaspils hub prioritised as key enabler for Phase 1 cross-border bypass of central Riga
+    status: in-progress
+  - date: "2028–2034"
+    label: Construction and commissioning tied to EU MFF 2028–2034 & military mobility co-financing
+    status: upcoming
+description: >
+  <p>The <strong>Salaspils Combined Road-Rail Bridge</strong> over the Daugava
+  River south of Riga is one of the most technically demanding civil structures
+  in the Baltic states — a rare dual-deck hybrid crossing carrying high-speed
+  <strong>Rail Baltica tracks on the lower level</strong> and an extension of
+  the <strong>A4 Riga highway bypass on the upper deck</strong>, flanked by
+  multi-level circular interchanges linking Salaspils County on the right bank
+  with Ķekava and the P85 corridor on the left bank.</p>
+
+  <p>Engineered by <strong>DB Engineering &amp; Consulting</strong>,
+  <strong>Egis</strong>, and <strong>Olimps</strong>, the crossing relieves
+  heavy transit traffic from the Riga Hydroelectric Power Plant dam and allows
+  Phase 1 international Rail Baltica passenger and freight trains to traverse
+  Latvia directly between Lithuania and Estonia without waiting for the costly
+  central Riga loop. Immediately north of the crossing, the planned
+  <strong>Salaspils Intermodal Freight Terminal</strong> will serve as Latvia's
+  flagship dual-gauge (1,435 mm / 1,520 mm) commercial cargo and military
+  mobility transshipment hub, with major construction scheduled within the
+  <strong>2028&ndash;2034 EU MFF</strong>.</p>
+tags:
+  - bridge
+  - freight-terminal
+  - latvia
+  - salaspils
+  - military-mobility
+related:
+  - latvia-mainline-erb-rail
+  - riga-central-station-hub
+  - rix-riga-airport-station
+  - muuga-freight-terminal-link

@@ -1,0 +1,74 @@
+name: RIX Riga International Airport Station & Viaducts
+slug: rix-riga-airport-station
+programme: rail-baltica
+country: latvia
+type: station
+status: under-construction
+location: Mārupe / Riga International Airport (RIX), Latvia
+contractor: B.S.L. Infra JV (Swietelsky AG, SIA Binders, AS LNK Industries)
+date: 2026-09-24
+target_window: "2026–2030"
+flagship: true
+rank: 7
+sources:
+  - label: RB Rail AS — Unique Pile Foundations Completed Near Riga Airport
+    url: https://www.railbaltica.org/news/in-rail-baltica-project-the-construction-of-unique-pile-foundations-near-riga-airport-has-been-completed/
+  - label: Eiropas Dzelzceļa līnijas (EDzL) — Official Portal
+    url: https://edzl.lv/par-edzl/info-eng
+  - label: Rail Baltica — Progress Today
+    url: https://www.railbaltica.org/progress-today/
+specs:
+  key_metrics:
+    - label: Station Configuration
+      value: "First elevated high-speed rail–air interchange in the Baltics"
+    - label: Civil Structures
+      value: "Deep heavy-load pile foundations, multi-level terminal frame & weathering steel viaducts"
+    - label: Airport Interface
+      value: "Direct integration with Riga Airport terminal & 4th aircraft apron"
+milestones:
+  - date: "2021-06"
+    label: Construction begins at RIX Riga Airport under B.S.L. Infra design-build contract
+    status: completed
+  - date: "2024–2025"
+    label: Heavy-load pile foundations, station concrete substructure, and initial viaduct piers completed
+    status: completed
+  - date: "2026"
+    label: Installation of weathering steel viaduct beams, concrete side-shielding, and 4th apron interface structures
+    status: in-progress
+  - date: "2027–2030"
+    label: Completion of core station shell and railway infrastructure within Latvia's prioritised minimum scope
+    status: upcoming
+  - date: "2028–2034"
+    label: Integration into wider Rail Baltica Riga western link and airport passenger service launch
+    status: upcoming
+description: >
+  <p><strong>RIX Riga International Airport Station</strong> is the first
+  high-speed rail&ndash;air interchange in the Baltic states, linking the
+  region's busiest airport directly onto the Rail Baltica network via an
+  elevated station terminal and multi-kilometre approach viaducts. Delivered
+  by the international joint venture <strong>B.S.L. Infra</strong>
+  (Austria's <strong>Swietelsky AG</strong> alongside Latvian firms
+  <strong>SIA Binders</strong> and <strong>AS LNK Industries</strong>), the
+  station sits immediately adjacent to the airport passenger terminal and its
+  expanding 4th aircraft apron.</p>
+
+  <p>Between 2024 and 2026, crews completed deep heavy-load pile foundations,
+  the multi-level reinforced concrete station frame, extensive weathering
+  steel viaduct girders, and concrete acoustic/side-shielding elements. Under
+  Latvia's mid-2026 cost-optimisation review and "minimum programme",
+  completing the core structural envelope of RIX Airport Station remains a
+  priority alongside the southern cross-border mainline, with full rail
+  systems and passenger operations sequenced into the 2028&ndash;2034 EU MFF
+  window.</p>
+tags:
+  - flagship
+  - station
+  - viaduct
+  - latvia
+  - riga
+  - airport
+  - 2027-2030
+related:
+  - riga-central-station-hub
+  - latvia-mainline-erb-rail
+  - salaspils-daugava-bridge-and-intermodal

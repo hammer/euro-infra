@@ -1,0 +1,76 @@
+name: Neris River Railway Bridge (Jonava)
+slug: neris-river-railway-bridge
+programme: rail-baltica
+country: lithuania
+type: bridge
+status: under-construction
+location: Jonava District (over Neris River), Lithuania
+contractor: Replacement completion tender launched Nov 2026 (formerly Rizzani de Eccher, terminated Jun 2026)
+date: 2026-11-12
+target_window: "2027–2030"
+flagship: true
+rank: 11
+sources:
+  - label: LTG Group — New Tender Launched to Complete Rail Baltica Neris River Bridge (Nov 2026)
+    url: https://ltg.lt/en/news/2026/ltg-infra-launches-new-tender-to-complete-construction-of-the-rail-baltica-bridge-over-the-neris-river/
+  - label: LTG Group — LTG Infra Terminates Contract With Rizzani de Eccher (Jun 2026)
+    url: https://ltg.lt/en/news/2026/ltg-infra-terminates-contract-with-neris-bridge-contractor-rizzani-de-eccher/
+  - label: Wikipedia — Rail Baltica
+    url: https://en.wikipedia.org/wiki/Rail_Baltica
+specs:
+  length_km: 1.51
+  cost: "~€64M (original 2022 contract; replacement completion contract under tender)"
+  key_metrics:
+    - label: Span Significance
+      value: "Longest railway bridge in the Baltic States (1,510 m)"
+    - label: Environmental Constraint
+      value: "Protected Natura 2000 river valley — no piers inside active river channel"
+    - label: Completed Works (Nov 2026)
+      value: "~50% built (376 piles installed, 11 support piers concreted, deck started)"
+milestones:
+  - date: "2022-07"
+    label: ~€64M design-build contract awarded to Italian contractor Rizzani de Eccher
+    status: completed
+  - date: "2023–2025"
+    label: 376 deep piles installed, 11 support columns concreted, and initial bridge deck construction started (~50% complete)
+    status: completed
+  - date: "2026-06"
+    label: LTG Infra terminates contract with Rizzani de Eccher following contractor insolvency proceedings, delays, and subcontractor non-payment
+    status: completed
+  - date: "2026-11"
+    label: After site takeover, full condition inventory, and market consultation, LTG Infra launches new public tender to complete remaining bridge spans
+    status: in-progress
+  - date: "2027–2029"
+    label: Replacement contractor mobilises to finish remaining piers, deck spans, and track-ready superstructure
+    status: upcoming
+description: >
+  <p>The <strong>1.51 km Neris River Railway Bridge</strong> near Jonava is the
+  flagship civil engineering structure of Rail Baltica in Lithuania and will
+  become the <strong>longest railway bridge in the Baltic States</strong>.
+  Designed to clear a protected <strong>Natura 2000</strong> river valley
+  without placing intermediate supports inside the active Neris riverbed, the
+  twin-track high-speed crossing is a critical-path link connecting the Kaunas
+  node directly onto the 114 km Kaunas&ndash;Panevėžys mainline.</p>
+
+  <p>Originally contracted to Italian firm <strong>Rizzani de Eccher</strong>
+  in 2022 (~€64M), construction reached roughly <strong>50% completion</strong>
+  — with <strong>376 piles installed</strong>, <strong>11 support piers
+  concreted</strong>, and deck casting commenced — before the contractor
+  entered restructuring/insolvency proceedings in Italy and fell behind
+  schedule. On <strong>June 15, 2026</strong>, <strong>LTG Infra</strong>
+  (led by <a href="/people/vytis-zalimas">Vytis Žalimas</a>) terminated the
+  contract, took over and secured the site, completed a comprehensive technical
+  inventory of the built works, and on <strong>November 12, 2026</strong>
+  launched an expedited replacement public procurement tender to finish the
+  remaining spans and protect Lithuania's 2030 corridor timeline.</p>
+tags:
+  - flagship
+  - bridge
+  - lithuania
+  - jonava
+  - critical-path
+  - 2027-2030
+related:
+  - kaunas-panevezys-mainline
+  - kaunas-node-and-polish-border
+  - salaspils-daugava-bridge-and-intermodal

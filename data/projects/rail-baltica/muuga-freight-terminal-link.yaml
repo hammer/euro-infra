@@ -1,0 +1,64 @@
+name: Muuga Freight Terminal & Port Connection
+slug: muuga-freight-terminal-link
+programme: rail-baltica
+country: estonia
+type: freight-terminal
+status: planned
+location: Muuga Harbour (Port of Tallinn / Maardu), Estonia
+contractor: Procurement pipeline Q4 2026 (Soodevahe–Muuga structures & Lagedi–Muuga 1,520 mm integration)
+date: 2026-10-27
+target_window: "2027–2033"
+rank: 5
+sources:
+  - label: Rail Baltic Estonia — Muuga Port 1,435 mm Connection Target 2033 (Oct 2026)
+    url: https://www.rbestonia.ee/en/rail-baltica-ehitus-jatkub-tallinnast-parnusse-peab-hiljemalt-2032-aastal-saama-rongiga-54-minutiga/
+  - label: Rail Baltic Estonia — 2026 Procurement Plans (Industry Day, Apr 2026)
+    url: https://www.railbaltica.org/wp-content/uploads/2026/04/Rail-Baltica-Industry-Day-2026_Estonia-Procurement-Plans_Lauri-Ulm.pdf
+specs:
+  key_metrics:
+    - label: Gauge Interface
+      value: "Dual-gauge sea–rail transfer (1,435 mm Rail Baltica & 1,520 mm Estonian network)"
+    - label: Freight Design Speed
+      value: "120 km/h corridor standard; 1,050 m freight train length"
+    - label: Target Port Connection
+      value: "2033 (following 2032 Tallinn–Pärnu passenger opening)"
+milestones:
+  - date: "2025–2026"
+    label: Spatial design and technical integration between Muuga Port, Soodevahe junction, and Lagedi 1,520 mm tracks
+    status: completed
+  - date: "2026-Q4"
+    label: Construction tenders scheduled for Soodevahe–Muuga structures/roads and Lagedi–Muuga 1,520 mm rail tie-in
+    status: in-progress
+  - date: "2027–2032"
+    label: Construction of freight spur, intermodal container handling yards, and dual-gauge port interfaces
+    status: upcoming
+  - date: "2033"
+    label: Scheduled opening of European standard-gauge (1,435 mm) freight connection to Muuga Port
+    status: upcoming
+description: >
+  <p>The <strong>Muuga Freight Terminal &amp; Port Connection</strong> links
+  the Port of Tallinn's deep-water cargo hub at Muuga Harbour directly onto
+  Rail Baltica's 1,435 mm European standard-gauge corridor, establishing the
+  northern sea&ndash;rail intermodal gateway for freight moving between
+  Finland (via maritime ferries across the Gulf of Finland), the Baltic
+  states, and Central Europe.</p>
+
+  <p>Under <strong>Rail Baltic Estonia's 2026 procurement roadmap</strong>,
+  construction tenders for the <strong>Soodevahe&ndash;Muuga</strong>
+  structures and access roads alongside the <strong>Lagedi&ndash;Muuga</strong>
+  1,520 mm railway realignment were scheduled for <strong>Q4 2026</strong>.
+  Per Estonia's <strong>October 2026</strong> phased opening plan, standard-gauge
+  freight connectivity to Muuga Port is targeted for commissioning in
+  <strong>2033</strong>, one year after Tallinn&ndash;Pärnu passenger service
+  and ahead of full cross-border completion in <strong>2034</strong>.</p>
+tags:
+  - freight-terminal
+  - estonia
+  - port
+  - tallinn
+  - intermodal
+related:
+  - ulemiste-linda-terminal
+  - soodevahe-rolling-stock-depot
+  - estonia-mainline-alliances
+  - salaspils-daugava-bridge-and-intermodal

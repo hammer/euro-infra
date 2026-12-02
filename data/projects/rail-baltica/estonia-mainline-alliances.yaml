@@ -1,0 +1,94 @@
+name: Estonia Mainline Corridor & Alliance Packages (Ülemiste–Pärnu–Ikla)
+slug: estonia-mainline-alliances
+programme: rail-baltica
+country: estonia
+type: mainline
+status: under-construction
+location: Harju, Rapla & Pärnu Counties, Estonia
+contractor: OnEST Track Alliance (GRK, Merko, NGE, Sweco, TSO) & Bouygues–Budimex–KMG Alliance
+date: 2026-10-27
+target_window: "2026–2034"
+flagship: true
+rank: 2
+sources:
+  - label: Rail Baltic Estonia — Tallinn to Pärnu by 2032 Phased Plan (Oct 2026)
+    url: https://www.rbestonia.ee/en/rail-baltica-ehitus-jatkub-tallinnast-parnusse-peab-hiljemalt-2032-aastal-saama-rongiga-54-minutiga/
+  - label: RB Rail AS — Estonia Signs Two International Mainline Alliance Contracts (May 2025)
+    url: https://www.railbaltica.org/news/rail-baltica-estonia-signs-two-mainline-construction-contracts-with-international-consortia/
+  - label: RB Rail AS — €357.5M Joint EU CEF Funding Applications (Oct 2026)
+    url: https://www.railbaltica.org/news/rail-baltica-submits-new-eu-funding-applications-to-advance-railway-construction-across-the-baltic-states/
+specs:
+  length_km: 213
+  cost: "€726M–€932M (2 alliance contracts); ~€1.9B total RBE obligations"
+  key_metrics:
+    - label: Contracted Mainline
+      value: "~200 km of 213 km Estonian corridor under contract (Oct 2026)"
+    - label: Alliance 1 (OnEST Track)
+      value: "€394M est. — Ülemiste–Pärnu superstructure & Tootsi–Pärnu sub/superstructure"
+    - label: Alliance 2 (Bouygues–Budimex–KMG)
+      value: "€332M est. — Pärnu–Ikla (Latvian border) full design & build"
+    - label: Test Section (2030)
+      value: "Ülemiste–Tootsi extended railway systems testing corridor"
+milestones:
+  - date: "2023–2024"
+    label: Early embankment, viaduct, ecoduct, and road-crossing contracts launched across Harju and Rapla counties
+    status: completed
+  - date: "2025-05"
+    label: Two landmark international alliance contracts signed (€726M base, up to €932M with strategic materials)
+    status: completed
+  - date: "2025–2026"
+    label: One-year collaborative alliance development phase completed; heavy mainline rollout ramps up across >100 km
+    status: completed
+  - date: "2026-10"
+    label: Rail Baltic Estonia confirms ~200 km under contract (~€1.9B obligations) and unveils phased 2030/2032/2034 schedule
+    status: completed
+  - date: "2027–2030"
+    label: Substructure completion, ballast/track superstructure laying, and traction/CCS integration along Tallinn–Pärnu
+    status: in-progress
+  - date: "2030"
+    label: First railway system tests launch on extended Ülemiste–Tootsi section
+    status: upcoming
+  - date: "2032"
+    label: Domestic 54-minute Tallinn–Pärnu passenger service enters operation
+    status: upcoming
+  - date: "2034"
+    label: Full Estonian mainline to Latvian border (Ikla) completed for cross-border traffic
+    status: upcoming
+description: >
+  <p>Estonia's <strong>213 km Rail Baltica mainline</strong> runs south from
+  Tallinn Ülemiste through Harju, Rapla, and Pärnu counties to the Latvian
+  border at Ikla. To accelerate delivery and manage cost risk across the full
+  corridor, <strong>Rail Baltic Estonia OÜ</strong> signed two landmark
+  international <strong>alliance contracts</strong> in <strong>May 2025</strong>
+  with a combined base value of <strong>€726M</strong> (up to
+  <strong>€932M</strong> including strategic rails, sleepers, switches, and
+  ballast options): <strong>Alliance 1 ("OnEST Track", €394M)</strong> led by
+  <strong>GRK Suomi Oy</strong> with GRK Eesti, Merko Ehitus Eesti, NGE Group,
+  Sweco, and TSO covering Ülemiste&ndash;Pärnu superstructure and Tootsi&ndash;Pärnu
+  sub/superstructure; and <strong>Alliance 2 (€332M)</strong> led by
+  <strong>Bouygues Travaux Publics</strong> with Budimex, Ingérop, KMG Infra,
+  and WSP covering full design and construction of the Pärnu&ndash;Ikla
+  segment.</p>
+
+  <p>By <strong>October 2026</strong>, roughly <strong>200 km</strong> of
+  Estonia's mainline was covered by construction contracts representing
+  <strong>~€1.9B</strong> in total Rail Baltic Estonia obligations. Aligning
+  with the Baltic Prime Ministers' September 2026 extension into the 2028&ndash;2034
+  EU MFF, Rail Baltic Estonia unveiled a phased commissioning roadmap: railway
+  system testing begins in <strong>2030</strong> on an expanded
+  <strong>Ülemiste&ndash;Tootsi</strong> corridor, regular 54-minute passenger
+  service between Tallinn and Pärnu opens by <strong>2032</strong>, the Muuga
+  port link opens in <strong>2033</strong>, and full cross-border completion
+  reaches the Latvian border by <strong>2034</strong>.</p>
+tags:
+  - flagship
+  - mainline
+  - estonia
+  - alliance-contract
+  - 2027-2030
+related:
+  - ulemiste-linda-terminal
+  - parnu-international-terminal
+  - soodevahe-rolling-stock-depot
+  - muuga-freight-terminal-link
+  - rail-baltica-electrification-ene

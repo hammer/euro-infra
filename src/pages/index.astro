@@ -2,13 +2,24 @@
 import Layout from '../components/Layout.astro';
 import StatusBadge from '../components/StatusBadge.astro';
 import TypeBadge from '../components/TypeBadge.astro';
+import CountryBadges from '../components/CountryBadges.astro';
 import { getProgrammes, getProjects } from '../data/loader';
-import { COUNTRY_LABELS, SECTOR_LABELS, TYPE_LABELS, STATUS_LABELS, parseBudgetBillions } from '../utils';
+import {
+  COUNTRY_LABELS,
+  SECTOR_LABELS,
+  TYPE_LABELS,
+  STATUS_LABELS,
+  formatCountries,
+  parseBudgetBillions,
+} from '../utils';
 
 const programmes = getProgrammes();
 const projects = getProjects();
 
-const countrySet = new Set(programmes.map((p) => p.country));
+const countrySet = new Set(programmes.flatMap((p) => p.countries));
+const workCountries = [...new Set(projects.flatMap((p) => p.countries))].sort((a, b) =>
+  (COUNTRY_LABELS[a] ?? a).localeCompare(COUNTRY_LABELS[b] ?? b)
+);
 const active2027 = projects.filter((p) => (p.target_window ?? '').includes('2027') || (p.target_window ?? '').includes('2028') || (p.target_window ?? '').includes('2029') || (p.target_window ?? '').includes('2030'));
 const types = [...new Set(projects.map((p) => p.type))].sort();
 const statuses = [...new Set(projects.map((p) => p.status))].sort();
@@ -64,10 +75,11 @@ const progNameMap = new Map(programmes.map((p) => [p.slug, p.name]));
     <tbody>
       {programmes.map((p) => {
         const count = projects.filter((pr) => pr.programmeSlugs.includes(p.slug)).length;
+        const countryText = formatCountries(p.countries);
         return (
           <tr
             data-name={p.name.toLowerCase()}
-            data-country={p.country}
+            data-country={countryText.toLowerCase()}
             data-sector={p.sector}
             data-status={p.status}
             data-budget={parseBudgetBillions(p.budget?.amount)}
@@ -78,7 +90,7 @@ const progNameMap = new Map(programmes.map((p) => [p.slug, p.name]));
               <a href={`/programmes/${p.slug}`} class="row-title">{p.name}</a>
               {p.operator && <div class="muted" style="font-size:0.78rem;">{p.operator}</div>}
             </td>
-            <td>{COUNTRY_LABELS[p.country] ?? p.country}</td>
+            <td><CountryBadges countries={p.countries} compact showCrossBorder /></td>
             <td class="col-hide-sm">{SECTOR_LABELS[p.sector] ?? p.sector}</td>
             <td><StatusBadge status={p.status} /></td>
             <td class="num">
@@ -100,7 +112,13 @@ const progNameMap = new Map(programmes.map((p) => [p.slug, p.name]));
   </div>
 
   <div class="filter-bar">
-    <input type="search" id="works-search" placeholder="Filter works by name, location, contractor, or milestone…" />
+    <input type="search" id="works-search" placeholder="Filter works by name, country, location, contractor…" />
+    {workCountries.length > 1 && (
+      <select id="works-country" aria-label="Filter by country">
+        <option value="">All countries</option>
+        {workCountries.map((c) => <option value={c}>{COUNTRY_LABELS[c] ?? c}</option>)}
+      </select>
+    )}
     <select id="works-type" aria-label="Filter by type">
       <option value="">All types</option>
       {types.map((t) => <option value={t}>{TYPE_LABELS[t] ?? t}</option>)}
@@ -125,33 +143,40 @@ const progNameMap = new Map(programmes.map((p) => [p.slug, p.name]));
       </tr>
     </thead>
     <tbody>
-      {projects.map((w) => (
-        <tr
-          data-rank={w.rank ?? 999}
-          data-name={w.name.toLowerCase()}
-          data-type={w.type}
-          data-location={w.location.toLowerCase()}
-          data-status={w.status}
-          data-length={w.specs?.length_km ?? 0}
-          data-search={`${w.name} ${w.location} ${w.contractor ?? ''} ${w.target_window ?? ''} ${(w.tags ?? []).join(' ')}`.toLowerCase()}
-        >
-          <td class="col-hide-sm num muted">{w.rank ?? '·'}</td>
-          <td>
-            <a href={`/projects/${w.primaryProgramme}/${w.slug}`} class="row-title">{w.name}</a>
-            <div class="muted" style="font-size:0.78rem;">
-              {progNameMap.get(w.primaryProgramme) ?? w.primaryProgramme}
-              {w.contractor && ` · ${w.contractor}`}
-            </div>
-          </td>
-          <td><TypeBadge type={w.type} /></td>
-          <td class="col-hide-md">{w.location}</td>
-          <td><StatusBadge status={w.status} /></td>
-          <td class="col-hide-sm" style="white-space:nowrap;">{w.target_window ?? '—'}</td>
-          <td class="col-hide-md num">
-            {w.specs?.length_km ? `${w.specs.length_km} km` : w.specs?.cost ?? (w.specs?.platforms ? `${w.specs.platforms} platforms` : '—')}
-          </td>
-        </tr>
-      ))}
+      {projects.map((w) => {
+        const countryText = formatCountries(w.countries);
+        return (
+          <tr
+            data-rank={w.rank ?? 999}
+            data-name={w.name.toLowerCase()}
+            data-countries={w.countries.join(',')}
+            data-type={w.type}
+            data-location={`${countryText} ${w.location}`.toLowerCase()}
+            data-status={w.status}
+            data-length={w.specs?.length_km ?? 0}
+            data-search={`${w.name} ${countryText} ${w.countries.join(' ')} ${w.location} ${w.contractor ?? ''} ${w.target_window ?? ''} ${(w.tags ?? []).join(' ')}`.toLowerCase()}
+          >
+            <td class="col-hide-sm num muted">{w.rank ?? '·'}</td>
+            <td>
+              <a href={`/projects/${w.primaryProgramme}/${w.slug}`} class="row-title">{w.name}</a>
+              <div class="muted" style="font-size:0.78rem;">
+                {progNameMap.get(w.primaryProgramme) ?? w.primaryProgramme}
+                {w.contractor && ` · ${w.contractor}`}
+              </div>
+            </td>
+            <td><TypeBadge type={w.type} /></td>
+            <td class="col-hide-md">
+              <div>{w.location}</div>
+              <div class="muted" style="font-size:0.74rem;">{countryText}</div>
+            </td>
+            <td><StatusBadge status={w.status} /></td>
+            <td class="col-hide-sm" style="white-space:nowrap;">{w.target_window ?? '—'}</td>
+            <td class="col-hide-md num">
+              {w.specs?.length_km ? `${w.specs.length_km} km` : w.specs?.cost ?? (w.specs?.platforms ? `${w.specs.platforms} platforms` : '—')}
+            </td>
+          </tr>
+        );
+      })}
     </tbody>
   </table>
 </Layout>
@@ -206,6 +231,7 @@ const progNameMap = new Map(programmes.map((p) => [p.slug, p.name]));
 <script>
   // Filter works table
   const searchEl = document.getElementById('works-search') as HTMLInputElement | null;
+  const countryEl = document.getElementById('works-country') as HTMLSelectElement | null;
   const typeEl = document.getElementById('works-type') as HTMLSelectElement | null;
   const statusEl = document.getElementById('works-status') as HTMLSelectElement | null;
   const countEl = document.getElementById('works-count');
@@ -214,15 +240,17 @@ const progNameMap = new Map(programmes.map((p) => [p.slug, p.name]));
   function applyFilter() {
     if (!worksBody) return;
     const q = (searchEl?.value ?? '').trim().toLowerCase();
+    const c = countryEl?.value ?? '';
     const t = typeEl?.value ?? '';
     const s = statusEl?.value ?? '';
     const rows = Array.from(worksBody.querySelectorAll('tr'));
     let visible = 0;
     for (const row of rows) {
       const matchQ = !q || (row.dataset.search ?? '').includes(q);
+      const matchC = !c || (row.dataset.countries ?? '').split(',').includes(c);
       const matchT = !t || row.dataset.type === t;
       const matchS = !s || row.dataset.status === s;
-      const show = matchQ && matchT && matchS;
+      const show = matchQ && matchC && matchT && matchS;
       row.hidden = !show;
       if (show) visible++;
     }
@@ -230,6 +258,7 @@ const progNameMap = new Map(programmes.map((p) => [p.slug, p.name]));
   }
 
   searchEl?.addEventListener('input', applyFilter);
+  countryEl?.addEventListener('change', applyFilter);
   typeEl?.addEventListener('change', applyFilter);
   statusEl?.addEventListener('change', applyFilter);
 

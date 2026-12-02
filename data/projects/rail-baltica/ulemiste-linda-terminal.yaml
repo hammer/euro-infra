@@ -1,0 +1,86 @@
+name: Tallinn Ülemiste ("Linda") International Terminal
+slug: ulemiste-linda-terminal
+programme: rail-baltica
+country: estonia
+type: station
+status: under-construction
+location: Tallinn (Ülemiste / Lasnamäe), Estonia
+contractor: AS Merko Ehitus Eesti & KMG Infra (building); Atemo (south areas); Leonhard Weiss (Kantsi tunnel)
+date: 2026-08-31
+target_window: "2027–2028"
+flagship: true
+rank: 1
+sources:
+  - label: Rail Baltic Estonia — Southern Side of Ülemiste Linda Terminal Contracted (Aug 2026)
+    url: https://www.rbestonia.ee/en/ulemiste-linda-terminali-lounakulg-laheb-ehitusse/
+  - label: Rail Baltica — Progress Today
+    url: https://www.railbaltica.org/progress-today/
+  - label: Wikipedia — Rail Baltica
+    url: https://en.wikipedia.org/wiki/Rail_Baltica
+specs:
+  cost: "~€116.5M+ (building €84.8M + south area €21.87M + Kantsi tunnel €9.8M)"
+  key_metrics:
+    - label: Architectural Design
+      value: "Zaha Hadid Architects & Esplan"
+    - label: South Side Outdoor Zone
+      value: "~33,000 m² (incl. 20,000 m² reconstructed streets & South Square)"
+    - label: Target Completion
+      value: "October 2028 (building & southern outdoor areas)"
+    - label: Intermodal Links
+      value: "1,435 mm Rail Baltica, 1,520 mm domestic rail, Tallinn tram & airport"
+milestones:
+  - date: "2023"
+    label: Preparatory railway track and underground structural works commence in Ülemiste station area
+    status: completed
+  - date: "2025-05"
+    label: €84.8M main terminal building contract signed with AS Merko Ehitus Eesti and KMG Infra
+    status: completed
+  - date: "2026-06"
+    label: €9.8M Kantsi tunnel phase 1 substructure contract awarded to Leonhard Weiss
+    status: completed
+  - date: "2026-08"
+    label: €21.87M south outdoor areas contract signed with Atemo — all major parts of Linda Terminal now under contract
+    status: completed
+  - date: "2027–2028"
+    label: Main bridge-terminal superstructure, Suur-Sõjamäe street tunnel, platforms, and public squares built
+    status: in-progress
+  - date: "2028-10"
+    label: Scheduled completion of Linda Terminal building and southern multimodal plaza
+    status: upcoming
+  - date: "2030"
+    label: System testing begins on Ülemiste–Tootsi section
+    status: upcoming
+  - date: "2032"
+    label: Regular 54-minute passenger service launches between Tallinn Ülemiste and Pärnu
+    status: upcoming
+description: >
+  <p><strong>Tallinn Ülemiste ("Linda") International Terminal</strong> is the
+  northern terminus ("kilometre zero") of the Rail Baltica corridor, designed
+  by <strong>Zaha Hadid Architects</strong> and Estonian engineering firm
+  <strong>Esplan</strong> as a sweeping public bridge spanning across the
+  railway tracks and Suur-Sõjamäe Street to stitch together the Ülemiste City
+  business district, Tallinn Airport tram link, and Lasnamäe.</p>
+
+  <p>Delivered by <strong>Rail Baltic Estonia OÜ</strong> under CEO
+  <a href="/people/anvar-salomets">Anvar Salomets</a>, the terminal moved into
+  full-scale execution in <strong>May 2025</strong> with an <strong>€84.8M</strong>
+  main building contract awarded to <strong>AS Merko Ehitus Eesti</strong> and
+  <strong>KMG Infra</strong>, followed in <strong>June 2026</strong> by a
+  <strong>€9.8M</strong> Kantsi tunnel substructure contract with
+  <strong>Leonhard Weiss</strong>. In <strong>August 2026</strong>, the final
+  major terminal package — a <strong>€21.87M</strong> contract with
+  <strong>Atemo</strong> covering ~33,000 m² of southern outdoor areas, South
+  Square, 20,000 m² of reconstructed streets, and the Suur-Sõjamäe underpass —
+  placed every major part of the Linda Terminal under active contract,
+  targeting overall building and plaza completion in <strong>October 2028</strong>.</p>
+tags:
+  - flagship
+  - station
+  - estonia
+  - tallinn
+  - 2027-2030
+related:
+  - estonia-mainline-alliances
+  - soodevahe-rolling-stock-depot
+  - muuga-freight-terminal-link
+  - parnu-international-terminal

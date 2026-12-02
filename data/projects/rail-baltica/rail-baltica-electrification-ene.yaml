@@ -1,0 +1,84 @@
+name: Rail Baltica Cross-Border Electrification (ENE Subsystem)
+slug: rail-baltica-electrification-ene
+programme: rail-baltica
+countries:
+  - estonia
+  - latvia
+  - lithuania
+type: power
+status: under-construction
+location: Entire 870 km Baltic Corridor (Estonia, Latvia & Lithuania)
+contractor: COBELEC Rail Baltica JV (Cobra Instalaciones y Servicios S.A. / VINCI & Elecnor Servicios y Proyectos S.A.U.)
+date: 2025-09-15
+target_window: "2025–2030+"
+flagship: true
+rank: 14
+sources:
+  - label: RB Rail AS — Ceremonial Signing of €1.77B Electrification Contract With COBELEC (Sep 2025)
+    url: https://www.railbaltica.org/news/rail-baltica-marks-ceremonial-signing-of-historic-electrification-contract/
+  - label: RB Rail AS — Progress Today
+    url: https://www.railbaltica.org/progress-today/
+specs:
+  length_km: 870
+  cost: "€1.77B excl. VAT (Phase 1 €949M)"
+  key_metrics:
+    - label: Electrified Track-km
+      value: "2,403 track-km across 870 km route (Europe's largest rail electrification contract)"
+    - label: Traction Power System
+      value: "25 kV AC 50 Hz overhead contact line (OCL)"
+    - label: Substations & Technology
+      value: "10 traction substations with large-scale Static Frequency Converters (SFC)"
+    - label: Phase 1 Budget
+      value: "€949M targeted for initial cross-border commissioning"
+milestones:
+  - date: "2022–2024"
+    label: Consolidated tri-national ENE subsystem procurement structured by RB Rail AS across EE, LV & LT
+    status: completed
+  - date: "2025-09"
+    label: €1.77B design-and-build contract formally signed in Vilnius with COBELEC Rail Baltica (Cobra & Elecnor)
+    status: completed
+  - date: "2026–2028"
+    label: Detailed power system design, high-voltage grid connections, and traction substation civil works across all three states
+    status: in-progress
+  - date: "2028–2030"
+    label: OCL installation and energisation on priority sections (incl. Ülemiste–Tootsi 2030 test corridor & Kaunas–Panevėžys)
+    status: upcoming
+  - date: "2030–2034"
+    label: Full Phase 1 cross-border traction power commissioning aligned with Baltic MFF 2028–2034 schedule
+    status: upcoming
+description: >
+  <p>The <strong>Rail Baltica Energy (ENE) Subsystem</strong> is the largest
+  single railway electrification contract in Europe — a unified, cross-border
+  design-and-build package covering <strong>870 km of route and 2,403 km of
+  tracks</strong> across Estonia, Latvia, and Lithuania. Formally signed in
+  Vilnius on <strong>September 15, 2025</strong> between <strong>RB Rail AS</strong>
+  (CEO <a href="/people/marko-kivila">Marko Kivila</a>), the three national
+  implementing bodies, and Spanish joint venture <strong>COBELEC Rail Baltica</strong>
+  (<strong>Cobra Instalaciones y Servicios S.A.</strong>, a VINCI subsidiary,
+  and <strong>Elecnor Servicios y Proyectos S.A.U.</strong>), the framework
+  contract is valued at <strong>€1.77 billion (excluding VAT)</strong>, with
+  <strong>Phase 1 budgeted at €949M</strong>.</p>
+
+  <p>Procured jointly rather than fragmented into national lots to guarantee
+  seamless cross-border interoperability and lower lifecycle cost, the system
+  deploys <strong>25 kV AC overhead contact lines</strong> powered by
+  <strong>ten traction substations</strong> pioneering large-scale
+  <strong>Static Frequency Converter (SFC)</strong> architecture. By balancing
+  single-phase traction loads across the newly synchronised Baltic-European
+  electricity grid, SFC technology reduces high-voltage connection costs and
+  enables reliable 249 km/h passenger and heavy freight operation across all
+  three countries.</p>
+tags:
+  - flagship
+  - power
+  - electrification
+  - cross-border
+  - estonia
+  - latvia
+  - lithuania
+  - 2027-2030
+related:
+  - rail-baltica-ccs-signalling
+  - estonia-mainline-alliances
+  - latvia-mainline-erb-rail
+  - kaunas-panevezys-mainline

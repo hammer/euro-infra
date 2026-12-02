@@ -2,8 +2,16 @@
 import Layout from '../../components/Layout.astro';
 import StatusBadge from '../../components/StatusBadge.astro';
 import TypeBadge from '../../components/TypeBadge.astro';
+import CountryBadges from '../../components/CountryBadges.astro';
 import { getProgrammes, getProjectsForProgramme } from '../../data/loader';
-import { COUNTRY_LABELS, SECTOR_LABELS, formatDate, slugify } from '../../utils';
+import {
+  COUNTRY_LABELS,
+  SECTOR_LABELS,
+  formatCountries,
+  formatDate,
+  normalizeCountries,
+  slugify,
+} from '../../utils';
 
 export function getStaticPaths() {
   return getProgrammes().map((programme) => ({
@@ -14,6 +22,20 @@ export function getStaticPaths() {
 
 const { programme } = Astro.props;
 const works = getProjectsForProgramme(programme.slug);
+
+const workCountries = [...new Set(works.flatMap((w) => w.countries))].sort((a, b) => {
+  const ai = programme.countries.indexOf(a);
+  const bi = programme.countries.indexOf(b);
+  if (ai !== -1 && bi !== -1) return ai - bi;
+  if (ai !== -1) return -1;
+  if (bi !== -1) return 1;
+  return (COUNTRY_LABELS[a] ?? a).localeCompare(COUNTRY_LABELS[b] ?? b);
+});
+const showWorkCountryFilter = programme.isMultiCountry || workCountries.length > 1;
+const hasCrossBorderWork = works.some((w) => w.isMultiCountry);
+const hasContractorCountries = (programme.contractors ?? []).some(
+  (c) => normalizeCountries(c.country, c.countries).length > 0
+);
 ---
 
 <Layout title={programme.name}>
@@ -24,7 +46,7 @@ const works = getProjectsForProgramme(programme.slug);
       <h1>{programme.name}</h1>
       <div class="meta-row">
         <StatusBadge status={programme.status} />
-        <span class="tag">{COUNTRY_LABELS[programme.country] ?? programme.country}</span>
+        <CountryBadges countries={programme.countries} showCrossBorder />
         <span class="tag">{SECTOR_LABELS[programme.sector] ?? programme.sector}</span>
         {programme.url && <a href={programme.url} target="_blank" rel="noopener">Official site ↗</a>}
         {programme.wikipedia && <a href={programme.wikipedia} target="_blank" rel="noopener">Wikipedia ↗</a>}
@@ -44,7 +66,10 @@ const works = getProjectsForProgramme(programme.slug);
       <div class="fact card">
         <span class="fact-k">Corridor Length</span>
         <strong class="fact-v num">{programme.length_km} km</strong>
-        <span class="fact-sub">~{Math.round(programme.length_km * 0.621371)} miles</span>
+        <span class="fact-sub">
+          ~{Math.round(programme.length_km * 0.621371)} miles
+          {programme.isMultiCountry ? ` · ${programme.countries.length} countries` : ''}
+        </span>
       </div>
     )}
     {programme.target_opening && (
@@ -67,14 +92,121 @@ const works = getProjectsForProgramme(programme.slug);
     <section class="card prose" style="margin-top:1.25rem;" set:html={programme.description} />
   )}
 
+  {programme.country_segments && programme.country_segments.length > 0 && (
+    <>
+      <div class="section-header">
+        <h2>Corridor Breakdown by Country</h2>
+      </div>
+      <div class="table-scroll">
+        <table class="data-table">
+          <thead>
+            <tr>
+              <th>Country</th>
+              <th>Corridor</th>
+              <th>National Implementer</th>
+              <th>Current Status</th>
+              <th>Target Window</th>
+            </tr>
+          </thead>
+          <tbody>
+            {programme.country_segments.map((seg) => (
+              <tr>
+                <td>
+                  <strong>{COUNTRY_LABELS[seg.country] ?? seg.country}</strong>
+                </td>
+                <td class="num" style="white-space:nowrap;">{seg.length_km ? `${seg.length_km} km` : '—'}</td>
+                <td>
+                  {seg.url ? (
+                    <a href={seg.url} target="_blank" rel="noopener">{seg.implementer ?? '—'} ↗</a>
+                  ) : (
+                    seg.implementer ?? '—'
+                  )}
+                </td>
+                <td>
+                  {seg.status ?? '—'}
+                  {seg.note && <div class="muted" style="font-size:0.78rem;margin-top:0.15rem;">{seg.note}</div>}
+                </td>
+                <td style="white-space:nowrap;">{seg.target_opening ?? '—'}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+    </>
+  )}
+
+  {programme.funding && programme.funding.length > 0 && (
+    <>
+      <div class="section-header">
+        <h2>Funding &amp; Co-Financing</h2>
+      </div>
+      <div class="table-scroll">
+        <table class="data-table">
+          <thead>
+            <tr>
+              <th>Funding Source</th>
+              <th>Allocation / Target</th>
+              <th>Share / Period</th>
+              <th>Notes</th>
+            </tr>
+          </thead>
+          <tbody>
+            {programme.funding.map((f) => (
+              <tr>
+                <td>
+                  {f.url ? (
+                    <a href={f.url} target="_blank" rel="noopener"><strong>{f.source}</strong> ↗</a>
+                  ) : (
+                    <strong>{f.source}</strong>
+                  )}
+                </td>
+                <td class="num" style="white-space:nowrap;"><strong>{f.amount}</strong></td>
+                <td class="muted" style="white-space:nowrap;">
+                  {[f.share, f.period].filter(Boolean).join(' · ') || '—'}
+                </td>
+                <td class="muted" style="font-size:0.84rem;">{f.note ?? '—'}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+    </>
+  )}
+
   <div class="section-header">
     <h2>Tracked Civil Works &amp; Packages ({works.length})</h2>
+    {showWorkCountryFilter && (
+      <span id="prog-works-count" class="muted" style="font-size:0.84rem;">
+        {works.length} of {works.length} works
+      </span>
+    )}
   </div>
-  <table class="data-table">
+
+  {showWorkCountryFilter && (
+    <div class="country-filter-pills" role="group" aria-label="Filter works by country">
+      <button type="button" class="pill-btn active" data-country-filter="">All ({works.length})</button>
+      {workCountries.map((c) => {
+        const cnt = works.filter((w) => w.countries.includes(c)).length;
+        return (
+          <button type="button" class="pill-btn" data-country-filter={c}>
+            {COUNTRY_LABELS[c] ?? c} ({cnt})
+          </button>
+        );
+      })}
+      {hasCrossBorderWork && (
+        <button type="button" class="pill-btn" data-country-filter="__cross-border">
+          Cross-Border ({works.filter((w) => w.isMultiCountry).length})
+        </button>
+      )}
+    </div>
+  )}
+
+  <table class="data-table" id="prog-works-table">
     <thead>
       <tr>
         <th class="col-hide-sm">#</th>
         <th>Project / Structure</th>
+        {showWorkCountryFilter && <th class="col-hide-sm">Country</th>}
         <th>Type</th>
         <th class="col-hide-md">Location</th>
         <th>Status</th>
@@ -83,12 +215,20 @@ const works = getProjectsForProgramme(programme.slug);
     </thead>
     <tbody>
       {works.map((w) => (
-        <tr>
+        <tr
+          data-countries={w.countries.join(',')}
+          data-multi={w.isMultiCountry ? '1' : '0'}
+        >
           <td class="col-hide-sm num muted">{w.rank ?? '·'}</td>
           <td>
             <a href={`/projects/${w.primaryProgramme}/${w.slug}`} style="font-weight:600;color:var(--text);">{w.name}</a>
             {w.contractor && <div class="muted" style="font-size:0.78rem;">{w.contractor}</div>}
           </td>
+          {showWorkCountryFilter && (
+            <td class="col-hide-sm">
+              <CountryBadges countries={w.countries} compact showCrossBorder />
+            </td>
+          )}
           <td><TypeBadge type={w.type} /></td>
           <td class="col-hide-md">{w.location}</td>
           <td><StatusBadge status={w.status} /></td>
@@ -108,22 +248,31 @@ const works = getProjectsForProgramme(programme.slug);
           <thead>
             <tr>
               <th>Contractor / JV</th>
+              {hasContractorCountries && <th>Country</th>}
               <th>Role / Section</th>
               <th>Members</th>
               <th>Value</th>
             </tr>
           </thead>
           <tbody>
-            {programme.contractors.map((c) => (
-              <tr>
-                <td>
-                  {c.url ? <a href={c.url} target="_blank" rel="noopener"><strong>{c.name}</strong></a> : <strong>{c.name}</strong>}
-                </td>
-                <td>{c.role}{c.section ? ` — ${c.section}` : ''}</td>
-                <td class="muted">{c.members?.join(', ') ?? '—'}</td>
-                <td class="num">{c.contract_value ?? '—'}</td>
-              </tr>
-            ))}
+            {programme.contractors.map((c) => {
+              const cCountries = normalizeCountries(c.country, c.countries);
+              return (
+                <tr>
+                  <td>
+                    {c.url ? <a href={c.url} target="_blank" rel="noopener"><strong>{c.name}</strong></a> : <strong>{c.name}</strong>}
+                  </td>
+                  {hasContractorCountries && (
+                    <td>
+                      {cCountries.length > 0 ? formatCountries(cCountries) : '—'}
+                    </td>
+                  )}
+                  <td>{c.role}{c.section ? ` — ${c.section}` : ''}</td>
+                  <td class="muted">{c.members?.join(', ') ?? '—'}</td>
+                  <td class="num" style="white-space:nowrap;">{c.contract_value ?? '—'}</td>
+                </tr>
+              );
+            })}
           </tbody>
         </table>
       </div>
@@ -209,10 +358,38 @@ const works = getProjectsForProgramme(programme.slug);
   }
   .fact-v {
     font-size: 1.15rem;
+    overflow-wrap: anywhere;
   }
   .fact-sub {
     font-size: 0.78rem;
     color: var(--text-muted);
+    overflow-wrap: anywhere;
+  }
+  .country-filter-pills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.45rem;
+    margin-bottom: 0.85rem;
+  }
+  .pill-btn {
+    background: var(--surface);
+    border: 1px solid var(--border-strong);
+    color: var(--text);
+    border-radius: 999px;
+    padding: 0.32rem 0.75rem;
+    font-size: 0.82rem;
+    font-weight: 500;
+    cursor: pointer;
+    transition: background 0.12s, border-color 0.12s, color 0.12s;
+  }
+  .pill-btn:hover {
+    border-color: var(--accent);
+    color: var(--accent);
+  }
+  .pill-btn.active {
+    background: var(--accent);
+    border-color: var(--accent);
+    color: #ffffff;
   }
   .people-grid {
     display: grid;
@@ -246,3 +423,31 @@ const works = getProjectsForProgramme(programme.slug);
     }
   }
 </style>
+
+<script>
+  const pills = document.querySelectorAll<HTMLButtonElement>('[data-country-filter]');
+  const tbody = document.querySelector('#prog-works-table tbody');
+  const countEl = document.getElementById('prog-works-count');
+
+  pills.forEach((btn) => {
+    btn.addEventListener('click', () => {
+      if (!tbody) return;
+      pills.forEach((b) => b.classList.remove('active'));
+      btn.classList.add('active');
+      const filter = btn.dataset.countryFilter ?? '';
+      const rows = Array.from(tbody.querySelectorAll('tr'));
+      let visible = 0;
+      for (const row of rows) {
+        let show = true;
+        if (filter === '__cross-border') {
+          show = row.dataset.multi === '1';
+        } else if (filter) {
+          show = (row.dataset.countries ?? '').split(',').includes(filter);
+        }
+        row.hidden = !show;
+        if (show) visible++;
+      }
+      if (countEl) countEl.textContent = `${visible} of ${rows.length} works`;
+    });
+  });
+</script>

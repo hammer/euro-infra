@@ -1,0 +1,64 @@
+name: Pärnu International Passenger Terminal
+slug: parnu-international-terminal
+programme: rail-baltica
+country: estonia
+type: station
+status: planned
+location: Pärnu (Papiniidu), Estonia
+contractor: Design-build tender in 2026 Rail Baltic Estonia procurement pipeline
+date: 2026-10-27
+target_window: "2027–2032"
+rank: 3
+sources:
+  - label: Rail Baltic Estonia — Tallinn to Pärnu by 2032 Phased Plan (Oct 2026)
+    url: https://www.rbestonia.ee/en/rail-baltica-ehitus-jatkub-tallinnast-parnusse-peab-hiljemalt-2032-aastal-saama-rongiga-54-minutiga/
+  - label: Rail Baltic Estonia — 2026 Procurement Plans (Industry Day, Apr 2026)
+    url: https://www.railbaltica.org/wp-content/uploads/2026/04/Rail-Baltica-Industry-Day-2026_Estonia-Procurement-Plans_Lauri-Ulm.pdf
+specs:
+  key_metrics:
+    - label: Target Travel Time from Tallinn
+      value: "54 minutes (opening by 2032)"
+    - label: Corridor Role
+      value: "Second Estonian international stop & initial 2032 southern terminus"
+    - label: Adjacent Alliances
+      value: "Interface between OnEST Track (north) & Bouygues–Budimex–KMG (south)"
+milestones:
+  - date: "2025-05"
+    label: Adjacent mainline alliances contracted north (Tootsi–Pärnu) and south (Pärnu–Ikla) of the terminal
+    status: completed
+  - date: "2026"
+    label: Dedicated terminal design-and-construction procurement advanced in Rail Baltic Estonia pipeline
+    status: in-progress
+  - date: "2027–2031"
+    label: Passenger terminal building, platforms, and local intermodal access construction
+    status: upcoming
+  - date: "2032"
+    label: Opens as southern terminus for initial 54-minute Tallinn–Pärnu Rail Baltica passenger service
+    status: upcoming
+  - date: "2034"
+    label: Becomes through international station as Pärnu–Ikla–Latvia cross-border link opens
+    status: upcoming
+description: >
+  <p><strong>Pärnu International Passenger Terminal</strong> is Estonia's
+  second international Rail Baltica hub, situated in the Papiniidu district of
+  Pärnu at the boundary between Estonia's two international mainline alliance
+  packages (OnEST Track to the north and the Bouygues&ndash;Budimex&ndash;KMG
+  alliance to the south toward the Latvian border at Ikla).</p>
+
+  <p>Under <strong>Rail Baltic Estonia's October 2026 phased delivery plan</strong>,
+  Pärnu assumes heightened strategic prominence as the initial operational
+  terminus for Estonia's first standard-gauge passenger trains: regular
+  <strong>54-minute services</strong> from Tallinn Ülemiste to Pärnu are
+  scheduled to launch by <strong>2032</strong> — two years ahead of full
+  cross-border operations into Latvia in <strong>2034</strong>. Dedicated
+  terminal design-and-construction procurement moved into Rail Baltic Estonia's
+  2026 tender pipeline alongside adjacent station trackwork.</p>
+tags:
+  - station
+  - estonia
+  - parnu
+  - 2027-2030
+related:
+  - ulemiste-linda-terminal
+  - estonia-mainline-alliances
+  - latvia-mainline-erb-rail

@@ -1,0 +1,87 @@
+name: Latvia Mainline Corridor (230 km) & Iecava Maintenance Facility
+slug: latvia-mainline-erb-rail
+programme: rail-baltica
+country: latvia
+type: mainline
+status: under-construction
+location: Bauska (Iecava), Ķekava, Salaspils, Sigulda & Limbaži Regions, Latvia
+contractor: E.R.B. Rail JV (Eiffage Génie Civil, Budimex, Rizzani de Eccher)
+date: 2026-09-24
+target_window: "2024–2034"
+flagship: true
+rank: 8
+sources:
+  - label: RB Rail AS — €3.7B Latvia Mainline Contract Signed With E.R.B. Rail (Dec 2023)
+    url: https://www.railbaltica.org/news/contract-signed-for-rail-baltica-mainline-construction-in-latvia/
+  - label: LSM — Baltic States Extend Rail Baltica Deadline Into 2028–2034 EU MFF (Sep 2026)
+    url: https://eng.lsm.lv/article/economy/transport/24.09.2026-rail-balticas-deadline-officially-extended-by-all-baltic-states.a664539/
+  - label: Rail Baltica — Progress Today
+    url: https://www.railbaltica.org/progress-today/
+  - label: Eiropas Dzelzceļa līnijas (EDzL) — Official Portal
+    url: https://edzl.lv/par-edzl/info-eng
+specs:
+  length_km: 230
+  cost: "€3.7B (FIDIC framework estimate, excl. Riga city nodes)"
+  area_ha: 16
+  key_metrics:
+    - label: Priority Active Section
+      value: "~30–35 km southern corridor (Misa / Iecava toward Lithuanian border)"
+    - label: Iecava IMF Site
+      value: "16 ha logistics, construction base & future maintenance depot"
+    - label: Governance Update (2026)
+      value: "Latvian mainline design transferred from RB Rail AS directly to EDzL"
+    - label: Delivery Strategy
+      value: "Staged funding orders under Latvia's minimum programme & MFF 2028–2034"
+milestones:
+  - date: "2023-12"
+    label: €3.7B FIDIC framework contract for ~230 km Latvian mainline signed with E.R.B. Rail JV
+    status: completed
+  - date: "2024-05"
+    label: Foundation stone laid and construction mobilization launched at Iecava in southern Latvia
+    status: completed
+  - date: "2025"
+    label: UXO clearance, modular E.R.B. Rail base, earthworks, and embankment prep advance across 16 ha Iecava IMF and southern corridor
+    status: completed
+  - date: "2026"
+    label: Mainline design transferred from RB Rail AS to EDzL; Latvia prioritises funded southern Lithuanian-border section (~30–35 km) under cost control
+    status: in-progress
+  - date: "2027–2034"
+    label: Staged earthworks, bridges, track-laying, and northern extension toward Estonian border financed via EU MFF 2028–2034
+    status: upcoming
+description: >
+  <p>Latvia's <strong>~230 km Rail Baltica mainline outside Riga</strong>
+  (part of Latvia's 265 km total corridor) is contracted under a single
+  <strong>€3.7B FIDIC framework agreement</strong> signed in <strong>December
+  2023</strong> between <strong>Eiropas Dzelzceļa līnijas (EDzL)</strong> and
+  the international consortium <strong>E.R.B. Rail JV</strong> (France's
+  <strong>Eiffage Génie Civil</strong>, Poland's <strong>Budimex</strong>,
+  and Italy's <strong>Rizzani de Eccher</strong>). The framework encompasses
+  substructures, embankments, road crossings, bridges, and track superstructure
+  issued in staged construction orders tied to verified EU CEF and national
+  funding.</p>
+
+  <p>Construction kicked off in <strong>May 2024</strong> in Bauska
+  Municipality around the <strong>16-hectare Iecava Infrastructure
+  Maintenance Facility (IMF)</strong>, which doubles as the main southern
+  construction logistics base. Through 2025 and 2026, E.R.B. Rail completed
+  unexploded-ordnance clearance, site mobilization, and active embankment works
+  across roughly <strong>30&ndash;35 km</strong> of the priority southern
+  cross-border corridor from Misa and Iecava toward Lithuania. Amid intense
+  budget scrutiny in 2026, Latvia froze unapproved commitments, transferred
+  mainline design management from RB Rail AS directly to EDzL, and aligned full
+  south-to-north Latvian mainline completion (connecting Lithuania to Estonia)
+  with the <strong>2028&ndash;2034 EU MFF</strong> following the Baltic Prime
+  Ministers' September 2026 Common Declaration.</p>
+tags:
+  - flagship
+  - mainline
+  - depot
+  - latvia
+  - iecava
+  - 2027-2030
+related:
+  - riga-central-station-hub
+  - rix-riga-airport-station
+  - salaspils-daugava-bridge-and-intermodal
+  - parnu-international-terminal
+  - kaunas-panevezys-mainline

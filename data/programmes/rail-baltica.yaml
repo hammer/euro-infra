@@ -1,0 +1,328 @@
+name: Rail Baltica
+slug: rail-baltica
+url: https://www.railbaltica.org/
+wikipedia: https://en.wikipedia.org/wiki/Rail_Baltica
+countries:
+  - estonia
+  - latvia
+  - lithuania
+region: baltics
+sector: rail
+status: under-construction
+sponsor: Ministries of Estonia, Latvia & Lithuania; EU Connecting Europe Facility (CEF)
+operator: RB Rail AS (Joint Venture Coordinator) with Rail Baltic Estonia, EDzL & LTG Infra
+announced: "2010"
+construction_start: "2019"
+target_opening: "2030–2034 (Phase 1 Baltic–Poland corridor; 2032 Tallinn–Pärnu)"
+length_km: 870
+budget:
+  amount: "€15.3B (Phase 1) / €23.8B (Full Scope)"
+  currency: EUR
+  price_base: "2023 prices (2024 CBA & Jan 2026 ECA Special Report 02/2026)"
+  date: "2026-01"
+  note: "Revised up from €5.8B (2017 prices) following ~40% Baltic inflation, master design maturation, and scope/military mobility upgrades; phased delivery splits core cross-border Phase 1 (€15.3B) from full double-track & branch buildout (€23.8B)."
+country_segments:
+  - country: estonia
+    length_km: 213
+    implementer: Rail Baltic Estonia OÜ (RBE)
+    status: "~200 km under contract (~€1.9B obligations); Ülemiste Linda terminal & mainline alliances active"
+    target_opening: "2030 testing · 2032 Tallinn–Pärnu · 2034 full"
+    note: "Ülemiste–Tootsi system tests in 2030; Muuga port 1,435 mm link in 2033; two international mainline alliances (€726M–€932M)."
+    url: https://www.rbestonia.ee/en/
+  - country: latvia
+    length_km: 265
+    implementer: Eiropas Dzelzceļa līnijas (EDzL)
+    status: "Riga Central southern building substantially complete (Aug 2026); ~30–35 km southern mainline & RIX Airport active"
+    target_opening: "2028–2034 (EU MFF window)"
+    note: "€3.7B E.R.B. Rail mainline framework focused initially on southern cross-border priority section near Iecava under cost-controlled minimum programme."
+    url: https://edzl.lv/par-edzl/info-eng
+  - country: lithuania
+    length_km: 392
+    implementer: LTG Infra (LTG Group)
+    status: "114 km Kaunas–Panevėžys contracted; first 1,435 mm track, CWR & 249+ km/h turnouts installed (Oct 2026)"
+    target_opening: "2030 target (2028–2034 Baltic MFF window)"
+    note: "Most physically advanced corridor; Neris River Bridge (~50% built) re-tendered Nov 2026; Kaunas–Vilnius special plan approved Apr 2026."
+    url: https://rail-baltica.lt/en/
+funding:
+  - source: EU Connecting Europe Facility (CEF) — Secured Grants
+    amount: "~€4.5B"
+    share: "Up to 85% EU co-financing"
+    period: "2014–2026 (12 grant agreements)"
+    note: "Includes €1.163B CEF grant signed Nov 2024 (€1.394B with national co-financing); additional €357.5M joint CEF applications submitted Oct 2026."
+    url: https://www.railbaltica.org/news/rail-baltica-submits-new-eu-funding-applications-to-advance-railway-construction-across-the-baltic-states/
+  - source: National Co-Financing (Estonia, Latvia, Lithuania)
+    amount: "15%+ national match"
+    share: "State budgets + RRF"
+    period: "2014–2034"
+    note: "Supplemented by EU Recovery and Resilience Facility (RRF) funds financing completion of the southern section of Riga Central Station."
+    url: https://www.railbaltica.org/news/major-works-completed-on-the-southern-section-of-the-new-riga-central-station-building/
+  - source: EU Multiannual Financial Framework (MFF 2028–2034) — Target Allocation
+    amount: "≥€10.0B requested"
+    share: "Up to 85% requested"
+    period: "2028–2034"
+    note: "Jointly requested by Baltic Prime Ministers (Sep 22, 2026 Common Declaration) and Poland (Oct 2026) to close the Phase 1 funding gap and support NATO military mobility."
+    url: https://eng.lsm.lv/article/economy/transport/24.09.2026-rail-balticas-deadline-officially-extended-by-all-baltic-states.a664539/
+description: >
+  <p><strong>Rail Baltica</strong> is a flagship 870 km greenfield European
+  standard-gauge (1,435 mm), electrified (25 kV AC), ERTMS Level 2 high-speed
+  railway corridor integrating <strong>Estonia (213 km)</strong>,
+  <strong>Latvia (265 km)</strong>, and <strong>Lithuania (392 km)</strong>
+  directly with Poland and the wider European rail network along the TEN-T
+  North Sea&ndash;Baltic Corridor. Designed for passenger speeds up to
+  <strong>249 km/h</strong> and freight speeds up to <strong>120 km/h</strong>,
+  the line ends the Baltic states' historical isolation on legacy 1,520 mm
+  broad gauge and has gained heightened urgency as a dual-use
+  <strong>NATO military mobility</strong> backbone on Europe's eastern flank.</p>
+
+  <p>Governance is shared between the joint-venture central coordinator
+  <strong>RB Rail AS</strong> (led by CEO
+  <a href="/people/marko-kivila">Marko Kivila</a>) and three national
+  implementing bodies: <strong>Rail Baltic Estonia OÜ</strong> (CEO
+  <a href="/people/anvar-salomets">Anvar Salomets</a>), Latvia's
+  <strong>Eiropas Dzelzceļa līnijas (EDzL)</strong>, and Lithuania's
+  <strong>LTG Infra</strong> (CEO
+  <a href="/people/vytis-zalimas">Vytis Žalimas</a>). Following ~40% cumulative
+  Baltic inflation between 2017 and 2023, detailed master design maturation,
+  and scope expansions, the June 2024 updated Cost-Benefit Analysis and the
+  <strong>European Court of Auditors' January 2026 Special Report 02/2026</strong>
+  placed the full-scope cost at <strong>€23.8B</strong> (2023 prices, up from
+  €5.8B in 2017) and established a two-phase strategy with a scaled-back
+  <strong>€15.3B Phase 1</strong> focused on delivering a functional
+  cross-border corridor (partially single-track initially) connecting Tallinn,
+  Pärnu, Riga, Panevėžys, and Kaunas to the Polish border.</p>
+
+  <p>By late 2026, Rail Baltica had secured roughly <strong>€4.5B</strong> in
+  cumulative EU Connecting Europe Facility (CEF) grants and transitioned into
+  heavy multi-country execution: Lithuania installed its first 249+ km/h
+  high-speed turnouts along the 114 km Kaunas&ndash;Panevėžys mainline,
+  Estonia placed ~200 km of mainline and the entire
+  <a href="/projects/rail-baltica/ulemiste-linda-terminal">Ülemiste Linda Terminal</a>
+  under contract, Latvia reached substantial completion on the southern section
+  of <a href="/projects/rail-baltica/riga-central-station-hub">Riga Central Station</a>,
+  and the three states signed Europe's largest rail electrification contract
+  (<strong>€1.77B</strong> with COBELEC Rail Baltica). On
+  <strong>September 22, 2026</strong>, the Baltic Prime Ministers signed a
+  Common Declaration formally extending the full Phase 1 operational target
+  beyond 2030 into the <strong>2028&ndash;2034 EU Multiannual Financial
+  Framework</strong> while jointly requesting at least <strong>€10B</strong> in
+  dedicated next-MFF EU co-financing.</p>
+contractors:
+  - name: COBELEC Rail Baltica JV
+    role: Cross-Border Electrification (ENE Subsystem, 870 km / 2,403 track-km)
+    countries:
+      - estonia
+      - latvia
+      - lithuania
+    members:
+      - Cobra Instalaciones y Servicios S.A. (VINCI)
+      - Elecnor Servicios y Proyectos S.A.U.
+    section: 10 traction substations, 25 kV AC OCL & Static Frequency Converters across EE, LV & LT
+    contract_value: "€1.77B (Phase 1 €949M)"
+    url: https://www.railbaltica.org/news/rail-baltica-marks-ceremonial-signing-of-historic-electrification-contract/
+  - name: E.R.B. Rail JV
+    role: Mainline Construction Framework (FIDIC)
+    country: latvia
+    members:
+      - Eiffage Génie Civil
+      - Budimex
+      - Rizzani de Eccher
+    section: ~230 km Latvian mainline outside Riga & Iecava Infrastructure Maintenance Facility
+    contract_value: "€3.7B (framework est.)"
+    url: https://www.railbaltica.org/news/contract-signed-for-rail-baltica-mainline-construction-in-latvia/
+  - name: OnEST Track Alliance (Alliance 1)
+    role: Mainline Superstructure & Substructure Alliance
+    country: estonia
+    members:
+      - GRK Suomi Oy
+      - GRK Eesti AS
+      - AS Merko Ehitus Eesti
+      - NGE Group
+      - Sweco Finland
+      - Sweco Sverige
+      - TSO
+    section: Ülemiste–Pärnu superstructure & Tootsi–Pärnu sub/superstructure
+    contract_value: "€394M (est.)"
+    url: https://www.railbaltica.org/news/rail-baltica-estonia-signs-two-mainline-construction-contracts-with-international-consortia/
+  - name: Bouygues–Budimex–KMG Alliance (Alliance 2)
+    role: Mainline Design & Construction Alliance
+    country: estonia
+    members:
+      - Bouygues Travaux Publics
+      - Budimex
+      - Ingérop Conseil et Ingénierie
+      - KMG Infra
+      - WSP
+    section: Pärnu–Ikla (Latvian border) full design & build
+    contract_value: "€332M (est.)"
+    url: https://www.railbaltica.org/news/rail-baltica-estonia-signs-two-mainline-construction-contracts-with-international-consortia/
+  - name: BERERIX JV
+    role: Station & City Bridge Design-Build
+    country: latvia
+    members:
+      - BESIX
+      - Rizzani de Eccher
+      - RERE Būve
+    section: Riga Central Station Multimodal Hub & New Daugava Railway Bridge
+    url: https://www.railbaltica.org/news/major-works-completed-on-the-southern-section-of-the-new-riga-central-station-building/
+  - name: B.S.L. Infra JV
+    role: Airport Station & Viaducts Design-Build
+    country: latvia
+    members:
+      - Swietelsky AG
+      - SIA Binders
+      - AS LNK Industries
+    section: RIX Riga International Airport Station, viaducts & 4th apron integration
+    url: https://www.railbaltica.org/news/in-rail-baltica-project-the-construction-of-unique-pile-foundations-near-riga-airport-has-been-completed/
+  - name: Merko Ehitus Eesti / KMG Infra & Atemo
+    role: Terminal Construction Packages
+    country: estonia
+    members:
+      - AS Merko Ehitus Eesti
+      - KMG Infra
+      - Atemo
+      - Leonhard Weiss (Kantsi tunnel)
+    section: Tallinn Ülemiste ("Linda") Terminal building (€84.8M), south outdoor areas (€21.9M) & Kantsi tunnel (€9.8M)
+    contract_value: "~€116.5M (core packages)"
+    url: https://www.rbestonia.ee/en/ulemiste-linda-terminali-lounakulg-laheb-ehitusse/
+  - name: Kauno Tiltai / HISK / Leonhard Weiss
+    role: Lithuanian Mainline Embankments, Structures & Track Superstructure
+    country: lithuania
+    members:
+      - AB Kauno Tiltai
+      - AB HISK
+      - Leonhard Weiss International
+      - Leonhard Weiss OÜ
+      - voestalpine Railway Systems (turnouts)
+    section: Kaunas–Panevėžys 114 km corridor (Šveicarija–Žeimiai, Šėta–Ramygala, Ramygala–Berčiūnai–Joniškėlis)
+    contract_value: "€459M+ (2025 core packages)"
+    url: https://ltg.lt/en/news/2025/rail-baltica-construction-in-lithuania-successfully-expanded-to-114-km-section-new-contracts-worth-e376-million-signed/
+  - name: SYSTRA / Italferr / Egis Consortium
+    role: Control-Command & Signalling (CCS) Engineering & Supervision
+    countries:
+      - estonia
+      - latvia
+      - lithuania
+    members:
+      - SYSTRA
+      - Italferr
+      - Egis
+    section: Global ERTMS Level 2 / CCS subsystem engineering & works supervision across 870 km
+    url: https://www.railbaltica.org/news/rb-rail-as-negotiations-with-tenderers-for-the-design-and-construction-of-the-rail-baltica-railway-signalling-system/
+people:
+  - name: Marko Kivila
+    role: Chief Executive Officer & Chairperson of the Management Board, RB Rail AS
+    formerly: Interim CEO, RB Rail AS (2023); Member of the Supervisory Board, RB Rail AS (representing Estonia)
+    urls:
+      - label: RB Rail AS Governance
+        url: https://www.railbaltica.org/company-governance/
+    description: >
+      <p>Appointed Chief Executive Officer and Chairperson of the Management
+      Board of RB Rail AS, the tri-national joint venture coordinating Rail
+      Baltica across Estonia, Latvia, and Lithuania. Oversees cross-border
+      technical interoperability, EU CEF financing coordination, and delivery
+      of global systems packages including the €1.77B electrification contract
+      and ERTMS signalling procurement.</p>
+  - name: Marius Narmontas
+    role: Chief Operating Officer & Vice-Chairperson of the Management Board, RB Rail AS
+    urls:
+      - label: RB Rail AS Governance
+        url: https://www.railbaltica.org/company-governance/
+    description: >
+      <p>Chief Operating Officer and Vice-Chairperson of RB Rail AS, overseeing
+      cross-border operational alignment, design-to-construction delivery
+      interfaces, and coordination between the joint venture and the three
+      national implementing bodies.</p>
+  - name: Anvar Salomets
+    role: Chairman of the Management Board & CEO, Rail Baltic Estonia OÜ
+    urls:
+      - label: Rail Baltic Estonia
+        url: https://www.rbestonia.ee/en/
+    description: >
+      <p>Leads Rail Baltic Estonia OÜ, delivering Estonia's 213 km corridor
+      from Tallinn Ülemiste and Muuga Harbour through Pärnu to the Latvian
+      border at Ikla. Oversaw the 2025 international mainline alliance
+      contracts, full contracting of the Ülemiste Linda Terminal, and the
+      October 2026 phased delivery plan targeting Tallinn&ndash;Pärnu service
+      by 2032.</p>
+  - name: Vytis Žalimas
+    role: Chief Executive Officer, LTG Infra (appointed Dec 2023)
+    urls:
+      - label: LTG Infra / Rail Baltica Lithuania
+        url: https://rail-baltica.lt/en/
+    description: >
+      <p>Chief Executive Officer of LTG Infra (LTG Group), responsible for
+      delivering Lithuania's 392 km Rail Baltica network. Steered the expansion
+      of active construction across 114 km between Kaunas and Panevėžys,
+      commencement of 1,435 mm high-speed track and turnout installation in
+      2026, and the June&ndash;November 2026 contract termination and re-tender
+      of the 1.51 km Neris River Bridge.</p>
+  - name: Dāvis Blaus
+    role: Member of the Management Board, Eiropas Dzelzceļa līnijas (EDzL, appointed Jul 2026)
+    urls:
+      - label: Eiropas Dzelzceļa līnijas (EDzL)
+        url: https://edzl.lv/par-edzl/info-eng
+    description: >
+      <p>Appointed to the Management Board of Latvia's national implementing
+      body Eiropas Dzelzceļa līnijas (EDzL) in July 2026 during the transfer of
+      Latvian mainline design responsibilities from RB Rail AS to EDzL and the
+      substantial completion of Riga Central Station's southern section.</p>
+news:
+  - title: "LTG Infra Launches New Public Tender to Complete 1.51 km Neris River Railway Bridge Following June 2026 Rizzani de Eccher Termination"
+    url: https://ltg.lt/en/news/2026/ltg-infra-launches-new-tender-to-complete-construction-of-the-rail-baltica-bridge-over-the-neris-river/
+    source: LTG Group
+    date: 2026-11-12
+  - title: "Rail Baltica Submits €357.5M Joint EU CEF Funding Applications Across Estonia, Latvia, and Lithuania"
+    url: https://www.railbaltica.org/news/rail-baltica-submits-new-eu-funding-applications-to-advance-railway-construction-across-the-baltic-states/
+    source: RB Rail AS
+    date: 2026-10-28
+  - title: "Rail Baltic Estonia Unveils Phased Plan: Ülemiste–Tootsi System Tests in 2030, 54-Minute Tallinn–Pärnu Service by 2032, Muuga Port Link in 2033"
+    url: https://www.rbestonia.ee/en/rail-baltica-ehitus-jatkub-tallinnast-parnusse-peab-hiljemalt-2032-aastal-saama-rongiga-54-minutiga/
+    source: Rail Baltic Estonia
+    date: 2026-10-27
+  - title: "First 249+ km/h Sensor-Monitored High-Speed Rail Turnouts Installed on Rail Baltica Along Šveicarija–Žeimiai Section in Lithuania"
+    url: https://www.railbaltica.org/news/new-construction-phase-begins-first-high-speed-rail-turnouts-installed-on-rail-baltica/
+    source: RB Rail AS
+    date: 2026-10-21
+  - title: "Baltic Prime Ministers Sign Common Declaration Extending Rail Baltica Mainline Target Into 2028–2034 EU MFF and Seeking ≥€10B in EU Funding"
+    url: https://eng.lsm.lv/article/economy/transport/24.09.2026-rail-balticas-deadline-officially-extended-by-all-baltic-states.a664539/
+    source: LSM (Latvian Public Media)
+    date: 2026-09-24
+  - title: "All Major Parts of Tallinn Ülemiste ('Linda') Terminal Now Under Contract Following €21.87M South Side Award to Atemo"
+    url: https://www.rbestonia.ee/en/ulemiste-linda-terminali-lounakulg-laheb-ehitusse/
+    source: Rail Baltic Estonia
+    date: 2026-08-31
+  - title: "Certificate of Substantial Completion Issued for Southern Section of New Riga Central Station Building and Platforms"
+    url: https://www.railbaltica.org/news/major-works-completed-on-the-southern-section-of-the-new-riga-central-station-building/
+    source: RB Rail AS
+    date: 2026-08-26
+  - title: "Lithuanian Government Approves Special Plan for Kaunas–Vilnius Rail Baltica Branch"
+    url: https://ltg.lt/en/news/2026/the-government-approves-the-special-plan-for-the-kaunas-vilnius-section-of-rail-baltica/
+    source: LTG Group
+    date: 2026-04-22
+  - title: "European Court of Auditors Special Report 02/2026 Confirms €23.8B Full-Scope Cost Estimate (2023 Prices) and Flags Post-2027 Funding Gap"
+    url: https://www.eca.europa.eu/ECAPublications/SR-2026-02/SR-2026-02_EN.pdf
+    source: European Court of Auditors
+    date: 2026-01-26
+  - title: "Rail Baltica Signs €1.77B Electrification (ENE) Contract With COBELEC Rail Baltica (Cobra & Elecnor) Covering 870 km Across All Three Baltic States"
+    url: https://www.railbaltica.org/news/rail-baltica-marks-ceremonial-signing-of-historic-electrification-contract/
+    source: RB Rail AS
+    date: 2025-09-15
+  - title: "Rail Baltic Estonia Signs Two International Mainline Alliance Contracts Worth €726M–€932M Covering Ülemiste–Pärnu–Ikla"
+    url: https://www.railbaltica.org/news/rail-baltica-estonia-signs-two-mainline-construction-contracts-with-international-consortia/
+    source: RB Rail AS
+    date: 2025-05-19
+  - title: "Updated Rail Baltica Cost-Benefit Analysis Establishes €15.3B Phase 1 and €23.8B Full-Scope Estimates (2023 Prices)"
+    url: https://www.railbaltica.org/news/rail-baltica-introduces-the-outcomes-of-the-updated-cost-benefit-analysis/
+    source: RB Rail AS
+    date: 2024-06-10
+tags:
+  - high-speed-rail
+  - cross-border
+  - baltics
+  - estonia
+  - latvia
+  - lithuania
+  - ten-t
+  - cef
+  - military-mobility
+  - 2027-2030

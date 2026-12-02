@@ -27,9 +27,30 @@ export const NewsItemSchema = z.object({
 export const ContractorSchema = z.object({
   name: z.string(),
   role: z.string(),
+  country: z.string().optional(),
+  countries: z.array(z.string()).min(1).optional(),
   members: z.array(z.string()).optional(),
   section: z.string().optional(),
   contract_value: z.string().optional(),
+  url: z.string().url().optional(),
+});
+
+export const FundingSourceSchema = z.object({
+  source: z.string(),
+  amount: z.string(),
+  share: z.string().optional(),
+  period: z.string().optional(),
+  note: z.string().optional(),
+  url: z.string().url().optional(),
+});
+
+export const CountrySegmentSchema = z.object({
+  country: z.string(),
+  length_km: z.number().optional(),
+  implementer: z.string().optional(),
+  status: z.string().optional(),
+  target_opening: z.string().optional(),
+  note: z.string().optional(),
   url: z.string().url().optional(),
 });
 
@@ -63,29 +84,37 @@ export const SectorEnum = z.enum([
   'digital',
 ]);
 
-export const ProgrammeSchema = z.object({
-  name: z.string(),
-  slug: z.string().regex(/^[a-z0-9-]+$/, 'Slug must be lowercase alphanumeric with hyphens'),
-  url: z.string().url().optional(),
-  wikipedia: z.string().url().optional(),
-  country: z.string(), // e.g. uk, france, germany, cross-border
-  region: z.string(),  // e.g. uk-ireland, western-europe, nordics, central-europe, southern-europe
-  sector: SectorEnum,
-  status: ProgrammeStatusEnum,
-  sponsor: z.string().optional(),   // e.g. UK Department for Transport
-  operator: z.string().optional(),  // e.g. HS2 Ltd
-  announced: z.string().regex(/^\d{4}(-\d{2})?$/, 'Must be YYYY or YYYY-MM').optional(),
-  construction_start: z.string().regex(/^\d{4}(-\d{2})?$/, 'Must be YYYY or YYYY-MM').optional(),
-  target_opening: z.string().optional(), // e.g. "2033–2036"
-  length_km: z.number().optional(),
-  budget: BudgetSchema.optional(),
-  description: z.string().optional(),
-  contractors: z.array(ContractorSchema).optional(),
-  people: z.array(PersonSchema).optional(),
-  news: z.array(NewsItemSchema).optional(),
-  tags: z.array(z.string()).optional(),
-  notes: z.string().optional(),
-});
+export const ProgrammeSchema = z
+  .object({
+    name: z.string(),
+    slug: z.string().regex(/^[a-z0-9-]+$/, 'Slug must be lowercase alphanumeric with hyphens'),
+    url: z.string().url().optional(),
+    wikipedia: z.string().url().optional(),
+    country: z.string().optional(), // e.g. uk, france, germany (or use countries for multi-country)
+    countries: z.array(z.string()).min(1).optional(), // e.g. [estonia, latvia, lithuania]
+    region: z.string(), // e.g. uk-ireland, baltics, western-europe, nordics, central-europe, southern-europe
+    sector: SectorEnum,
+    status: ProgrammeStatusEnum,
+    sponsor: z.string().optional(), // e.g. UK Department for Transport
+    operator: z.string().optional(), // e.g. HS2 Ltd or RB Rail AS
+    announced: z.string().regex(/^\d{4}(-\d{2})?$/, 'Must be YYYY or YYYY-MM').optional(),
+    construction_start: z.string().regex(/^\d{4}(-\d{2})?$/, 'Must be YYYY or YYYY-MM').optional(),
+    target_opening: z.string().optional(), // e.g. "2033–2036"
+    length_km: z.number().optional(),
+    budget: BudgetSchema.optional(),
+    funding: z.array(FundingSourceSchema).optional(),
+    country_segments: z.array(CountrySegmentSchema).optional(),
+    description: z.string().optional(),
+    contractors: z.array(ContractorSchema).optional(),
+    people: z.array(PersonSchema).optional(),
+    news: z.array(NewsItemSchema).optional(),
+    tags: z.array(z.string()).optional(),
+    notes: z.string().optional(),
+  })
+  .refine((p) => Boolean(p.country || (p.countries && p.countries.length > 0)), {
+    message: 'Programme must specify either "country" or "countries"',
+    path: ['countries'],
+  });
 
 // --- Project / Civil Work schema (sub-projects, landmarks, work packages) ---
 
@@ -96,7 +125,9 @@ export const ProjectTypeEnum = z.enum([
   'viaduct',
   'bridge',
   'depot',
+  'freight-terminal',
   'junction',
+  'mainline',
   'earthworks',
   'rail-systems',
   'rolling-stock',
@@ -140,6 +171,8 @@ export const ProjectSchema = z.object({
   name: z.string(),
   slug: z.string().regex(/^[a-z0-9-]+$/, 'Slug must be lowercase alphanumeric with hyphens'),
   programme: z.union([z.string(), z.array(z.string())]),
+  country: z.string().optional(),
+  countries: z.array(z.string()).min(1).optional(),
   type: ProjectTypeEnum,
   status: ProjectStatusEnum,
   location: z.string(),
@@ -160,6 +193,8 @@ export type Programme = z.infer<typeof ProgrammeSchema>;
 export type Project = z.infer<typeof ProjectSchema>;
 export type Person = z.infer<typeof PersonSchema>;
 export type NewsItem = z.infer<typeof NewsItemSchema>;
+export type FundingSource = z.infer<typeof FundingSourceSchema>;
+export type CountrySegment = z.infer<typeof CountrySegmentSchema>;
 export type ProjectType = z.infer<typeof ProjectTypeEnum>;
 export type ProjectStatus = z.infer<typeof ProjectStatusEnum>;
 export type ProgrammeStatus = z.infer<typeof ProgrammeStatusEnum>;

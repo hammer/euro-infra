@@ -37,6 +37,11 @@ export function parseBudgetBillions(amount?: string): number {
 
 export const COUNTRY_LABELS: Record<string, string> = {
   uk: 'United Kingdom',
+  estonia: 'Estonia',
+  latvia: 'Latvia',
+  lithuania: 'Lithuania',
+  poland: 'Poland',
+  finland: 'Finland',
   france: 'France',
   germany: 'Germany',
   italy: 'Italy',
@@ -48,10 +53,71 @@ export const COUNTRY_LABELS: Record<string, string> = {
   norway: 'Norway',
   netherlands: 'Netherlands',
   belgium: 'Belgium',
-  poland: 'Poland',
   ireland: 'Ireland',
+  czechia: 'Czechia',
+  slovakia: 'Slovakia',
+  hungary: 'Hungary',
+  portugal: 'Portugal',
+  greece: 'Greece',
+  romania: 'Romania',
+  bulgaria: 'Bulgaria',
+  croatia: 'Croatia',
+  slovenia: 'Slovenia',
+  luxembourg: 'Luxembourg',
   'cross-border': 'Cross-Border (EU)',
 };
+
+export const COUNTRY_CODES: Record<string, string> = {
+  uk: 'UK',
+  estonia: 'EE',
+  latvia: 'LV',
+  lithuania: 'LT',
+  poland: 'PL',
+  finland: 'FI',
+  france: 'FR',
+  germany: 'DE',
+  italy: 'IT',
+  spain: 'ES',
+  switzerland: 'CH',
+  austria: 'AT',
+  denmark: 'DK',
+  sweden: 'SE',
+  norway: 'NO',
+  netherlands: 'NL',
+  belgium: 'BE',
+  ireland: 'IE',
+  czechia: 'CZ',
+  slovakia: 'SK',
+  hungary: 'HU',
+  portugal: 'PT',
+  greece: 'GR',
+  romania: 'RO',
+  bulgaria: 'BG',
+  croatia: 'HR',
+  slovenia: 'SI',
+  luxembourg: 'LU',
+};
+
+export function normalizeCountries(country?: string, countries?: string[]): string[] {
+  const list: string[] = [];
+  if (countries && countries.length > 0) {
+    for (const c of countries) {
+      if (c && !list.includes(c)) list.push(c);
+    }
+  }
+  if (country && !list.includes(country)) {
+    list.push(country);
+  }
+  return list;
+}
+
+export function formatCountries(countries: string[]): string {
+  return countries.map((c) => COUNTRY_LABELS[c] ?? c).join(', ');
+}
+
+export function formatCountryCodes(countries: string[]): string {
+  return countries.map((c) => COUNTRY_CODES[c] ?? c.toUpperCase()).join(' · ');
+}
 
 export const SECTOR_LABELS: Record<string, string> = {
   rail: 'High-Speed Rail',
@@ -71,7 +137,9 @@ export const TYPE_LABELS: Record<string, string> = {
   viaduct: 'Viaduct',
   bridge: 'Bridge',
   depot: 'Depot & Control',
+  'freight-terminal': 'Freight Terminal',
   junction: 'Junction',
+  mainline: 'Mainline Track',
   earthworks: 'Earthworks',
   'rail-systems': 'Rail Systems',
   'rolling-stock': 'Rolling Stock',

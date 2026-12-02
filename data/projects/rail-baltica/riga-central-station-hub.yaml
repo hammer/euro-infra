@@ -1,0 +1,84 @@
+name: Riga Central Station Multimodal Hub & City Daugava Bridge
+slug: riga-central-station-hub
+programme: rail-baltica
+country: latvia
+type: station
+status: structurally-complete
+location: Central Riga, Latvia
+contractor: BERERIX JV (BESIX, Rizzani de Eccher, RERE Būve)
+date: 2026-08-26
+target_window: "2026–2028"
+flagship: true
+rank: 6
+sources:
+  - label: RB Rail AS — Major Works Completed on Southern Section of New Riga Central Station (Aug 2026)
+    url: https://www.railbaltica.org/news/major-works-completed-on-the-southern-section-of-the-new-riga-central-station-building/
+  - label: Eiropas Dzelzceļa līnijas (EDzL) — Official Portal
+    url: https://edzl.lv/par-edzl/info-eng
+  - label: Wikipedia — Rail Baltica
+    url: https://en.wikipedia.org/wiki/Rail_Baltica
+specs:
+  key_metrics:
+    - label: Southern Section Status
+      value: "Certificate of Substantial Completion issued Aug 2026 (RRF-funded)"
+    - label: Track Gauge Integration
+      value: "Dual-gauge hub (1,520 mm existing Latvian rail + 1,435 mm Rail Baltica)"
+    - label: City Daugava Bridge
+      value: "Balanced-cantilever railway bridge phase 1 completed 2025"
+    - label: Passenger Commissioning
+      value: "Phased legacy-rail opening toward 2028; 1,435 mm tie-in subject to MFF 2028–2034"
+milestones:
+  - date: "2020-11"
+    label: Construction officially commences at Riga Central Station under BERERIX design-build contract
+    status: completed
+  - date: "2025-04"
+    label: EU Recovery and Resilience Facility (RRF) funded works resume to bring southern station building to functional completion
+    status: completed
+  - date: "2025"
+    label: First phase of new balanced-cantilever Rail Baltica railway bridge over Daugava River completed
+    status: completed
+  - date: "2026-08"
+    label: Certificate of Substantial Completion issued for southern station building, passenger platforms, and public square
+    status: completed
+  - date: "2026-Q4"
+    label: Minor landscaping, interior finishing, and public plaza handover completed by BERERIX
+    status: in-progress
+  - date: "2027–2028"
+    label: Integration of upgraded southern platforms for conventional rail operations under Latvia's minimum programme
+    status: upcoming
+  - date: "2028–2034"
+    label: Full 1,435 mm Rail Baltica Riga city loop & northern section dependent on EU MFF 2028–2034 financing
+    status: deferred
+description: >
+  <p><strong>Riga Central Station Multimodal Hub</strong> is the largest urban
+  station reconstruction along the Rail Baltica corridor, built by the
+  <strong>BERERIX</strong> joint venture (<strong>BESIX</strong>,
+  <strong>Rizzani de Eccher</strong>, and <strong>RERE Būve</strong>) for
+  Latvian national implementer <strong>Eiropas Dzelzceļa līnijas (EDzL)</strong>
+  while keeping existing 1,520 mm passenger rail services operating across the
+  historic northern station wing.</p>
+
+  <p>Following a funding reprioritisation under Latvia's cost-controlled
+  "minimum programme", works fully financed by the <strong>EU Recovery and
+  Resilience Facility (RRF)</strong> resumed in <strong>April 2025</strong> to
+  deliver a functional southern station building. On <strong>August 26,
+  2026</strong>, EDzL (with board member <a href="/people/davis-blaus">Dāvis Blaus</a>)
+  and BERERIX announced issuance of the <strong>Certificate of Substantial
+  Completion</strong> for the southern station building, elevated passenger
+  platforms, and public square, leaving minor finishing and landscaping through
+  late 2026 ahead of phased passenger operations toward 2028. Alongside the
+  station, phase 1 of the new balanced-cantilever <strong>Daugava River
+  railway bridge</strong> was completed in 2025; the full northern station
+  rebuild and 1,435 mm central Riga loop remain staged behind the core
+  cross-border trunk line in the 2028&ndash;2034 EU MFF.</p>
+tags:
+  - flagship
+  - station
+  - bridge
+  - latvia
+  - riga
+  - rrf
+related:
+  - rix-riga-airport-station
+  - latvia-mainline-erb-rail
+  - salaspils-daugava-bridge-and-intermodal

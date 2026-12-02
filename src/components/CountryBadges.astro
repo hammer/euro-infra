@@ -1,0 +1,54 @@
+---
+import { COUNTRY_LABELS } from '../utils';
+
+interface Props {
+  countries: string[];
+  compact?: boolean;
+  showCrossBorder?: boolean;
+}
+
+const { countries, compact = false, showCrossBorder = false } = Astro.props;
+const isMulti = countries.length > 1;
+---
+
+{compact ? (
+  <span class="country-compact">
+    {countries.map((c) => COUNTRY_LABELS[c] ?? c).join(', ')}
+    {showCrossBorder && isMulti && <span class="cb-pill">Cross-Border</span>}
+  </span>
+) : (
+  <span class="country-tags">
+    {countries.map((c) => (
+      <span class="tag">{COUNTRY_LABELS[c] ?? c}</span>
+    ))}
+    {showCrossBorder && isMulti && <span class="cb-pill">Cross-Border</span>}
+  </span>
+)}
+
+<style>
+  .country-tags {
+    display: inline-flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.35rem;
+  }
+  .country-compact {
+    display: inline-flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.35rem;
+    overflow-wrap: anywhere;
+  }
+  .cb-pill {
+    display: inline-flex;
+    align-items: center;
+    padding: 0.1rem 0.42rem;
+    border-radius: 999px;
+    font-size: 0.68rem;
+    font-weight: 600;
+    color: #1e3a8a;
+    background: #dbeafe;
+    white-space: nowrap;
+    letter-spacing: 0.01em;
+  }
+</style>

@@ -1,0 +1,67 @@
+name: Kaunas–Vilnius High-Speed Branch & Panevėžys International Station
+slug: kaunas-vilnius-branch
+programme: rail-baltica
+country: lithuania
+type: mainline
+status: planned
+location: Kaunas, Jonava, Kaišiadorys, Elektrėnai, Trakai, Vilnius & Panevėžys, Lithuania
+contractor: Spatial planning complete (Apr 2026); detailed design & land acquisition phase
+date: 2026-04-22
+target_window: "2028–2034"
+rank: 13
+sources:
+  - label: LTG Group — Lithuanian Government Approves Kaunas–Vilnius Special Plan (Apr 2026)
+    url: https://ltg.lt/en/news/2026/the-government-approves-the-special-plan-for-the-kaunas-vilnius-section-of-rail-baltica/
+  - label: RB Rail AS — Panevėžys Node & Northern Corridor Design Tenders
+    url: https://www.railbaltica.org/news/lithuania-launched-tender-for-rail-balticas-design-up-to-latvian-border/
+specs:
+  length_km: 100
+  key_metrics:
+    - label: Vilnius Node Scope
+      value: "Connects Vilnius Central Station, Vilnius Airport & Vilnius Intermodal Terminal"
+    - label: Regulatory Milestone
+      value: "Special Plan approved by Lithuanian Government (April 22, 2026)"
+    - label: Panevėžys International Hub
+      value: "Spatial planning & land acquisition advancing alongside 114 km mainline"
+milestones:
+  - date: "2025"
+    label: Land acquisition and spatial planning advance for Panevėžys Railway Node and international passenger station
+    status: completed
+  - date: "2026-04"
+    label: Government of Lithuania formally approves the special plan for the Kaunas–Vilnius Rail Baltica branch
+    status: completed
+  - date: "2026–2028"
+    label: Detailed technical engineering design and land acquisition across six municipalities between Kaunas and Vilnius
+    status: in-progress
+  - date: "2028–2034"
+    label: Construction of European-gauge Vilnius branch and Panevėžys international station sequenced with EU MFF 2028–2034 funding
+    status: upcoming
+description: >
+  <p>Because Rail Baltica's north&ndash;south spine runs through Kaunas and
+  Panevėžys, the <strong>Kaunas&ndash;Vilnius branch</strong> (~100 km) is
+  essential to bring Lithuania's capital, <strong>Vilnius Central Station</strong>,
+  <strong>Vilnius International Airport</strong>, and the Vilnius Intermodal
+  Terminal directly onto the 1,435 mm European high-speed rail network. On
+  <strong>April 22, 2026</strong>, the Government of Lithuania formally
+  approved the <strong>special plan for the Kaunas&ndash;Vilnius section</strong>,
+  locking in the route alignment across Kaunas, Jonava, Kaišiadorys, Elektrėnai,
+  Trakai, and Vilnius districts and clearing the path for land acquisition and
+  detailed design.</p>
+
+  <p>Further north on the trunk line, <strong>Panevėžys International
+  Station</strong> is being prepared as Lithuania's second international
+  passenger stop alongside regional stops at Jonava and Gustonys. While Phase 1
+  funding focuses first on completing uninterrupted north&ndash;south
+  Poland&ndash;Kaunas&ndash;Latvia&ndash;Estonia cross-border operation, both
+  the Vilnius branch and Panevėžys hub form core components of Lithuania's
+  long-term network buildout under the <strong>2028&ndash;2034 EU MFF</strong>.</p>
+tags:
+  - mainline
+  - station
+  - lithuania
+  - vilnius
+  - panevezys
+related:
+  - kaunas-panevezys-mainline
+  - kaunas-node-and-polish-border
+  - rail-baltica-electrification-ene

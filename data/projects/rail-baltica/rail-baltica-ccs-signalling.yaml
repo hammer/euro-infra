@@ -1,0 +1,82 @@
+name: Rail Baltica Cross-Border Control-Command & Signalling (CCS / ERTMS)
+slug: rail-baltica-ccs-signalling
+programme: rail-baltica
+countries:
+  - estonia
+  - latvia
+  - lithuania
+type: rail-systems
+status: planned
+location: Entire 870 km Baltic Corridor (Estonia, Latvia & Lithuania)
+contractor: Engineering supervision by SYSTRA / Italferr / Egis; Design-Build procurement in final negotiations
+date: 2026-09-24
+target_window: "2026–2034"
+rank: 15
+sources:
+  - label: RB Rail AS — Negotiations With Shortlisted Tenderers for Rail Baltica CCS Signalling System
+    url: https://www.railbaltica.org/news/rb-rail-as-negotiations-with-tenderers-for-the-design-and-construction-of-the-rail-baltica-railway-signalling-system/
+  - label: RB Rail AS — Company Governance & Cross-Border Coordination
+    url: https://www.railbaltica.org/company-governance/
+specs:
+  length_km: 870
+  key_metrics:
+    - label: Signalling Standard
+      value: "Unified ERTMS Level 2 (Baseline 3) across 870 km"
+    - label: Telecoms & Architecture
+      value: "FRMCS migration-ready telecoms, centralised TMS & EULYNX interfaces"
+    - label: Shortlisted Bidders
+      value: "Alstom–Cobra–Fima, SKGN Baltics (Siemens), Hitachi Rail STS, GTS Deutschland, Indra–AŽD"
+    - label: Works Supervision
+      value: "SYSTRA, Italferr & Egis consortium (awarded Jan 2022)"
+milestones:
+  - date: "2022-01"
+    label: CCS subsystem engineering and works supervision contract awarded to SYSTRA, Italferr & Egis consortium
+    status: completed
+  - date: "2024–2025"
+    label: Pre-qualification completed and intensive technical/financial negotiations launched with five international signalling consortia
+    status: completed
+  - date: "2026"
+    label: Tri-national alignment and final commercial negotiations continue for global mainline CCS Design-Build contract
+    status: in-progress
+  - date: "2027–2030"
+    label: Subsystem design, wayside interlocking deployment, and initial dynamic ERTMS trials (incl. Ülemiste–Tootsi 2030 test bed)
+    status: upcoming
+  - date: "2030–2034"
+    label: Full cross-border ERTMS Level 2 & TMS commissioning across Estonia, Latvia, and Lithuania
+    status: upcoming
+description: >
+  <p>The <strong>Rail Baltica Control-Command and Signalling (CCS)
+  Subsystem</strong> provides the unified digital nervous system across the
+  entire 870 km corridor, enabling cross-border high-speed passenger trains
+  (up to 249 km/h) and freight services to run seamlessly across Estonia,
+  Latvia, and Lithuania without border locomotive swaps or legacy signalling
+  transitions. Managed centrally by <strong>RB Rail AS</strong> with
+  engineering and works supervision from the <strong>SYSTRA / Italferr / Egis</strong>
+  consortium, the scope combines <strong>ERTMS Level 2 (Baseline 3)</strong>,
+  <strong>EULYNX</strong> standardised interlocking interfaces, Traffic
+  Management Systems (TMS), and a migration path to <strong>FRMCS</strong>
+  (Future Railway Mobile Communication System).</p>
+
+  <p>Following qualification and multi-stage competitive negotiations with
+  shortlisted international bidders — including <strong>Alstom&ndash;Cobra&ndash;Fima</strong>,
+  the <strong>Siemens-led SKGN Baltics</strong> consortium, <strong>Hitachi
+  Rail STS</strong>, <strong>GTS Deutschland</strong>, and
+  <strong>Indra&ndash;AŽD Praha</strong> — final contract award and tri-national
+  budget alignment remained a top governance priority through late 2026,
+  complementing Lithuania's separate €102.8M Kaunas&ndash;Polish border
+  signalling upgrade.</p>
+tags:
+  - rail-systems
+  - ertms
+  - signalling
+  - cross-border
+  - estonia
+  - latvia
+  - lithuania
+  - 2027-2030
+related:
+  - rail-baltica-electrification-ene
+  - estonia-mainline-alliances
+  - latvia-mainline-erb-rail
+  - kaunas-panevezys-mainline
+  - kaunas-node-and-polish-border

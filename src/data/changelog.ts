@@ -98,8 +98,8 @@ export function fmtValue(v: unknown): string {
   return String(v);
 }
 
-const PROGRAMME_FIELDS = ['status', 'target_opening', 'budget', 'length_km', 'sponsor', 'operator'];
-const PROJECT_FIELDS = ['status', 'target_window', 'contractor', 'location', 'flagship', 'date'];
+const PROGRAMME_FIELDS = ['status', 'target_opening', 'budget', 'length_km', 'sponsor', 'operator', 'countries'];
+const PROJECT_FIELDS = ['status', 'target_window', 'contractor', 'location', 'country', 'countries', 'flagship', 'date'];
 
 export function diffRecord(
   before: Record<string, unknown> | null,

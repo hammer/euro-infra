@@ -1,0 +1,68 @@
+name: Soodevahe Rolling Stock Maintenance Depot
+slug: soodevahe-rolling-stock-depot
+programme: rail-baltica
+country: estonia
+type: depot
+status: planned
+location: Soodevahe (Rae Municipality, near Tallinn), Estonia
+contractor: Design-build tender launched January 2026 (Rail Baltic Estonia)
+date: 2026-01-22
+target_window: "2026–2028"
+rank: 4
+sources:
+  - label: RB Rail AS — Baltic Region's Largest Rolling Stock Depot in Estonia by 2028 (Jan 2026)
+    url: https://www.railbaltica.org/news/rail-baltica-to-build-baltic-regions-largest-rolling-stock-depot-in-estonia-by-2028/
+  - label: Rail Baltic Estonia — Official Portal
+    url: https://www.rbestonia.ee/en/
+specs:
+  cost: "€41.3M est. (depot building & internal service platforms, excl. VAT)"
+  key_metrics:
+    - label: Track Capacity
+      value: "8 depot tracks (6 maintenance tracks, 1,380 m usable length)"
+    - label: Simultaneous Fleet Capacity
+      value: "Up to 6 high-speed trains (~220 m) or 12 regional trains"
+    - label: Permanent Workforce
+      value: "150–200 engineering, maintenance & operations roles"
+    - label: Target Completion
+      value: "December 2028"
+milestones:
+  - date: "2026-01"
+    label: €41.33M design-and-build tender launched for depot maintenance hall and 3-storey administrative block
+    status: completed
+  - date: "2026"
+    label: Tender evaluation, contractor selection, and detailed design launch
+    status: in-progress
+  - date: "2027–2028"
+    label: Construction of 8-track maintenance hall, train washing/repair bays, and yard tie-in
+    status: upcoming
+  - date: "2028-12"
+    label: Target completion of Soodevahe Rolling Stock Depot ahead of 2030 Ülemiste–Tootsi system tests
+    status: upcoming
+description: >
+  <p>The <strong>Soodevahe Rolling Stock Maintenance Depot</strong> in Rae
+  Municipality just east of Tallinn will be the largest rolling stock
+  maintenance, repair, and operations complex in the Baltic region. Announced
+  for design-and-build procurement by <strong>Rail Baltic Estonia</strong> in
+  <strong>January 2026</strong> at an estimated value of <strong>€41.33M</strong>
+  (excluding VAT), the facility consolidates train repair, heavy servicing,
+  washing, and a three-storey administrative and operations wing under one
+  roof.</p>
+
+  <p>The depot hall incorporates <strong>eight tracks</strong>, including six
+  maintenance and service tracks providing <strong>1,380 metres of usable
+  length</strong> — enough to service up to <strong>six 220 m high-speed
+  trainsets</strong> or <strong>twelve regional trainsets</strong>
+  simultaneously while supporting 150&ndash;200 permanent jobs. Its target
+  completion in <strong>December 2028</strong> sits on the critical path to
+  support rolling stock commissioning and dynamic testing on the
+  Ülemiste&ndash;Tootsi test section starting in <strong>2030</strong>.</p>
+tags:
+  - depot
+  - rolling-stock
+  - estonia
+  - tallinn
+  - 2027-2030
+related:
+  - ulemiste-linda-terminal
+  - estonia-mainline-alliances
+  - muuga-freight-terminal-link

@@ -28,7 +28,9 @@
   --type-viaduct: #0891b2;
   --type-bridge: #0284c7;
   --type-depot: #b45309;
+  --type-freight-terminal: #0f766e;
   --type-junction: #c026d3;
+  --type-mainline: #1d4ed8;
   --type-earthworks: #65a30d;
   --type-rail-systems: #ea580c;
   --type-rolling-stock: #4f46e5;
@@ -172,6 +174,7 @@ code {
   padding: 0.7rem 0.75rem;
   border-bottom: 1px solid var(--border);
   vertical-align: top;
+  overflow-wrap: anywhere;
 }
 
 .data-table tbody tr:last-child td {

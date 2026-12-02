@@ -3,17 +3,21 @@ import Layout from '../components/Layout.astro';
 import StatusBadge from '../components/StatusBadge.astro';
 import TypeBadge from '../components/TypeBadge.astro';
 import { getProgrammes, getProjects } from '../data/loader';
-import { formatDate } from '../utils';
+import { COUNTRY_LABELS, formatCountries, formatDate } from '../utils';
 
 const programmes = getProgrammes();
 const projects = getProjects();
 const progNames = new Map(programmes.map((p) => [p.slug, p.name]));
+const allCountries = [...new Set(programmes.flatMap((p) => p.countries))].sort((a, b) =>
+  (COUNTRY_LABELS[a] ?? a).localeCompare(COUNTRY_LABELS[b] ?? b)
+);
 
 interface TimelineItem {
   date: string;
   kind: 'work' | 'news';
   programme: string;
   programmeName: string;
+  countries: string[];
   title: string;
   href: string;
   external?: boolean;
@@ -30,11 +34,12 @@ for (const w of projects) {
     kind: 'work',
     programme: w.primaryProgramme,
     programmeName: progNames.get(w.primaryProgramme) ?? w.primaryProgramme,
+    countries: w.countries,
     title: w.name,
     href: `/projects/${w.primaryProgramme}/${w.slug}`,
     type: w.type,
     status: w.status,
-    meta: `${w.location}${w.target_window ? ` · ${w.target_window}` : ''}`,
+    meta: `${formatCountries(w.countries)} · ${w.location}${w.target_window ? ` · ${w.target_window}` : ''}`,
   });
 }
 
@@ -45,6 +50,7 @@ for (const p of programmes) {
       kind: 'news',
       programme: p.slug,
       programmeName: p.name,
+      countries: p.countries,
       title: n.title,
       href: n.url,
       external: true,
@@ -72,12 +78,18 @@ items.sort((a, b) => b.date.localeCompare(a.date));
       <option value="">All programmes</option>
       {programmes.map((p) => <option value={p.slug}>{p.name}</option>)}
     </select>
+    {allCountries.length > 1 && (
+      <select id="tl-country" aria-label="Filter country">
+        <option value="">All countries</option>
+        {allCountries.map((c) => <option value={c}>{COUNTRY_LABELS[c] ?? c}</option>)}
+      </select>
+    )}
     <span id="tl-count" class="filter-count">{items.length} entries</span>
   </div>
 
   <ul class="tl-list card" id="tl-list">
     {items.map((item) => (
-      <li data-kind={item.kind} data-prog={item.programme}>
+      <li data-kind={item.kind} data-prog={item.programme} data-countries={item.countries.join(',')}>
         <span class="tl-date num">{formatDate(item.date)}</span>
         <div class="tl-body">
           <div class="tl-badges">
@@ -157,6 +169,7 @@ items.sort((a, b) => b.date.localeCompare(a.date));
 <script>
   const k = document.getElementById('tl-kind') as HTMLSelectElement | null;
   const p = document.getElementById('tl-prog') as HTMLSelectElement | null;
+  const co = document.getElementById('tl-country') as HTMLSelectElement | null;
   const c = document.getElementById('tl-count');
   const list = document.getElementById('tl-list');
 
@@ -164,10 +177,14 @@ items.sort((a, b) => b.date.localeCompare(a.date));
     if (!list) return;
     const kv = k?.value ?? '';
     const pv = p?.value ?? '';
+    const cov = co?.value ?? '';
     const rows = Array.from(list.querySelectorAll('li'));
     let n = 0;
     for (const r of rows) {
-      const show = (!kv || r.dataset.kind === kv) && (!pv || r.dataset.prog === pv);
+      const show =
+        (!kv || r.dataset.kind === kv) &&
+        (!pv || r.dataset.prog === pv) &&
+        (!cov || (r.dataset.countries ?? '').split(',').includes(cov));
       r.hidden = !show;
       if (show) n++;
     }
@@ -176,4 +193,5 @@ items.sort((a, b) => b.date.localeCompare(a.date));
 
   k?.addEventListener('change', apply);
   p?.addEventListener('change', apply);
+  co?.addEventListener('change', apply);
 </script>

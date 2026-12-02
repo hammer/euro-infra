@@ -1,0 +1,75 @@
+name: Kaunas Node, Polish Border Upgrade & Panevėžys–Latvia Border Link
+slug: kaunas-node-and-polish-border
+programme: rail-baltica
+countries:
+  - lithuania
+  - poland
+type: junction
+status: under-construction
+location: Mockava–Šeštokai–Kaunas (Palemonas) & Panevėžys–Latvian Border, Lithuania / Poland
+contractor: FIMA Smart Infrastructure (€102.8M signalling modernisation); international design tenders active
+date: 2026-10-21
+target_window: "2026–2030"
+rank: 12
+sources:
+  - label: RB Rail AS — Lithuania Launches Design Tender for Panevėžys–Latvian Border (54 km)
+    url: https://www.railbaltica.org/news/lithuania-launched-tender-for-rail-balticas-design-up-to-latvian-border/
+  - label: Rail Baltica Lithuania — Official Portal
+    url: https://rail-baltica.lt/en/
+  - label: Wikipedia — Rail Baltica
+    url: https://en.wikipedia.org/wiki/Rail_Baltica
+specs:
+  length_km: 154
+  cost: "€102.8M (Kaunas–Polish border signalling modernisation; full civil packages under design)"
+  key_metrics:
+    - label: Polish Border–Kaunas Upgrade
+      value: "~100 km upgrade from single-track 120 km/h to 249 km/h double-track standard"
+    - label: Panevėžys–Latvian Border
+      value: "54 km final northern Lithuanian segment (design tender launched)"
+    - label: Kaunas (Palemonas) Node
+      value: "Operational 1,435 mm / 1,520 mm intermodal freight terminal & passenger hub"
+milestones:
+  - date: "2015–2021"
+    label: Initial 1,435 mm single-track connection completed from Polish border (Mockava) to Kaunas and Palemonas Intermodal Terminal
+    status: completed
+  - date: "2024–2026"
+    label: Detailed design advances for ~100 km Kaunas–Polish border high-speed double-track upgrade alongside €102.8M FIMA signalling modernisation
+    status: in-progress
+  - date: "2025–2026"
+    label: Open international design tender launched for final 54 km Panevėžys–Latvian border link and Panevėžys/Kaunas maintenance depots
+    status: in-progress
+  - date: "2027–2030"
+    label: Civil construction of northern border tie-in and southern high-speed upgrades to complete uninterrupted Poland–Latvia corridor
+    status: upcoming
+description: >
+  <p>This dual-border corridor package anchors both ends of Lithuania's
+  north&ndash;south Rail Baltica trunk line: the <strong>~100 km southern
+  approach from the Polish border (Mockava/Trakiszki) to Kaunas and Palemonas</strong>
+  and the <strong>54 km northern link from Panevėžys to the Latvian border</strong>.
+  Unlike Estonia and Latvia, Lithuania already operates an interim 1,435 mm
+  single-track connection linking Poland to Kaunas and the <strong>Palemonas
+  Intermodal Freight Terminal</strong> (opened 2021), which serves as the
+  Baltics' sole active European-gauge rail gateway.</p>
+
+  <p>To bring the southern border corridor up to full <strong>249 km/h
+  double-track electrified Rail Baltica standards</strong>, LTG Infra is
+  advancing detailed engineering design on the Polish border&ndash;Kaunas
+  section alongside a <strong>€102.8M</strong> signalling modernisation
+  contract with <strong>FIMA Smart Infrastructure</strong>. At the northern
+  end, LTG Infra launched an open international design tender for the final
+  <strong>54 km Panevėžys&ndash;Latvian border</strong> segment — plus
+  infrastructure maintenance depots in Kaunas and Panevėžys — closing the last
+  uncontracted gap on the Poland&ndash;Kaunas&ndash;Latvia cross-border spine.</p>
+tags:
+  - junction
+  - cross-border
+  - lithuania
+  - poland
+  - kaunas
+  - freight-terminal
+  - 2027-2030
+related:
+  - kaunas-panevezys-mainline
+  - neris-river-railway-bridge
+  - kaunas-vilnius-branch
+  - latvia-mainline-erb-rail

@@ -2,6 +2,7 @@
 import Layout from '../../../components/Layout.astro';
 import StatusBadge from '../../../components/StatusBadge.astro';
 import TypeBadge from '../../../components/TypeBadge.astro';
+import CountryBadges from '../../../components/CountryBadges.astro';
 import { getProjects, getProgrammeBySlug, getProjectBySlug } from '../../../data/loader';
 import { formatDate } from '../../../utils';
 
@@ -37,6 +38,7 @@ const relatedProjects = (project.related ?? [])
     <div class="meta-row">
       <TypeBadge type={project.type} />
       <StatusBadge status={project.status} />
+      <CountryBadges countries={project.countries} showCrossBorder />
       <span class="tag">{project.location}</span>
       {project.target_window && <span class="tag">Window: {project.target_window}</span>}
       <span class="muted" style="font-size:0.82rem;">Updated {formatDate(project.date)}</span>
@@ -184,10 +186,12 @@ const relatedProjects = (project.related ?? [])
   }
   .spec-v {
     font-size: 0.98rem;
+    overflow-wrap: anywhere;
   }
   .spec-sub {
     font-size: 0.76rem;
     color: var(--text-muted);
+    overflow-wrap: anywhere;
   }
   .milestones {
     list-style: none;
@@ -220,6 +224,19 @@ const relatedProjects = (project.related ?? [])
     font-size: 0.82rem;
     font-weight: 600;
     color: var(--text-muted);
+  }
+  .ms-label {
+    min-width: 0;
+    overflow-wrap: anywhere;
+  }
+  @media (max-width: 600px) {
+    .milestones li {
+      flex-wrap: wrap;
+      gap: 0.25rem 0.55rem;
+    }
+    .ms-date {
+      width: auto;
+    }
   }
   .sources-list {
     list-style: none;

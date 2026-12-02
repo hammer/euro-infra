@@ -1,0 +1,80 @@
+name: Lithuania Mainline — Kaunas to Panevėžys (114 km)
+slug: kaunas-panevezys-mainline
+programme: rail-baltica
+country: lithuania
+type: mainline
+status: under-construction
+location: Kaunas, Jonava, Kėdainiai & Panevėžys Districts, Lithuania
+contractor: AB Kauno Tiltai, AB HISK, Leonhard Weiss JV & voestalpine Railway Systems
+date: 2026-10-21
+target_window: "2025–2030"
+flagship: true
+rank: 10
+sources:
+  - label: RB Rail AS — First 249+ km/h High-Speed Rail Turnouts Installed on Rail Baltica (Oct 2026)
+    url: https://www.railbaltica.org/news/new-construction-phase-begins-first-high-speed-rail-turnouts-installed-on-rail-baltica/
+  - label: LTG Group — Construction Expanded to 114 km With €376M New Contracts (2025)
+    url: https://ltg.lt/en/news/2025/rail-baltica-construction-in-lithuania-successfully-expanded-to-114-km-section-new-contracts-worth-e376-million-signed/
+  - label: RB Rail AS — Šėta–Ramygala €83.36M Embankment Contract Signed With HISK (2025)
+    url: https://www.railbaltica.org/news/rail-baltica-construction-progresses-in-lithuania-with-new-contract-signed/
+specs:
+  length_km: 114
+  cost: "€800M+ contracts signed in 2025 across Lithuania (incl. €376M & €83.4M core packages)"
+  key_metrics:
+    - label: Superstructure Milestone
+      value: "First 9 km Šveicarija–Žeimiai track, flash-welded CWR & 16 high-speed turnouts"
+    - label: Turnout Design Speed
+      value: ">249 km/h sensor-monitored turnouts (voestalpine Railway Systems)"
+    - label: Major 2025 Substructure Lots
+      value: "Ramygala–Berčiūnai (24.4 km, Kauno Tiltai); Berčiūnai–Joniškėlis (12.3 km, HISK); Šėta–Ramygala (12.1 km, HISK)"
+milestones:
+  - date: "2023–2024"
+    label: Embankments, road overpasses, and access infrastructure constructed along initial Šveicarija–Žeimiai–Šėta sections
+    status: completed
+  - date: "2025"
+    label: LTG Infra expands contracted construction across full 114 km Kaunas–Panevėžys corridor (over €800M in 2025 awards incl. €376M Kauno Tiltai/HISK lots & €83.4M Šėta–Ramygala)
+    status: completed
+  - date: "2025-Q4"
+    label: First 1,435 mm high-speed track-laying begins on the 9 km Šveicarija–Žeimiai section (Leonhard Weiss JV)
+    status: completed
+  - date: "2026-10"
+    label: Installation begins for 16 voestalpine >249 km/h sensor-monitored high-speed turnouts along Šveicarija–Žeimiai (completing Dec 2026)
+    status: in-progress
+  - date: "2027–2030"
+    label: Full embankment, superstructure, continuous welded rail, electrification, and ERTMS commissioning across 114 km
+    status: in-progress
+description: >
+  <p>The <strong>114 km Kaunas&ndash;Panevėžys mainline</strong> is the most
+  physically advanced high-speed corridor segment on the entire Rail Baltica
+  network, delivered by <strong>LTG Infra</strong> under CEO
+  <a href="/people/vytis-zalimas">Vytis Žalimas</a>. During 2025, LTG Group
+  signed over <strong>€800M</strong> in Rail Baltica contracts — expanding
+  active construction across all 114 km from Kaunas (Palemonas) north through
+  Jonava and Kėdainiai to the Panevėžys district, including a <strong>€376M</strong>
+  package covering <strong>Ramygala&ndash;Berčiūnai (24.4 km, AB Kauno Tiltai)</strong>
+  and <strong>Berčiūnai&ndash;Joniškėlis (12.3 km, AB HISK)</strong> alongside
+  HISK's <strong>€83.36M</strong> contract for the 12.1 km
+  <strong>Šėta&ndash;Ramygala</strong> segment.</p>
+
+  <p>Superstructure works reached historic corridor milestones in late 2025
+  and 2026 on the advanced 9 km <strong>Šveicarija&ndash;Žeimiai</strong>
+  stretch built by <strong>Leonhard Weiss International</strong> and
+  <strong>Leonhard Weiss OÜ</strong>: crews completed continuous flash-welded
+  rail (CWR) to 249 km/h tolerances and, in <strong>October 2026</strong>,
+  began installing Rail Baltica's first <strong>16 high-speed turnouts</strong>
+  (manufactured by <strong>voestalpine Railway Systems</strong> and equipped
+  with real-time diagnostic sensors for speeds above 249 km/h), setting the
+  engineering template for the Baltic mainline.</p>
+tags:
+  - flagship
+  - mainline
+  - lithuania
+  - kaunas
+  - panevezys
+  - 2027-2030
+related:
+  - neris-river-railway-bridge
+  - kaunas-node-and-polish-border
+  - kaunas-vilnius-branch
+  - latvia-mainline-erb-rail
+  - rail-baltica-electrification-ene

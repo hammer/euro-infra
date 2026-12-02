@@ -2,6 +2,7 @@ import { readFileSync } from 'fs';
 import { glob } from 'glob';
 import { parse } from 'yaml';
 import { ProgrammeSchema, ProjectSchema } from './schema.js';
+import { COUNTRY_LABELS, normalizeCountries } from './utils.js';
 
 async function main() {
   let errors = 0;
@@ -25,6 +26,29 @@ async function main() {
         errors++;
       }
       programmes.set(result.data.slug, file);
+
+      // Check country slugs are recognized
+      const progCountries = normalizeCountries(result.data.country, result.data.countries);
+      for (const c of progCountries) {
+        if (!(c in COUNTRY_LABELS)) {
+          console.error(`❌ ${file}: unrecognized country code "${c}" (add to COUNTRY_LABELS in src/utils.ts)`);
+          errors++;
+        }
+      }
+      for (const seg of result.data.country_segments ?? []) {
+        if (!(seg.country in COUNTRY_LABELS)) {
+          console.error(`❌ ${file}: unrecognized country_segments country "${seg.country}"`);
+          errors++;
+        }
+      }
+      for (const ctr of result.data.contractors ?? []) {
+        for (const c of normalizeCountries(ctr.country, ctr.countries)) {
+          if (!(c in COUNTRY_LABELS)) {
+            console.error(`❌ ${file}: unrecognized contractor country "${c}"`);
+            errors++;
+          }
+        }
+      }
 
       // Check reverse-chronological news ordering
       const news = result.data.news ?? [];
@@ -58,6 +82,13 @@ async function main() {
         errors++;
       }
       projects.set(result.data.slug, file);
+
+      for (const c of normalizeCountries(result.data.country, result.data.countries)) {
+        if (!(c in COUNTRY_LABELS)) {
+          console.error(`❌ ${file}: unrecognized project country "${c}"`);
+          errors++;
+        }
+      }
 
       const refs = Array.isArray(result.data.programme) ? result.data.programme : [result.data.programme];
       for (const ref of refs) {

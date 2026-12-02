@@ -8,11 +8,18 @@ import {
   type Project,
   type Person,
 } from '../schema.js';
-import { slugify } from '../utils.js';
+import { slugify, normalizeCountries } from '../utils.js';
 
-export interface LoadedProject extends Project {
+export interface LoadedProgramme extends Omit<Programme, 'countries'> {
+  countries: string[];
+  isMultiCountry: boolean;
+}
+
+export interface LoadedProject extends Omit<Project, 'countries'> {
   primaryProgramme: string;
   programmeSlugs: string[];
+  countries: string[];
+  isMultiCountry: boolean;
   filePath: string;
 }
 
@@ -20,24 +27,31 @@ export interface PersonRecord {
   slug: string;
   name: string;
   entries: Array<{
-    programme: Programme;
+    programme: LoadedProgramme;
     person: Person;
   }>;
 }
 
-export function getProgrammes(): Programme[] {
+export function getProgrammes(): LoadedProgramme[] {
   const files = globSync('data/programmes/*.yaml').sort();
   return files.map((file) => {
     const raw = readFileSync(file, 'utf-8');
-    return ProgrammeSchema.parse(parse(raw));
+    const parsed = ProgrammeSchema.parse(parse(raw));
+    const countries = normalizeCountries(parsed.country, parsed.countries);
+    return {
+      ...parsed,
+      countries,
+      isMultiCountry: countries.length > 1,
+    };
   });
 }
 
-export function getProgrammeBySlug(slug: string): Programme | undefined {
+export function getProgrammeBySlug(slug: string): LoadedProgramme | undefined {
   return getProgrammes().find((p) => p.slug === slug);
 }
 
 export function getProjects(): LoadedProject[] {
+  const progCountryMap = new Map(getProgrammes().map((p) => [p.slug, p.countries]));
   const files = globSync('data/projects/**/*.yaml').sort();
   const projects = files.map((file) => {
     const raw = readFileSync(file, 'utf-8');
@@ -45,10 +59,17 @@ export function getProjects(): LoadedProject[] {
     const programmeSlugs = Array.isArray(parsed.programme)
       ? parsed.programme
       : [parsed.programme];
+    const explicitCountries = normalizeCountries(parsed.country, parsed.countries);
+    const inheritedCountries = [
+      ...new Set(programmeSlugs.flatMap((slug) => progCountryMap.get(slug) ?? [])),
+    ];
+    const countries = explicitCountries.length > 0 ? explicitCountries : inheritedCountries;
     return {
       ...parsed,
       primaryProgramme: programmeSlugs[0]!,
       programmeSlugs,
+      countries,
+      isMultiCountry: countries.length > 1,
       filePath: file,
     };
   });

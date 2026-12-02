@@ -14,7 +14,8 @@ for (const prog of programmes) {
   const summary = Object.entries(byStatus)
     .map(([k, v]) => `${k}: ${v}`)
     .join(', ');
+  const countryTag = prog.countries.map((c) => c.toUpperCase()).join('/');
   console.log(
-    `- ${prog.name} (${prog.country.toUpperCase()}, ${prog.sector}, ${prog.status}, budget ${prog.budget?.amount ?? 'n/a'}): ${subs.length} works [${summary}]`
+    `- ${prog.name} (${countryTag}, ${prog.sector}, ${prog.status}, budget ${prog.budget?.amount ?? 'n/a'}): ${subs.length} works [${summary}]`
   );
 }

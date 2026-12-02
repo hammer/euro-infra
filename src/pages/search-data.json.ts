@@ -1,6 +1,6 @@
 import type { APIRoute } from 'astro';
 import { getProgrammes, getProjects, getPeople } from '../data/loader';
-import { COUNTRY_LABELS, SECTOR_LABELS, TYPE_LABELS, STATUS_LABELS } from '../utils';
+import { COUNTRY_LABELS, SECTOR_LABELS, TYPE_LABELS, STATUS_LABELS, formatCountries } from '../utils';
 
 export const GET: APIRoute = () => {
   const programmes = getProgrammes();
@@ -9,20 +9,26 @@ export const GET: APIRoute = () => {
   const progMap = new Map(programmes.map((p) => [p.slug, p.name]));
 
   const items = [
-    ...programmes.map((p) => ({
-      kind: 'Programme',
-      name: p.name,
-      sub: `${COUNTRY_LABELS[p.country] ?? p.country} · ${SECTOR_LABELS[p.sector] ?? p.sector} · ${STATUS_LABELS[p.status] ?? p.status}`,
-      href: `/programmes/${p.slug}`,
-      haystack: `${p.name} ${p.slug} ${p.country} ${p.sector} ${p.operator ?? ''} ${p.sponsor ?? ''} ${(p.tags ?? []).join(' ')}`.toLowerCase(),
-    })),
-    ...projects.map((w) => ({
-      kind: TYPE_LABELS[w.type] ?? w.type,
-      name: w.name,
-      sub: `${progMap.get(w.primaryProgramme) ?? w.primaryProgramme} · ${w.location} · ${STATUS_LABELS[w.status] ?? w.status}`,
-      href: `/projects/${w.primaryProgramme}/${w.slug}`,
-      haystack: `${w.name} ${w.slug} ${w.location} ${w.contractor ?? ''} ${w.type} ${w.status} ${w.target_window ?? ''} ${(w.specs?.tbms ?? []).join(' ')} ${(w.tags ?? []).join(' ')}`.toLowerCase(),
-    })),
+    ...programmes.map((p) => {
+      const countryText = formatCountries(p.countries);
+      return {
+        kind: 'Programme',
+        name: p.name,
+        sub: `${countryText} · ${SECTOR_LABELS[p.sector] ?? p.sector} · ${STATUS_LABELS[p.status] ?? p.status}`,
+        href: `/programmes/${p.slug}`,
+        haystack: `${p.name} ${p.slug} ${p.countries.join(' ')} ${countryText} ${p.isMultiCountry ? 'cross-border multi-country' : ''} ${p.sector} ${p.operator ?? ''} ${p.sponsor ?? ''} ${(p.tags ?? []).join(' ')}`.toLowerCase(),
+      };
+    }),
+    ...projects.map((w) => {
+      const countryText = formatCountries(w.countries);
+      return {
+        kind: TYPE_LABELS[w.type] ?? w.type,
+        name: w.name,
+        sub: `${progMap.get(w.primaryProgramme) ?? w.primaryProgramme} · ${countryText} · ${w.location} · ${STATUS_LABELS[w.status] ?? w.status}`,
+        href: `/projects/${w.primaryProgramme}/${w.slug}`,
+        haystack: `${w.name} ${w.slug} ${w.countries.join(' ')} ${countryText} ${w.isMultiCountry ? 'cross-border' : ''} ${w.location} ${w.contractor ?? ''} ${w.type} ${w.status} ${w.target_window ?? ''} ${(w.specs?.tbms ?? []).join(' ')} ${(w.tags ?? []).join(' ')}`.toLowerCase(),
+      };
+    }),
     ...people.map((person) => ({
       kind: 'Person',
       name: person.name,
