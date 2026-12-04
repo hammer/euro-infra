@@ -1,0 +1,82 @@
+name: Lübeck–Puttgarden German Rail Hinterland Upgrade (88 km)
+slug: lubeck-puttgarden-hinterland-rail
+programme: fehmarnbelt-tunnel
+country: germany
+type: mainline
+status: under-construction
+location: Lübeck – Bad Schwartau – Oldenburg in Holstein – Großenbrode – Puttgarden (Schleswig-Holstein), Germany
+contractor: DB InfraGO AG with alliance partners (incl. Bahnallianz Lübeck–Lensahn & Fehmarn rail lots)
+date: 2026-05-17
+target_window: "2024–2035"
+flagship: true
+rank: 7
+sources:
+  - label: DB InfraGO — Schienenanbindung der Festen Fehmarnbeltquerung (Official Portal)
+    url: https://www.anbindung-fbq.de/
+  - label: Femern A/S — Phased Tunnel Opening Following German Land Facility Delays (May 2026)
+    url: https://femern.com/press/news/the-fehmarnbelt-tunnel-will-open-in-two-stages/
+  - label: Wikipedia — Fehmarnbelt Tunnel
+    url: https://en.wikipedia.org/wiki/Fehmarnbelt_tunnel
+specs:
+  length_km: 88
+  cost: "€5.9B–€10.7B+ (escalated total German hinterland estimates incl. Fehmarnsund & noise protection)"
+  key_metrics:
+    - label: Alignment Split
+      value: "~55 km new double-track alignment (bypassing Baltic resorts) + ~33 km upgraded line"
+    - label: Speed & Traction
+      value: "200 km/h passenger / 120 km/h freight · 15 kV 16.7 Hz AC electrification · ETCS"
+    - label: Permitting Structure
+      value: "10 separate Planfeststellungsabschnitte (planning approval sections)"
+    - label: Legacy Line Replaced
+      value: "Replaces single-track diesel Vogelfluglinie (100–160 km/h)"
+milestones:
+  - date: "2022–2024"
+    label: Early construction and preparatory earthworks begin on northern Fehmarn island sections and Bad Schwartau node
+    status: completed
+  - date: "2025-07"
+    label: German Federal Ministry of Transport confirms German rail hinterland cannot enter service in 2029 due to lengthy permit procedures
+    status: completed
+  - date: "2025–2026"
+    label: Earthworks, trackbed preparation on Fehmarn, and multi-section Planfeststellung approvals progress under DB InfraGO alliance structure
+    status: in-progress
+  - date: "2027–2034"
+    label: Construction of 55 km coastal-resort bypass alignment, extensive noise barriers, new/rebuilt stations, 15 kV electrification, and ETCS
+    status: upcoming
+  - date: "2032–2035"
+    label: Full 88 km double-track electrified corridor commissioned alongside Fehmarnsund Tunnel, unlocking 2h 30m Copenhagen–Hamburg rail
+    status: upcoming
+description: >
+  <p>The <strong>88 km Lübeck&ndash;Puttgarden Rail Hinterland Connection</strong>
+  (<em>Schienenanbindung der Festen Fehmarnbeltquerung</em>), delivered by
+  <strong>DB InfraGO AG</strong>, replaces the legacy single-track,
+  non-electrified <em>Vogelfluglinie</em> across Ostholstein and Fehmarn with a
+  modern <strong>double-track, 15 kV 16.7 Hz AC electrified, 200 km/h</strong>
+  mainline. Roughly <strong>55 km</strong> consists of brand-new alignment
+  running parallel to the A1 motorway to bypass dense Baltic Sea resort towns
+  (Ratekau, Timmendorfer Strand, Scharbeutz, Sierksdorf, Neustadt), paired with
+  <strong>~33 km</strong> of upgraded track, extensive acoustic protection
+  exceeding statutory German noise limits, and rebuilt stations including
+  Oldenburg in Holstein and Puttgarden.</p>
+
+  <p>Split into <strong>10 separate federal planning approval sections
+  (<em>Planfeststellungsabschnitte</em>)</strong>, the corridor became mired
+  in multi-year permitting, environmental reviews, and local litigation. In
+  <strong>July 2025</strong>, Germany's Federal Ministry of Transport formally
+  confirmed that the rail hinterland would miss 2029, while federal budget and
+  audit estimates between late 2025 and 2026 showed total German hinterland
+  costs escalating sharply toward <strong>€5.9B&ndash;€10.7B+</strong>
+  (inclusive of the Fehmarnsund crossing and expanded scope). Although track
+  and earthworks on Fehmarn itself are advancing, complete corridor opening
+  between Lübeck and Puttgarden is projected for <strong>2032&ndash;2035</strong>.</p>
+tags:
+  - flagship
+  - mainline
+  - electrification
+  - germany
+  - schleswig-holstein
+  - critical-path
+related:
+  - fehmarnsund-tunnel
+  - lubeck-hamburg-corridor-upgrades
+  - fehmarnbelt-immersed-tunnel
+  - fehmarnbelt-tunnel-rail-systems

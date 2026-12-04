@@ -1,0 +1,87 @@
+name: Fehmarnsund Immersed Tunnel (German Rail & Road Sound Crossing)
+slug: fehmarnsund-tunnel
+programme: fehmarnbelt-tunnel
+country: germany
+type: tunnel
+status: planned
+location: Fehmarn Sound (Großenbrode – Island of Fehmarn, Schleswig-Holstein), Germany
+contractor: "Fehmarnsund Tunnel Alliance (VP 1–7: STRABAG, Ed. Züblin, Johann Bunte, Eiffage Infra-Nordwest, Wayss & Freytag) for DB InfraGO & DEGES"
+date: 2025-11-21
+target_window: "2026–2035"
+flagship: true
+rank: 6
+sources:
+  - label: Eiffage Infra-Nordwest — Fehmarnsund Crossing Alliance Contract Signed (Nov 21, 2025)
+    url: https://eiffage-infra.de/swe/activities/detail/default-b051ba7d2c7f8b036f3b13101ec89318-1206/
+  - label: DB InfraGO (anbindung-fbq.de) — Public Plan-Approval Display for Fehmarnsund Crossing (Jul 2025)
+    url: https://www.anbindung-fbq.de/aktuelles/aktuelle-meldungen/detail/planungen-fuer-die-fehmarnsundquerung-ab-28-juli-2025-digital-einsehbar.html
+  - label: Femern A/S — Fehmarnbelt Tunnel Two-Stage Opening Due to German Land Delays (May 2026)
+    url: https://femern.com/press/news/the-fehmarnbelt-tunnel-will-open-in-two-stages/
+specs:
+  length_km: 2.2
+  cost: "~€850M–€1.8B+ (VP 1–7 alliance construction & planning scope; up from €714M initial est.)"
+  key_metrics:
+    - label: Critical-Path Role
+      value: "Primary bottleneck gating full international rail opening through Fehmarnbelt"
+    - label: Rail Capacity
+      value: "2 electrified 200 km/h rail tracks (replacing 1963 single-track Fehmarnsund Bridge)"
+    - label: Calculated Construction Time
+      value: "~6 years 5 months pure construction after plan-approval decision (Planfeststellungsbeschluss)"
+    - label: Heritage Bridge Future
+      value: "1963 Fehmarnsund Bridge ('Kleiderbügel') preserved for pedestrians, cyclists & local slow traffic"
+milestones:
+  - date: "2020-03"
+    label: Germany selects a ~2.2 km immersed rail-and-road tunnel parallel to the heritage-listed 1963 Fehmarnsund Bridge
+    status: completed
+  - date: "2025-07"
+    label: German Federal Railway Authority (EBA) opens public plan-approval display (Jul 28 – Aug 27, 2025); BMDV confirms German rail approaches will miss 2029
+    status: completed
+  - date: "2025-11"
+    label: DB InfraGO & DEGES sign Fehmarnsund Tunnel alliance contracts (VP 1–7) in Hamburg with STRABAG, Züblin, Bunte, Eiffage & Wayss & Freytag
+    status: completed
+  - date: "2026"
+    label: Geotechnical drilling, alliance design optimization, and final EBA plan-approval resolution underway
+    status: in-progress
+  - date: "2027–2033"
+    label: ~6.5-year construction window for dredged trench, immersed tunnel elements, ramps, and 15 kV rail track/signalling
+    status: upcoming
+  - date: "2032–2035"
+    label: Earliest projected operational readiness enabling full 200 km/h double-track Fehmarnbelt rail traffic into mainland Germany
+    status: upcoming
+description: >
+  <p>The <strong>~2.2 km Fehmarnsund Immersed Tunnel</strong>
+  (<em>Fehmarnsundquerung</em>) is the single most consequential supporting
+  project on the entire Fehmarnbelt corridor — and the primary reason
+  international rail traffic cannot open simultaneously with the road tubes.
+  Between the German mainland (Großenbrode) and the island of Fehmarn (where
+  the 18 km Fehmarnbelt Tunnel emerges at Puttgarden), the existing 1963
+  heritage-listed Fehmarnsund Bridge carries only a <strong>single
+  non-electrified railway track</strong> incapable of handling 200 km/h
+  double-track intercity and heavy freight loads.</p>
+
+  <p>Delivered jointly by <strong>DB InfraGO AG</strong> and
+  <strong>DEGES</strong> under Germany's collaborative alliance model,
+  construction contracts (Packages VP 1&ndash;7, spanning roughly
+  <strong>€850M to €1.8B+</strong>) were signed in Hamburg on
+  <strong>November 21, 2025</strong> with <strong>STRABAG AG</strong>,
+  <strong>Ed. Züblin AG</strong>, <strong>Johann Bunte</strong>,
+  <strong>Eiffage Infra-Nordwest</strong>, and <strong>Wayss &amp; Freytag</strong>.
+  However, public plan-approval display (<em>Planfeststellung</em>) by the
+  Federal Railway Authority (EBA) only took place in <strong>July&ndash;August
+  2025</strong>, and DB InfraGO projects roughly <strong>6 years and 5
+  months</strong> of construction once legal approval is granted — pushing
+  opening to <strong>2032&ndash;2033 at the earliest and potentially up to
+  2035</strong>. Until this 2.2 km tunnel opens, full double-track
+  electrified trains cannot reach Puttgarden from Lübeck and Hamburg.</p>
+tags:
+  - flagship
+  - tunnel
+  - critical-path
+  - germany
+  - schleswig-holstein
+  - 2027-2030
+related:
+  - fehmarnbelt-immersed-tunnel
+  - lubeck-puttgarden-hinterland-rail
+  - new-storstrom-bridge
+  - lubeck-hamburg-corridor-upgrades

@@ -92,6 +92,41 @@ const hasContractorCountries = (programme.contractors ?? []).some(
     <section class="card prose" style="margin-top:1.25rem;" set:html={programme.description} />
   )}
 
+  {programme.journey_times && programme.journey_times.length > 0 && (
+    <>
+      <div class="section-header">
+        <h2>Intercity Rail Journey Time Impact</h2>
+        <span class="muted" style="font-size:0.84rem;">Before vs. after full rail corridor completion</span>
+      </div>
+      <div class="table-scroll">
+        <table class="data-table">
+          <thead>
+            <tr>
+              <th>Intercity / Corridor Route</th>
+              <th>Current Rail</th>
+              <th>With Fixed Link</th>
+              <th>Time Saved</th>
+              <th>Routing &amp; Context</th>
+            </tr>
+          </thead>
+          <tbody>
+            {programme.journey_times.map((jt) => (
+              <tr>
+                <td><strong>{jt.route}</strong></td>
+                <td class="num muted" style="white-space:nowrap;">{jt.before}</td>
+                <td class="num" style="white-space:nowrap;"><strong>{jt.after}</strong></td>
+                <td class="num" style="white-space:nowrap;">
+                  {jt.savings ? <span class="savings-pill">{jt.savings}</span> : '—'}
+                </td>
+                <td class="muted" style="font-size:0.84rem;">{jt.note ?? '—'}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+    </>
+  )}
+
   {programme.country_segments && programme.country_segments.length > 0 && (
     <>
       <div class="section-header">
@@ -390,6 +425,17 @@ const hasContractorCountries = (programme.contractors ?? []).some(
     background: var(--accent);
     border-color: var(--accent);
     color: #ffffff;
+  }
+  .savings-pill {
+    display: inline-flex;
+    align-items: center;
+    padding: 0.12rem 0.48rem;
+    border-radius: 999px;
+    font-size: 0.74rem;
+    font-weight: 700;
+    color: #047857;
+    background: #d1fae5;
+    white-space: nowrap;
   }
   .people-grid {
     display: grid;

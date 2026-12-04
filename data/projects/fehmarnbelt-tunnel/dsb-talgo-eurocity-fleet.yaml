@@ -1,0 +1,78 @@
+name: DSB Talgo 230 EuroCity Fleet & Multi-System Vectron Locomotives
+slug: dsb-talgo-eurocity-fleet
+programme: fehmarnbelt-tunnel
+countries:
+  - denmark
+  - germany
+type: rolling-stock
+status: operational
+location: Copenhagen – Hamburg EuroCity Corridor (via Great Belt today; Fehmarnbelt post-opening)
+contractor: Patentes Talgo S.L. (coaches) & Siemens Mobility (Vectron multi-system locomotives) for DSB
+date: 2026-05-17
+target_window: "Operational (Nov 2025 rollout; Fehmarnbelt reroute 2032–2035)"
+rank: 9
+sources:
+  - label: Sund & Bælt — Benefits of the Fehmarnbelt Link (Copenhagen–Hamburg Rail)
+    url: https://sundogbaelt.dk/en/road-and-rail-links/the-fehmarnbelt-link/benefits-of-the-link/
+  - label: Femern A/S — Why We're Building the Fehmarnbelt Fixed Link
+    url: https://femern.com/why-we-re-building-the-fehmarnbelt-fixed-link/
+  - label: Wikipedia — Fehmarnbelt Tunnel
+    url: https://en.wikipedia.org/wiki/Fehmarnbelt_tunnel
+specs:
+  key_metrics:
+    - label: Trainset Capacity
+      value: "492 seats per Talgo 230 formation (up from 136-seat legacy IC3/IC4 sets)"
+    - label: Design Speed
+      value: "200–230 km/h capable articulated low-floor push-pull coaches"
+    - label: Multi-System Traction
+      value: "Siemens Vectron (25 kV 50 Hz DK + 15 kV 16.7 Hz DE + ETCS/PZB)"
+    - label: Journey Time Impact
+      value: "4h 40m–4h 50m today (Great Belt detour) → ~2h 30m via Fehmarnbelt Tunnel"
+milestones:
+  - date: "2020–2023"
+    label: DSB orders Talgo 230 EuroCity coach sets (expanded to 16 formations) paired with multi-system Siemens Vectron locomotives
+    status: completed
+  - date: "2025-11"
+    label: First DSB Talgo 230 EuroCity trains enter commercial passenger service between Copenhagen and Hamburg
+    status: completed
+  - date: "2026-01"
+    label: Expanded Talgo 230 rollout across daytime Copenhagen–Hamburg EuroCity services (continuing through May 2026)
+    status: completed
+  - date: "2026–2032"
+    label: Fleet operates ~4h 45m Copenhagen–Hamburg services via the 160 km Great Belt/Jutland overland detour pending tunnel & German rail completion
+    status: in-progress
+  - date: "2032–2035"
+    label: Fleet reroutes onto Ringsted–Femern, Fehmarnbelt Tunnel, and Lübeck–Puttgarden to deliver ~2h 30m Copenhagen–Hamburg & sub-5h Copenhagen–Berlin rail
+    status: upcoming
+description: >
+  <p>Rolling stock capable of seamless cross-border 200 km/h running is already
+  entering service well ahead of the tunnel itself. In <strong>November
+  2025</strong>, Danish national operator <strong>DSB</strong> launched
+  commercial service with its new Spanish-built <strong>Talgo 230 EuroCity</strong>
+  articulated coach formations (expanding across most daytime departures in
+  January and May 2026), hauled by dual-voltage <strong>Siemens Vectron</strong>
+  electric locomotives equipped for both Denmark's 25 kV 50 Hz AC / ERTMS
+  network and Germany's 15 kV 16.7 Hz AC / ETCS-PZB system.</p>
+
+  <p>Replacing cramped 136-seat legacy diesel/electric formations with
+  step-free <strong>492-seat</strong> trainsets dramatically boosts capacity on
+  the booming Copenhagen&ndash;Hamburg market. Today, however, the new trains
+  still require <strong>~4h 40m to 4h 50m</strong> because they must run the
+  160 km detour across the Great Belt, Funen, and Jutland via Odense, Kolding,
+  and Padborg. Once the Fehmarnbelt Tunnel and German rail hinterland open,
+  these exact multi-system trains will shift onto the direct Vogelfluglinie
+  corridor, cutting Copenhagen&ndash;Hamburg to <strong>~2h 30m</strong> and
+  making rail faster than flying city-centre to city-centre.</p>
+tags:
+  - rolling-stock
+  - cross-border
+  - operational
+  - denmark
+  - germany
+  - copenhagen
+  - hamburg
+related:
+  - fehmarnbelt-tunnel-rail-systems
+  - copenhagen-ringsted-and-oresund-tie-in
+  - lubeck-hamburg-corridor-upgrades
+  - fehmarnbelt-immersed-tunnel

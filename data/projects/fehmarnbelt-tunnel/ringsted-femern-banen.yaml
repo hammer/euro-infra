@@ -1,0 +1,77 @@
+name: Ringsted–Femern Banen (115 km Danish Rail Hinterland Upgrade)
+slug: ringsted-femern-banen
+programme: fehmarnbelt-tunnel
+country: denmark
+type: mainline
+status: under-construction
+location: Ringsted – Næstved – Vordingborg – Nykøbing Falster – Holeby / Rødbyhavn, Denmark
+contractor: Banedanmark (for A/S Femern Landanlæg) with Aarsleff Rail – Siemens Mobility & civil contractors
+date: 2026-11-25
+target_window: "2024–2029"
+flagship: true
+rank: 3
+sources:
+  - label: Banedanmark — Ringsted–Femern Banen Official Project Page
+    url: https://www.bane.dk/da/Borger/Baneprojekter/Ringsted_Femern-Banen
+  - label: Banedanmark — 2026 Goals & Results Plan (Kong Frederik IX's Bridge)
+    url: https://www.bane.dk/-/media/Bane/Gamle/Om-Banedanmark/Maal_-og-resultatplan/Banedanmarks-maal_-og-resultatplan-2026.pdf
+  - label: Wikipedia — Fehmarnbelt Tunnel
+    url: https://en.wikipedia.org/wiki/Fehmarnbelt_tunnel
+specs:
+  length_km: 115
+  cost: "~DKK 9B–11B+ (~€1.2B–€1.5B, Ringsted–Femern rail landworks)"
+  key_metrics:
+    - label: Track Upgrade
+      value: "Full double-tracking Vordingborg – Nykøbing Falster – Holeby/Rødbyhavn"
+    - label: Speed & Traction
+      value: "200 km/h alignment · 25 kV 50 Hz AC electrification · ERTMS Level 2"
+    - label: Major Crossing Bridges
+      value: "New double-track Masnedsund Bridge & expanded Kong Frederik IX's Bridge (Guldborgsund)"
+milestones:
+  - date: "2016–2023"
+    label: Ringsted–Næstved–Vordingborg double-track renewal, station rebuilds, and bridge widenings completed
+    status: completed
+  - date: "2025-Q4"
+    label: New bascule bridge spans installed on Kong Frederik IX's Bridge across Guldborgsund at Nykøbing Falster
+    status: completed
+  - date: "2026"
+    label: Physical double-track works on Kong Frederik IX's Bridge, Masnedsund crossing, and southern Lolland embankments approach completion
+    status: in-progress
+  - date: "2027-02"
+    label: Integration with New Storstrøm Bridge opening for rail traffic (Feb 1, 2027)
+    status: upcoming
+  - date: "2027–2029"
+    label: Full 25 kV AC catenary energisation, ERTMS Level 2 commissioning, and 200 km/h testing down to Rødbyhavn tunnel portal
+    status: upcoming
+description: >
+  <p><strong>Ringsted&ndash;Femern Banen</strong> is Denmark's flagship
+  <strong>115 km rail hinterland upgrade</strong> managed by
+  <strong>Banedanmark</strong> on behalf of <strong>A/S Femern Landanlæg</strong>,
+  converting the historic southern Zealand&ndash;Falster&ndash;Lolland railway
+  (formerly single-track and non-electrified south of Vordingborg) into a
+  continuous <strong>200 km/h, double-track, 25 kV AC electrified, ERTMS Level 2</strong>
+  mainline feeding directly into the Fehmarnbelt Tunnel portal at Rødbyhavn.</p>
+
+  <p>Alongside ~100 rebuilt road/rail bridges and upgraded stations (including
+  Ringsted, Næstved, Vordingborg, Nykøbing Falster, and the new Holeby/Rødby
+  corridor), the programme includes two critical water crossings in addition
+  to the New Storstrøm Bridge: a new double-track railway bridge over
+  <strong>Masnedsund</strong> near Vordingborg and the major expansion of
+  <strong>Kong Frederik IX's Bridge</strong> over Guldborgsund at Nykøbing
+  Falster (where new bascule spans were installed in late 2025 and physical
+  track works complete in late 2026). Denmark's domestic rail corridor is on
+  track to finish years ahead of Germany's rail approaches, delivering immediate
+  200 km/h electric commuter and regional gains for South Zealand, Falster,
+  and Lolland before international trains shift onto the tunnel.</p>
+tags:
+  - flagship
+  - mainline
+  - electrification
+  - ertms
+  - denmark
+  - 2027-2030
+related:
+  - new-storstrom-bridge
+  - copenhagen-ringsted-and-oresund-tie-in
+  - fehmarnbelt-immersed-tunnel
+  - fehmarnbelt-tunnel-rail-systems

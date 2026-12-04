@@ -1,0 +1,71 @@
+name: Copenhagen–Ringsted High-Speed Line & Øresund Rail Tie-In
+slug: copenhagen-ringsted-and-oresund-tie-in
+programme: fehmarnbelt-tunnel
+countries:
+  - denmark
+  - sweden
+type: mainline
+status: operational
+location: Copenhagen Central – Køge Nord – Ringsted & Copenhagen Airport / Øresund – Malmö
+contractor: Banedanmark (Copenhagen–Ringsted) & Øresundsbro Konsortiet
+date: 2026-04-30
+target_window: "Operational (completed 2019)"
+rank: 5
+sources:
+  - label: Sund & Bælt — Benefits of the Fehmarnbelt Link (ScanMed Corridor)
+    url: https://sundogbaelt.dk/en/road-and-rail-links/the-fehmarnbelt-link/benefits-of-the-link/
+  - label: Banedanmark — Ringsted–Femern Banen Connection
+    url: https://www.bane.dk/da/Borger/Baneprojekter/Ringsted_Femern-Banen
+  - label: Wikipedia — Fehmarnbelt Tunnel
+    url: https://en.wikipedia.org/wiki/Fehmarnbelt_tunnel
+specs:
+  length_km: 60
+  key_metrics:
+    - label: Copenhagen–Ringsted Line
+      value: "60 km · 250 km/h design speed · 25 kV AC · ERTMS · opened May 2019"
+    - label: Øresund Connection to Sweden
+      value: "Copenhagen–Malmö 35–40 min via Copenhagen Airport (Kastrup) & Øresund Bridge"
+    - label: Corridor Role
+      value: "Completed northern high-speed spine feeding Copenhagen, Malmö & Stockholm into Ringsted–Femern"
+milestones:
+  - date: "2000-07"
+    label: Øresund Fixed Link opens, integrating Copenhagen and Malmö into a single cross-border rail corridor
+    status: completed
+  - date: "2019-05"
+    label: 60 km Copenhagen–Ringsted high-speed railway (via Køge Nord) opens as Denmark's first 250 km/h line
+    status: completed
+  - date: "2023"
+    label: ERTMS Level 2 digital signalling commissioned on Copenhagen–Ringsted, unlocking 200+ km/h operations
+    status: completed
+  - date: "2032–2035"
+    label: Full integration with Ringsted–Femern, Fehmarnbelt Tunnel, and German rail approaches for 2h 30m Copenhagen–Hamburg & 3h 10m Malmö–Hamburg rail
+    status: upcoming
+description: >
+  <p>The northernmost Danish leg of the Fehmarnbelt rail axis is already built
+  and operational: the <strong>60 km Copenhagen&ndash;Ringsted High-Speed Line</strong>
+  (opened May 2019 via Køge Nord, electrified at 25 kV AC, and upgraded with
+  ERTMS Level 2 for 200&ndash;250 km/h running). By separating fast intercity
+  trains from congested suburban traffic on the old Roskilde line, it provides
+  the high-speed launchpad directly into
+  <a href="/projects/fehmarnbelt-tunnel/ringsted-femern-banen">Ringsted&ndash;Femern Banen</a>.</p>
+
+  <p>Equally critical is the eastern tie-in through <strong>Copenhagen Airport
+  (Kastrup)</strong> and across the <strong>Øresund Bridge</strong> to
+  <strong>Malmö</strong> (35&ndash;40 minutes from Copenhagen Central). That
+  already-functioning Scandinavian backbone ensures that cutting two hours off
+  Copenhagen&ndash;Hamburg immediately cascades northward into Sweden — bringing
+  <strong>Malmö&ndash;Hamburg down to ~3h 10m</strong> and accelerating
+  <strong>Stockholm&ndash;Hamburg</strong> day and night train services
+  (including SJ EuroNight and Snälltåget) by more than two hours once the
+  tunnel and German rail approaches open.</p>
+tags:
+  - mainline
+  - operational
+  - denmark
+  - sweden
+  - copenhagen
+  - oresund
+related:
+  - ringsted-femern-banen
+  - dsb-talgo-eurocity-fleet
+  - fehmarnbelt-immersed-tunnel

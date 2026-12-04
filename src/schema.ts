@@ -54,6 +54,14 @@ export const CountrySegmentSchema = z.object({
   url: z.string().url().optional(),
 });
 
+export const JourneyTimeSchema = z.object({
+  route: z.string(),
+  before: z.string(),
+  after: z.string(),
+  savings: z.string().optional(),
+  note: z.string().optional(),
+});
+
 export const BudgetSchema = z.object({
   amount: z.string(),
   currency: z.enum(['GBP', 'EUR', 'CHF', 'NOK', 'SEK', 'DKK', 'PLN', 'USD']).optional(),
@@ -104,6 +112,7 @@ export const ProgrammeSchema = z
     budget: BudgetSchema.optional(),
     funding: z.array(FundingSourceSchema).optional(),
     country_segments: z.array(CountrySegmentSchema).optional(),
+    journey_times: z.array(JourneyTimeSchema).optional(),
     description: z.string().optional(),
     contractors: z.array(ContractorSchema).optional(),
     people: z.array(PersonSchema).optional(),
@@ -195,6 +204,7 @@ export type Person = z.infer<typeof PersonSchema>;
 export type NewsItem = z.infer<typeof NewsItemSchema>;
 export type FundingSource = z.infer<typeof FundingSourceSchema>;
 export type CountrySegment = z.infer<typeof CountrySegmentSchema>;
+export type JourneyTime = z.infer<typeof JourneyTimeSchema>;
 export type ProjectType = z.infer<typeof ProjectTypeEnum>;
 export type ProjectStatus = z.infer<typeof ProjectStatusEnum>;
 export type ProgrammeStatus = z.infer<typeof ProgrammeStatusEnum>;

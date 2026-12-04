@@ -1,0 +1,284 @@
+name: Fehmarnbelt Fixed Link (Rail Corridor & Immersed Tunnel)
+slug: fehmarnbelt-tunnel
+url: https://femern.com/
+wikipedia: https://en.wikipedia.org/wiki/Fehmarnbelt_tunnel
+countries:
+  - denmark
+  - germany
+region: nordics
+sector: bridge-tunnel
+status: under-construction
+sponsor: Danish Ministry of Transport & German Federal Ministry for Digital and Transport (BMDV)
+operator: Femern A/S (Sund & Bælt) with Banedanmark (DK rail) & DB InfraGO AG (DE rail)
+announced: "2008"
+construction_start: "2020"
+target_opening: "2031–2032 (phased road); 2032–2035 (full international rail via German hinterland)"
+length_km: 18
+budget:
+  amount: "€7.4B / DKK 55.1B (tunnel); +€5.9B–€10.7B DE & ~€1.5B DK rail hinterland"
+  currency: EUR
+  price_base: "2015 prices for tunnel framework (~DKK 62.2B / €8.3B–€8.7B nominal)"
+  date: "2026-04"
+  note: "Coast-to-coast tunnel capped at DKK 55.1B (2015 prices, DKK 52.6B management budget) under Denmark's user-financed model; Danish rail landworks funded separately (~DKK 9B–11B+), while German federal rail hinterland (Lübeck–Puttgarden + Fehmarnsund Tunnel) escalated to €5.9B–€10.7B+."
+country_segments:
+  - country: denmark
+    length_km: 115
+    implementer: Femern A/S (tunnel) · Banedanmark & Vejdirektoratet (Ringsted–Femern rail & Storstrøm Bridge)
+    status: "1st tunnel element immersed May 7, 2026; New Storstrøm Bridge opens for rail Feb 1, 2027; Ringsted–Rødby 200 km/h electrification advancing"
+    target_opening: "2027 (Storstrøm rail) · 2031–2032 (tunnel stage 1)"
+    note: "Denmark finances the entire 18 km coast-to-coast tunnel (user-financed loans + EU CEF) and upgrades the 115 km Ringsted–Rødbyhavn double-track 25 kV AC ERTMS rail approach."
+    url: https://femern.com/
+  - country: germany
+    length_km: 88
+    implementer: DB InfraGO AG & DEGES (Lübeck–Puttgarden rail & Fehmarnsund Tunnel)
+    status: "Fehmarnsund Tunnel alliance contracts signed Nov 2025; public planning approvals & Fehmarn rail earthworks underway"
+    target_opening: "2032–2035 (critical path for full international rail)"
+    note: "Replaces the 1963 single-track Fehmarnsund Bridge with a 2.2 km immersed tunnel and electrifies/double-tracks 88 km Lübeck–Puttgarden (15 kV 16.7 Hz, 200 km/h)."
+    url: https://www.anbindung-fbq.de/
+journey_times:
+  - route: Rødbyhavn (DK) – Puttgarden (DE)
+    before: "~45 min ferry (+ boarding)"
+    after: "7 min"
+    savings: "~1h saved"
+    note: "Direct 200 km/h electric rail transit through the 18 km immersed tunnel, replacing the Scandlines train-ferry bottleneck."
+  - route: Copenhagen – Hamburg
+    before: "4h 40m – 4h 50m"
+    after: "~2h 30m"
+    savings: "−2h 10m"
+    note: "Eliminates the 160 km overland detour via Great Belt/Funen/Jutland (currently operated by DSB Talgo 230 EuroCity trains)."
+  - route: Copenhagen – Lübeck
+    before: "4h 30m+"
+    after: "~1h 45m – 1h 50m"
+    savings: "−2h 40m"
+    note: "Direct 200 km/h service via upgraded Ringsted–Femern Banen, Fehmarnbelt Tunnel, and Lübeck–Puttgarden line."
+  - route: Malmö – Hamburg
+    before: "5h 15m – 5h 30m"
+    after: "~3h 10m"
+    savings: "−2h 10m"
+    note: "Combines 35–40 min Øresund Bridge crossing with the direct 2h 30m Copenhagen–Hamburg corridor."
+  - route: Copenhagen – Berlin
+    before: "~7h 00m – 7h 30m"
+    after: "~4h 30m – 5h 00m"
+    savings: "−2h 15m"
+    note: "Via Hamburg (1h 45m ICE leg) or direct international EuroCity/ICE routings between the Danish and German capitals."
+  - route: Stockholm – Hamburg
+    before: "~10h 30m – 11h 30m"
+    after: "~8h 00m – 8h 45m"
+    savings: "−2h 10m"
+    note: "Major acceleration for Scandinavian day trains (SJ X2000 + EuroCity) and night trains (SJ EuroNight / Snälltåget) linking Sweden to Central Europe."
+  - route: Scandinavia – Germany Rail Freight
+    before: "160 km Jutland detour"
+    after: "Direct 2×/hr freight paths"
+    savings: "−160 km (~2h+)"
+    note: "Frees passenger capacity on Funen/Jutland and unlocks 2+ heavy electric freight trains per hour per direction on the TEN-T ScanMed axis."
+funding:
+  - source: Danish State-Guaranteed Loans (User-Financed Model)
+    amount: "DKK 55.1B (~€7.4B, 2015 prices)"
+    share: "Primary tunnel financing"
+    period: "2015–2060s repayment"
+    note: "Structured under Denmark's 2015 Construction Act; repaid via rail track access charges and road tolls collected by Sund & Bælt."
+    url: https://sundogbaelt.dk/en/about-us/finance-economics/construction-costs/finance-of-the-fehmarnbelt-link/
+  - source: EU Connecting Europe Facility (CEF) — TEN-T ScanMed Grants
+    amount: "€1.3B+ (~DKK 11B)"
+    share: "EU co-financing"
+    period: "2014–2027"
+    note: "Priority missing link on the EU Scandinavian–Mediterranean Corridor alongside the Brenner Base Tunnel."
+    url: https://femern.com/
+  - source: Danish State Rail Landworks (A/S Femern Landanlæg / Banedanmark)
+    amount: "~DKK 9B–11B+ (~€1.2B–€1.5B)"
+    share: "Danish public & rail funds"
+    period: "2015–2029"
+    note: "Finances Ringsted–Femern Banen (115 km double-tracking, 25 kV electrification, ERTMS) and the New Storstrøm Bridge."
+    url: https://www.bane.dk/da/Borger/Baneprojekter/Ringsted_Femern-Banen
+  - source: German Federal Transport Budget (BMDV / DB InfraGO / DEGES)
+    amount: "€5.9B–€10.7B+ (escalated est.)"
+    share: "German federal funds + EU CEF"
+    period: "2020–2035"
+    note: "Covers the 88 km Lübeck–Puttgarden 200 km/h double-track electrified upgrade and the ~2.2 km Fehmarnsund immersed tunnel."
+    url: https://www.anbindung-fbq.de/
+description: >
+  <p>The <strong>Fehmarnbelt Fixed Link</strong> (<em>Femern Bælt-forbindelsen</em>
+  / <em>Fehmarnbelt-Querung</em>) is an 18 km immersed rail-and-road tunnel
+  beneath the Fehmarn Belt strait connecting Lolland (Rødbyhavn, Denmark) and
+  Fehmarn (Puttgarden, Germany). While the tunnel carries a four-lane motorway
+  alongside its twin <strong>200 km/h electrified railway tubes</strong>, its
+  transformative European impact is overwhelmingly in <strong>intercity and
+  freight rail</strong>: closing the single largest maritime gap on the TEN-T
+  Scandinavian&ndash;Mediterranean Corridor, eliminating the <strong>160 km
+  overland detour</strong> via the Great Belt and Jutland, and slashing
+  <strong>Copenhagen&ndash;Hamburg</strong> rail travel time from nearly
+  <strong>4h 45m down to ~2h 30m</strong> (with a 7-minute undersea transit
+  instead of a 45-minute ferry).</p>
+
+  <p>The tunnel alone cannot deliver those journey times without a chain of
+  <strong>critical supporting rail projects on both sides of the strait</strong>.
+  On the <strong>Danish side</strong>, Banedanmark is finishing the 115 km
+  <a href="/projects/fehmarnbelt-tunnel/ringsted-femern-banen">Ringsted&ndash;Femern Banen</a>
+  upgrade (double-track, 25 kV AC electrification, ERTMS, 200 km/h) anchored by
+  the 4 km <a href="/projects/fehmarnbelt-tunnel/new-storstrom-bridge">New Storstrøm Bridge</a>
+  (opening for rail traffic on <strong>February 1, 2027</strong> after the
+  final train crossed the 1937 bridge on December 2, 2026) and tying into the
+  already-operational 250 km/h Copenhagen&ndash;Ringsted line and Øresund link
+  to Sweden. Meanwhile, DSB has already launched 492-seat
+  <a href="/projects/fehmarnbelt-tunnel/dsb-talgo-eurocity-fleet">Talgo 230 EuroCity</a>
+  trains with dual-voltage Vectron locomotives on Copenhagen&ndash;Hamburg.</p>
+
+  <p>On the <strong>German side</strong>, however, hinterland rail infrastructure
+  has become the decisive critical path. DB InfraGO AG and DEGES must replace
+  the heritage-listed 1963 single-track Fehmarnsund Bridge with the new 2.2 km
+  <a href="/projects/fehmarnbelt-tunnel/fehmarnsund-tunnel">Fehmarnsund Immersed Tunnel</a>
+  (alliance contracts signed November 2025, ~6.5 years construction) and
+  rebuild/electrify the 88 km
+  <a href="/projects/fehmarnbelt-tunnel/lubeck-puttgarden-hinterland-rail">Lübeck&ndash;Puttgarden</a>
+  corridor to 200 km/h double track (15 kV 16.7 Hz AC, with a voltage system
+  separation point south of Puttgarden). Following a ~2-year delay to the
+  custom immersion vessel <em>IVY</em> — which finally immersed the first
+  217 m, 73,500-tonne tunnel element on <strong>May 7, 2026</strong> — and
+  Germany's July 2025 confirmation that rail approaches will miss 2029, Sund &amp;
+  Bælt announced on <strong>May 17, 2026</strong> that the tunnel will open in
+  <strong>two stages</strong>: road first (~2031&ndash;2032), and full
+  international rail once German hinterland facilities complete
+  (<strong>2032&ndash;2035</strong>).</p>
+contractors:
+  - name: Femern Link Contractors (FLC)
+    role: Main Immersed Tunnel, Factory, Portals & Ramps Design-Build
+    countries:
+      - denmark
+      - germany
+    members:
+      - VINCI Construction Grands Projets
+      - Per Aarsleff Holding
+      - Wayss & Freytag Ingenieurbau
+      - Max Bögl Stiftung & Co.
+      - CFE
+      - Solétanche Bachy International
+      - BAM Infra & BAM International
+      - Dredging International (DEME)
+    section: 79 standard 217 m elements + 10 special elements, Rødbyhavn factory, Danish & German portals
+    contract_value: "~€4.0B+"
+    url: https://femernlinkcontractors.com/get-a-feeling-of-one-of-europes-biggest-projects/
+  - name: Fehmarn Belt Contractors (FBC)
+    role: Tunnel Trench Dredging, Marine Works & Reclamation (TDR)
+    countries:
+      - denmark
+      - germany
+    members:
+      - Royal Boskalis Westminster
+      - Van Oord
+    section: 16 km seabed trench dredging, work harbours & land reclamation
+    contract_value: "~€600M+"
+    url: https://femern.com/
+  - name: Femern Systems Contractor (FSC / SICE–Cobra)
+    role: Tunnel Mechanical & Electrical Installations (TEM)
+    countries:
+      - denmark
+      - germany
+    members:
+      - SICE
+      - Cobra Instalaciones y Servicios (VINCI)
+    section: Ventilation, lighting, power supply, safety & control automation across all 5 tunnel tubes
+    contract_value: "DKK 4B+ (~€535M)"
+    url: https://femern.com/
+  - name: Fehmarnsund Tunnel Alliance (VP 1–7)
+    role: German Fehmarnsund Immersed Tunnel & Approaches Alliance
+    country: germany
+    members:
+      - STRABAG AG
+      - Ed. Züblin AG
+      - Johann Bunte Bauunternehmung
+      - Eiffage Infra-Nordwest GmbH
+      - Wayss & Freytag
+    section: ~2.2 km combined double-track rail & road immersed tunnel replacing 1963 Fehmarnsund Bridge
+    contract_value: "~€850M–€1.8B+"
+    url: https://eiffage-infra.de/swe/activities/detail/default-b051ba7d2c7f8b036f3b13101ec89318-1206/
+  - name: Storstrøm Bridge Joint Venture (SBJV)
+    role: New Storstrøm Bridge Design-Build
+    country: denmark
+    members:
+      - Itinera S.p.A.
+      - Condotte
+      - Grandi Lavori Fincosit
+    section: ~4 km Queen Margrethe II's Bridge carrying 200 km/h double-track rail across Storstrømmen
+    url: https://www.vejdirektoratet.dk/vejprojekter/storstroemsbroen
+  - name: Aarsleff Rail – Siemens Mobility & Banedanmark Contractors
+    role: Danish Corridor Electrification, Track & Bridge Upgrades
+    country: denmark
+    members:
+      - Aarsleff Rail
+      - Siemens Mobility
+    section: Ringsted–Femern Banen 25 kV AC electrification, double-tracking, Masnedsund & Kong Frederik IX's Bridge
+    url: https://www.bane.dk/da/Borger/Baneprojekter/Ringsted_Femern-Banen
+people:
+  - name: Mikkel Hemmingsen
+    role: Chief Executive Officer, Sund & Bælt Holding A/S
+    urls:
+      - label: Sund & Bælt Management Board
+        url: https://sundogbaelt.dk/en/about-us/organisation-management/sund-baelt-holding-as/management-board/
+    description: >
+      <p>Chief Executive Officer of Danish state-owned infrastructure holding
+      company Sund &amp; Bælt (parent of Femern A/S), overseeing financing,
+      executive negotiations with Femern Link Contractors, and the May 2026
+      strategic shift to a two-stage opening for the Fehmarnbelt Fixed Link.</p>
+  - name: Guy Taylor
+    role: Project Director, Fehmarnbelt Tunnel — Femern A/S (appointed Nov 2025)
+    formerly: International major tunnelling leadership across >100 km of global tunnel projects
+    urls:
+      - label: Femern A/S Appointment Release
+        url: https://femern.com/da/presse/nyheder/ny-projektdirektor-for-femern-baelt-projektet/
+    description: >
+      <p>British tunnelling veteran appointed Project Director of Femern A/S on
+      November 1, 2025 (succeeding Henrik Vincentsen) to strengthen
+      multinational contractor management and steer immersed tunnel element
+      installation using vessel <em>IVY</em>.</p>
+  - name: Janne Dyrlev
+    role: Chief Financial Officer, Sund & Bælt & Administrative CEO, Femern A/S
+    urls:
+      - label: Sund & Bælt Management Board
+        url: https://sundogbaelt.dk/en/about-us/organisation-management/sund-baelt-holding-as/management-board/
+    description: >
+      <p>Chief Financial Officer of Sund &amp; Bælt who also assumed formal
+      administrative CEO duties for Femern A/S during the late-2025 leadership
+      restructuring, managing the DKK 55.1B (2015 prices) user-financed capital
+      structure and EU CEF grant alignment.</p>
+news:
+  - title: "Final Train Crosses 1937 Storstrøm Bridge; New Queen Margrethe II's Bridge Set to Open for Rail Traffic on February 1, 2027"
+    url: https://via.ritzau.dk/pressemeddelelse/15305292/abning-for-jernbanetrafik-pa-dronning-margrethe-iis-bro?publisherId=13559844&lang=da
+    source: Vejdirektoratet / Banedanmark (Ritzau)
+    date: 2026-11-25
+  - title: "Immersion of First Special Tunnel Element Paused to Repair Superficial GINA Rubber Gasket Damage on Preceding Element"
+    url: https://femern.com/press/news/immersion-of-special-element-postponed/
+    source: Femern A/S
+    date: 2026-11-13
+  - title: "New Phase in the Fehmarnbelt Project Following First Standard Tunnel Element Immersion Off Rødbyhavn (May 7, 2026)"
+    url: https://sundogbaelt.dk/en/news-press/news/2026/new-phase-in-the-fehmarnbelt-project/
+    source: Sund & Bælt
+    date: 2026-06-15
+  - title: "Sund & Bælt Announces Fehmarnbelt Tunnel Will Open in Two Stages — Road First, Railway Later Once German Rail Hinterland Completes"
+    url: https://femern.com/press/news/the-fehmarnbelt-tunnel-will-open-in-two-stages/
+    source: Femern A/S
+    date: 2026-05-17
+  - title: "Femern A/S Confirms 2029 Opening No Longer Realistic Amid 2-Year IVY Immersion Vessel Delay; 15 Tunnel Elements Cast (2.7 km)"
+    url: https://femern.com/press/news/preparations-underway-for-immersing-tunnel-elements-into-the-fehmarnbelt/
+    source: Femern A/S
+    date: 2026-01-21
+  - title: "DB InfraGO & DEGES Sign Fehmarnsund Tunnel Alliance Contracts With STRABAG, Züblin, Bunte & Eiffage for 2.2 km Combined Rail-Road Tunnel"
+    url: https://eiffage-infra.de/swe/activities/detail/default-b051ba7d2c7f8b036f3b13101ec89318-1206/
+    source: Eiffage Infra-Nordwest / DB InfraGO
+    date: 2025-11-21
+  - title: "Femern A/S Appoints British Tunnelling Specialist Guy Taylor as Project Director Succeeding Henrik Vincentsen"
+    url: https://femern.com/da/presse/nyheder/ny-projektdirektor-for-femern-baelt-projektet/
+    source: Femern A/S
+    date: 2025-10-31
+  - title: "German Federal Railway Authority (EBA) Opens Public Plan-Approval Display for Fehmarnsund Tunnel Crossing"
+    url: https://www.anbindung-fbq.de/aktuelles/aktuelle-meldungen/detail/planungen-fuer-die-fehmarnsundquerung-ab-28-juli-2025-digital-einsehbar.html
+    source: DB InfraGO (anbindung-fbq.de)
+    date: 2025-07-28
+tags:
+  - immersed-tunnel
+  - high-speed-rail
+  - cross-border
+  - denmark
+  - germany
+  - scanmed
+  - ten-t
+  - 2027-2030

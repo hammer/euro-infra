@@ -1,0 +1,83 @@
+name: Fehmarnbelt Tunnel Rail Systems, Electrification & Voltage Interface
+slug: fehmarnbelt-tunnel-rail-systems
+programme: fehmarnbelt-tunnel
+countries:
+  - denmark
+  - germany
+type: rail-systems
+status: under-construction
+location: Fehmarnbelt Tunnel Tubes & Puttgarden Voltage Separation Point (DK / DE)
+contractor: Femern Systems Contractor (SICE & Cobra / VINCI, TEM); TTC track/catenary tender realigned for phased rail opening
+date: 2026-05-17
+target_window: "2027–2034"
+flagship: true
+rank: 2
+sources:
+  - label: Femern A/S — Tunnel Will Open in Two Stages (May 2026)
+    url: https://femern.com/press/news/the-fehmarnbelt-tunnel-will-open-in-two-stages/
+  - label: Femern A/S — Prequalification for Railway Track & Catenary (TTC)
+    url: https://femern.com/press/news/prequalification-for-railway/
+  - label: Wikipedia — Fehmarnbelt Tunnel
+    url: https://en.wikipedia.org/wiki/Fehmarnbelt_tunnel
+specs:
+  length_km: 18
+  cost: "DKK 4B+ (~€535M) TEM contract + ~DKK 1.5B (~€200M) est. TTC track & catenary"
+  key_metrics:
+    - label: Tunnel Traction Power
+      value: "25 kV 50 Hz AC (Danish standard throughout the 18 km tunnel)"
+    - label: Voltage System Separation
+      value: "25 kV 50 Hz (DK) ↔ 15 kV 16.7 Hz (DE) neutral section south of Puttgarden portal"
+    - label: Signalling & Control
+      value: "ERTMS / ETCS Level 2 interoperability across DK–DE boundary"
+    - label: Railway Design Speed
+      value: "200 km/h slab track & overhead rigid/catenary conductor rail"
+milestones:
+  - date: "2022–2023"
+    label: DKK 4B+ (~€535M) Tunnel Mechanical & Electrical (TEM) contract awarded to SICE–Cobra (Femern Systems Contractor)
+    status: completed
+  - date: "2023-06"
+    label: Four international consortia prequalified for ~DKK 1.5B Tunnel Track & Catenary (TTC) package (Aarsleff–Rhomberg, ACSA–Cobra, PORR, TSO–Swietelsky)
+    status: completed
+  - date: "2025–2026"
+    label: TTC track & catenary procurement realigned/re-sequenced following IVY immersion delays and two-stage opening strategy
+    status: in-progress
+  - date: "2028–2033"
+    label: Installation of 200 km/h slab track, 25 kV AC traction power, ventilation, safety systems, and ERTMS inside rail tubes
+    status: upcoming
+  - date: "2032–2035"
+    label: Cross-border multi-system dynamic testing and Puttgarden 25 kV / 15 kV voltage transition commissioning
+    status: upcoming
+description: >
+  <p>Making the 18 km immersed concrete shell into a <strong>200 km/h
+  cross-border railway</strong> requires bridging two historically incompatible
+  national rail architectures. Inside the twin rail tubes, Denmark's
+  <strong>25 kV 50 Hz AC</strong> traction standard and <strong>ERTMS Level 2</strong>
+  digital signalling extend all the way across the strait to a dedicated
+  <strong>voltage system separation point (<em>Systemtrennstelle</em>)</strong>
+  located on German soil just south of the Puttgarden portal, where trains
+  transition seamlessly on the move into Germany's <strong>15 kV 16.7 Hz AC</strong>
+  network.</p>
+
+  <p>Tunnel-wide mechanical, electrical, ventilation, fire-life-safety, and
+  SCADA systems (the <strong>TEM</strong> package, valued at over <strong>DKK 4B
+  / ~€535M</strong>) are delivered by <strong>Femern Systems Contractor
+  (SICE &amp; Cobra IS / VINCI)</strong>. For the dedicated <strong>Tunnel Track
+  and Catenary (TTC)</strong> package (~DKK 1.5B / €200M), Femern A/S initially
+  prequalified four consortia in June 2023 (Aarsleff Rail–Rhomberg,
+  ACSA–Cobra, PORR, and TSO–Swietelsky) before pausing and realigning the rail
+  fit-out tender to synchronize with the <strong>May 2026 two-stage opening
+  decision</strong>, ensuring rail systems are commissioned alongside the
+  German hinterland rail corridor rather than sitting idle.</p>
+tags:
+  - flagship
+  - rail-systems
+  - power
+  - ertms
+  - cross-border
+  - denmark
+  - germany
+related:
+  - fehmarnbelt-immersed-tunnel
+  - ringsted-femern-banen
+  - lubeck-puttgarden-hinterland-rail
+  - dsb-talgo-eurocity-fleet

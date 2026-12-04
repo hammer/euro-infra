@@ -1,0 +1,100 @@
+name: Fehmarnbelt Immersed Rail & Road Tunnel (18 km)
+slug: fehmarnbelt-immersed-tunnel
+programme: fehmarnbelt-tunnel
+countries:
+  - denmark
+  - germany
+type: tunnel
+status: under-construction
+location: Rødbyhavn (Lolland, Denmark) – Puttgarden (Fehmarn, Germany)
+contractor: "Femern Link Contractors (FLC: VINCI, Per Aarsleff, Wayss & Freytag, Max Bögl, CFE, Solétanche Bachy, BAM, DEME) & FBC (Boskalis, Van Oord)"
+date: 2026-11-13
+target_window: "2026–2035"
+flagship: true
+rank: 1
+sources:
+  - label: Femern A/S — Tunnel Will Open in Two Stages (May 2026)
+    url: https://femern.com/press/news/the-fehmarnbelt-tunnel-will-open-in-two-stages/
+  - label: Sund & Bælt — New Phase Following First Element Immersion (Jun 2026)
+    url: https://sundogbaelt.dk/en/news-press/news/2026/new-phase-in-the-fehmarnbelt-project/
+  - label: Femern A/S — Special Element Immersion Paused for GINA Seal Repair (Nov 2026)
+    url: https://femern.com/press/news/immersion-of-special-element-postponed/
+  - label: Wikipedia — Fehmarnbelt Tunnel
+    url: https://en.wikipedia.org/wiki/Fehmarnbelt_tunnel
+specs:
+  length_km: 18
+  cost: "DKK 55.1B / €7.4B framework (2015 prices; ~DKK 62.2B / €8.3B–€8.7B nominal)"
+  key_metrics:
+    - label: Rail Tubes & Speed
+      value: "2 electrified 1,435 mm rail tubes · 200 km/h · 7-minute crossing"
+    - label: Precast Elements
+      value: "79 standard elements (217 m, 73,500 t each) + 10 special elements (85.7 m)"
+    - label: Cross-Section & Depth
+      value: "42.2 m wide × 8.9 m high · up to 40 m below Baltic Sea surface"
+    - label: Rail Capacity
+      value: "Up to 1 passenger train + 2 heavy freight trains per direction per hour"
+milestones:
+  - date: "2020-07"
+    label: Construction officially commences on Danish side at Rødbyhavn work harbour and tunnel element factory
+    status: completed
+  - date: "2023–2025"
+    label: 16 km seabed trench dredged by FBC (Boskalis & Van Oord); first tunnel elements cast on six production lines at Rødbyhavn
+    status: completed
+  - date: "2026-01"
+    label: 15 tunnel elements cast (2.7 km); Femern A/S confirms 2029 opening no longer realistic due to ~2-year IVY immersion vessel delay
+    status: completed
+  - date: "2026-04"
+    label: Custom twin immersion pontoon IVY passes final Danish Maritime Authority technical approval
+    status: completed
+  - date: "2026-05"
+    label: First 217 m, 73,500-tonne standard tunnel element immersed off Rødbyhavn (May 7); Sund & Bælt announces two-stage opening (May 17)
+    status: completed
+  - date: "2026-11"
+    label: Immersion of fifth element (first special technical-basement element) paused briefly to repair superficial GINA rubber gasket damage
+    status: in-progress
+  - date: "2026–2030"
+    label: Continuous casting and seabed immersion of remaining standard and special elements across the 18 km strait
+    status: in-progress
+  - date: "2031–2032"
+    label: Stage 1 opening (road motorway tubes prioritised while German rail hinterland finishes)
+    status: upcoming
+  - date: "2032–2035"
+    label: Stage 2 opening — full 200 km/h international passenger and freight rail service once German Fehmarnsund & Lübeck–Puttgarden links open
+    status: upcoming
+description: >
+  <p>The <strong>18 km Fehmarnbelt Immersed Tunnel</strong> will be the world's
+  longest immersed rail-and-road tunnel, assembled from <strong>79 standard
+  precast concrete elements</strong> (each 217 m long, 42.2 m wide, 8.9 m high,
+  and weighing 73,500 tonnes) plus <strong>10 shorter special elements</strong>
+  (85.7 m long with lower-level basements for mechanical and electrical plant)
+  cast in a purpose-built mega-factory at Rødbyhavn on Lolland and lowered
+  into a dredged Baltic seabed trench up to 40 m deep.</p>
+
+  <p>From a railway standpoint, the tunnel's two dedicated <strong>200 km/h
+  electrified 1,435 mm rail tubes</strong> (separated from the motorway tubes
+  and backed by a central emergency gallery) turn a 45-minute ferry or 160 km
+  Jutland rail detour into a <strong>7-minute undersea transit</strong>. After
+  a nearly two-year delay securing technical and maritime certification for
+  the bespoke immersion pontoon <em>IVY</em>, FLC immersed the first standard
+  element off Rødbyhavn on <strong>May 7, 2026</strong>, though immersion of
+  the fifth element (first special element) was temporarily paused in
+  <strong>November 2026</strong> to repair superficial damage on a preceding
+  GINA watertight rubber gasket. Following Germany's confirmation that its
+  hinterland rail links would miss 2029, Sund &amp; Bælt (led by
+  <a href="/people/mikkel-hemmingsen">Mikkel Hemmingsen</a> and Femern A/S
+  Project Director <a href="/people/guy-taylor">Guy Taylor</a>) announced on
+  <strong>May 17, 2026</strong> that the link will open in <strong>two
+  stages</strong> — road first (~2031&ndash;2032), and rail once German land
+  approaches are operational (<strong>2032&ndash;2035</strong>).</p>
+tags:
+  - flagship
+  - tunnel
+  - cross-border
+  - denmark
+  - germany
+  - 2027-2030
+related:
+  - fehmarnbelt-tunnel-rail-systems
+  - ringsted-femern-banen
+  - fehmarnsund-tunnel
+  - lubeck-puttgarden-hinterland-rail

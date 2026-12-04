@@ -1,0 +1,76 @@
+name: New Storstrøm Bridge (Queen Margrethe II's Bridge)
+slug: new-storstrom-bridge
+programme: fehmarnbelt-tunnel
+country: denmark
+type: bridge
+status: fit-out
+location: Storstrømmen Strait (Masnedø / Vordingborg – Falster), Denmark
+contractor: "Storstrøm Bridge Joint Venture (SBJV: Itinera, Condotte, Grandi Lavori Fincosit) for Vejdirektoratet & Banedanmark"
+date: 2026-12-02
+target_window: "2026–2027"
+flagship: true
+rank: 4
+sources:
+  - label: Vejdirektoratet / Banedanmark — Rail Opening on Queen Margrethe II's Bridge Set for Feb 1, 2027 (Nov 25, 2026)
+    url: https://via.ritzau.dk/pressemeddelelse/15305292/abning-for-jernbanetrafik-pa-dronning-margrethe-iis-bro?publisherId=13559844&lang=da
+  - label: Vejdirektoratet — Storstrøm Bridge Official Project Portal
+    url: https://www.vejdirektoratet.dk/vejprojekter/storstroemsbroen
+  - label: Wikipedia — Fehmarnbelt Tunnel
+    url: https://en.wikipedia.org/wiki/Fehmarnbelt_tunnel
+specs:
+  length_km: 4
+  key_metrics:
+    - label: Rail Capacity
+      value: "2 electrified 200 km/h rail tracks (replacing 1937 single-track bottleneck)"
+    - label: Road & Active Travel
+      value: "Opened to road, pedestrians & cyclists on March 23, 2026 (inaugurated Jun 6, 2026)"
+    - label: Rail Commissioning
+      value: "February 1, 2027 (single track initially, double track later in 2027)"
+    - label: Legacy Bridge Retirement
+      value: "Final train crossed the 1937 Storstrøm Bridge on December 2, 2026"
+milestones:
+  - date: "2018-09"
+    label: Construction officially starts on Denmark's third-longest bridge (~4 km cable-stayed & viaduct crossing)
+    status: completed
+  - date: "2026-03"
+    label: Queen Margrethe II's Bridge opens to road, pedestrian, and cycle traffic (March 23; formal inauguration June 6, 2026)
+    status: completed
+  - date: "2026-12"
+    label: Final train crosses the historic 1937 single-track Storstrøm Bridge (December 2); rail-bus replacement begins Dec 3 during ERTMS cutover
+    status: completed
+  - date: "2027-02"
+    label: Scheduled rail opening (February 1, 2027) following Trafikstyrelsen safety & digital signalling approvals (initially single track)
+    status: upcoming
+  - date: "2027"
+    label: Full double-track 200 km/h electrified operation commissioned on the new bridge
+    status: upcoming
+description: >
+  <p>The <strong>New Storstrøm Bridge</strong> — officially inaugurated as
+  <strong>Queen Margrethe II's Bridge (<em>Dronning Margrethe II's Bro</em>)</strong>
+  — is a ~4 km cable-stayed and concrete viaduct crossing linking Zealand
+  (Masnedø) and Falster, replacing the structurally fatigued 1937 single-track
+  Storstrøm Bridge that would otherwise choke international rail traffic to
+  and from the Fehmarnbelt Tunnel. Designed for <strong>double-track electrified
+  rail at up to 200 km/h</strong> alongside a two-lane regional road and
+  cycleway, it is Denmark's third-longest bridge.</p>
+
+  <p>Road and cycle traffic opened on <strong>March 23, 2026</strong> (with
+  formal royal inauguration on June 6, 2026). On the rail side, the final
+  passenger train crossed the 1937 bridge on <strong>December 2, 2026</strong>,
+  as digital ERTMS signalling changes retired the old structure. After
+  contractor delays in delivering final safety documentation for the Danish
+  Transport Authority (<em>Trafikstyrelsen</em>) pushed rail commissioning from
+  December 13, 2026 by seven weeks (bridged by rail replacement buses between
+  Vordingborg and Nykøbing Falster), the new bridge is scheduled to open for
+  <strong>rail traffic on February 1, 2027</strong> — removing the single
+  largest structural bottleneck on the Danish hinterland corridor.</p>
+tags:
+  - flagship
+  - bridge
+  - denmark
+  - storstrom
+  - 2027-2030
+related:
+  - ringsted-femern-banen
+  - fehmarnbelt-immersed-tunnel
+  - fehmarnsund-tunnel

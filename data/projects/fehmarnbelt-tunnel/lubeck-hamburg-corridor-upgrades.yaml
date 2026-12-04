@@ -1,0 +1,64 @@
+name: Lübeck–Hamburg Rail Corridor & Hamburg Node Capacity Upgrades
+slug: lubeck-hamburg-corridor-upgrades
+programme: fehmarnbelt-tunnel
+country: germany
+type: junction
+status: planned
+location: Lübeck Hbf – Bad Oldesloe – Hamburg Hbf / Maschen Freight Node, Germany
+contractor: DB InfraGO AG (corridor capacity, speed & ETCS modernisation)
+date: 2026-05-17
+target_window: "2027–2035"
+rank: 8
+sources:
+  - label: DB InfraGO — Fehmarnbelt Rail Hinterland Programme Overview
+    url: https://www.anbindung-fbq.de/
+  - label: Wikipedia — Fehmarnbelt Tunnel (Railway Axis Fehmarn Belt)
+    url: https://en.wikipedia.org/wiki/Fehmarnbelt_tunnel
+specs:
+  length_km: 63
+  key_metrics:
+    - label: Existing Baseline
+      value: "63 km double-track electrified (15 kV AC) · 37–45 min Lübeck–Hamburg"
+    - label: Target Speed & Signalling
+      value: "Upgrades toward 200 km/h line speed & ETCS integration"
+    - label: Node Bottleneck
+      value: "Hamburg Hbf & freight routing toward Maschen Marshalling Yard (Europe's largest)"
+milestones:
+  - date: "2008"
+    label: Lübeck–Hamburg line fully electrified at 15 kV 16.7 Hz AC
+    status: completed
+  - date: "2025–2026"
+    label: Planning continues for speed upgrades, freight overtaking loops, and Hamburg metropolitan node de-bottlenecking
+    status: in-progress
+  - date: "2027–2035"
+    label: Track, ETCS signalling, and junction capacity upgrades timed for full Fehmarnbelt rail opening (hourly EuroCity + 2 freight trains/hr)
+    status: upcoming
+description: >
+  <p>The <strong>63 km Lübeck&ndash;Hamburg railway</strong> is already a busy
+  double-track, 15 kV AC electrified corridor carrying frequent regional
+  express trains in 37&ndash;45 minutes. Once the Fehmarnbelt Tunnel and the
+  Lübeck&ndash;Puttgarden hinterland open, however, this southern approach must
+  absorb a major surge of international traffic: hourly <strong>200 km/h
+  Copenhagen&ndash;Hamburg EuroCity/ICE services</strong>, direct trains from
+  Malmö and Stockholm, and up to <strong>two heavy 740 m–835 m electric freight
+  trains per hour in each direction</strong> bound for Hamburg's Maschen
+  marshalling yard and Central Europe.</p>
+
+  <p>Without targeted line-speed upgrades (toward 200 km/h), digital
+  <strong>ETCS</strong> capacity enhancements, freight passing loops, and
+  junction relief entering chronically congested <strong>Hamburg
+  Hauptbahnhof</strong>, delays on the southern approach would erode the
+  promised <strong>2h 30m Copenhagen&ndash;Hamburg</strong> timetable and
+  constrain Scandinavia&ndash;Germany freight growth. These node and corridor
+  works therefore form the final southern link required to realize the full
+  Fehmarnbelt rail timetable.</p>
+tags:
+  - junction
+  - mainline
+  - germany
+  - hamburg
+  - lubeck
+related:
+  - lubeck-puttgarden-hinterland-rail
+  - fehmarnsund-tunnel
+  - dsb-talgo-eurocity-fleet
