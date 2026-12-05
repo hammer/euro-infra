@@ -3,6 +3,7 @@ import Layout from '../components/Layout.astro';
 import StatusBadge from '../components/StatusBadge.astro';
 import TypeBadge from '../components/TypeBadge.astro';
 import CountryBadges from '../components/CountryBadges.astro';
+import EuropeInfraMap from '../components/EuropeInfraMap.astro';
 import { getProgrammes, getProjects } from '../data/loader';
 import {
   COUNTRY_LABELS,
@@ -54,6 +55,8 @@ const progNameMap = new Map(programmes.map((p) => [p.slug, p.name]));
     </div>
   </section>
 
+  <EuropeInfraMap programmes={programmes} projects={projects} />
+
   <div class="section-header">
     <h2>Tracked Programmes</h2>
     <span class="muted" style="font-size:0.84rem;">Click a programme for corridor overview, contractors, leadership, and news</span>
@@ -78,6 +81,7 @@ const progNameMap = new Map(programmes.map((p) => [p.slug, p.name]));
         const countryText = formatCountries(p.countries);
         return (
           <tr
+            data-slug={p.slug}
             data-name={p.name.toLowerCase()}
             data-country={countryText.toLowerCase()}
             data-sector={p.sector}
@@ -225,6 +229,10 @@ const progNameMap = new Map(programmes.map((p) => [p.slug, p.name]));
   }
   .row-title:hover {
     color: var(--accent);
+  }
+  :global(#programmes-table tbody tr.map-row-highlight) {
+    background: #eff6ff;
+    box-shadow: inset 3px 0 0 var(--accent);
   }
 </style>
 

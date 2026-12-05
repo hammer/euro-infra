@@ -1,0 +1,1029 @@
+---
+import { EUROPE_COUNTRIES, MAP_VIEWBOX, projectLonLat } from '../data/europeBaseMap';
+import {
+  PROGRAMME_MAP_SPECS,
+  MOUNTAIN_RANGES,
+  SEA_LABELS,
+  corridorToPath,
+  leaderPath,
+  type ProgrammeMapSpec,
+} from '../data/mapData';
+import type { LoadedProgramme, LoadedProject } from '../data/loader';
+import { STATUS_LABELS, formatCountryCodes } from '../utils';
+
+interface Props {
+  programmes: LoadedProgramme[];
+  projects: LoadedProject[];
+}
+
+const { programmes, projects } = Astro.props;
+
+const programmeBySlug = new Map(programmes.map((p) => [p.slug, p]));
+const trackedCountryKeys = new Set(programmes.flatMap((p) => p.countries));
+// Also softly tint cross-border destination countries where tracked works extend (AT, CZ)
+const workCountryKeys = new Set(projects.flatMap((p) => p.countries));
+
+// Build enriched items linking map geometry with live YAML programme & flagship work data
+const mapItems = PROGRAMME_MAP_SPECS.map((spec) => {
+  const prog = programmeBySlug.get(spec.slug);
+  if (!prog) return null;
+  const progWorks = projects.filter((w) => w.programmeSlugs.includes(spec.slug));
+  const topWorks = progWorks
+    .filter((w) => w.flagship)
+    .slice(0, 3);
+  const displayWorks = topWorks.length > 0 ? topWorks : progWorks.slice(0, 3);
+  const topJourney = prog.journey_times?.[0];
+  const leader = leaderPath(spec);
+
+  return {
+    spec,
+    prog,
+    workCount: progWorks.length,
+    countryCodes: formatCountryCodes(prog.countries),
+    statusLabel: STATUS_LABELS[prog.status] ?? prog.status,
+    budget: prog.budget?.amount ?? '—',
+    targetOpening: prog.target_opening ?? '—',
+    topJourney: topJourney
+      ? `${topJourney.route}: ${topJourney.before} → ${topJourney.after}`
+      : null,
+    displayWorks: displayWorks.map((w) => ({
+      name: w.name,
+      href: `/projects/${w.primaryProgramme}/${w.slug}`,
+      status: STATUS_LABELS[w.status] ?? w.status,
+    })),
+    leader,
+  };
+}).filter((item): item is NonNullable<typeof item> => item !== null);
+
+// Pre-project subtle graticule lines (every 10° lon, every 5° lat)
+const latGraticules = [45, 50, 55, 60].map((lat) => {
+  const pts: string[] = [];
+  for (let lon = -12; lon <= 32; lon += 2) {
+    const [x, y] = projectLonLat(lon, lat);
+    pts.push(`${pts.length === 0 ? 'M' : 'L'}${x},${y}`);
+  }
+  return pts.join(' ');
+});
+
+const lonGraticules = [-10, 0, 10, 20, 30].map((lon) => {
+  const pts: string[] = [];
+  for (let lat = 38; lat <= 64; lat += 2) {
+    const [x, y] = projectLonLat(lon, lat);
+    pts.push(`${pts.length === 0 ? 'M' : 'L'}${x},${y}`);
+  }
+  return pts.join(' ');
+});
+
+const statusColorMap: Record<string, string> = {
+  'under-construction': '#d97706',
+  operational: '#047857',
+  'partial-operation': '#0d9488',
+  planned: '#6b7280',
+  paused: '#9ca3af',
+  cancelled: '#991b1b',
+};
+
+const inspectorPayload = Object.fromEntries(
+  mapItems.map((item) => [
+    item.spec.slug,
+    {
+      slug: item.spec.slug,
+      name: item.prog.name,
+      shortName: item.spec.shortName,
+      href: `/programmes/${item.spec.slug}`,
+      accent: item.spec.accent,
+      countryCodes: item.countryCodes,
+      statusLabel: item.statusLabel,
+      statusColor: statusColorMap[item.prog.status] ?? '#1d4ed8',
+      budget: item.budget,
+      workCount: item.workCount,
+      targetOpening: item.targetOpening,
+      topJourney: item.topJourney,
+      works: item.displayWorks,
+    },
+  ])
+);
+---
+
+<section class="atlas-section" aria-label="Geographic map of tracked European infrastructure programmes">
+  <div class="section-header atlas-header">
+    <div>
+      <h2>European Corridor Atlas</h2>
+      <p class="atlas-sub">
+        Click any illustrated programme medallion or rail corridor to view full budgets, civil works, and delivery milestones.
+      </p>
+    </div>
+    <div class="atlas-legend" aria-label="Map legend">
+      <span class="legend-item">
+        <svg width="22" height="10" viewBox="0 0 22 10" aria-hidden="true">
+          <line x1="1" y1="5" x2="21" y2="5" stroke="#1d4ed8" stroke-width="2.6" stroke-linecap="round" />
+        </svg>
+        Surface / Mainline
+      </span>
+      <span class="legend-item">
+        <svg width="22" height="10" viewBox="0 0 22 10" aria-hidden="true">
+          <line x1="1" y1="5" x2="21" y2="5" stroke="#4f46e5" stroke-width="2.6" stroke-dasharray="4 3" stroke-linecap="round" />
+        </svg>
+        Base / Undersea Tunnel
+      </span>
+      <span class="legend-item">
+        <span class="legend-swatch-tracked" aria-hidden="true"></span>
+        Tracked Countries
+      </span>
+    </div>
+  </div>
+
+  <div class="atlas-card" id="euro-atlas">
+    <div class="atlas-stage">
+      <svg
+        class="atlas-svg"
+        viewBox={`0 0 ${MAP_VIEWBOX.width} ${MAP_VIEWBOX.height}`}
+        role="img"
+        aria-label="Illustrated geographic map of European rail and tunnel megaprojects across the UK, Spain, France, Italy, Germany, Denmark, Estonia, Latvia, and Lithuania"
+      >
+        <defs>
+          <linearGradient id="atlas-sea-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#e8f0f9" />
+            <stop offset="55%" stop-color="#eff4fa" />
+            <stop offset="100%" stop-color="#e3ecf6" />
+          </linearGradient>
+
+          <filter id="land-shadow" x="-5%" y="-5%" width="110%" height="110%">
+            <feDropShadow dx="0" dy="1.5" stdDeviation="2" flood-color="#1e3a8a" flood-opacity="0.09" />
+          </filter>
+
+          <filter id="card-shadow" x="-14%" y="-14%" width="128%" height="136%">
+            <feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#0f172a" flood-opacity="0.13" />
+          </filter>
+
+          <filter id="card-shadow-active" x="-18%" y="-18%" width="136%" height="144%">
+            <feDropShadow dx="0" dy="5" stdDeviation="6.5" flood-color="#1d4ed8" flood-opacity="0.28" />
+          </filter>
+
+          <clipPath id="vignette-clip">
+            <rect x="-66" y="-38" width="132" height="52" rx="6" />
+          </clipPath>
+        </defs>
+
+        <!-- Ocean backdrop -->
+        <rect x="0" y="0" width={MAP_VIEWBOX.width} height={MAP_VIEWBOX.height} fill="url(#atlas-sea-grad)" />
+
+        <!-- Subtle cartographic graticule -->
+        <g class="atlas-graticule" stroke="rgba(30, 58, 138, 0.065)" stroke-width="0.9" fill="none">
+          {latGraticules.map((d) => <path d={d} />)}
+          {lonGraticules.map((d) => <path d={d} />)}
+        </g>
+
+        <!-- Sea labels -->
+        <g class="atlas-sea-labels" aria-hidden="true">
+          {SEA_LABELS.map((s) => {
+            const [x, y] = projectLonLat(s.lon, s.lat);
+            return (
+              <text x={x} y={y} text-anchor="middle" class="sea-label">
+                {s.label}
+              </text>
+            );
+          })}
+        </g>
+
+        <!-- European landmasses -->
+        <g class="atlas-countries" filter="url(#land-shadow)">
+          {EUROPE_COUNTRIES.map((c) => {
+            const isPrimary = trackedCountryKeys.has(c.key);
+            const isCrossBorder = !isPrimary && workCountryKeys.has(c.key);
+            const fill = isPrimary ? '#ffffff' : isCrossBorder ? '#f7f9fc' : '#f1f5f9';
+            const stroke = isPrimary ? '#cbd5e1' : '#dbe3ec';
+            return (
+              <path
+                d={c.d}
+                fill={fill}
+                stroke={stroke}
+                stroke-width={isPrimary ? '1.05' : '0.8'}
+                stroke-linejoin="round"
+                data-country={c.key}
+              />
+            );
+          })}
+        </g>
+
+        <!-- Subtle topographic mountain cues (Alps, Pyrenees, Pennines) -->
+        <g class="atlas-mountains" aria-hidden="true">
+          {MOUNTAIN_RANGES.map((m) => {
+            const [lx, ly] = projectLonLat(m.labelLonLat[0], m.labelLonLat[1]);
+            return (
+              <g>
+                {m.peaks.map(([lon, lat]) => {
+                  const [px, py] = projectLonLat(lon, lat);
+                  return (
+                    <path
+                      d={`M${px - 6},${py + 4} L${px},${py - 4} L${px + 6},${py + 4}`}
+                      fill="none"
+                      stroke="#94a3b8"
+                      stroke-width="1.2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      opacity="0.55"
+                    />
+                  );
+                })}
+                <text x={lx} y={ly} text-anchor="middle" class="mountain-label">
+                  {m.label}
+                </text>
+              </g>
+            );
+          })}
+        </g>
+
+        <!-- Subtle cartographic compass rose (bottom-left) -->
+        <g transform="translate(44, 578)" class="atlas-compass" aria-hidden="true">
+          <circle cx="0" cy="0" r="16" fill="rgba(255,255,255,0.65)" stroke="#cbd5e1" stroke-width="1" />
+          <path d="M0,-12 L3,0 L0,12 L-3,0 Z" fill="#94a3b8" />
+          <path d="M0,-12 L3,0 L-3,0 Z" fill="#1e3a8a" />
+          <path d="M-10,0 L10,0" stroke="#cbd5e1" stroke-width="0.9" />
+          <text x="0" y="-19" text-anchor="middle" font-size="8.5" font-weight="700" fill="#475569">N</text>
+        </g>
+
+        <!-- Layer 1: Corridor routes & city nodes (clickable links to programmes) -->
+        <g class="atlas-corridors">
+          {mapItems.map(({ spec, prog, leader }) => (
+            <a
+              href={`/programmes/${spec.slug}`}
+              class="map-programme-link map-corridor-group"
+              data-programme={spec.slug}
+              aria-label={`${prog.name} — ${spec.subtitle}`}
+            >
+              <title>{prog.name} ({prog.budget?.amount ?? ''}) — Click for details</title>
+
+              <!-- Curved leader line from medallion to geographic anchor -->
+              <path
+                d={leader.d}
+                fill="none"
+                stroke={spec.accent}
+                stroke-width="1.5"
+                stroke-dasharray="3 3"
+                opacity="0.65"
+                class="leader-line"
+              />
+
+              <!-- Geographic corridor tracks (white halo + colored rail line) -->
+              {spec.corridors.map((seg) => {
+                const d = corridorToPath(seg.points);
+                return (
+                  <g>
+                    <path
+                      d={d}
+                      fill="none"
+                      stroke="#ffffff"
+                      stroke-width="6.5"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      opacity="0.92"
+                    />
+                    <path
+                      d={d}
+                      fill="none"
+                      stroke={spec.accent}
+                      stroke-width="3.4"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      stroke-dasharray={seg.tunnel ? '5 4' : undefined}
+                      class="corridor-stroke"
+                    />
+                  </g>
+                );
+              })}
+
+              <!-- Anchor pulse dot on corridor -->
+              <circle cx={leader.ax} cy={leader.ay} r="7.5" fill={spec.accent} opacity="0.18" class="anchor-halo" />
+              <circle cx={leader.ax} cy={leader.ay} r="3.8" fill="#ffffff" stroke={spec.accent} stroke-width="2.2" />
+
+              <!-- Key endpoint city markers & subtle labels -->
+              {spec.cities.map((city) => {
+                const [cx, cy] = projectLonLat(city.lon, city.lat);
+                return (
+                  <g class="city-node">
+                    <circle cx={cx} cy={cy} r="2.6" fill="#ffffff" stroke={spec.accent} stroke-width="1.5" />
+                    <text
+                      x={cx + (city.dx ?? 6)}
+                      y={cy + (city.dy ?? 3)}
+                      text-anchor={city.anchor ?? 'start'}
+                      class="city-label"
+                    >
+                      {city.label}
+                    </text>
+                  </g>
+                );
+              })}
+            </a>
+          ))}
+        </g>
+
+        <!-- Layer 2: Bespoke Illustrated Programme Medallions (always on top for effortless clicking) -->
+        <g class="atlas-medallions">
+          {mapItems.map(({ spec, prog, workCount, countryCodes }) => {
+            const statusDot = statusColorMap[prog.status] ?? '#1d4ed8';
+            return (
+              <a
+                href={`/programmes/${spec.slug}`}
+                class="map-programme-link map-medallion"
+                data-programme={spec.slug}
+                aria-label={`${prog.name}: ${spec.subtitle} (${workCount} tracked works)`}
+              >
+                <title>{prog.name} — Click to view full details, works, and milestones</title>
+
+                <g transform={`translate(${spec.cardX}, ${spec.cardY})`} class="medallion-inner">
+                  <!-- Card shell -->
+                  <rect
+                    x="-74"
+                    y="-44"
+                    width="148"
+                    height="92"
+                    rx="10"
+                    fill="#ffffff"
+                    stroke="#cbd5e1"
+                    stroke-width="1.2"
+                    filter="url(#card-shadow)"
+                    class="medallion-bg"
+                  />
+                  <!-- Top color accent bar -->
+                  <rect
+                    x="-66"
+                    y="-42"
+                    width="132"
+                    height="3"
+                    rx="1.5"
+                    fill={spec.accent}
+                  />
+
+                  <!-- Engineering Vignette Illustration Canvas (132 x 52) -->
+                  <g clip-path="url(#vignette-clip)">
+                    {spec.illustration === 'hs2' && (
+                      <g>
+                        {/* Colne Valley sky, rolling Chiltern hills, shimmering lake, curved concrete viaduct & HS2 train */}
+                        <rect x="-66" y="-38" width="132" height="52" fill="#eff6ff" />
+                        <path d="M-66,2 Q-34,-18 2,-4 T66,-8 L66,14 L-66,14 Z" fill="#bbf7d0" />
+                        <path d="M-66,6 Q-10,2 66,7 L66,14 L-66,14 Z" fill="#93c5fd" />
+                        {/* Curved concrete viaduct deck + flared piers */}
+                        <path d="M-68,-4 Q0,-10 68,-2" fill="none" stroke="#1e3a8a" stroke-width="3.6" />
+                        <path d="M-68,-6 Q0,-12 68,-4" fill="none" stroke="#cbd5e1" stroke-width="2" />
+                        <path d="M-42,-5 L-44,12 M-18,-7 L-19,12 M8,-7 L7,12 M34,-5 L33,12 M56,-3 L56,12" stroke="#64748b" stroke-width="2.4" stroke-linecap="round" />
+                        {/* Streamlined high-speed train */}
+                        <path d="M-30,-11 L24,-12 Q32,-12 36,-8 L-30,-7 Z" fill="#ffffff" stroke="#1d4ed8" stroke-width="1.3" />
+                        <line x1="-24" y1="-9.5" x2="26" y2="-10" stroke="#1d4ed8" stroke-width="1.6" />
+                      </g>
+                    )}
+
+                    {spec.illustration === 'east-west-rail' && (
+                      <g>
+                        {/* Oxford dreaming spire + Cambridge arc + brick/arch bridge + bi-mode express */}
+                        <rect x="-66" y="-38" width="132" height="52" fill="#f5f3ff" />
+                        {/* Oxford spire silhouette (left) */}
+                        <path d="M-54,-4 L-50,-26 L-46,-4 Z M-44,-4 L-44,-17 L-36,-17 L-36,-4 Z" fill="#c4b5fd" />
+                        {/* Cambridge college / science dome (right) */}
+                        <path d="M36,-4 Q46,-22 56,-4 Z M26,-4 L26,-16 L34,-16 L34,-4 Z" fill="#c4b5fd" />
+                        {/* Rolling greenery & river */}
+                        <path d="M-66,5 L66,5 L66,14 L-66,14 Z" fill="#a7f3d0" />
+                        {/* Twin-arch viaduct */}
+                        <path d="M-66,-2 L66,-2 L66,14 L46,14 A14,12 0 0,0 18,14 L-12,14 A14,12 0 0,0 -40,14 L-66,14 Z" fill="#ede9fe" stroke="#6d28d9" stroke-width="1.3" />
+                        {/* Train gliding east-west */}
+                        <rect x="-26" y="-8.5" width="52" height="5.5" rx="2.5" fill="#7c3aed" />
+                        <rect x="-20" y="-7.2" width="10" height="2" rx="0.8" fill="#ffffff" />
+                        <rect x="-5" y="-7.2" width="10" height="2" rx="0.8" fill="#ffffff" />
+                        <rect x="10" y="-7.2" width="10" height="2" rx="0.8" fill="#ffffff" />
+                      </g>
+                    )}
+
+                    {spec.illustration === 'transpennine-route-upgrade' && (
+                      <g>
+                        {/* Pennine moorland, Victorian stone Standedge Tunnel portal & 25kV catenary */}
+                        <rect x="-66" y="-38" width="132" height="52" fill="#f0fdfa" />
+                        {/* Rugged Pennine ridge */}
+                        <path d="M-66,14 L-66,-18 Q-34,-34 -2,-16 Q32,-30 66,-12 L66,14 Z" fill="#99f6e4" />
+                        <path d="M-66,14 L-66,-8 Q-20,-22 18,-6 Q46,-16 66,-4 L66,14 Z" fill="#5eead4" opacity="0.55" />
+                        {/* Stone Victorian tunnel portal */}
+                        <rect x="-34" y="-16" width="44" height="30" rx="2" fill="#cbd5e1" stroke="#475569" stroke-width="1.3" />
+                        <path d="M-24,14 L-24,-1 A12,11 0 0,1 0,-1 L0,14 Z" fill="#0f172a" />
+                        {/* 25 kV catenary mast & live wires */}
+                        <path d="M24,14 L24,-22 M14,-18 L34,-18 M46,14 L46,-22 M38,-18 L56,-18" stroke="#0f766e" stroke-width="1.7" stroke-linecap="round" />
+                        <path d="M-12,-14 L58,-14" stroke="#0f766e" stroke-width="1" stroke-dasharray="3 2" />
+                        {/* Electric train emerging from portal */}
+                        <path d="M-18,12 L-16,1 Q-12,-2 6,-2 L46,-2 Q52,-2 54,4 L54,12 Z" fill="#0f766e" />
+                        <rect x="2" y="1" width="12" height="3.2" rx="1" fill="#ccfbf1" />
+                        <rect x="18" y="1" width="12" height="3.2" rx="1" fill="#ccfbf1" />
+                        <rect x="34" y="1" width="12" height="3.2" rx="1" fill="#ccfbf1" />
+                      </g>
+                    )}
+
+                    {spec.illustration === 'basque-y' && (
+                      <g>
+                        {/* Lush green Basque valleys + iconic Y-shaped mountain viaduct */}
+                        <rect x="-66" y="-38" width="132" height="52" fill="#fef2f2" />
+                        <path d="M-66,14 L-40,-24 L-8,2 L28,-26 L66,14 Z" fill="#86efac" />
+                        <path d="M-66,14 L-22,-10 L14,8 L52,-12 L66,14 Z" fill="#4ade80" opacity="0.65" />
+                        {/* Viaduct piers descending into valley */}
+                        <path d="M0,0 L0,14 M-22,-11 L-22,14 M22,-11 L22,14 M-44,-22 L-44,14 M44,-22 L44,14" stroke="#94a3b8" stroke-width="2" />
+                        {/* Signature Y-junction track deck */}
+                        <path d="M0,14 L0,-2 L-54,-24 M0,-2 L54,-24" fill="none" stroke="#ffffff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
+                        <path d="M0,14 L0,-2 L-54,-24 M0,-2 L54,-24" fill="none" stroke="#dc2626" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" />
+                        <circle cx="0" cy="-2" r="4" fill="#ffffff" stroke="#dc2626" stroke-width="2" />
+                      </g>
+                    )}
+
+                    {spec.illustration === 'turin-lyon' && (
+                      <g>
+                        {/* Dramatic snow-capped Alpine peaks (Mont d'Ambin) + twin base tunnel boring straight beneath */}
+                        <rect x="-66" y="-38" width="132" height="52" fill="#eef2ff" />
+                        {/* Alpine massif */}
+                        <path d="M-66,14 L-38,-22 L-16,-6 L6,-32 L32,-8 L52,-20 L66,14 Z" fill="#6366f1" opacity="0.72" />
+                        {/* Snow caps */}
+                        <path d="M-38,-22 L-46,-12 L-38,-14 L-31,-11 Z" fill="#ffffff" />
+                        <path d="M6,-32 L-5,-18 L3,-21 L9,-17 L16,-20 Z" fill="#ffffff" />
+                        <path d="M52,-20 L45,-12 L52,-14 L58,-12 Z" fill="#ffffff" />
+                        {/* Base tunnel cutaway tube right through the rock */}
+                        <line x1="-66" y1="6" x2="66" y2="6" stroke="#1e1b4b" stroke-width="7.5" />
+                        <line x1="-58" y1="6" x2="58" y2="6" stroke="#e0e7ff" stroke-width="3.2" stroke-dasharray="6 4" />
+                        {/* Left & right tunnel portals */}
+                        <circle cx="-46" cy="6" r="4.5" fill="#ffffff" stroke="#4f46e5" stroke-width="1.8" />
+                        <circle cx="46" cy="6" r="4.5" fill="#ffffff" stroke="#4f46e5" stroke-width="1.8" />
+                      </g>
+                    )}
+
+                    {spec.illustration === 'fehmarnbelt-tunnel' && (
+                      <g>
+                        {/* Baltic Sea sky, ship on waves, cutaway immersed concrete tunnel on seabed */}
+                        <rect x="-66" y="-38" width="132" height="22" fill="#f0f9ff" />
+                        {/* Tiny ferry silhouette above */}
+                        <path d="M-14,-18 L14,-18 L10,-14 L-12,-14 Z" fill="#64748b" />
+                        <rect x="-8" y="-22" width="14" height="4" rx="0.8" fill="#94a3b8" />
+                        {/* Baltic Sea water layer */}
+                        <path d="M-66,-16 Q-50,-19 -34,-16 T-2,-16 T30,-16 T66,-16 L66,4 L-66,4 Z" fill="#38bdf8" opacity="0.78" />
+                        {/* Seabed trench */}
+                        <rect x="-66" y="2" width="132" height="12" fill="#bae6fd" />
+                        {/* Immersed concrete tunnel element + electric train inside */}
+                        <rect x="-66" y="-1" width="132" height="11" fill="#0369a1" />
+                        <rect x="-66" y="1" width="132" height="7" fill="#e0f2fe" />
+                        <rect x="-28" y="2.2" width="54" height="4.5" rx="2" fill="#0284c7" />
+                        <line x1="-22" y1="4.4" x2="20" y2="4.4" stroke="#ffffff" stroke-width="1.4" stroke-dasharray="6 3" />
+                      </g>
+                    )}
+
+                    {spec.illustration === 'germany-rail-svik' && (
+                      <g>
+                        {/* Stuttgart 21 sculptural concrete chalice columns + ICE nose + ETCS digital arcs */}
+                        <rect x="-66" y="-38" width="132" height="52" fill="#fffbeb" />
+                        {/* Sculptural chalice skylight columns */}
+                        <path d="M-56,-34 Q-42,-34 -42,-16 L-42,12 M-28,-34 Q-42,-34 -42,-16" fill="none" stroke="#d97706" stroke-width="2.2" opacity="0.6" />
+                        <path d="M28,-34 Q42,-34 42,-16 L42,12 M56,-34 Q42,-34 42,-16" fill="none" stroke="#d97706" stroke-width="2.2" opacity="0.6" />
+                        {/* Digital ETCS signal waves */}
+                        <path d="M-8,-24 A10,10 0 0,1 8,-24" fill="none" stroke="#f59e0b" stroke-width="1.6" stroke-linecap="round" />
+                        <path d="M-14,-28 A16,16 0 0,1 14,-28" fill="none" stroke="#f59e0b" stroke-width="1.4" stroke-linecap="round" opacity="0.7" />
+                        {/* Trackbed */}
+                        <line x1="-66" y1="11" x2="66" y2="11" stroke="#78350f" stroke-width="2" />
+                        {/* Streamlined ICE high-speed train with signature red stripe */}
+                        <path d="M-52,10 L-52,-4 L16,-4 Q32,-4 42,5 L42,10 Z" fill="#ffffff" stroke="#334155" stroke-width="1.4" />
+                        <path d="M-52,4 L39,4" stroke="#dc2626" stroke-width="2.2" />
+                        <path d="M18,-2 L30,3 L18,3 Z" fill="#1e293b" />
+                        <rect x="-42" y="-1.5" width="14" height="3.2" rx="1" fill="#334155" />
+                        <rect x="-22" y="-1.5" width="14" height="3.2" rx="1" fill="#334155" />
+                        <rect x="-2" y="-1.5" width="14" height="3.2" rx="1" fill="#334155" />
+                      </g>
+                    )}
+
+                    {spec.illustration === 'rail-baltica' && (
+                      <g>
+                        {/* Baltic waters, Nordic spruces & steel bowstring railway bridge (Daugava / Neris) */}
+                        <rect x="-66" y="-38" width="132" height="52" fill="#ecfdf5" />
+                        {/* Nordic pine silhouettes */}
+                        <path d="M-56,2 L-50,-16 L-44,2 Z M46,2 L52,-16 L58,2 Z" fill="#34d399" />
+                        {/* Baltic river water */}
+                        <rect x="-66" y="4" width="132" height="10" fill="#6ee7b7" opacity="0.7" />
+                        {/* Steel bowstring arch bridge */}
+                        <path d="M-40,3 Q0,-30 40,3" fill="none" stroke="#047857" stroke-width="2.6" />
+                        <path d="M-24,-8 L-24,3 M-12,-14 L-12,3 M0,-16 L0,3 M12,-14 L12,3 M24,-8 L24,3" stroke="#059669" stroke-width="1.2" />
+                        <line x1="-66" y1="3" x2="66" y2="3" stroke="#065f46" stroke-width="2.8" />
+                        {/* Sleek Baltic high-speed express */}
+                        <path d="M-30,1 L26,1 Q34,1 36,-2 L26,-4 L-30,-4 Z" fill="#ffffff" stroke="#059669" stroke-width="1.3" />
+                        <line x1="-26" y1="-1.5" x2="28" y2="-1.5" stroke="#059669" stroke-width="1.6" />
+                      </g>
+                    )}
+                  </g>
+
+                  <!-- Subtle inner frame around vignette -->
+                  <rect x="-66" y="-38" width="132" height="52" rx="6" fill="none" stroke="rgba(15,23,42,0.08)" stroke-width="1" />
+
+                  <!-- Frosted country-code pill tucked cleanly inside top-right of vignette -->
+                  {(() => {
+                    const pillW = Math.max(24, countryCodes.length * 5.2 + 9);
+                    return (
+                      <g>
+                        <rect
+                          x={62 - pillW}
+                          y="-34.5"
+                          width={pillW}
+                          height="13.5"
+                          rx="4"
+                          fill="rgba(255,255,255,0.9)"
+                          stroke="rgba(15,23,42,0.12)"
+                          stroke-width="0.8"
+                        />
+                        <text x={62 - pillW / 2} y="-25.2" text-anchor="middle" class="medallion-meta">
+                          {countryCodes}
+                        </text>
+                      </g>
+                    );
+                  })()}
+
+                  <!-- Programme title + status dot + clean full-width subtitle -->
+                  <circle cx="-61" cy="25" r="3.4" fill={statusDot} />
+                  <text x="-53" y="28.5" class="medallion-title">
+                    {spec.shortName}
+                  </text>
+                  <text x="-65" y="41" class="medallion-sub">
+                    {spec.subtitle}
+                  </text>
+                </g>
+              </a>
+            );
+          })}
+        </g>
+      </svg>
+    </div>
+
+    <!-- Docked Corridor Inspector Bar (updates on hover/focus without occluding map pins) -->
+    <div class="atlas-inspector" id="atlas-inspector" aria-live="polite">
+      <div class="inspector-default" id="inspector-default">
+        <span class="inspector-hint">
+          <strong>Hover</strong> a corridor or illustration to inspect flagship works &amp; journey savings, or <strong>click</strong> to open the full programme page.
+        </span>
+        <div class="inspector-pills" role="list" aria-label="Quick programme links">
+          {mapItems.map(({ spec, prog }) => (
+            <a
+              href={`/programmes/${spec.slug}`}
+              class="atlas-pill"
+              data-programme={spec.slug}
+              style={`--pill-accent: ${spec.accent};`}
+            >
+              <span class="pill-dot" aria-hidden="true"></span>
+              <span>{spec.shortName}</span>
+            </a>
+          ))}
+        </div>
+      </div>
+
+      <div class="inspector-active" id="inspector-active" hidden>
+        <div class="inspector-main">
+          <div class="inspector-top">
+            <span class="inspector-dot" id="insp-dot"></span>
+            <a href="#" class="inspector-name" id="insp-name"></a>
+            <span class="inspector-codes" id="insp-codes"></span>
+            <span class="inspector-status" id="insp-status"></span>
+            <span class="inspector-budget num" id="insp-budget"></span>
+          </div>
+          <div class="inspector-journey" id="insp-journey"></div>
+        </div>
+        <div class="inspector-works" id="insp-works"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<script define:vars={{ inspectorPayload }}>
+  const atlas = document.getElementById('euro-atlas');
+  if (atlas) {
+    const defaultPanel = document.getElementById('inspector-default');
+    const activePanel = document.getElementById('inspector-active');
+    const inspDot = document.getElementById('insp-dot');
+    const inspName = document.getElementById('insp-name');
+    const inspCodes = document.getElementById('insp-codes');
+    const inspStatus = document.getElementById('insp-status');
+    const inspBudget = document.getElementById('insp-budget');
+    const inspJourney = document.getElementById('insp-journey');
+    const inspWorks = document.getElementById('insp-works');
+
+    let activeSlug = null;
+    let clearTimer = null;
+
+    function highlightProgramme(slug) {
+      if (clearTimer) {
+        clearTimeout(clearTimer);
+        clearTimer = null;
+      }
+      activeSlug = slug;
+
+      // Highlight SVG corridors & medallions
+      atlas.classList.toggle('has-active', Boolean(slug));
+      atlas.querySelectorAll('[data-programme]').forEach((el) => {
+        el.classList.toggle('is-active', el.getAttribute('data-programme') === slug);
+      });
+
+      // Bidirectional sync with #programmes-table rows
+      document.querySelectorAll('#programmes-table tbody tr[data-slug]').forEach((row) => {
+        row.classList.toggle('map-row-highlight', row.getAttribute('data-slug') === slug);
+      });
+
+      if (!slug || !inspectorPayload[slug]) {
+        if (defaultPanel) defaultPanel.hidden = false;
+        if (activePanel) activePanel.hidden = true;
+        return;
+      }
+
+      const d = inspectorPayload[slug];
+      if (inspDot) inspDot.style.background = d.accent;
+      if (inspName) {
+        inspName.textContent = d.name;
+        inspName.setAttribute('href', d.href);
+      }
+      if (inspCodes) inspCodes.textContent = d.countryCodes;
+      if (inspStatus) {
+        inspStatus.textContent = `${d.statusLabel} · ${d.workCount} works`;
+        inspStatus.style.color = d.statusColor;
+      }
+      if (inspBudget) inspBudget.textContent = d.budget;
+      if (inspJourney) {
+        inspJourney.textContent = d.topJourney
+          ? `Key rail impact — ${d.topJourney}`
+          : `Target opening: ${d.targetOpening}`;
+      }
+      if (inspWorks) {
+        inspWorks.innerHTML = '';
+        const lbl = document.createElement('span');
+        lbl.className = 'inspector-works-lbl';
+        lbl.textContent = 'Flagship works:';
+        inspWorks.appendChild(lbl);
+        for (const w of d.works) {
+          const a = document.createElement('a');
+          a.href = w.href;
+          a.className = 'inspector-work-chip';
+          a.textContent = w.name;
+          inspWorks.appendChild(a);
+        }
+        const more = document.createElement('a');
+        more.href = d.href;
+        more.className = 'inspector-open-link';
+        more.textContent = 'Open programme →';
+        inspWorks.appendChild(more);
+      }
+
+      if (defaultPanel) defaultPanel.hidden = true;
+      if (activePanel) activePanel.hidden = false;
+    }
+
+    function scheduleClear() {
+      if (clearTimer) clearTimeout(clearTimer);
+      clearTimer = setTimeout(() => highlightProgramme(null), 260);
+    }
+
+    // Bind hover & keyboard focus on map elements + quick pills
+    atlas.querySelectorAll('[data-programme]').forEach((el) => {
+      const slug = el.getAttribute('data-programme');
+      el.addEventListener('mouseenter', () => highlightProgramme(slug));
+      el.addEventListener('focus', () => highlightProgramme(slug));
+      el.addEventListener('mouseleave', scheduleClear);
+      el.addEventListener('blur', scheduleClear);
+    });
+
+    // Keep inspector alive while cursor moves inside it to click flagship work chips
+    activePanel?.addEventListener('mouseenter', () => {
+      if (clearTimer) {
+        clearTimeout(clearTimer);
+        clearTimer = null;
+      }
+    });
+    activePanel?.addEventListener('mouseleave', scheduleClear);
+
+    // Bidirectional sync: hovering a row in #programmes-table highlights it on the map
+    document.querySelectorAll('#programmes-table tbody tr[data-slug]').forEach((row) => {
+      const slug = row.getAttribute('data-slug');
+      row.addEventListener('mouseenter', () => highlightProgramme(slug));
+      row.addEventListener('mouseleave', scheduleClear);
+    });
+  }
+</script>
+
+<style>
+  .atlas-section {
+    margin-bottom: 1.75rem;
+  }
+
+  .atlas-header {
+    align-items: flex-end;
+    margin-top: 1.25rem;
+  }
+
+  .atlas-sub {
+    color: var(--text-muted);
+    font-size: 0.85rem;
+    margin-top: 0.2rem;
+  }
+
+  .atlas-legend {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.9rem;
+    align-items: center;
+    font-size: 0.78rem;
+    color: var(--text-muted);
+  }
+
+  .legend-item {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.35rem;
+    white-space: nowrap;
+  }
+
+  .legend-swatch-tracked {
+    display: inline-block;
+    width: 14px;
+    height: 10px;
+    border-radius: 2px;
+    background: #ffffff;
+    border: 1.2px solid #94a3b8;
+  }
+
+  .atlas-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 1px 3px rgba(15, 23, 42, 0.04);
+  }
+
+  .atlas-stage {
+    position: relative;
+    width: 100%;
+    background: #e8f0f9;
+    border-bottom: 1px solid var(--border);
+  }
+
+  .atlas-svg {
+    display: block;
+    width: 100%;
+    height: auto;
+    user-select: none;
+  }
+
+  .sea-label {
+    font-size: 9.5px;
+    font-weight: 600;
+    letter-spacing: 0.16em;
+    fill: rgba(30, 58, 138, 0.28);
+  }
+
+  .mountain-label {
+    font-size: 8px;
+    font-weight: 700;
+    letter-spacing: 0.14em;
+    fill: rgba(71, 85, 105, 0.45);
+  }
+
+  .city-label {
+    font-size: 9.5px;
+    font-weight: 600;
+    fill: #334155;
+    paint-order: stroke;
+    stroke: rgba(255, 255, 255, 0.92);
+    stroke-width: 3px;
+    stroke-linejoin: round;
+  }
+
+  .medallion-title {
+    font-size: 11px;
+    font-weight: 700;
+    fill: #0f172a;
+    letter-spacing: -0.01em;
+  }
+
+  .medallion-sub {
+    font-size: 8.6px;
+    font-weight: 500;
+    fill: #64748b;
+  }
+
+  .medallion-meta {
+    font-size: 8.2px;
+    font-weight: 700;
+    fill: #475569;
+    letter-spacing: 0.03em;
+  }
+
+  /* Interactive transitions */
+  .map-programme-link {
+    cursor: pointer;
+    text-decoration: none;
+    transition: opacity 0.18s ease;
+  }
+
+  .map-programme-link:focus {
+    outline: none;
+  }
+
+  .map-medallion .medallion-inner {
+    transition: transform 0.18s ease;
+  }
+
+  .map-medallion .medallion-bg {
+    transition: stroke 0.18s ease, stroke-width 0.18s ease;
+  }
+
+  .atlas-card.has-active .map-programme-link:not(.is-active) {
+    opacity: 0.36;
+  }
+
+  .map-medallion.is-active .medallion-bg,
+  .map-medallion:focus-visible .medallion-bg {
+    stroke: #1d4ed8;
+    stroke-width: 2.2;
+    filter: url(#card-shadow-active);
+  }
+
+  .map-corridor-group.is-active .corridor-stroke {
+    stroke-width: 4.8;
+  }
+
+  .map-corridor-group.is-active .leader-line {
+    opacity: 1;
+    stroke-width: 2.1;
+  }
+
+  .map-corridor-group.is-active .anchor-halo {
+    opacity: 0.34;
+    r: 10;
+  }
+
+  /* Docked Inspector Bar */
+  .atlas-inspector {
+    padding: 0.85rem 1.05rem;
+    background: var(--surface);
+    min-height: 96px;
+    display: flex;
+    align-items: center;
+  }
+
+  .inspector-default {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 0.55rem;
+  }
+
+  .inspector-default[hidden],
+  .inspector-active[hidden] {
+    display: none;
+  }
+
+  .inspector-hint {
+    font-size: 0.82rem;
+    color: var(--text-muted);
+  }
+
+  .inspector-pills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.42rem;
+  }
+
+  .atlas-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.38rem;
+    padding: 0.26rem 0.62rem;
+    border-radius: 999px;
+    border: 1px solid var(--border);
+    background: var(--bg);
+    color: var(--text);
+    font-size: 0.79rem;
+    font-weight: 600;
+    transition: border-color 0.15s ease, background 0.15s ease;
+  }
+
+  .atlas-pill:hover,
+  .atlas-pill.is-active {
+    border-color: var(--pill-accent, var(--accent));
+    background: #eff6ff;
+    text-decoration: none;
+  }
+
+  .pill-dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: var(--pill-accent, var(--accent));
+    flex-shrink: 0;
+  }
+
+  .inspector-active {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 0.45rem;
+  }
+
+  .inspector-top {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.5rem 0.7rem;
+  }
+
+  .inspector-dot {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    flex-shrink: 0;
+  }
+
+  .inspector-name {
+    font-weight: 700;
+    font-size: 0.96rem;
+    color: var(--text);
+  }
+
+  .inspector-name:hover {
+    color: var(--accent);
+  }
+
+  .inspector-codes {
+    font-size: 0.74rem;
+    font-weight: 700;
+    padding: 0.1rem 0.42rem;
+    border-radius: 5px;
+    background: #f1f5f9;
+    color: #334155;
+  }
+
+  .inspector-status {
+    font-size: 0.78rem;
+    font-weight: 600;
+  }
+
+  .inspector-budget {
+    font-size: 0.84rem;
+    font-weight: 700;
+    color: var(--text);
+    margin-left: auto;
+  }
+
+  .inspector-journey {
+    font-size: 0.82rem;
+    color: var(--text-muted);
+    overflow-wrap: anywhere;
+  }
+
+  .inspector-works {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.4rem;
+  }
+
+  .inspector-works :global(.inspector-works-lbl) {
+    font-size: 0.76rem;
+    font-weight: 600;
+    color: var(--text-muted);
+  }
+
+  .inspector-works :global(.inspector-work-chip) {
+    font-size: 0.76rem;
+    padding: 0.16rem 0.52rem;
+    border-radius: 6px;
+    background: #f3f4f6;
+    color: #1f2937;
+    border: 1px solid #e5e7eb;
+    max-width: 100%;
+    overflow-wrap: anywhere;
+  }
+
+  .inspector-works :global(.inspector-work-chip:hover) {
+    border-color: var(--accent);
+    color: var(--accent);
+    text-decoration: none;
+  }
+
+  .inspector-works :global(.inspector-open-link) {
+    font-size: 0.8rem;
+    font-weight: 600;
+    margin-left: auto;
+    white-space: nowrap;
+  }
+
+  @media (max-width: 600px) {
+    .atlas-inspector {
+      padding: 0.75rem 0.8rem;
+    }
+    .atlas-legend {
+      gap: 0.65rem;
+      font-size: 0.74rem;
+    }
+    .inspector-budget {
+      margin-left: 0;
+    }
+    .inspector-hint {
+      font-size: 0.78rem;
+    }
+    .atlas-pill {
+      padding: 0.34rem 0.68rem;
+      font-size: 0.8rem;
+    }
+  }
+</style>
