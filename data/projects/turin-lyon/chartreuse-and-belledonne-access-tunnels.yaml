@@ -1,0 +1,75 @@
+name: Chartreuse, Belledonne & Glandon French Access Tunnels (Grenay–Maurienne)
+slug: chartreuse-and-belledonne-access-tunnels
+programme: turin-lyon
+country: france
+type: tunnel
+status: planned
+location: Grenay / Avressieux – Chambéry Bypass – Saint-Jean-de-Maurienne (Isère & Savoie), France
+contractor: SNCF Réseau (APD detailed design & ecological studies 2025–2027 under €64.5M EU CEF grant)
+date: 2026-04-30
+target_window: "2030–2042"
+flagship: true
+rank: 6
+sources:
+  - label: TELT / European Commission — July 2025 Implementing Decision Covering National Access Sections
+    url: https://www.telt.eu/en/professional-field/european-commission-gives-green-light-to-the-implementing-decision
+  - label: EU CINEA — CEF Grant for SNCF Réseau French Access APD Studies (€64.5M)
+    url: https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/43251567/101175677/CEF2027
+  - label: Wikipedia — Turin–Lyon High-Speed Railway
+    url: https://en.wikipedia.org/wiki/Turin%E2%80%93Lyon_high-speed_railway
+specs:
+  length_km: 140
+  cost: "Multi-billion-euro French new-line programme (within €26B–€28B+ total corridor)"
+  key_metrics:
+    - label: Major New Alpine Tunnels
+      value: "Chartreuse (~25 km), Belledonne (~20 km) & Glandon (~9 km) twin-track/dedicated tunnels"
+    - label: Speed Unlock
+      value: "Required to achieve full 1h 47m Lyon–Turin & ~4h 15m–4h 30m Paris–Milan timings"
+    - label: Current Phase (Late 2026)
+      value: "SNCF Réseau APD detailed design & ecological fieldwork (2025–2027); French financing law pending"
+milestones:
+  - date: "2013"
+    label: French Declaration of Public Utility (DUP) granted for new Lyon–Chambéry–Saint-Jean-de-Maurienne access route
+    status: completed
+  - date: "2025-07"
+    label: EU Implementing Decision formally brings French Alpine access tunnels under up to 50% EU CEF co-funding eligibility
+    status: completed
+  - date: "2025–2027"
+    label: SNCF Réseau conducts €64.5M CEF-backed APD detailed design, geotechnical, and ecological studies across Chartreuse, Belledonne & Glandon
+    status: in-progress
+  - date: "2026-04"
+    label: French Senate passes transport framework bill pointing toward a national funding programming law
+    status: completed
+  - date: "2030s–2040s"
+    label: Construction of new high-speed/freight Alpine approach tunnels contingent on French state financing commitment & EU MFF 2028–2034
+    status: upcoming
+description: >
+  <p>While the 57.5 km Mont d'Ambin Base Tunnel eliminates the high-altitude
+  Fréjus climb, trains approaching from Lyon must still navigate slow,
+  curving, heavily shared tracks around Bourgoin-Jallieu, Lac du Bourget,
+  Chambéry, and the Combe de Savoie unless France builds its planned
+  <strong>new Alpine access line</strong> (~140 km from Grenay to
+  Saint-Jean-de-Maurienne). The centerpiece civil works are three major new
+  tunnels piercing the French pre-Alps: the <strong>Chartreuse Tunnel</strong>
+  (~25 km), the <strong>Belledonne Tunnel</strong> (~20 km), and the
+  <strong>Glandon Tunnel</strong> (~9 km).</p>
+
+  <p>Together with the CFAL Lyon bypass, these tunnels are what compress
+  <strong>Lyon&ndash;Turin down to 1h 47m</strong> and
+  <strong>Paris&ndash;Milan to ~4h 15m&ndash;4h 30m</strong> while separating
+  heavy 2,000-tonne freight from Savoie regional passenger trains. Following
+  the <strong>July 2025 EU Implementing Decision</strong>, <strong>SNCF Réseau</strong>
+  is advancing €64.5M of EU CEF-backed Detailed Preliminary Design (APD) and
+  ecological studies through 2027, though full construction start awaits a
+  binding French national funding law.</p>
+tags:
+  - flagship
+  - tunnel
+  - france
+  - sncf-reseau
+  - alps
+related:
+  - mont-dambin-base-tunnel
+  - cfal-lyon-rail-bypass
+  - saint-jean-de-maurienne-international-hub
+  - dijon-amberieu-modane-modernisation

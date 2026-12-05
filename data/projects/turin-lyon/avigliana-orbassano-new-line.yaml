@@ -1,0 +1,76 @@
+name: Avigliana–Orbassano New Italian Access Line & Collina Morenica Tunnel (24 km)
+slug: avigliana-orbassano-new-line
+programme: turin-lyon
+country: italy
+type: mainline
+status: planned
+location: Chiusa di San Michele / Avigliana – Rivoli – Orbassano (Piedmont), Italy
+contractor: Rete Ferroviaria Italiana (RFI) & Italferr under Extraordinary Commissioner Calogero Mauceri
+date: 2026-02-11
+target_window: "2027–2035"
+flagship: true
+rank: 8
+sources:
+  - label: RFI — Conferenza dei Servizi Launched for Avigliana–Orbassano Variant (Feb 11, 2026)
+    url: https://www.rfi.it/it/news-e-media/comunicati-stampa-e-news/2026/2/11/rfi---asse-ferroviario-torino-lione--al-via-conferenza-dei-servi.html
+  - label: FS Italiane — Bussoleno–Avigliana–Orbassano Strategic Works Portal
+    url: https://www.fsitaliane.it/it/opere-strategiche/bussoleno-avigliana-orbassano.html
+  - label: EU CINEA — CEF Co-Financing for Avigliana–Orbassano Final Design
+    url: https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/43251567/101071239/CEF2027
+specs:
+  length_km: 24
+  cost: "€2.9B–€3.2B (2025–2026 revised RFI definitive project estimate)"
+  key_metrics:
+    - label: Major Tunnel Structure
+      value: "Collina Morenica natural tunnel (~8–14 km depending on sub-segment) + cut-and-cover sections"
+    - label: Freight Yard Upgrade
+      value: "Upgrades Orbassano freight terminal (Scalo Merci) to handle 740 m European standard freight trains"
+    - label: Permitting Milestone (Feb 2026)
+      value: "Definitive project filed Dec 2025; Conferenza dei Servizi opened Feb 11, 2026 with 11 municipalities"
+milestones:
+  - date: "2024–2025"
+    label: Italian budget laws allocate stepped national funding tranches alongside EU CEF design co-financing
+    status: completed
+  - date: "2025-12"
+    label: RFI formally deposits definitive project (progetto definitivo) with MASE & MIC for Environmental Impact Assessment (VIA)
+    status: completed
+  - date: "2026-02"
+    label: RFI and Commissioner Calogero Mauceri open the Conferenza dei Servizi (Feb 11, 2026) with 11 affected Piedmont municipalities
+    status: completed
+  - date: "2026–2027"
+    label: VIA environmental clearance, Conferenza dei Servizi conclusion, and executive design/construction tendering
+    status: in-progress
+  - date: "2028–2035"
+    label: Excavation of Collina Morenica tunnel, 24 km variant construction, and Orbassano 740 m freight yard commissioning
+    status: upcoming
+description: >
+  <p>The <strong>24 km Avigliana&ndash;Orbassano New Line</strong> is Italy's
+  flagship ancillary infrastructure project for the Turin&ndash;Lyon corridor,
+  designed by <strong>RFI</strong> and <strong>Italferr</strong> under
+  Extraordinary Commissioner <a href="/people/calogero-mauceri">Calogero Mauceri</a>
+  to separate fast cross-border passenger trains and heavy Alpine freight from
+  Turin's dense suburban SFM commuter lines. Branching off near Chiusa di San
+  Michele and Avigliana, the variant dives beneath the <strong>Collina Morenica</strong>
+  via a long natural tunnel before emerging directly into an expanded
+  <strong>Orbassano Freight Yard (<em>Scalo Merci di Orbassano</em>)</strong>
+  upgraded to accept 740-metre European-standard cargo trains.</p>
+
+  <p>After formally depositing the definitive design (<em>progetto definitivo</em>)
+  with Italy's Environment and Culture Ministries in <strong>December 2025</strong>
+  at an updated estimate of <strong>€2.9B&ndash;€3.2B</strong>, RFI opened the
+  statutory <strong>Conferenza dei Servizi</strong> on <strong>February 11,
+  2026</strong> with 11 Piedmont municipalities (including Avigliana, Rivoli,
+  Alpignano, Orbassano, and Turin), backed by EU CEF design funding to align
+  construction with the base tunnel's 2033&ndash;2035 ramp-up.</p>
+tags:
+  - flagship
+  - mainline
+  - tunnel
+  - freight-terminal
+  - italy
+  - piedmont
+  - 2027-2030
+related:
+  - bussoleno-avigliana-and-turin-node
+  - susa-international-station-and-chiomonte-portal
+  - mont-dambin-base-tunnel

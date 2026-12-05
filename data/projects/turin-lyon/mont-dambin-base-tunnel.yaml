@@ -1,0 +1,95 @@
+name: Mont d'Ambin (Mont Cenis) Base Tunnel (57.5 km)
+slug: mont-dambin-base-tunnel
+programme: turin-lyon
+countries:
+  - france
+  - italy
+type: tunnel
+status: under-construction
+location: Saint-Jean-de-Maurienne (Savoie, France) – Susa (Piedmont, Italy)
+contractor: VINCI / Webuild / Dodin Campenon Bernard (CO05–07), Implenia / NGE / Itinera / Rizzani (CO08), Itinera / Ghella / Spie Batignolles (CO03–04)
+date: 2026-11-07
+target_window: "2026–2033"
+flagship: true
+rank: 1
+sources:
+  - label: "TELT — Construction Site Progress Update (Late 2026: >50 km Excavated)"
+    url: https://www.telt.eu/en/sites/progress-june-2026
+  - label: TELT — Reply to European Court of Auditors 2026 Report (€11.1B & End-2033)
+    url: https://www.telt.eu/en/highlight/telt-replies-to-the-2025-eu-court-of-auditors-report
+  - label: Wikipedia — Mont d'Ambin Base Tunnel
+    url: https://en.wikipedia.org/wiki/Mont_d%27Ambin_Base_Tunnel
+specs:
+  length_km: 57.5
+  cost: "€11.1B (cross-border TELT core incl. portals, 2012/2015 reference)"
+  tbms:
+    - "Viviana (CO07 Saint-Martin-la-Porte)"
+    - "CO06 La Praz TBMs (assembling 2026)"
+    - "CO05 Modane–Avrieux Gripper TBMs"
+  key_metrics:
+    - label: World Record Length
+      value: "57.5 km twin-tube rail tunnel (45 km France, 12.5 km Italy — longest rail tunnel worldwide)"
+    - label: Total Excavated (Oct 2026)
+      value: ">50 km excavated out of 164 km total galleries across 14 active faces"
+    - label: Maximum Gradient & Speed
+      value: "<12.5‰ flat gradient (vs 30‰ 1871 line) · 220 km/h passenger / 120 km/h freight"
+    - label: Target Commissioning
+      value: "End of 2033 (confirmed in Jul 2025 EU Implementing Decision)"
+milestones:
+  - date: "2002–2019"
+    label: Four exploratory and construction access adits completed (Saint-Martin-la-Porte, La Praz, Modane in France; Maddalena/Chiomonte in Italy)
+    status: completed
+  - date: "2021–2023"
+    label: Major French and Italian base tunnel civil excavation contracts awarded (CO03/04, CO05, CO06, CO07, CO08)
+    status: completed
+  - date: "2025-07"
+    label: EU Implementing Decision confirms end-2033 commissioning schedule and up to 55% EU CEF co-financing
+    status: completed
+  - date: "2026-10"
+    label: Total excavation passes 50 km across 14 active faces; TBM Viviana clears fault zone at CO07; south tube concrete lining passes 1,556 m at CO08
+    status: completed
+  - date: "2026-11"
+    label: TBM Viviana reaches bypass for scheduled maintenance (Nov 7); first of two CO06 La Praz TBMs arriving on site
+    status: in-progress
+  - date: "2027–2031"
+    label: Peak multi-TBM boring across French and Italian mountain fronts, underground safety caverns, and final lining
+    status: upcoming
+  - date: "2033"
+    label: Target commissioning of the 57.5 km Mont d'Ambin Base Tunnel for cross-border passenger & freight rail
+    status: upcoming
+description: >
+  <p>The <strong>57.5 km Mont d'Ambin Base Tunnel</strong> (also called the
+  <em>Mont Cenis Base Tunnel</em>) is the defining civil work of the
+  Turin&ndash;Lyon railway and will become the <strong>longest railway tunnel in
+  the world</strong> upon completion (surpassing Switzerland's 57.1 km Gotthard
+  Base Tunnel). Running deep beneath the Cottian Alps — <strong>45 km in
+  France</strong> and <strong>12.5 km in Italy</strong> — the twin single-track
+  tubes total 115 km of main railway bores plus 49 km of cross-passages,
+  access adits, ventilation shafts, and three underground emergency stations
+  (164 km of galleries overall).</p>
+
+  <p>By eliminating the steep 1,338 m summit climb and 30‰ gradients of the
+  1871 Fréjus Tunnel, the base tunnel permits <strong>220 km/h high-speed
+  passenger trains</strong> and <strong>740 m, 2,000-tonne freight trains</strong>
+  with a single locomotive. As of <strong>late 2026</strong>, TELT reported
+  <strong>14 active excavation faces</strong> and over <strong>50 km</strong>
+  excavated: TBM <em>Viviana</em> on Lot CO07 (Saint-Martin-la-Porte) cleared
+  a challenging geological fault zone in October 2026 before reaching a bypass
+  for scheduled maintenance on November 7; components for the first of two TBMs
+  arrived at Lot CO06 (La Praz); and at the French portal (CO08,
+  Saint-Julien-Montdenis), conventional excavation neared completion with
+  permanent south-tube concrete vault lining passing 1,556 m.</p>
+tags:
+  - flagship
+  - tunnel
+  - base-tunnel
+  - cross-border
+  - france
+  - italy
+  - 2027-2030
+related:
+  - saint-jean-de-maurienne-international-hub
+  - susa-international-station-and-chiomonte-portal
+  - lyon-turin-rail-systems-and-ertms
+  - chartreuse-and-belledonne-access-tunnels
+  - avigliana-orbassano-new-line

@@ -1,0 +1,72 @@
+name: Cross-Border Rail Systems, Power, Ventilation & ERTMS Level 2
+slug: lyon-turin-rail-systems-and-ertms
+programme: turin-lyon
+countries:
+  - france
+  - italy
+type: rail-systems
+status: planned
+location: 65 km Cross-Border Section (Saint-Jean-de-Maurienne – Susa, France & Italy)
+contractor: TELT (rail systems & M&E procurement pipeline); VINCI / Webuild (Avrieux 500 m ventilation shafts)
+date: 2026-09-14
+target_window: "2028–2033"
+rank: 4
+sources:
+  - label: TELT — Construction Site Progress & Safety Architecture
+    url: https://www.telt.eu/en/sites/progress-june-2026
+  - label: TELT — EU Implementing Decision Confirming End-2033 Commissioning
+    url: https://www.telt.eu/en/professional-field/european-commission-gives-green-light-to-the-implementing-decision
+  - label: Wikipedia — Mont d'Ambin Base Tunnel
+    url: https://en.wikipedia.org/wiki/Mont_d%27Ambin_Base_Tunnel
+specs:
+  length_km: 65
+  key_metrics:
+    - label: Signalling Standard
+      value: "Unified ERTMS / ETCS Level 2 across France–Italy border"
+    - label: Traction Power
+      value: "25 kV 50 Hz AC inside base tunnel bridging French (1.5 kV DC / 25 kV AC) & Italian (3 kV DC / 25 kV AC) networks"
+    - label: Underground Safety Stations
+      value: "3 subterranean safety & evacuation stations (Modane, La Praz, Clarea) + 500 m Avrieux vent shafts"
+    - label: Track Architecture
+      value: "Ballastless concrete slab track engineered for 220 km/h passenger & heavy freight"
+milestones:
+  - date: "2023–2026"
+    label: Raise-boring of four 500 m deep ventilation shafts at Avrieux (Lot CO05) and underground safety cavern excavation
+    status: in-progress
+  - date: "2027–2028"
+    label: Major railway equipment, slab track, traction power, and ERTMS Level 2 fit-out contracts awarded by TELT
+    status: upcoming
+  - date: "2029–2032"
+    label: Installation of 115 km of slab track, 25 kV AC overhead catenary, tunnel ventilation, and cross-border ETCS signalling
+    status: upcoming
+  - date: "2033"
+    label: Integrated dynamic testing, multi-system train certification (TGV / Frecciarossa), and commercial opening
+    status: upcoming
+description: >
+  <p>Equipping the 65 km cross-border section (including 115 km of single-track
+  bores inside the Mont d'Ambin Base Tunnel) requires an integrated binational
+  railway systems architecture reconciling French and Italian operating rules.
+  The tunnel uses <strong>ballastless concrete slab track</strong> rated for
+  <strong>220 km/h passenger trains</strong> and heavy Alpine freight,
+  <strong>25 kV 50 Hz AC</strong> overhead electrification, and unified
+  <strong>ERTMS Level 2</strong> signalling so multi-system fleets (such as
+  SNCF TGV Inoui and Trenitalia Frecciarossa 1000) cross the frontier at full
+  line speed without stopping.</p>
+
+  <p>Safety and ventilation infrastructure is already in heavy construction,
+  anchored by four <strong>500-metre-deep ventilation shafts</strong>
+  excavated via raise-boring at Avrieux (Modane) and three deep underground
+  safety stations (Modane, La Praz, and Clarea) linked by cross-passages every
+  333 metres. Railway systems fit-out will follow civil lining from 2029 onward
+  ahead of integrated dynamic trials in <strong>2033</strong>.</p>
+tags:
+  - rail-systems
+  - ertms
+  - power
+  - cross-border
+  - france
+  - italy
+related:
+  - mont-dambin-base-tunnel
+  - saint-jean-de-maurienne-international-hub
+  - susa-international-station-and-chiomonte-portal

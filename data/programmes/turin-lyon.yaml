@@ -1,0 +1,231 @@
+name: Turin–Lyon High-Speed Railway (TELT / Mont d'Ambin Base Tunnel)
+slug: turin-lyon
+url: https://www.telt.eu/en/
+wikipedia: https://en.wikipedia.org/wiki/Turin%E2%80%93Lyon_high-speed_railway
+countries:
+  - france
+  - italy
+region: western-europe
+sector: rail
+status: under-construction
+sponsor: French Ministry of Transport, Italian Ministry of Infrastructure & Transport (MIT) & EU CEF
+operator: TELT SAS (Cross-Border) with SNCF Réseau (FR access) & RFI (IT access)
+announced: "2001"
+construction_start: "2016"
+target_opening: "Late 2033 (Mont d'Ambin Base Tunnel); 2035–2040s (full new FR/IT access lines)"
+length_km: 270
+budget:
+  amount: "€11.1B (cross-border base tunnel); ~€26B–€28B+ (full Lyon–Turin incl. access lines)"
+  currency: EUR
+  price_base: "2012/2015 reference prices for TELT core (Jan 2026 ECA update)"
+  date: "2026-01"
+  note: "TELT cross-border section (65 km incl. 57.5 km Mont d'Ambin Base Tunnel) stands at €11.1B (2015 state-approved design); Italian Avigliana–Orbassano access escalated to €2.9B–€3.2B, and full French new access tunnels push total corridor cost above €26B."
+country_segments:
+  - country: france
+    length_km: 185
+    implementer: TELT (45 km base tunnel + St-Jean-de-Maurienne) · SNCF Réseau (~140 km Lyon–Maurienne access)
+    status: ">50 km total TELT galleries excavated (Oct 2026); SNCF Réseau running €64.5M CEF-backed APD design studies for CFAL, Chartreuse & Belledonne"
+    target_opening: "Late 2033 (base tunnel via upgraded existing line) · 2040s (new access tunnels)"
+    note: "French access lines formally became EU CEF co-funding eligible under the July 30, 2025 EU Implementing Decision; long-term French state financing law remains under parliamentary debate."
+    url: https://www.telt.eu/en/sites/progress-june-2026
+  - country: italy
+    length_km: 85
+    implementer: TELT (12.5 km base tunnel + Chiomonte/Susa) · RFI & Commissioner Calogero Mauceri (Avigliana–Orbassano & Susa Valley)
+    status: "CO03/04 tunnel contracts active; RFI opened Conferenza dei Servizi for €2.9B–€3.2B Avigliana–Orbassano variant (Feb 2026)"
+    target_opening: "Late 2033 (base tunnel + upgraded Susa Valley) · mid-2030s (Avigliana–Orbassano)"
+    note: "Connects seamlessly into Italy's already-operational 300 km/h Turin–Milan high-speed line."
+    url: https://www.fsitaliane.it/it/opere-strategiche/bussoleno-avigliana-orbassano.html
+journey_times:
+  - route: Lyon – Turin
+    before: "3h 45m – 4h 00m"
+    after: "1h 47m"
+    savings: "−2h 00m"
+    note: "Replaces the steep, winding 1871 Fréjus summit climb with a flat 220 km/h Alpine base tunnel and upgraded/new approaches."
+  - route: Chambéry – Turin
+    before: "~2h 40m"
+    after: "~1h 00m"
+    savings: "−1h 40m"
+    note: "Transforms Savoie–Piedmont cross-border travel into a one-hour intercity link."
+  - route: Lyon – Milan
+    before: "~4h 45m"
+    after: "~2h 50m"
+    savings: "−1h 55m"
+    note: "Combines the 1h 47m Lyon–Turin link with Italy's existing 300 km/h Turin–Milan high-speed railway."
+  - route: Paris – Turin
+    before: "5h 30m – 5h 40m"
+    after: "~3h 45m – 4h 00m"
+    savings: "−1h 40m"
+    note: "Links France's LGV Sud-Est directly through Lyon and the Mont d'Ambin Base Tunnel into Piedmont."
+  - route: Paris – Milan
+    before: "6h 40m – 7h 00m"
+    after: "~4h 15m – 4h 30m"
+    savings: "−2h 25m"
+    note: "Makes high-speed rail (TGV Inoui / Frecciarossa) strongly competitive with short-haul flights between Paris and Milan."
+  - route: Transalpine Rail Freight (Lyon – Turin)
+    before: "30‰ summit grades (2–3 locos)"
+    after: "<12.5‰ flat base tunnel"
+    savings: "1M trucks/yr shift"
+    note: "Enables 740 m, 2,000-tonne freight trains with a single locomotive, cutting traction energy and removing >1 million HGVs/year from Alpine roads."
+funding:
+  - source: EU Connecting Europe Facility (CEF) — TEN-T Mediterranean Corridor
+    amount: "Up to 55% (base tunnel) / 50% (access)"
+    share: "EU co-financing"
+    period: "2014–2033+"
+    note: "July 30, 2025 EU Implementing Decision extended direct EU CEF eligibility to French and Italian national access lines (€64.5M awarded to SNCF Réseau APD; €9.9M to RFI Avigliana–Orbassano)."
+    url: https://www.telt.eu/en/professional-field/european-commission-gives-green-light-to-the-implementing-decision
+  - source: Italian & French National Contributions (TELT Cross-Border Section)
+    amount: "Italy 57.9% / France 42.1% (of national share)"
+    share: "Binational treaty split"
+    period: "2016–2033"
+    note: "Covers the non-EU share of TELT's €11.1B (2012/2015 reference) cross-border base tunnel and international stations."
+    url: https://www.telt.eu/en/highlight/telt-replies-to-the-2025-eu-court-of-auditors-report
+  - source: Italian National Access Budget (RFI / MIT)
+    amount: "€2.9B–€3.2B (Avigliana–Orbassano)"
+    share: "Italian state + EU CEF"
+    period: "2024–2035"
+    note: "Finances the 24 km Avigliana–Orbassano freight/passenger variant, Collina Morenica tunnel, Orbassano 740 m terminal, and Susa Valley upgrades."
+    url: https://www.rfi.it/it/news-e-media/comunicati-stampa-e-news/2026/2/11/rfi---asse-ferroviario-torino-lione--al-via-conferenza-dei-servi.html
+description: >
+  <p>The <strong>Turin&ndash;Lyon High-Speed Railway</strong> is the centerpiece
+  Alpine crossing of the EU's TEN-T Mediterranean Corridor, spanning ~270 km
+  between Lyon and Turin and anchored by the <strong>57.5 km Mont d'Ambin (Mont
+  Cenis) Base Tunnel</strong> — set to overtake Switzerland's 57.1 km Gotthard
+  Base Tunnel as the <strong>longest railway tunnel in the world</strong>.
+  Replacing the steep, winding 1871 Fréjus mountain railway (which climbs to
+  1,338 m altitude at punishing 30‰ gradients and suffered a 19-month closure
+  after the August 2023 Maurienne landslide), the flat (&lt;12.5‰) twin-tube
+  base tunnel will cut <strong>Lyon&ndash;Turin rail travel from ~3h 45m to
+  1h 47m</strong> and <strong>Paris&ndash;Milan from ~6h 45m to ~4h 15m&ndash;4h
+  30m</strong> while shifting over one million heavy trucks per year onto rail.</p>
+
+  <p>The 65 km cross-border core is built by binational promoter
+  <strong>TELT SAS</strong> (equally owned by France and Italy, led by President
+  <a href="/people/daniel-bursaux">Daniel Bursaux</a> and General Director
+  <a href="/people/maurizio-bufalini">Maurizio Bufalini</a>) at a state-approved
+  baseline cost of <strong>€11.1B</strong>, targeting commissioning at the
+  <strong>end of 2033</strong>. As of late 2026, TELT had <strong>14 active
+  excavation faces</strong> and surpassed <strong>50 km of excavated galleries</strong>
+  out of 164 km total, with TBM <em>Viviana</em> advancing on Lot CO07
+  (Saint-Martin-la-Porte), two TBMs assembling for Lot CO06 (La Praz), and
+  permanent concrete vault lining progressing past 1,556 m at the French portal
+  (CO08).</p>
+
+  <p>Unlocking the full speed and freight benefits of the base tunnel depends
+  heavily on <strong>ancillary national access railways</strong> on both sides
+  of the Alps — formally made eligible for up to 50% EU co-funding for the
+  first time under the European Commission's <strong>July 30, 2025 Implementing
+  Decision</strong>. In <strong>Italy</strong>, RFI deposited the definitive
+  design in December 2025 and opened the <em>Conferenza dei Servizi</em> in
+  <strong>February 2026</strong> for the €2.9B&ndash;€3.2B, 24 km
+  <a href="/projects/turin-lyon/avigliana-orbassano-new-line">Avigliana&ndash;Orbassano</a>
+  new line and Collina Morenica tunnel linking into Italy's 300 km/h
+  Turin&ndash;Milan line. In <strong>France</strong>, SNCF Réseau is executing
+  €64.5M in CEF-backed Detailed Preliminary Design (APD) studies (2025&ndash;2027)
+  for the <a href="/projects/turin-lyon/cfal-lyon-rail-bypass">CFAL Lyon rail bypass</a>
+  and the massive <a href="/projects/turin-lyon/chartreuse-and-belledonne-access-tunnels">Chartreuse
+  and Belledonne access tunnels</a>, while upgrading the existing Ambérieu&ndash;Chambéry&ndash;Modane
+  line so trains can enter the base tunnel immediately in late 2033.</p>
+contractors:
+  - name: VINCI / Webuild / Dodin Campenon Bernard Consortium
+    role: Base Tunnel Excavation Lots CO05, CO06 & CO07 (France)
+    country: france
+    members:
+      - VINCI Construction Grands Projets
+      - Dodin Campenon Bernard
+      - VINCI Construction France
+      - Webuild
+    section: Modane–Avrieux (CO05, 500 m vent shafts), La Praz (CO06, 2 TBMs) & Saint-Martin-la-Porte (CO07, TBM Viviana)
+    contract_value: "~€3.0B+ (combined French TBM lots)"
+    url: https://www.telt.eu/en/sites/progress-june-2026
+  - name: Implenia / NGE / Itinera / Rizzani de Eccher JV
+    role: French Base Tunnel Portal & Approach Lot CO08
+    country: france
+    members:
+      - Implenia
+      - NGE
+      - Itinera
+      - Rizzani de Eccher
+    section: Saint-Julien-Montdenis / Villard Clément French portal & conventional twin-tube excavation
+    contract_value: "~€228M"
+    url: https://www.telt.eu/en/sites/progress-june-2026
+  - name: Itinera / Ghella / Spie Batignolles Consortium
+    role: Italian Base Tunnel Excavation Lots CO03 & CO04
+    country: italy
+    members:
+      - Itinera
+      - Ghella
+      - Spie Batignolles
+    section: ~10 km Italian side of Mont d'Ambin Base Tunnel (Chiomonte / Maddalena – Susa toward border)
+    contract_value: "~€1.0B+"
+    url: https://www.telt.eu/en/sites/progress-june-2026
+  - name: Eiffage Génie Civil / Eiffage Rail
+    role: French Surface Portal & Rail Interconnection Works
+    country: france
+    members:
+      - Eiffage Génie Civil
+      - Eiffage Rail
+    section: Saint-Jean-de-Maurienne international rail interconnection & historic line tie-in
+    url: https://www.telt.eu/en/
+people:
+  - name: Maurizio Bufalini
+    role: General Director (CEO), TELT SAS (appointed Jul 2023)
+    formerly: Deputy General Director, TELT; senior Italian public infrastructure leadership
+    urls:
+      - label: TELT General Director Appointment
+        url: https://www.telt.eu/en/highlight/maurizio-bufalini-is-the-new-general-director-of-telt
+    description: >
+      <p>Appointed General Director (CEO) of binational promoter TELT SAS in
+      July 2023 by the Italian government, directing excavation across all 14
+      active tunnel fronts, contractor delivery of the 57.5 km Mont d'Ambin
+      Base Tunnel, and EU CEF co-financing alignment.</p>
+  - name: Daniel Bursaux
+    role: President (Chairman), TELT SAS
+    formerly: Director General of Infrastructure, Transport and the Sea (DGITM), French Ministry of Transport
+    urls:
+      - label: TELT at Connecting Europe Days 2026
+        url: https://www.telt.eu/en/professional-field/telt-connecting-europe-days-2026-bruxelles
+    description: >
+      <p>President of TELT SAS (appointed by France), representing the
+      binational promoter externally with the European Commission, France, and
+      Italy to align the base tunnel schedule with national French and Italian
+      access line investments.</p>
+  - name: Calogero Mauceri
+    role: Extraordinary Government Commissioner, Turin–Lyon Italian Access Lines (MIT)
+    urls:
+      - label: RFI Avigliana–Orbassano Conferenza dei Servizi (Feb 2026)
+        url: https://www.rfi.it/it/news-e-media/comunicati-stampa-e-news/2026/2/11/rfi---asse-ferroviario-torino-lione--al-via-conferenza-dei-servi.html
+    description: >
+      <p>Italian Extraordinary Government Commissioner overseeing delivery of
+      the national Italian access sections to the Turin&ndash;Lyon railway,
+      steering the Avigliana&ndash;Orbassano definitive design and February
+      2026 <em>Conferenza dei Servizi</em> with Piedmont municipalities.</p>
+news:
+  - title: "TELT Passes 50 km Excavated Across 14 Active Faces; TBM Viviana Clears Fault Zone at CO07 & South Tube Vault Lining Reaches 1,556 m at CO08"
+    url: https://www.telt.eu/en/sites/progress-june-2026
+    source: TELT
+    date: 2026-11-07
+  - title: "TELT Highlights Cross-Border Progress and Mediterranean Corridor Priority at Connecting Europe Days 2026 in Brussels"
+    url: https://www.telt.eu/en/professional-field/telt-connecting-europe-days-2026-bruxelles
+    source: TELT
+    date: 2026-09-14
+  - title: "RFI Opens Conferenza dei Servizi for €2.9B–€3.2B, 24 km Avigliana–Orbassano Italian Access Variant With 11 Piedmont Municipalities"
+    url: https://www.rfi.it/it/news-e-media/comunicati-stampa-e-news/2026/2/11/rfi---asse-ferroviario-torino-lione--al-via-conferenza-dei-servi.html
+    source: RFI (FS Italiane)
+    date: 2026-02-11
+  - title: "TELT Responds to European Court of Auditors Special Report 02/2026, Confirming €11.1B Baseline Cost and End-2033 Target Commissioning"
+    url: https://www.telt.eu/en/highlight/telt-replies-to-the-2025-eu-court-of-auditors-report
+    source: TELT
+    date: 2026-01-19
+  - title: "European Commission Publishes Implementing Decision Extending Direct EU CEF Co-Financing Eligibility to French and Italian National Access Lines"
+    url: https://www.telt.eu/en/professional-field/european-commission-gives-green-light-to-the-implementing-decision
+    source: TELT / European Commission
+    date: 2025-07-30
+tags:
+  - high-speed-rail
+  - base-tunnel
+  - cross-border
+  - france
+  - italy
+  - ten-t
+  - alps
+  - 2027-2030

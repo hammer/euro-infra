@@ -1,0 +1,65 @@
+name: Saint-Jean-de-Maurienne International Station & Western Portal Hub
+slug: saint-jean-de-maurienne-international-hub
+programme: turin-lyon
+country: france
+type: station
+status: under-construction
+location: Saint-Jean-de-Maurienne / Saint-Julien-Montdenis (Savoie), France
+contractor: Eiffage Génie Civil & Eiffage Rail (rail interconnection) with Implenia / NGE / Itinera (CO08 portal) & SNCF Réseau
+date: 2026-10-15
+target_window: "2024–2033"
+flagship: true
+rank: 2
+sources:
+  - label: TELT — Construction Site Progress Update (CO08 Portal & French Entrance)
+    url: https://www.telt.eu/en/sites/progress-june-2026
+  - label: Wikipedia — Turin–Lyon High-Speed Railway
+    url: https://en.wikipedia.org/wiki/Turin%E2%80%93Lyon_high-speed_railway
+specs:
+  key_metrics:
+    - label: Corridor Role
+      value: "Western portal hub tying historic Maurienne rail & future French high-speed approaches into base tunnel"
+    - label: CO08 Portal Status (Oct 2026)
+      value: "Conventional twin-tube excavation nearing completion; 1,556 m south-tube concrete vault lined"
+    - label: Interim Readiness
+      value: "Enables base tunnel trains to run onto the upgraded Chambéry–Lyon line in 2033 ahead of new French tunnels"
+milestones:
+  - date: "2019–2023"
+    label: Cut-and-cover French portal trench and initial Saint-Jean-de-Maurienne rail yard relocations built
+    status: completed
+  - date: "2024–2025"
+    label: Eiffage advances historic-to-new rail interconnection works and multimodal station transformation
+    status: completed
+  - date: "2026-10"
+    label: Adjacent CO08 Saint-Julien-Montdenis portal excavation nears completion with 1,556 m permanent south-tube vault lining finished
+    status: in-progress
+  - date: "2027–2033"
+    label: Completion of international station platforms, rail systems junction, and tie-in to base tunnel for late-2033 opening
+    status: upcoming
+description: >
+  <p><strong>Saint-Jean-de-Maurienne</strong> is the French gateway to the
+  Mont d'Ambin Base Tunnel, housing the western portal approach
+  (Saint-Julien-Montdenis, Lot CO08), a rebuilt multimodal international
+  passenger station, and the critical rail interconnection tying the new
+  220 km/h cross-border railway into France's existing Maurienne Valley line.</p>
+
+  <p>Delivered jointly by <strong>TELT</strong>, <strong>SNCF Réseau</strong>,
+  <strong>Eiffage Génie Civil / Eiffage Rail</strong> (surface rail
+  interconnection), and the <strong>Implenia / NGE / Itinera / Rizzani</strong>
+  consortium (Lot CO08 portal), this node is operationally indispensable:
+  because France's brand-new Chartreuse and Belledonne access tunnels will not
+  finish until after 2033, the Saint-Jean-de-Maurienne junction guarantees
+  that high-speed TGV/Frecciarossa and heavy freight trains can immediately
+  exit the base tunnel onto France's upgraded historic network at the end of
+  2033.</p>
+tags:
+  - flagship
+  - station
+  - junction
+  - france
+  - maurienne
+  - 2027-2030
+related:
+  - mont-dambin-base-tunnel
+  - dijon-amberieu-modane-modernisation
+  - chartreuse-and-belledonne-access-tunnels

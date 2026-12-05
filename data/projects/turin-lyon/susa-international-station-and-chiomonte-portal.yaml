@@ -1,0 +1,68 @@
+name: Chiomonte / Susa Eastern Portal & International Interconnection (CO03/CO04)
+slug: susa-international-station-and-chiomonte-portal
+programme: turin-lyon
+country: italy
+type: junction
+status: under-construction
+location: Chiomonte / Maddalena – Susa (Val di Susa, Piedmont), Italy
+contractor: Itinera, Ghella & Spie Batignolles Consortium (CO03/CO04 Italian tunnel & portal lots)
+date: 2026-10-15
+target_window: "2024–2033"
+flagship: true
+rank: 3
+sources:
+  - label: TELT — Construction Site Progress Update (Italian & French Sites)
+    url: https://www.telt.eu/en/sites/progress-june-2026
+  - label: FS Italiane — Bussoleno–Avigliana–Orbassano Strategic Works
+    url: https://www.fsitaliane.it/it/opere-strategiche/bussoleno-avigliana-orbassano.html
+  - label: Wikipedia — Mont d'Ambin Base Tunnel
+    url: https://en.wikipedia.org/wiki/Mont_d%27Ambin_Base_Tunnel
+specs:
+  length_km: 12.5
+  cost: "~€1.0B+ (CO03/CO04 Italian base tunnel civil contracts)"
+  key_metrics:
+    - label: Italian Tunnel Share
+      value: "12.5 km of the 57.5 km Mont d'Ambin Base Tunnel beneath Val di Susa"
+    - label: Maddalena Access Adit
+      value: "7 km completed exploratory/service tunnel at Chiomonte feeding active tunnel fronts"
+    - label: Susa Valley Interface
+      value: "New Susa international station & tie-in to Bussoleno–Avigliana–Turin rail corridor"
+milestones:
+  - date: "2017"
+    label: 7 km Maddalena exploratory and access tunnel completed at Chiomonte
+    status: completed
+  - date: "2023"
+    label: ~€1B+ CO03/CO04 Italian base tunnel excavation contracts awarded to Itinera, Ghella & Spie Batignolles
+    status: completed
+  - date: "2024–2026"
+    label: Chiomonte logistics niches, highway interchange ramp, environmental monitoring, and Italian base tunnel excavation advance
+    status: in-progress
+  - date: "2027–2033"
+    label: Twin-tube boring toward French border, Susa eastern portal, and international station tie-in to Bussoleno–Turin line
+    status: upcoming
+description: >
+  <p>On the Italian side of the Alps in Piedmont's <strong>Val di Susa</strong>,
+  Lots <strong>CO03 and CO04</strong> (awarded to an <strong>Itinera, Ghella,
+  and Spie Batignolles</strong> consortium for ~€1B+) construct the
+  <strong>12.5 km Italian portion</strong> of the Mont d'Ambin Base Tunnel
+  launched from the <strong>Chiomonte / Maddalena</strong> access hub (fed by a
+  dedicated highway slip-road and a completed 7 km exploratory adit) together
+  with the eastern portal and <strong>Susa International Station</strong>.</p>
+
+  <p>At Susa and Bussoleno, the cross-border TELT section hands off directly to
+  <strong>RFI's Italian national access corridor</strong> — initially via the
+  upgraded Susa Valley floor railway and subsequently via the brand-new 24 km
+  <a href="/projects/turin-lyon/avigliana-orbassano-new-line">Avigliana&ndash;Orbassano</a>
+  variant — feeding seamlessly into Turin Porta Susa and Italy's existing
+  300 km/h Turin&ndash;Milan high-speed line.</p>
+tags:
+  - flagship
+  - junction
+  - tunnel
+  - italy
+  - piedmont
+  - 2027-2030
+related:
+  - mont-dambin-base-tunnel
+  - bussoleno-avigliana-and-turin-node
+  - avigliana-orbassano-new-line

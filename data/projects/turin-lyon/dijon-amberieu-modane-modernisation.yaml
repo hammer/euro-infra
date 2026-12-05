@@ -1,0 +1,62 @@
+name: Historic Dijon–Ambérieu–Chambéry–Modane Line Upgrades (Interim French Access)
+slug: dijon-amberieu-modane-modernisation
+programme: turin-lyon
+country: france
+type: mainline
+status: under-construction
+location: Ambérieu-en-Bugey – Culoz – Chambéry – Saint-Jean-de-Maurienne (Ain & Savoie), France
+contractor: SNCF Réseau (signalling, power supply, freight sidings & Maurienne resilience works)
+date: 2026-04-30
+target_window: "2025–2033"
+rank: 7
+sources:
+  - label: TELT / European Commission — July 2025 Implementing Decision (Phased Access Readiness)
+    url: https://www.telt.eu/en/professional-field/european-commission-gives-green-light-to-the-implementing-decision
+  - label: Wikipedia — Turin–Lyon High-Speed Railway
+    url: https://en.wikipedia.org/wiki/Turin%E2%80%93Lyon_high-speed_railway
+specs:
+  key_metrics:
+    - label: Operational Necessity
+      value: "Primary French approach carrying base-tunnel trains from end-2033 until new Chartreuse/Belledonne tunnels open"
+    - label: Upgrade Scope
+      value: "Digital ERTMS/signalling, 1.5 kV DC power reinforcement, 740 m freight passing loops & rockfall resilience"
+    - label: Historic Line Vulnerability
+      value: "August 2023 Maurienne landslide severed France–Italy rail for 19 months until March 2025 reopening"
+milestones:
+  - date: "2023-08"
+    label: Massive Maurienne Valley landslide severs historic Lyon–Turin rail link between Saint-Jean-de-Maurienne and Modane
+    status: completed
+  - date: "2025-03"
+    label: Historic Fréjus/Maurienne railway reopens to TGV, Frecciarossa, and freight traffic after 19 months of slope stabilisation
+    status: completed
+  - date: "2025–2033"
+    label: Phased SNCF Réseau signalling, traction power, and capacity upgrades on Ambérieu–Chambéry–Saint-Jean-de-Maurienne ahead of base tunnel opening
+    status: in-progress
+description: >
+  <p>Because France's brand-new Chartreuse and Belledonne tunnels will not be
+  finished by the end of 2033, upgrading the <strong>existing French rail
+  corridor</strong> (Lyon/Ambérieu&ndash;Culoz&ndash;Chambéry&ndash;Saint-Jean-de-Maurienne)
+  is the indispensable bridging project ensuring the 57.5 km Mont d'Ambin Base
+  Tunnel delivers immediate time savings and freight capacity on opening day.
+  Works managed by <strong>SNCF Réseau</strong> focus on modernising
+  signalling/ERTMS, strengthening legacy 1.5 kV DC traction substations to
+  handle heavier electric freight trains, adding 740 m passing loops, and
+  eliminating level-crossing bottlenecks.</p>
+
+  <p>The corridor's vulnerability was underscored when the <strong>August 2023
+  Maurienne Valley landslide</strong> severed direct France&ndash;Italy rail
+  services for 19 months until March 2025 — demonstrating why both near-term
+  modernisation of the Chambéry&ndash;Saint-Jean-de-Maurienne valley approach
+  and long-term completion of the deep Mont d'Ambin Base Tunnel are vital for
+  resilient European transalpine rail.</p>
+tags:
+  - mainline
+  - france
+  - sncf-reseau
+  - maurienne
+  - 2027-2030
+related:
+  - saint-jean-de-maurienne-international-hub
+  - cfal-lyon-rail-bypass
+  - chartreuse-and-belledonne-access-tunnels
+  - mont-dambin-base-tunnel

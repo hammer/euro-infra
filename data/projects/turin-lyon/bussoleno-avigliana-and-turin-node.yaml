@@ -1,0 +1,65 @@
+name: Susa Valley Historic Line Upgrade (Bussoleno–Avigliana) & Turin Rail Node
+slug: bussoleno-avigliana-and-turin-node
+programme: turin-lyon
+country: italy
+type: junction
+status: under-construction
+location: Bussoleno – Avigliana – Turin Porta Susa / Cintura di Torino (Piedmont), Italy
+contractor: Rete Ferroviaria Italiana (RFI)
+date: 2026-02-11
+target_window: "2025–2033"
+rank: 9
+sources:
+  - label: FS Italiane — Bussoleno–Avigliana–Orbassano Strategic Works Portal
+    url: https://www.fsitaliane.it/it/opere-strategiche/bussoleno-avigliana-orbassano.html
+  - label: RFI — Conferenza dei Servizi & Turin Node Integration (Feb 2026)
+    url: https://www.rfi.it/it/news-e-media/comunicati-stampa-e-news/2026/2/11/rfi---asse-ferroviario-torino-lione--al-via-conferenza-dei-servi.html
+  - label: Wikipedia — Turin–Lyon High-Speed Railway
+    url: https://en.wikipedia.org/wiki/Turin%E2%80%93Lyon_high-speed_railway
+specs:
+  length_km: 45
+  key_metrics:
+    - label: Valley Floor Upgrades
+      value: "ERTMS/technological modernisation, level-crossing elimination & noise barriers (Bussoleno–Avigliana)"
+    - label: High-Speed Spine Connection
+      value: "Direct feed via Turin Porta Susa onto Italy's operational 300 km/h Turin–Milan AV/AC line"
+    - label: Phased Strategy
+      value: "Prioritises upgrading existing valley line over earlier 20 km Orsiera tunnel proposal to cut cost & timeline"
+milestones:
+  - date: "2009"
+    label: 300 km/h Turin–Milan high-speed railway opens in full, cutting Turin–Milan to ~45 minutes
+    status: completed
+  - date: "2018–2024"
+    label: Italy adopts phased low-impact approach upgrading Bussoleno–Avigliana historic line instead of immediate Orsiera tunnel
+    status: completed
+  - date: "2025–2033"
+    label: RFI delivers technological/ERTMS upgrades, level-crossing removals, noise mitigation, and Turin belt (Cintura) node works ahead of 2033 base tunnel opening
+    status: in-progress
+description: >
+  <p>Connecting the eastern Susa portal of the Mont d'Ambin Base Tunnel to
+  <strong>Turin Porta Susa</strong> and Italy's existing <strong>300 km/h
+  Turin&ndash;Milan high-speed network</strong>, this RFI package upgrades the
+  existing <strong>Bussoleno&ndash;Avigliana</strong> valley-floor railway
+  and modernises the <strong>Turin Rail Belt (<em>Cintura di Torino</em>)</strong>.
+  By opting for phased technological modernisation, level-crossing
+  suppression, acoustic barriers, and ERTMS upgrades along Bussoleno&ndash;Avigliana
+  (rather than waiting for an expensive additional 20 km Orsiera mountain
+  tunnel), Italy ensures trains exiting the Mont d'Ambin Base Tunnel can reach
+  Turin and Milan immediately upon its end-2033 opening.</p>
+
+  <p>Combined with the dedicated freight bypass via
+  <a href="/projects/turin-lyon/avigliana-orbassano-new-line">Avigliana&ndash;Orbassano</a>
+  and the already-completed Turin&ndash;Milan high-speed line, these node
+  upgrades underpin the headline <strong>~4h 15m&ndash;4h 30m Paris&ndash;Milan</strong>
+  and <strong>~2h 50m Lyon&ndash;Milan</strong> intercity rail journey times.</p>
+tags:
+  - junction
+  - mainline
+  - italy
+  - turin
+  - rfi
+  - 2027-2030
+related:
+  - avigliana-orbassano-new-line
+  - susa-international-station-and-chiomonte-portal
+  - mont-dambin-base-tunnel

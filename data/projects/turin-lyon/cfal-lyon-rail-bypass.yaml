@@ -1,0 +1,73 @@
+name: CFAL — Lyon Eastern Rail Bypass (Contournement Ferroviaire de l'Agglomération Lyonnaise)
+slug: cfal-lyon-rail-bypass
+programme: turin-lyon
+country: france
+type: mainline
+status: planned
+location: Ambérieu / Leyment – Lyon Saint-Exupéry – Sibelin / Grenay (Auvergne-Rhône-Alpes), France
+contractor: SNCF Réseau (EU CEF €64.5M Detailed Preliminary Design / APD studies 2025–2027)
+date: 2026-04-30
+target_window: "2027–2035+"
+flagship: true
+rank: 5
+sources:
+  - label: TELT / European Commission — July 2025 Implementing Decision Including French Access Lines
+    url: https://www.telt.eu/en/professional-field/european-commission-gives-green-light-to-the-implementing-decision
+  - label: EU CINEA — CEF Grant for SNCF Réseau French Access APD Studies (€64.5M)
+    url: https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/projects-details/43251567/101175677/CEF2027
+  - label: Wikipedia — Turin–Lyon High-Speed Railway
+    url: https://en.wikipedia.org/wiki/Turin%E2%80%93Lyon_high-speed_railway
+specs:
+  length_km: 70
+  key_metrics:
+    - label: Strategic Bottleneck Removed
+      value: "Bypasses congested Lyon Part-Dieu / Guillotière urban rail node for Alpine freight & eastbound rail"
+    - label: EU CEF Design Grant
+      value: "€64.5M CEF co-funding for SNCF Réseau Detailed Preliminary Design (APD, 2025–2027)"
+    - label: Integration Point
+      value: "Connects LGV Rhône-Alpes (Lyon Saint-Exupéry) & northern freight corridors to Grenay–Avressieux"
+milestones:
+  - date: "2012–2023"
+    label: Public utility declaration (DUP) secured for northern CFAL section; Lyon urban node saturation grows acute
+    status: completed
+  - date: "2025-07"
+    label: EU Implementing Decision formally makes CFAL & French access lines eligible for up to 50% EU CEF co-financing
+    status: completed
+  - date: "2025–2027"
+    label: SNCF Réseau executes €64.5M EU-backed Detailed Preliminary Design (APD) studies and environmental assessments
+    status: in-progress
+  - date: "2026-04"
+    label: French Senate adopts transport framework bill signalling a future national multi-year financing law for French access lines
+    status: completed
+  - date: "2028–2035+"
+    label: Construction subject to French national financing programming law and next EU MFF (2028–2034) grants
+    status: upcoming
+description: >
+  <p>The <strong>CFAL (<em>Contournement Ferroviaire de l'Agglomération
+  Lyonnaise</em>)</strong> is the essential western bypass enabling Lyon&ndash;Turin
+  freight and high-speed services to skirt the chronically congested
+  <strong>Lyon Part-Dieu</strong> railway node — France's busiest rail
+  bottleneck outside Paris. By routing Alpine freight trains and direct
+  corridor traffic around eastern Lyon near Saint-Exupéry Airport and linking
+  into Grenay, CFAL frees scarce urban track slots for Lyon&ndash;Turin
+  intercity passenger trains and regional TER services.</p>
+
+  <p>Under the European Commission's <strong>July 30, 2025 Implementing
+  Decision</strong>, CFAL and the wider French approaches became eligible for
+  up to <strong>50% EU CEF co-financing</strong> for the first time.
+  <strong>SNCF Réseau</strong> is currently delivering <strong>€64.5M</strong>
+  of EU-backed <strong>Detailed Preliminary Design (APD)</strong> studies
+  through 2027 while France's parliament debates a dedicated multi-year
+  transport programming law (following the French Senate's April 2026 framework
+  bill) to unlock full construction funding.</p>
+tags:
+  - flagship
+  - mainline
+  - france
+  - lyon
+  - cfal
+  - 2027-2030
+related:
+  - chartreuse-and-belledonne-access-tunnels
+  - dijon-amberieu-modane-modernisation
+  - mont-dambin-base-tunnel
