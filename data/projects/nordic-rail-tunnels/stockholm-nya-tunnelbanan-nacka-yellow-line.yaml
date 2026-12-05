@@ -1,0 +1,47 @@
+name: Stockholm Nya Tunnelbanan — Blue Line Nacka/Söderort & Yellow Line
+slug: stockholm-nya-tunnelbanan-nacka-yellow-line
+programme: nordic-rail-tunnels
+country: sweden
+type: tunnel
+status: under-construction
+location: Kungsträdgården – Sofia (100 m deep) – Nacka / Gullmarsplan–Söderort & Fridhemsplan–Älvsjö (Stockholm), Sweden
+contractor: "Region Stockholm with Implenia, Skanska, Subterra & OHLA"
+date: 2026-09-25
+target_window: "Early 2032 (Nacka & Söderort) · 2037 (Yellow Line to Älvsjö)"
+flagship: false
+rank: 3
+sources:
+  - label: Region Stockholm — Nya Tunnelbanan Official Portal
+    url: https://nyatunnelbanan.se/en/
+  - label: Wikipedia — Stockholm Metro
+    url: https://en.wikipedia.org/wiki/Stockholm_Metro
+specs:
+  length_km: 19.5
+  platforms: 13
+  key_metrics:
+    - label: Deepest Station in Europe
+      value: "Sofia station on Södermalm sits ~100 m below ground, served exclusively by high-speed lifts"
+    - label: Staggered Rollout
+      value: "Blue Line to Nacka & Söderort forecast early 2032; brand-new automated Yellow Line (Fridhemsplan–Älvsjö) 2037"
+milestones:
+  - date: "2020–2026"
+    label: Underwater rock tunnelling beneath Saltsjön and excavation of 100 m deep Sofia cavern advance; multi-billion SEK systems contracts awarded
+    status: in-progress
+  - date: "2032–2037"
+    label: Commissioning of Blue Line Nacka/Söderort branches (early 2032) and Yellow Line to Älvsjö (2037)
+    status: upcoming
+description: >
+  <p>Extending Stockholm's Blue Line south under Saltsjön through the
+  record-setting <strong>100-metre-deep Sofia station</strong> to
+  <strong>Nacka</strong> and <strong>Söderort</strong> (opening
+  <strong>early 2032</strong>), followed by the brand-new automated
+  <strong>Yellow Line</strong> from Fridhemsplan to Älvsjö (<strong>2037</strong>),
+  these extensions anchor Region Stockholm's multi-decade housing and transit
+  pact.</p>
+tags:
+  - tunnel
+  - metro
+  - sweden
+related:
+  - stockholm-nya-tunnelbanan-barkarby-arenastaden
+  - oslo-fornebubanen-metro

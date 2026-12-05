@@ -1,0 +1,47 @@
+name: Palermo–Catania–Messina High-Speed Rail Modernisation (Sicily)
+slug: palermo-catania-messina-hsl
+programme: italy-pnrr-hsl
+country: italy
+type: mainline
+status: under-construction
+location: Palermo – Fiumetorto – Caltanissetta Xirbi – Enna – Bicocca – Catania – Taormina – Messina (Sicily), Italy
+contractor: "RFI with Webuild, Pizzarotti, Ghella & Impresa Milesi Consortia"
+date: 2026-06-01
+target_window: "2027–2030 (Phased Double-Track & Tunnel Openings)"
+flagship: false
+rank: 4
+sources:
+  - label: Webuild Group — Sicily High-Speed Rail Lots (Palermo–Catania–Messina)
+    url: https://www.webuildgroup.com/en/
+  - label: Rete Ferroviaria Italiana (RFI) — Corporate Portal
+    url: https://www.rfi.it/en.html
+specs:
+  length_km: 178
+  cost: "~€11B+ total Sicily PNRR & state high-capacity modernisation"
+  key_metrics:
+    - label: Time Savings
+      value: "Cuts Palermo–Catania from ~3h to ~2h and Catania–Messina to ~45 min"
+    - label: Engineering Scope
+      value: "New double-track 200 km/h bypasses & long mountain tunnels (incl. Taormina–Giampilieri & Caltanissetta–Dittaino)"
+milestones:
+  - date: "2023–2026"
+    label: Over a dozen TBMs launched across Taormina–Giampilieri, Fiumefreddo–Taormina, and central Sicily lots
+    status: in-progress
+  - date: "2027–2030"
+    label: Phased commissioning of Bicocca–Catenanuova, Nuova Enna, and Ionian coast tunnel double-tracking
+    status: upcoming
+description: >
+  <p>Backed by over <strong>€11 billion</strong> in PNRR and Italian state
+  funding, RFI and Webuild-led consortia are rebuilding Sicily's spine across
+  <strong>Palermo, Catania, and Messina</strong> with modern double-track
+  200 km/h tunnels and viaducts — cutting Palermo&ndash;Catania by a full hour
+  to ~2 hours across phased <strong>2027&ndash;2030</strong> openings.</p>
+tags:
+  - high-speed-rail
+  - tunnel
+  - italy
+  - sicily
+  - 2027-2030
+related:
+  - naples-bari-high-speed-line
+  - terzo-valico-dei-giovi-genoa-milan

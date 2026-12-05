@@ -1,0 +1,60 @@
+name: Milan–Venice High-Speed Line (Brescia–Verona & Verona–Vicenza–Padua)
+slug: milan-venice-brescia-verona-padua
+programme: italy-pnrr-hsl
+country: italy
+type: mainline
+status: testing
+location: Brescia East – Desenzano – Verona – Vicenza – Padua (Lombardy & Veneto), Italy
+contractor: "Cepav Due (Brescia–Verona) & Iricav Due (Verona–Padua, Webuild / Hitachi Rail / Pizzarotti) for RFI"
+date: 2026-10-15
+target_window: "Q1 2027 (Brescia–Verona) · 2028–2030 (Verona–Vicenza–Padua)"
+flagship: true
+rank: 2
+sources:
+  - label: FS Italiane — Milan–Venice High-Speed Corridor Portal
+    url: https://www.fsitaliane.it/en.html
+  - label: Rete Ferroviaria Italiana (RFI) — Corporate Portal
+    url: https://www.rfi.it/en.html
+  - label: Wikipedia — Milan–Venice Railway
+    url: https://en.wikipedia.org/wiki/Milan%E2%80%93Venice_railway
+specs:
+  length_km: 124
+  cost: "€11B+ combined (Brescia–Verona ~€2.5B+ & Verona–Vicenza–Padua lots)"
+  key_metrics:
+    - label: Q1 2027 Opening
+      value: "48 km Brescia–Verona section completed civils/track; dynamic test runs began mid-2026 for Q1 2027 opening"
+    - label: Corridor Role
+      value: "Closes the missing Po Valley high-speed gap on EU Mediterranean TEN-T Corridor (Turin–Milan–Venice–Trieste)"
+    - label: Follow-On Lots
+      value: "Verona–Bivio Vicenza & Vicenza–Padua (76 km) under heavy PNRR-backed construction"
+milestones:
+  - date: "2018–2025"
+    label: Civil construction, Lonato Tunnel, viaducts, slab track, and ERTMS Level 2 installation completed on 48 km Brescia–Verona section
+    status: completed
+  - date: "2026-06"
+    label: High-speed dynamic test runs commence between Brescia East and Verona ahead of safety certification
+    status: completed
+  - date: "2027-Q1"
+    label: Scheduled passenger entry into service for 48 km Brescia–Verona high-speed line
+    status: upcoming
+  - date: "2027–2030"
+    label: Construction and phased opening of Verona–Vicenza–Padua sections completing continuous Milan–Venice HSL
+    status: in-progress
+description: >
+  <p>Closing the Po Valley's high-speed gap between Milan and Venice, the
+  <strong>Brescia&ndash;Verona&ndash;Vicenza&ndash;Padua</strong> programme
+  (~124 km, €11B+) upgrades one of Europe's wealthiest industrial corridors to
+  250&ndash;300 km/h dedicated tracks. The <strong>48 km Brescia&ndash;Verona</strong>
+  stretch (built by Cepav Due) completed civil works and began dynamic test
+  runs in <strong>mid-2026</strong>, targeting commercial entry into service in
+  <strong>Q1 2027</strong> while Iricav Due advances the eastern Verona&ndash;Vicenza&ndash;Padua
+  lots toward late-2020s completion.</p>
+tags:
+  - flagship
+  - high-speed-rail
+  - mainline
+  - italy
+  - 2027-2030
+related:
+  - terzo-valico-dei-giovi-genoa-milan
+  - brenner-south-approach-fortezza-verona

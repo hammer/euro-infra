@@ -1,0 +1,53 @@
+name: Corredor Mediterráneo — Valencia–Castellón–Barcelona Standard-Gauge Upgrade
+slug: corredor-mediterraneo-valencia-barcelona
+programme: iberian-corridors
+country: spain
+type: mainline
+status: under-construction
+location: Valencia Joaquín Sorolla – Castellón – Vandellòs – Tarragona – Barcelona (Valencia & Catalonia), Spain
+contractor: "Adif Alta Velocidad with FCC, Acciona, Ferrovial & Comsa"
+date: 2026-05-10
+target_window: "2027–2030"
+flagship: true
+rank: 1
+sources:
+  - label: Wikipedia — Mediterranean Corridor (European TEN-T)
+    url: https://en.wikipedia.org/wiki/Mediterranean_Corridor
+  - label: Wikipedia — High-Speed Rail in Spain
+    url: https://en.wikipedia.org/wiki/High-speed_rail_in_Spain
+specs:
+  length_km: 350
+  key_metrics:
+    - label: Gauge Conversion
+      value: "Converts Iberian-gauge (1,668 mm) Valencia–Castellón–Tarragona spine to standard 1,435 mm European gauge"
+    - label: Journey Time Impact
+      value: "Cuts Valencia–Barcelona from ~3h toward ~2h 00m–2h 15m; unlocks direct Valencia–France freight & AVE"
+    - label: Valencia Access Canal
+      value: "Includes Valencia Acceso Sur canal burial, new double-track Valencia–Castellón HSL & Tarragona standard-gauge tie-in"
+milestones:
+  - date: "2020–2026"
+    label: Vandellòs–Tarragona variant operational; Valencia Acceso Sur burial, Castellón–Tarragona gauge conversion & ERTMS works advance
+    status: in-progress
+  - date: "2027–2030"
+    label: Phased commissioning of continuous European standard-gauge tracks linking Valencia, Barcelona & the French border
+    status: upcoming
+description: >
+  <p>The <strong>Valencia&ndash;Castellón&ndash;Tarragona&ndash;Barcelona</strong>
+  upgrade is the industrial heart of Spain's <strong>Corredor Mediterráneo</strong>,
+  converting the densely trafficked eastern coastal railway from broad Iberian
+  gauge (1,668 mm) to <strong>standard 1,435 mm European gauge</strong> with
+  dedicated high-speed capacity. Completing across <strong>2027&ndash;2030</strong>,
+  it cuts Valencia&ndash;Barcelona toward ~2 hours and plugs Spain's largest
+  container port (Valencia) straight into
+  <a href="/programmes/paris-barcelona-hsl">Barcelona&ndash;Perpignan&ndash;Paris</a>
+  without gauge breaks.</p>
+tags:
+  - flagship
+  - mainline
+  - standard-gauge
+  - freight
+  - spain
+  - 2027-2030
+related:
+  - corredor-mediterraneo-murcia-almeria
+  - barcelona-la-sagrera-hsl-station

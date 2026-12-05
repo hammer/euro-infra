@@ -1,0 +1,49 @@
+name: Grand Paris Express Line 17 (Saint-Denis Pleyel – Le Bourget – CDG / Le Mesnil-Amelot)
+slug: gpe-line-17-le-bourget-cdg
+programme: grand-paris-express
+country: france
+type: tunnel
+status: under-construction
+location: Saint-Denis Pleyel – Le Bourget Airport – Parc des Expositions (Villepinte) – Paris-CDG – Le Mesnil-Amelot, France
+contractor: "Société des grands projets (SGP) with Eiffage, Implenia, Demathieu Bard, Alstom & Siemens Mobility"
+date: 2026-10-20
+target_window: "Autumn 2028 (Le Bourget) · Autumn 2029 (Villepinte) · Late 2030 (Le Mesnil-Amelot)"
+flagship: false
+rank: 4
+sources:
+  - label: Grand Paris Express — Official Portal
+    url: https://www.grandparisexpress.fr/
+  - label: Wikipedia — Grand Paris Express
+    url: https://en.wikipedia.org/wiki/Grand_Paris_Express
+specs:
+  length_km: 26.5
+  platforms: 9
+  key_metrics:
+    - label: Phased Rollout
+      value: "Autumn 2028 (Le Bourget Airport) · Autumn 2029 (Parc des Expositions) · Late 2030 (CDG / Le Mesnil-Amelot)"
+    - label: Airport Spine
+      value: "Links Saint-Denis Pleyel directly to Le Bourget and Paris Charles de Gaulle Airport terminals"
+milestones:
+  - date: "2024–2026"
+    label: Southern tunnel fit-out between Saint-Denis Pleyel and Le Bourget Airport; viaduct and northern CDG civil works advance
+    status: in-progress
+  - date: "2028–2030"
+    label: Staged openings reaching Le Bourget (Autumn 2028), Villepinte (Autumn 2029), and CDG / Le Mesnil-Amelot (late 2030)
+    status: upcoming
+description: >
+  <p><strong>Line 17</strong> extends <strong>26.5 km</strong> northeast from
+  Saint-Denis Pleyel to <strong>Le Bourget Airport</strong>, the Villepinte
+  exhibition centre, and <strong>Paris Charles de Gaulle Airport</strong>
+  (terminating at Le Mesnil-Amelot). Sharing its initial trunk and automated
+  signalling architecture with Line 16, it opens in three consecutive annual
+  waves from <strong>Autumn 2028 through late 2030</strong>.</p>
+tags:
+  - tunnel
+  - automated-metro
+  - airport-link
+  - france
+  - paris
+  - 2027-2030
+related:
+  - gpe-line-16-northeast
+  - gpe-line-15-east-and-west

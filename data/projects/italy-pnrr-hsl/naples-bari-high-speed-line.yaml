@@ -1,0 +1,58 @@
+name: Naples–Bari High-Speed Line (Southern Apennine Corridor)
+slug: naples-bari-high-speed-line
+programme: italy-pnrr-hsl
+country: italy
+type: mainline
+status: under-construction
+location: Naples Afragola – Cancello – Benevento – Apice – Hirpinia – Orsara – Bovino – Foggia – Bari, Italy
+contractor: "RFI with Webuild, Pizzarotti, Ghella & Salcef Lot Consortia"
+date: 2026-07-15
+target_window: "Jul 2026 (Naples–Cancello open) · 2027–2029 (Full 2h Service)"
+flagship: true
+rank: 3
+sources:
+  - label: Webuild Group — Naples–Bari High-Speed Rail Lots (Naples–Cancello Opened Jul 2026)
+    url: https://www.webuildgroup.com/en/
+  - label: FS Italiane — Naples–Bari Corridor Overview
+    url: https://www.fsitaliane.it/en.html
+  - label: Wikipedia — High-Speed Rail in Italy
+    url: https://en.wikipedia.org/wiki/High-speed_rail_in_Italy
+specs:
+  length_km: 145
+  cost: "€6.2B+ (PNRR-backed flagship Southern Italy rail corridor)"
+  key_metrics:
+    - label: Jul 2026 Milestone
+      value: "Naples–Cancello section (incl. new Acerra station & Afragola tie-in) opened July 2026"
+    - label: Time Savings
+      value: "Cuts Naples–Bari from ~4h to ~2h 00m and Rome–Bari to ~3h 00m"
+    - label: Mountain Tunnels
+      value: "Includes 27 km Hirpinia–Orsara & Apice–Hirpinia Apennine base tunnel drives"
+milestones:
+  - date: "2026-07"
+    label: Naples–Cancello section and new Acerra station enter commercial service, integrating directly with Naples Afragola HSL hub
+    status: completed
+  - date: "2026–2028"
+    label: TBM breakthroughs and fit-out across Cancello–Frasso Telesino, Telese–Vitulano, Apice–Hirpinia, and Orsara–Bovino mountain lots
+    status: in-progress
+  - date: "2028–2029"
+    label: Full 145 km high-speed corridor operational, cutting Naples–Bari to 2 hours
+    status: upcoming
+description: >
+  <p>The <strong>145 km, €6.2B+ Naples&ndash;Bari High-Speed Line</strong> is
+  Southern Italy's flagship PNRR railway, replacing a winding single-track
+  Apennine line with a double-track 200&ndash;250 km/h coast-to-coast artery
+  linking the Tyrrhenian and Adriatic seas. In <strong>July 2026</strong>, RFI
+  and Webuild opened the initial <strong>Naples&ndash;Cancello</strong>
+  section (integrating with Naples Afragola), while multiple deep Apennine
+  tunnelling lots (Apice&ndash;Hirpinia and Hirpinia&ndash;Orsara) advance
+  toward full <strong>2-hour Naples&ndash;Bari</strong> service by the late
+  2020s.</p>
+tags:
+  - flagship
+  - high-speed-rail
+  - tunnel
+  - italy
+  - 2027-2030
+related:
+  - palermo-catania-messina-hsl
+  - terzo-valico-dei-giovi-genoa-milan

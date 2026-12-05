@@ -1,0 +1,48 @@
+name: Koralm Railway & 33 km Koralm Base Tunnel (Graz–Klagenfurt)
+slug: koralm-railway-and-base-tunnel
+programme: alpine-base-tunnels
+country: austria
+type: tunnel
+status: operational
+location: Graz (Styria) – 33 km Koralm Base Tunnel – Klagenfurt (Carinthia), Austria
+contractor: "ÖBB-Infrastruktur AG with STRABAG, PORR & Alpine civil consortia"
+date: 2025-12-14
+target_window: "Operational (Opened Dec 14, 2025)"
+flagship: false
+rank: 3
+sources:
+  - label: Wikipedia — Koralm Railway
+    url: https://en.wikipedia.org/wiki/Koralm_Railway
+  - label: ÖBB-Infrastruktur — Austrian Southern Railway Portal
+    url: https://infrastruktur.oebb.at/en/projects-for-austria/railway-lines/southern-line-vienna-villach/semmering-base-tunnel
+specs:
+  length_km: 130
+  cost: "~€6.1B"
+  key_metrics:
+    - label: Koralm Base Tunnel
+      value: "32.9 km twin-bore tunnel — one of the world's longest rail tunnels, 250 km/h design speed"
+    - label: Operational Impact
+      value: "Opened December 14, 2025 — slashed Graz–Klagenfurt from ~2h 50m to 45 minutes"
+milestones:
+  - date: "1999–2024"
+    label: Construction of 130 km new railway, 100+ bridges, 23 stations/halts, and 32.9 km Koralm Base Tunnel
+    status: completed
+  - date: "2025-12-14"
+    label: Full Koralm Railway enters commercial passenger and freight operation at December 2025 timetable change
+    status: completed
+description: >
+  <p>Entered commercial service on <strong>December 14, 2025</strong>, ÖBB's
+  <strong>130 km, €6.1B Koralm Railway</strong> and its <strong>32.9 km Koralm
+  Base Tunnel</strong> slashed Graz&ndash;Klagenfurt rail times from nearly
+  three hours to <strong>45 minutes</strong>. Together with the
+  <a href="/projects/alpine-base-tunnels/semmering-base-tunnel">Semmering Base
+  Tunnel</a> opening in December 2029, it completes Austria's modernised
+  Baltic&ndash;Adriatic southern rail spine.</p>
+tags:
+  - tunnel
+  - operational
+  - high-speed-rail
+  - austria
+related:
+  - semmering-base-tunnel
+  - brenner-base-tunnel-bbt

@@ -1,0 +1,54 @@
+name: Oslo Fornebubanen (7.7 km Majorstuen–Fornebu Underground Metro)
+slug: oslo-fornebubanen-metro
+programme: nordic-rail-tunnels
+country: norway
+type: tunnel
+status: under-construction
+location: Majorstuen – Skøyen – Vækerø – Lysaker – Arena – Fornebu (Oslo & Bærum), Norway
+contractor: "Fornebubanen (Oslo & Akershus) with Implenia, Skanska, AF Gruppen & HENT (K5B Fornebu Station, late 2026)"
+date: 2026-10-15
+target_window: "2029–2030"
+flagship: true
+rank: 4
+sources:
+  - label: Oslo Kommune — Fornebubanen Official Project Portal
+    url: https://www.oslo.kommune.no/slik-bygger-vi-oslo/fornebubanen/
+  - label: Wikipedia — Fornebu Line
+    url: https://en.wikipedia.org/wiki/Fornebu_Line
+specs:
+  length_km: 7.7
+  cost: "NOK 27.2B (~€2.3B; updated steering ceiling NOK 27.5B / cost ceiling NOK 31.2B)"
+  platforms: 6
+  key_metrics:
+    - label: Journey Time Impact
+      value: "12 minutes Majorstuen–Fornebu across 6 new underground stations (replacing congested E18 buses)"
+    - label: Late 2026 Contract Milestone
+      value: "Major K5B Fornebu station construction contract awarded to HENT in late 2026"
+milestones:
+  - date: "2020–2025"
+    label: Mainline 7.7 km twin-track hard-rock tunnel blasting and station cavern excavation advance across Oslo and Bærum
+    status: completed
+  - date: "2026-10"
+    label: Major K5B Fornebu station construction contract awarded to HENT; concrete lining & MEP fit-out accelerate
+    status: in-progress
+  - date: "2029–2030"
+    label: Target commercial opening of Oslo's 7.7 km Fornebubanen metro line (12 min to Majorstuen)
+    status: upcoming
+description: >
+  <p><strong>Fornebubanen</strong> is Norway's largest urban rail project in
+  six decades: a <strong>7.7 km</strong> underground Oslo T-bane extension
+  with <strong>6 new subterranean stations</strong> connecting Majorstuen to
+  the former airport peninsula at <strong>Fornebu</strong> in 12 minutes.
+  Budgeted at roughly <strong>NOK 27.2 billion (~€2.3B)</strong>, the project
+  transitioned deeply into station construction in late 2026 with the award of
+  the major <strong>K5B Fornebu station</strong> contract to HENT ahead of
+  targeted opening in <strong>2029&ndash;2030</strong>.</p>
+tags:
+  - flagship
+  - tunnel
+  - metro
+  - norway
+  - 2027-2030
+related:
+  - vastlanken-gothenburg-west-link
+  - stockholm-nya-tunnelbanan-barkarby-arenastaden

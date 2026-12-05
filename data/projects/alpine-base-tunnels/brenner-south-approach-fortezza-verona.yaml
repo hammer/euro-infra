@@ -1,0 +1,49 @@
+name: Brenner South Approach (Fortezza–Ponte Gardena–Verona Four-Tracking)
+slug: brenner-south-approach-fortezza-verona
+programme: alpine-base-tunnels
+country: italy
+type: mainline
+status: under-construction
+location: Fortezza – Ponte Gardena – Bolzano Bypass – Trento Freight Bypass – Verona (South Tyrol & Veneto), Italy
+contractor: "Rete Ferroviaria Italiana (RFI) with Webuild, Ghella, Collini & Italian Civil Consortia"
+date: 2026-09-01
+target_window: "2027–2034 (Phased Bypass Lots)"
+flagship: false
+rank: 4
+sources:
+  - label: Rete Ferroviaria Italiana (RFI) — Brenner Southern Approach Portal
+    url: https://www.rfi.it/en.html
+  - label: BBT SE — Brenner Corridor Integration
+    url: https://www.bbt-se.com/en/
+specs:
+  length_km: 190
+  cost: "€5B+ across active priority lots (Fortezza–Ponte Gardena & Trento bypass)"
+  key_metrics:
+    - label: Priority Active Lots
+      value: "22.5 km Fortezza–Ponte Gardena (mostly in tunnel) & 13 km Trento freight bypass under construction"
+    - label: Corridor Role
+      value: "Connects BBT southern portal at Fortezza directly to Verona & Milan–Venice HSL"
+milestones:
+  - date: "2023–2026"
+    label: Heavy tunnel construction underway on Fortezza–Ponte Gardena (Lot 1) and Trento freight bypass (Lot 3A)
+    status: in-progress
+  - date: "2028–2034"
+    label: Phased commissioning aligned with Brenner Base Tunnel opening in 2034
+    status: upcoming
+description: >
+  <p>While Germany's northern feeder awaits Bundestag approval, Italy's
+  <strong>RFI</strong> is actively constructing priority four-track tunnel
+  bypasses south of the Brenner Base Tunnel — led by the <strong>22.5 km
+  Fortezza&ndash;Ponte Gardena</strong> lot and the <strong>Trento freight
+  bypass</strong> — to feed BBT traffic smoothly into Verona and the
+  <a href="/projects/italy-pnrr-hsl/milan-venice-brescia-verona-padua">Milan&ndash;Venice
+  HSL</a>.</p>
+tags:
+  - mainline
+  - tunnel
+  - freight
+  - italy
+related:
+  - brenner-base-tunnel-bbt
+  - brenner-north-approach
+  - milan-venice-brescia-verona-padua

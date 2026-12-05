@@ -1,0 +1,126 @@
+name: Iberian Corridors (Corredor Mediterráneo & Lisbon–Madrid HSL)
+slug: iberian-corridors
+url: https://en.wikipedia.org/wiki/Mediterranean_Corridor
+wikipedia: https://en.wikipedia.org/wiki/High-speed_rail_in_Portugal
+countries:
+  - spain
+  - portugal
+region: southern-europe
+sector: rail
+status: under-construction
+sponsor: Spanish Ministry of Transport, Portuguese Ministry of Infrastructure & European Commission (TEN-T)
+operator: Adif Alta Velocidad (Spain) · Infraestruturas de Portugal (Portugal)
+announced: "2011"
+construction_start: "2018"
+target_opening: "2026–2030 (Évora–Elvas 2026–2027 · Corredor Mediterráneo 2027–2030 · Lisbon–Madrid 5h by 2030 / 3h by 2034)"
+length_km: 850
+budget:
+  amount: "€12B+ phased (Mediterranean Corridor upgrades + Lisbon–Madrid cross-border spine)"
+  currency: EUR
+  price_base: "Nominal multi-year Adif AV, Infraestruturas de Portugal & EU CEF/ERDF allocations"
+  date: "2026-10"
+  note: "Includes €235M EU CEF for Portugal's 88 km Évora–Elvas line, ~€750M EU ERDF/RRF for Spanish Extremadura approaches, and multi-billion Adif/EIB investments converting Spain's Mediterranean coast to European standard gauge."
+country_segments:
+  - country: spain
+    length_km: 760
+    implementer: Adif Alta Velocidad
+    status: "Standard-gauge coastal conversion (Valencia–Barcelona) & Murcia–Almería HSL delivering 2027–2030; Extremadura electrification advancing"
+    target_opening: "2027–2030 (Corredor Mediterráneo & 5h Madrid–Lisbon)"
+    note: "Extends standard 1,435 mm European gauge down the Mediterranean coast from Barcelona to Almería and west to Badajoz."
+    url: https://en.wikipedia.org/wiki/High-speed_rail_in_Spain
+  - country: portugal
+    length_km: 88
+    implementer: Infraestruturas de Portugal (IP)
+    status: "88 km Évora–Elvas 250 km/h line completing final testing & rolling into service 2026–2027; Third Tagus Crossing planned for 2034"
+    target_opening: "2026–2027 (Évora–Elvas) · 2030 (5h Lisbon–Madrid)"
+    note: "Portugal's first newly built 250 km/h high-speed rail section, backed by €235M EU CEF."
+    url: https://en.wikipedia.org/wiki/High-speed_rail_in_Portugal
+journey_times:
+  - route: Lisbon – Madrid (Cross-Border High-Speed Rail)
+    before: "No direct train (~9–10h with transfers)"
+    after: "~5h 00m (2030) · ~3h 00m (2034)"
+    savings: "−4 to 7h (replaces 40+ daily flights)"
+    note: "Formalised under EU Commission implementing decision; Évora–Elvas (2026–2027) and Extremadura upgrades unlock 5h direct service by 2030."
+  - route: Valencia – Barcelona (Corredor Mediterráneo Standard Gauge)
+    before: "~2h 50m – 3h 05m (Iberian-gauge bottleneck)"
+    after: "~2h 00m – 2h 15m"
+    savings: "−45 to 50 min"
+    note: "Converts Valencia–Castellón–Tarragona to European 1,435 mm gauge, directly linking into our tracked Paris–Barcelona corridor."
+  - route: Murcia – Almería (Southern Mediterranean HSL)
+    before: "~3h 30m+ (conventional/bus)"
+    after: "~1h 15m"
+    savings: "−2h 15m"
+    note: "200 km brand-new standard-gauge high-speed line closing Spain's southeastern rail gap (2027–2028)."
+funding:
+  - source: EU Connecting Europe Facility (CEF), ERDF & EIB Iberian Rail Loans
+    amount: "€1.0B+ EU grants (€235M Évora–Elvas + €750M Extremadura) + multi-billion EIB loans"
+    share: "EU CEF/RRF + Spanish & Portuguese States"
+    period: "2014–2034"
+    note: "Championed by EU Sustainable Transport Commissioner Apostolos Tzitzikostas to shift Madrid–Lisbon air traffic onto rail."
+    url: https://en.wikipedia.org/wiki/Mediterranean_Corridor
+description: >
+  <p>Two transformative Iberian rail initiatives are closing the Iberian
+  Peninsula's historic gauge and border gaps between <strong>2026 and
+  2030</strong>: Spain's <strong>Corredor Mediterráneo</strong> (extending
+  standard 1,435 mm European gauge down the densely populated coast from
+  Barcelona through Valencia and Murcia to Almería) and the EU-backed
+  <strong>Lisbon&ndash;Madrid High-Speed Spine</strong>.</p>
+
+  <p>Along the Mediterranean coast, Adif Alta Velocidad is delivering
+  <a href="/projects/iberian-corridors/corredor-mediterraneo-valencia-barcelona">standard-gauge
+  double-track conversion between Valencia and Barcelona</a> alongside the new
+  200 km <a href="/projects/iberian-corridors/corredor-mediterraneo-murcia-almeria">Murcia&ndash;Almería
+  HSL</a> (2027&ndash;2030), plugging eastern Spain seamlessly into France via
+  <a href="/programmes/paris-barcelona-hsl">Paris&ndash;Barcelona</a>. To the
+  west, Portugal's new 88 km 250 km/h
+  <a href="/projects/iberian-corridors/evora-elvas-caia-high-speed-line">Évora&ndash;Elvas
+  line</a> enters service in 2026&ndash;2027, combining with Spanish
+  <a href="/projects/iberian-corridors/madrid-extremadura-lisbon-hsl">Extremadura
+  electrification</a> to restore direct <strong>5-hour Lisbon&ndash;Madrid
+  rail by 2030</strong> and <strong>3 hours by 2034</strong>.</p>
+contractors:
+  - name: Adif AV & Infraestruturas de Portugal Civil Consortia (FCC, Acciona, Ferrovial, Mota-Engil, Sacyr)
+    role: Mediterranean Standard-Gauge Conversion, Murcia–Almería HSL & Évora–Elvas Civil Works
+    countries:
+      - spain
+      - portugal
+    members:
+      - FCC Construcción
+      - Acciona
+      - Ferrovial
+      - Mota-Engil
+      - Sacyr
+      - Comsa
+    section: Coastal gauge conversion, Lorca/Vera/Almería tunnels, Évora–Elvas viaducts & ERTMS
+    url: https://en.wikipedia.org/wiki/Mediterranean_Corridor
+people:
+  - name: Apostolos Tzitzikostas
+    role: European Commissioner for Sustainable Transport and Tourism (EU TEN-T & Madrid–Lisbon Pact)
+    urls:
+      - label: European TEN-T Mediterranean Corridor Overview
+        url: https://en.wikipedia.org/wiki/Mediterranean_Corridor
+    description: >
+      <p>EU Transport Commissioner championing the European Commission's
+      implementing decision establishing binding 2030 (5h) and 2034 (3h)
+      Lisbon&ndash;Madrid high-speed rail milestones and the 2026 €1.1B CEF
+      cross-border rail call.</p>
+news:
+  - title: "European Commission Formalises Binding Lisbon–Madrid High-Speed Rail Roadmap: 5 Hours by 2030 and 3 Hours by 2034"
+    url: https://en.wikipedia.org/wiki/High-speed_rail_in_Portugal
+    source: European Commission / IP
+    date: 2026-09-15
+  - title: "Portugal's 88 km Évora–Elvas 250 km/h Rail Link Completes Final Testing Ahead of Commercial Rollout"
+    url: https://en.wikipedia.org/wiki/High-speed_rail_in_Portugal
+    source: Infraestruturas de Portugal
+    date: 2026-06-20
+  - title: "Adif Advances Valencia–Castellón–Barcelona Standard-Gauge Conversion & Murcia–Almería HSL Toward 2027–2030 Completion"
+    url: https://en.wikipedia.org/wiki/Mediterranean_Corridor
+    source: Adif Alta Velocidad
+    date: 2026-05-10
+tags:
+  - high-speed-rail
+  - cross-border
+  - standard-gauge
+  - spain
+  - portugal
+  - 2027-2030

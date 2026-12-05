@@ -1,0 +1,58 @@
+name: Madrid–Extremadura–Badajoz High-Speed Line & Tagus Link (Lisbon–Madrid Spine)
+slug: madrid-extremadura-lisbon-hsl
+programme: iberian-corridors
+countries:
+  - spain
+  - portugal
+type: mainline
+status: under-construction
+location: Madrid Atocha – Toledo/Oropesa – Navalmoral – Plasencia – Cáceres – Mérida – Badajoz – Lisbon, Spain & Portugal
+contractor: "Adif Alta Velocidad & Infraestruturas de Portugal"
+date: 2026-09-15
+target_window: "2030 (5h Lisbon–Madrid) · 2034 (3h Direct HSL & Third Tagus Crossing)"
+flagship: true
+rank: 4
+sources:
+  - label: Wikipedia — High-Speed Rail in Portugal (Lisbon–Madrid EU Roadmap)
+    url: https://en.wikipedia.org/wiki/High-speed_rail_in_Portugal
+  - label: Wikipedia — High-Speed Rail in Spain
+    url: https://en.wikipedia.org/wiki/High-speed_rail_in_Spain
+specs:
+  length_km: 437
+  cost: "€3.5B+ Spanish Extremadura lots (~€750M EU ERDF/RRF) + Lisbon Third Tagus Crossing"
+  key_metrics:
+    - label: EU Implementing Decision
+      value: "Formalised EU roadmap targeting ~5h Lisbon–Madrid rail by 2030 and ~3h by 2034"
+    - label: Modal Shift Goal
+      value: "Designed to capture traffic from 40+ daily short-haul flights between the two Iberian capitals"
+milestones:
+  - date: "2022–2025"
+    label: Plasencia–Cáceres–Mérida–Badajoz electrified high-speed platform enters service across Extremadura
+    status: completed
+  - date: "2026–2030"
+    label: Talayuela–Plasencia completion, ERTMS cross-border harmonisation & Évora–Badajoz tie-in unlocking 5h direct trains by 2030
+    status: in-progress
+  - date: "2030–2034"
+    label: Madrid–Oropesa new HSL section and Lisbon Third Tagus Crossing (Chelas–Barreiro) cutting journey to ~3 hours by 2034
+    status: upcoming
+description: >
+  <p>Under a formal European Commission implementing decision championed in
+  2026, Spain's <strong>Adif Alta Velocidad</strong> and
+  <strong>Infraestruturas de Portugal</strong> are closing the remaining
+  high-speed gaps between <strong>Madrid and Lisbon</strong> — backed by
+  roughly <strong>€750 million</strong> in EU ERDF/RRF funds on the Spanish
+  Extremadura spine. Pairing Plasencia&ndash;Talayuela upgrades with
+  Portugal's <a href="/projects/iberian-corridors/evora-elvas-caia-high-speed-line">Évora&ndash;Elvas</a>
+  line unlocks <strong>5-hour direct Lisbon&ndash;Madrid trains by 2030</strong>,
+  falling to <strong>3 hours by 2034</strong> once Madrid&ndash;Oropesa and
+  Lisbon's Third Tagus Crossing open.</p>
+tags:
+  - flagship
+  - high-speed-rail
+  - cross-border
+  - spain
+  - portugal
+  - 2027-2030
+related:
+  - evora-elvas-caia-high-speed-line
+  - corredor-mediterraneo-murcia-almeria

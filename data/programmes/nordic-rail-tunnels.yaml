@@ -1,0 +1,125 @@
+name: Nordic Urban Rail Tunnels (Västlänken, Stockholm Metro & Oslo Fornebubanen)
+slug: nordic-rail-tunnels
+url: https://www.trafikverket.se/vara-projekt/projekt-i-vastra-gotalands-lan/vastlanken/
+wikipedia: https://en.wikipedia.org/wiki/West_Link
+countries:
+  - sweden
+  - norway
+region: nordics
+sector: transit
+status: under-construction
+sponsor: Trafikverket (Sweden), Region Stockholm, Oslo Municipality & Akershus County Council (Norway)
+operator: Västtrafik · SL (Stockholm) · Ruter / Sporveien (Oslo)
+announced: "2012"
+construction_start: "2018"
+target_opening: "Dec 13, 2026 (Gothenburg Central) · 2028–2030 (Stockholm Barkarby/Arenastaden, Oslo Fornebubanen & Full Västlänken)"
+length_km: 46
+budget:
+  amount: "€10B+ (Västlänken SEK 36.5B · Fornebubanen NOK 27.2B · Nya Tunnelbanan SEK 40B+)"
+  currency: EUR
+  price_base: "2025–2026 national cost updates (SEK / NOK converted at ~€10B+ combined)"
+  date: "2026-11"
+  note: "Combines Gothenburg's SEK 34.3B–38.5B Västlänken, Oslo's NOK 27.2B Fornebubanen, and Stockholm's multi-line Nya Tunnelbanan expansion."
+country_segments:
+  - country: sweden
+    length_km: 38
+    implementer: Trafikverket (Västlänken) & Region Stockholm (Nya Tunnelbanan)
+    status: "Västlänken Centralen underground platforms open Dec 13, 2026 (full tunnel 2030); Stockholm Barkarby 2028 & Arenastaden 2029"
+    target_opening: "Dec 2026 – 2030 (Core) · 2032–2037 (Nacka / Yellow Line)"
+    note: "Converts Gothenburg from a dead-end terminus into a through-running regional rail hub while adding 30 km / 18 stations to Stockholm Metro."
+    url: https://nyatunnelbanan.se/en/
+  - country: norway
+    length_km: 7.7
+    implementer: Fornebubanen (Oslo Municipality & Akershus County Council)
+    status: "Hard-rock tunnel excavation advanced; major K5B Fornebu station contract awarded late 2026 to HENT"
+    target_opening: "2029–2030"
+    note: "7.7 km underground metro linking Majorstuen to the Fornebu peninsula in 12 minutes."
+    url: https://www.oslo.kommune.no/slik-bygger-vi-oslo/fornebubanen/
+journey_times:
+  - route: Gothenburg Regional Through-Trains (via Västlänken)
+    before: "Terminus reversal at Gothenburg C"
+    after: "Direct through-running (Centralen–Haga–Korsvägen)"
+    savings: "−10 to 15 min (+2x station capacity)"
+    note: "Centralen underground platforms 21–24 open December 13, 2026; full 8 km through-tunnel opens 2030."
+  - route: Majorstuen – Fornebu (Oslo Fornebubanen)
+    before: "~25–35 min (congested E18 bus)"
+    after: "12 min (automated-ready underground metro)"
+    savings: "−15 to 20 min"
+    note: "6 new underground stations serving ~40,000 residents and jobs on the Fornebu peninsula (2029–2030)."
+  - route: T-Centralen – Barkarby / Arenastaden (Stockholm Nya Tunnelbanan)
+    before: "~25–35 min (commuter / bus)"
+    after: "15–20 min (direct metro)"
+    savings: "−10 to 15 min"
+    note: "Blue Line to Barkarby opens end-2028; Green Line to Arenastaden opens end-2029."
+funding:
+  - source: Swedish West Package (Västsvenska paketet) & National Transport Plan
+    amount: "SEK 34.3B–38.5B (~€3.1B–€3.5B) for Västlänken"
+    share: "Swedish State, Gothenburg congestion charge & EU CEF"
+    period: "2018–2030"
+    note: "Most-likely baseline sits at SEK 36.5B in current prices."
+    url: https://www.trafikverket.se/vara-projekt/projekt-i-vastra-gotalands-lan/vastlanken/
+  - source: Stockholm Negotiation Agreement (2013 Sverigeförhandlingen) & Region Stockholm
+    amount: "SEK 40B+ (~€3.7B+) across 4 metro extensions"
+    share: "Region Stockholm, Swedish State & municipalities"
+    period: "2018–2037"
+    note: "Finances 30 km of new bedrock metro tunnels and 18 stations."
+    url: https://nyatunnelbanan.se/en/
+  - source: Oslopakke 3 (Oslo Municipality, Akershus & Norwegian State)
+    amount: "NOK 27.2B (~€2.3B; ceiling NOK 27.5B–31.2B)"
+    share: "50% Norwegian State / 50% Oslo & Akershus tolls"
+    period: "2020–2030"
+    note: "Norway's largest urban metro build since the 1960s."
+    url: https://www.oslo.kommune.no/slik-bygger-vi-oslo/fornebubanen/
+description: >
+  <p>Scandinavia's three largest metropolitan regions — <strong>Gothenburg,
+  Stockholm, and Oslo</strong> — are simultaneously delivering over
+  <strong>€10 billion</strong> of deep bedrock and soft-clay urban rail tunnels
+  between <strong>December 2026 and 2030</strong>.</p>
+
+  <p>In Gothenburg, Trafikverket's 8 km
+  <a href="/projects/nordic-rail-tunnels/vastlanken-gothenburg-west-link">Västlänken
+  (West Link)</a> hits a landmark opening on <strong>December 13, 2026</strong>
+  as four underground platforms open beneath Gothenburg Central Station ahead
+  of full through-running to Haga and Korsvägen in <strong>2030</strong>. In
+  Stockholm, <a href="/projects/nordic-rail-tunnels/stockholm-nya-tunnelbanan-barkarby-arenastaden">Nya
+  Tunnelbanan</a> opens the Blue Line to Barkarby (end-2028) and Green Line to
+  Arenastaden (end-2029), followed by
+  <a href="/projects/nordic-rail-tunnels/stockholm-nya-tunnelbanan-nacka-yellow-line">Nacka/Söderort
+  (2032) and the Yellow Line (2037)</a>. Across the border in Norway, Oslo's
+  7.7 km <a href="/projects/nordic-rail-tunnels/oslo-fornebubanen-metro">Fornebubanen</a>
+  (NOK 27.2B) targets <strong>2029&ndash;2030</strong> opening.</p>
+contractors:
+  - name: NCC / Skanska / Implenia / Peab / HENT / Subterra
+    role: Hard-Rock & Soft-Clay Tunnelling and Underground Station Fit-Out
+    countries:
+      - sweden
+      - norway
+    members:
+      - NCC
+      - Skanska
+      - Implenia
+      - Peab
+      - HENT
+      - Subterra
+    section: Gothenburg Centralen/Korsvägen/Haga, Stockholm bedrock metro stations & Oslo Fornebubanen (K5B awarded to HENT late 2026)
+    url: https://nyatunnelbanan.se/en/
+news:
+  - title: "Gothenburg West Link (Västlänken) Opens First Underground Platforms (Tracks 21–24) at Centralen on December 13, 2026"
+    url: https://www.trafikverket.se/vara-projekt/projekt-i-vastra-gotalands-lan/vastlanken/
+    source: Trafikverket / Västtrafik
+    date: 2026-12-01
+  - title: "Oslo Fornebubanen Awards Major K5B Fornebu Station Construction Contract to HENT Ahead of 2029–2030 Opening"
+    url: https://www.oslo.kommune.no/slik-bygger-vi-oslo/fornebubanen/
+    source: Oslo Kommune (Fornebubanen)
+    date: 2026-10-15
+  - title: "Stockholm Nya Tunnelbanan Confirms Staggered Opening Schedule: Barkarby End-2028, Arenastaden End-2029, Nacka 2032"
+    url: https://nyatunnelbanan.se/en/
+    source: Region Stockholm
+    date: 2026-09-25
+tags:
+  - urban-transit
+  - tunnel
+  - metro
+  - sweden
+  - norway
+  - 2027-2030

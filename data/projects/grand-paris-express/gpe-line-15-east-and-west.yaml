@@ -1,0 +1,53 @@
+name: Grand Paris Express Line 15 East & West (Northern Orbital Loop Completion)
+slug: gpe-line-15-east-and-west
+programme: grand-paris-express
+country: france
+type: tunnel
+status: under-construction
+location: Pont de Sèvres – La Défense – Saint-Denis Pleyel – Bobigny – Champigny (Western & Eastern Arcs), France
+contractor: "Société des grands projets (SGP) with VINCI, Bouygues & Eiffage Design-Build Consortia"
+date: 2026-11-15
+target_window: "2031"
+flagship: true
+rank: 5
+sources:
+  - label: Grand Paris Express — Official Portal & €3B EIB Line 15 West Facility (Late 2026)
+    url: https://www.grandparisexpress.fr/
+  - label: Société des grands projets — Corporate Portal
+    url: https://www.societedesgrandsprojets.fr/
+specs:
+  length_km: 42
+  cost: "Backed by €3.0B EIB loan signed late 2026 (within €36.1B–€36.8B+ GPE envelope)"
+  platforms: 23
+  key_metrics:
+    - label: Full Orbital Ring
+      value: "Closes the 75 km Line 15 super-ring linking La Défense, Saint-Denis Pleyel, Bobigny & Champigny"
+    - label: Late 2026 Milestone
+      value: "SGP signed €3B additional European Investment Bank loan supporting Line 15 West civil works"
+milestones:
+  - date: "2024–2025"
+    label: Major design-build civil contracts awarded for Line 15 West (La Défense–Pleyel) and Line 15 East (Pleyel–Champigny)
+    status: completed
+  - date: "2026-11"
+    label: SGP secures €3B European Investment Bank loan for Line 15 West; preparatory station shafts and TBM launch chambers advance
+    status: in-progress
+  - date: "2031"
+    label: Target completion closing Paris's 75 km full automated Line 15 orbital ring
+    status: upcoming
+description: >
+  <p><strong>Line 15 West</strong> (Pont de Sèvres&ndash;La Défense&ndash;Saint-Denis
+  Pleyel) and <strong>Line 15 East</strong> (Saint-Denis Pleyel&ndash;Bobigny&ndash;Champigny)
+  add <strong>42 km</strong> and 23 underground stations to close Paris's full
+  75 km automated orbital ring. In <strong>late 2026</strong>, SGP signed an
+  additional <strong>€3 billion European Investment Bank loan</strong> backing
+  Line 15 West construction toward a <strong>2031</strong> target opening.</p>
+tags:
+  - flagship
+  - tunnel
+  - automated-metro
+  - france
+  - paris
+related:
+  - gpe-line-15-south-orbital
+  - gpe-line-16-northeast
+  - gpe-line-17-le-bourget-cdg

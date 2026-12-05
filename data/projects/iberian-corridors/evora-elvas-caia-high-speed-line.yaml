@@ -1,0 +1,50 @@
+name: Évora–Elvas–Caia 250 km/h Line (Portugal's First High-Speed Section)
+slug: evora-elvas-caia-high-speed-line
+programme: iberian-corridors
+country: portugal
+type: mainline
+status: testing
+location: Évora Norte – Freixo – Alandroal – Elvas / Caia Spanish Border (Alentejo), Portugal
+contractor: "Infraestruturas de Portugal (IP) with Mota-Engil, Teixeira Duarte, Sacyr & Siemens/Thales"
+date: 2026-06-20
+target_window: "2026–2027 (Progressive Rollout)"
+flagship: true
+rank: 3
+sources:
+  - label: Wikipedia — High-Speed Rail in Portugal
+    url: https://en.wikipedia.org/wiki/High-speed_rail_in_Portugal
+  - label: Wikipedia — Mediterranean Corridor & Iberian TEN-T Links
+    url: https://en.wikipedia.org/wiki/Mediterranean_Corridor
+specs:
+  length_km: 88
+  cost: "~€500M+ (backed by €235M EU Connecting Europe Facility grant)"
+  key_metrics:
+    - label: Historic Milestone
+      value: "Portugal's first newly built 250 km/h railway line, fitted with convertible sleepers for future 1,435 mm gauge"
+    - label: Cross-Border Freight & Passenger
+      value: "Links Port of Sines & Lisbon corridor directly to Spanish border at Caia/Badajoz"
+milestones:
+  - date: "2019–2025"
+    label: Civil construction of 88 km new alignment, major Alentejo viaducts, 25 kV AC electrification, and ETCS completed
+    status: completed
+  - date: "2026–2027"
+    label: Final dynamic testing and progressive commercial freight and passenger rollout anchoring 2030 Lisbon–Madrid rail
+    status: in-progress
+description: >
+  <p>Backed by <strong>€235 million</strong> from the EU Connecting Europe
+  Facility, the <strong>88 km Évora&ndash;Elvas&ndash;Caia line</strong> is
+  Portugal's first brand-new <strong>250 km/h</strong> railway — laid on
+  polyvalent sleepers ready for future standard-gauge conversion. Completing
+  final testing and rolling progressively into service across
+  <strong>2026&ndash;2027</strong>, it forms the Portuguese anchor for both
+  Port of Sines cross-border freight and the EU-mandated <strong>5-hour
+  Lisbon&ndash;Madrid</strong> passenger link by 2030.</p>
+tags:
+  - flagship
+  - high-speed-rail
+  - cross-border
+  - portugal
+  - 2027-2030
+related:
+  - madrid-extremadura-lisbon-hsl
+  - corredor-mediterraneo-valencia-barcelona

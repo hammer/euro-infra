@@ -1,0 +1,55 @@
+name: Grand Paris Express Line 18 (Massy-Palaiseau – Saclay – Orly Airport)
+slug: gpe-line-18-saclay-orly
+programme: grand-paris-express
+country: france
+type: mainline
+status: testing
+location: Orly Airport – Massy-Palaiseau – Université Paris-Saclay – Versailles Chantiers (Essonne & Yvelines), France
+contractor: "Société des grands projets (SGP) with VINCI, Bouygues, Alstom (MRV trains) & Keolis"
+date: 2026-10-20
+target_window: "Dec 2026 / Early 2027 (Massy–Saclay) · Autumn 2027 (Orly) · 2030 (Versailles)"
+flagship: true
+rank: 2
+sources:
+  - label: Grand Paris Express — Official Line 18 Portal
+    url: https://www.grandparisexpress.fr/
+  - label: Wikipedia — Grand Paris Express
+    url: https://en.wikipedia.org/wiki/Grand_Paris_Express
+specs:
+  length_km: 35
+  platforms: 10
+  key_metrics:
+    - label: First New GPE Line
+      value: "First brand-new GPE line to open: Massy-Palaiseau to Christ de Saclay (Dec 2026 / early 2027)"
+    - label: Architecture
+      value: "21 km underground + 14 km elevated concrete viaduct across the Saclay scientific plateau"
+    - label: Airport Link
+      value: "Orly Airport extension opens Autumn 2027 (15 min Massy–Orly); Versailles Chantiers in 2030"
+milestones:
+  - date: "2023–2025"
+    label: Elevated Saclay viaduct and eastern tunnels structurally completed; first automated Alstom trains delivered for trial runs
+    status: completed
+  - date: "2026-12"
+    label: Massy-Palaiseau to Christ de Saclay (serving Polytechnique & Paris-Saclay) enters final safety clearance for late-2026 / early-2027 launch
+    status: in-progress
+  - date: "2027-Q4"
+    label: Extension east to Paris-Orly Airport opens (Autumn 2027), followed by Versailles Chantiers in 2030
+    status: upcoming
+description: >
+  <p><strong>Line 18</strong> connects Paris-Orly Airport, the Massy-Palaiseau
+  TGV hub, the Paris-Saclay research cluster, and Versailles across
+  <strong>35 km</strong> (combining 21 km of tunnels with a signature 14 km
+  elevated viaduct). As the first brand-new Grand Paris Express line to open,
+  its central <strong>Massy-Palaiseau&ndash;Christ de Saclay</strong> section
+  enters service in <strong>late 2026 / early 2027</strong>, extending to
+  <strong>Orly Airport in Autumn 2027</strong> and Versailles in 2030.</p>
+tags:
+  - flagship
+  - viaduct
+  - automated-metro
+  - france
+  - paris
+  - 2027-2030
+related:
+  - gpe-line-15-south-orbital
+  - gpe-line-17-le-bourget-cdg

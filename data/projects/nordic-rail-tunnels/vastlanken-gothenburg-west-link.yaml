@@ -1,0 +1,56 @@
+name: Västlänken — Gothenburg West Link 8 km Cross-City Tunnel
+slug: vastlanken-gothenburg-west-link
+programme: nordic-rail-tunnels
+country: sweden
+type: tunnel
+status: under-construction
+location: Olskroken – Centralen (Underground) – Haga – Korsvägen – Almedal (Gothenburg), Sweden
+contractor: "Trafikverket with NCC, Peab, Skanska & Swedish/International Civil Consortia"
+date: 2026-12-01
+target_window: "Dec 13, 2026 (Centralen underground open) · 2030 (Full 8 km through-tunnel)"
+flagship: true
+rank: 1
+sources:
+  - label: Trafikverket — Västlänken Official Project Portal
+    url: https://www.trafikverket.se/vara-projekt/projekt-i-vastra-gotalands-lan/vastlanken/
+  - label: Wikipedia — West Link (Gothenburg)
+    url: https://en.wikipedia.org/wiki/West_Link
+specs:
+  length_km: 8
+  cost: "SEK 34.3B–38.5B (most-likely SEK 36.5B / ~€3.3B in current prices; up from SEK 20B 2009 est.)"
+  platforms: 4
+  key_metrics:
+    - label: Dec 13, 2026 Opening
+      value: "First phase opens Dec 13, 2026: four new underground platforms (Tracks 21–24) beneath Gothenburg Central"
+    - label: Full Tunnel (2030)
+      value: "6 km twin-track tunnel + 3 underground stations (Centralen, Haga, Korsvägen) eliminating terminus reversals"
+    - label: Geotechnical Challenge
+      value: "Excavated through a complex mix of deep Gothenburg soft marine clay and hard granite bedrock"
+milestones:
+  - date: "2018–2025"
+    label: Olskroken grade-separated rail junction completed; Centralen underground station box, tracks, and signalling finished
+    status: completed
+  - date: "2026-12-13"
+    label: First operational phase launches at December 2026 timetable change — opening underground Tracks 21–24 at Centralen for Västtåg regional trains
+    status: in-progress
+  - date: "2027–2030"
+    label: Completion of Haga and Korsvägen underground stations and full 8 km through-running tunnel commissioning in 2030
+    status: upcoming
+description: >
+  <p><strong>Västlänken (the West Link)</strong> is an <strong>8 km</strong>
+  double-track commuter and regional railway (6 km in tunnel) converting
+  Gothenburg Central from a congested dead-end terminus into a high-capacity
+  through-running hub. Updated to a most-likely cost of <strong>SEK 36.5B
+  (SEK 34.3B&ndash;38.5B / ~€3.3B)</strong>, the project reaches its first
+  public milestone on <strong>December 13, 2026</strong> as four new
+  underground platforms (Tracks 21&ndash;24) open beneath Centralen, ahead of
+  full through-traffic via Haga and Korsvägen in <strong>2030</strong>.</p>
+tags:
+  - flagship
+  - tunnel
+  - station
+  - sweden
+  - 2027-2030
+related:
+  - stockholm-nya-tunnelbanan-barkarby-arenastaden
+  - oslo-fornebubanen-metro

@@ -1,0 +1,145 @@
+name: Alpine Base Tunnels (Brenner, Semmering & Koralm)
+slug: alpine-base-tunnels
+url: https://www.bbt-se.com/en/
+wikipedia: https://en.wikipedia.org/wiki/Brenner_Base_Tunnel
+countries:
+  - austria
+  - italy
+region: central-europe
+sector: rail
+status: under-construction
+sponsor: Austrian Federal Ministry (BMK), Italian MIT & European Union (CEF TEN-T)
+operator: BBT SE (Brenner) · ÖBB-Infrastruktur AG (Semmering & Koralm) · RFI (Italian Approaches)
+announced: "2004"
+construction_start: "2007"
+target_opening: "Dec 2025 (Koralm open) · Dec 2029 (Semmering) · 2034 (Brenner Base Tunnel)"
+length_km: 124
+budget:
+  amount: "€21B+ (€11.7B Brenner + €3.9B–€4.2B Semmering + €6.1B Koralm)"
+  currency: EUR
+  price_base: "2026 official updates (BBT SE €11.7B; ÖBB Semmering €3.9B–€4.2B)"
+  date: "2026-10"
+  note: "BBT SE revised the 64 km Brenner Base Tunnel to €11.7B (up from €10.5B) and 2034 opening in 2026; ÖBB's 27.3 km Semmering Base Tunnel targets December 2029 opening following late-2024 breakthrough."
+country_segments:
+  - country: austria
+    length_km: 98
+    implementer: BBT SE (northern half) & ÖBB-Infrastruktur AG (Semmering, Koralm & Lower Inn Valley)
+    status: "Koralm Railway operational; Semmering in rail-systems fit-out for Dec 2029; BBT Austrian main drives finishing"
+    target_opening: "Dec 2029 (Semmering) · 2034 (Brenner)"
+    note: "Transforms both Austria's Baltic–Adriatic (Vienna–Graz–Klagenfurt) and Scandinavian–Mediterranean (Innsbruck–Brenner) alpine corridors."
+    url: https://infrastruktur.oebb.at/en/projects-for-austria/railway-lines/southern-line-vienna-villach/semmering-base-tunnel
+  - country: italy
+    length_km: 26
+    implementer: BBT SE (southern half) & RFI (Fortezza–Verona four-track southern approach)
+    status: "BBT Italian main drives & Isarco underpass advancing; Fortezza–Ponte Gardena southern bypass underway"
+    target_opening: "2034 (Brenner Base Tunnel)"
+    note: "Connects Fortezza (Franzensfeste) straight to Innsbruck at flat valley gradients, slashing trans-Alpine transit times."
+    url: https://www.bbt-se.com/en/
+journey_times:
+  - route: Innsbruck – Fortezza (via 64 km Brenner Base Tunnel)
+    before: "80 min (steep 1867 mountain pass)"
+    after: "25 min (flat base tunnel)"
+    savings: "−55 min"
+    note: "Cuts Munich–Verona from ~5h 30m toward ~3h 00m once paired with northern and southern approaches (BBT opens 2034)."
+  - route: Vienna – Graz (via Semmering Base Tunnel)
+    before: "2h 35m (1854 Semmering pass)"
+    after: "1h 50m"
+    savings: "−45 min"
+    note: "27.3 km Semmering Base Tunnel opens December 2029, eliminating steep UNESCO mountain-pass gradients."
+  - route: Graz – Klagenfurt (via 33 km Koralm Base Tunnel)
+    before: "~2h 50m (indirect rail)"
+    after: "45 min (operational since Dec 2025)"
+    savings: "−2h 05m"
+    note: "Pairs with Semmering Base Tunnel to cut Vienna–Klagenfurt to ~2h 40m by December 2029."
+funding:
+  - source: EU Connecting Europe Facility (CEF) — Brenner Base Tunnel
+    amount: "Up to 50% of eligible cross-border works"
+    share: "EU CEF + 50/50 Austria & Italy"
+    period: "2007–2034"
+    note: "Flagship EU TEN-T Scandinavian–Mediterranean Corridor tunnel; total BBT cost revised to €11.7B in 2026."
+    url: https://www.bbt-se.com/en/
+  - source: Austrian Federal Rail Framework Plan (ÖBB Rahmenplan)
+    amount: "€10B+ (Semmering €3.9B–€4.2B + Koralm €6.1B)"
+    share: "Austrian State & EU CEF"
+    period: "2008–2029"
+    note: "Finances the Baltic–Adriatic Southern Railway (Südbahn) flat-gradient modernisation."
+    url: https://infrastruktur.oebb.at/en/projects-for-austria/railway-lines/southern-line-vienna-villach/semmering-base-tunnel
+description: >
+  <p>Austria and Italy are executing Europe's most ambitious programme of
+  flat-gradient <strong>Alpine Base Tunnels</strong>, replacing steep 19th-century
+  mountain passes with 230&ndash;250 km/h high-capacity corridors for passenger
+  expresses and heavy trans-Alpine freight.</p>
+
+  <p>On the Baltic&ndash;Adriatic corridor, ÖBB's 130 km
+  <a href="/projects/alpine-base-tunnels/koralm-railway-and-base-tunnel">Koralm
+  Railway</a> (including the 33 km Koralm Base Tunnel) entered commercial
+  service in December 2025, and the 27.3 km
+  <a href="/projects/alpine-base-tunnels/semmering-base-tunnel">Semmering Base
+  Tunnel</a> (€3.9&ndash;€4.2B) is deep in rail-systems fit-out for its
+  <strong>December 2029 opening</strong>. Meanwhile, on the
+  Scandinavian&ndash;Mediterranean axis, BBT SE's 64 km
+  <a href="/projects/alpine-base-tunnels/brenner-base-tunnel-bbt">Brenner Base
+  Tunnel</a> — the world's longest underground railway connection — underwent a
+  2026 cost and schedule update to <strong>€11.7 billion</strong> and
+  <strong>2034 commissioning</strong>, linking Germany's delayed
+  <a href="/projects/germany-rail-svik/brenner-north-approach">Brenner North
+  Approach</a> to Italy's
+  <a href="/projects/alpine-base-tunnels/brenner-south-approach-fortezza-verona">Fortezza&ndash;Verona
+  southern approach</a>.</p>
+contractors:
+  - name: Webuild / Implenia / STRABAG / PORR / Swietelsky / Ghella (BBT & Semmering Lots)
+    role: Deep Alpine TBM & Drill-and-Blast Tunnelling & Rail Systems Fit-Out
+    countries:
+      - austria
+      - italy
+    members:
+      - Webuild
+      - Implenia
+      - STRABAG
+      - PORR
+      - Swietelsky
+      - Ghella
+    section: 230+ km of BBT main/exploratory bores, 27.3 km Semmering twin tubes & track/MEP fit-out
+    url: https://www.bbt-se.com/en/
+people:
+  - name: Umberto Lebruto
+    role: Managing Director (Executive Board Member, Italy), BBT SE
+    urls:
+      - label: BBT SE — Brenner Base Tunnel Official Portal
+        url: https://www.bbt-se.com/en/
+    description: >
+      <p>Italian Managing Director of binational project company BBT SE,
+      leading the €11.7B Brenner Base Tunnel through final excavation,
+      exploratory-to-service-tunnel conversion, and modernised rail-systems
+      procurement ahead of 2034 operations.</p>
+  - name: Martin Gradnitzer
+    role: Managing Director (Executive Board Member, Austria), BBT SE (stepping down spring 2027)
+    urls:
+      - label: BBT SE — Executive Board Portal
+        url: https://www.bbt-se.com/en/
+    description: >
+      <p>Austrian Managing Director of BBT SE guiding northern tunnel drives
+      and Austrian–Italian technical alignment; announced in late 2026 he will
+      step down at his own request in spring 2027 following approval of the
+      2026 financial statements.</p>
+news:
+  - title: "BBT SE Revises Brenner Base Tunnel Cost to €11.7B and Target Opening to 2034; Martin Gradnitzer to Step Down Spring 2027"
+    url: https://www.bbt-se.com/en/
+    source: BBT SE
+    date: 2026-10-15
+  - title: "27.3 km Semmering Base Tunnel Advances Deep Rail-Systems Fit-Out Toward December 2029 Opening"
+    url: https://infrastruktur.oebb.at/en/projects-for-austria/railway-lines/southern-line-vienna-villach/semmering-base-tunnel
+    source: ÖBB-Infrastruktur
+    date: 2026-06-15
+  - title: "130 km Koralm Railway & 33 km Koralm Base Tunnel Launch Commercial Service Between Graz and Klagenfurt"
+    url: https://en.wikipedia.org/wiki/Koralm_Railway
+    source: ÖBB
+    date: 2025-12-14
+tags:
+  - tunnel
+  - high-speed-rail
+  - cross-border
+  - freight
+  - austria
+  - italy
+  - 2027-2030

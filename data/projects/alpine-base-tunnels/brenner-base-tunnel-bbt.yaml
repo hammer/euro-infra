@@ -1,0 +1,65 @@
+name: Brenner Base Tunnel (64 km Innsbruck–Fortezza Alpine Base Tunnel)
+slug: brenner-base-tunnel-bbt
+programme: alpine-base-tunnels
+countries:
+  - austria
+  - italy
+type: tunnel
+status: under-construction
+location: Innsbruck (Tyrol, Austria) – Brenner Pass – Fortezza / Franzensfeste (South Tyrol, Italy)
+contractor: "BBT SE with Webuild, Implenia, STRABAG, PORR, Ghella & Swietelsky"
+date: 2026-10-15
+target_window: "2033 (Civils complete) · 2034 (Commercial Opening)"
+flagship: true
+rank: 1
+sources:
+  - label: BBT SE — Brenner Base Tunnel Official Portal
+    url: https://www.bbt-se.com/en/
+  - label: Wikipedia — Brenner Base Tunnel
+    url: https://en.wikipedia.org/wiki/Brenner_Base_Tunnel
+specs:
+  length_km: 64
+  cost: "€11.7B (2026 BBT SE revised estimate, up from €10.5B)"
+  key_metrics:
+    - label: World Record Length
+      value: "64 km total underground rail connection (55 km BBT + 9 km Innsbruck bypass) — world's longest"
+    - label: 2026 Revision
+      value: "Revised from 2032 to 2034 opening (civils 2033, trials 2034); cost updated to €11.7B"
+    - label: Time Savings
+      value: "Cuts Innsbruck–Fortezza from 80 min to 25 min (250 km/h passenger / heavy freight)"
+    - label: Tunnel Network
+      value: "230 km total excavated bores incl. twin main tubes & exploratory/service tunnel"
+milestones:
+  - date: "2007–2025"
+    label: Over 180+ km of exploratory, access, and twin main running tunnels excavated across Austrian and Italian lots
+    status: completed
+  - date: "2026-10"
+    label: BBT SE revises cost to €11.7B and opening to 2034 to cover modernised rail-systems & exploratory-to-service-tunnel upgrades
+    status: completed
+  - date: "2026–2033"
+    label: Final main-tube breakthroughs, concrete lining, slab track, 25 kV / 15 kV power systems, and ETCS Level 2 installation
+    status: in-progress
+  - date: "2034"
+    label: Target dynamic testing and commercial entry into service between Innsbruck and Fortezza
+    status: upcoming
+description: >
+  <p>The <strong>64 km Brenner Base Tunnel (BBT)</strong> between Innsbruck
+  and Fortezza (Franzensfeste) will be the <strong>world's longest underground
+  railway connection</strong>, replacing the steep 1867 Brenner mountain pass
+  with a flat valley-floor link cutting Innsbruck&ndash;Fortezza from 80 to
+  <strong>25 minutes</strong>. In <strong>2026</strong>, binational company
+  <strong>BBT SE</strong> updated the total cost to <strong>€11.7 billion</strong>
+  and revised commercial opening from 2032 to <strong>2034</strong> (civils
+  finishing 2033) to incorporate modernised safety/rail systems and full
+  conversion of the exploratory bore into a permanent service tunnel.</p>
+tags:
+  - flagship
+  - tunnel
+  - cross-border
+  - freight
+  - austria
+  - italy
+related:
+  - brenner-north-approach
+  - brenner-south-approach-fortezza-verona
+  - semmering-base-tunnel

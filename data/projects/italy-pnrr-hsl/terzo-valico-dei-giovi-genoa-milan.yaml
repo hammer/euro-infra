@@ -1,0 +1,64 @@
+name: Terzo Valico dei Giovi & Genoa Rail Node (27 km Valico Tunnel)
+slug: terzo-valico-dei-giovi-genoa-milan
+programme: italy-pnrr-hsl
+country: italy
+type: tunnel
+status: under-construction
+location: Genoa Voltri / Sampierdarena – 27 km Valico Tunnel – Tortona / Novi Ligure (Liguria & Piedmont), Italy
+contractor: "Consorzio COCIV (Webuild lead) for Rete Ferroviaria Italiana (RFI)"
+date: 2026-09-20
+target_window: "Spring 2027 (Excavation complete) · 2028–2029 (Phased/Full Opening)"
+flagship: true
+rank: 1
+sources:
+  - label: Terzo Valico dei Giovi — Official Project Portal (COCIV / Webuild)
+    url: https://www.terzovalico.it/
+  - label: Wikipedia — Tortona–Genoa High-Speed Railway
+    url: https://en.wikipedia.org/wiki/Tortona%E2%80%93Genoa_high-speed_railway
+  - label: Webuild Group — Terzo Valico dei Giovi
+    url: https://www.webuildgroup.com/en/
+specs:
+  length_km: 53
+  cost: "€8.4B–€10.6B (unified Terzo Valico + Genoa Node total cost incl. €700M PNRR rider)"
+  key_metrics:
+    - label: Valico Base Tunnel
+      value: "27 km twin-bore Apennine tunnel — Italy's longest railway tunnel (~96% excavated late 2026)"
+    - label: Journey Time Impact
+      value: "Cuts Genoa–Milan from ~1h 40m to ~50 min; links Port of Genoa to Rhine–Alpine / Gotthard corridor"
+    - label: Revised Rollout
+      value: "Excavation wraps spring 2027; track/systems 2028; phased opening 2028 & full activation 2029"
+milestones:
+  - date: "2013–2025"
+    label: Multi-face TBM and drill-and-blast excavation drives through complex Ligurian Apennine geology across 37 km of tunnels
+    status: completed
+  - date: "2026-09"
+    label: Tunnelling reaches ~96% completion; RFI & Webuild advance systems contracts backed by €700M PNRR rider and late-2026 state funds
+    status: in-progress
+  - date: "2027-04"
+    label: Final excavation wrap-up scheduled for spring 2027, shifting into full track-laying and ERTMS/power installation
+    status: upcoming
+  - date: "2028–2029"
+    label: Phased commercial activation in 2028 progressing to full 250 km/h passenger & heavy freight rollout in 2029
+    status: upcoming
+description: >
+  <p>The <strong>Terzo Valico dei Giovi</strong> (paired with the Genoa Rail
+  Node overhaul, totaling <strong>€8.4&ndash;€10.6 billion</strong>) is a
+  <strong>53 km</strong> high-speed and high-capacity railway boring straight
+  beneath the Ligurian Apennines through the <strong>27 km Valico Tunnel</strong>
+  — Italy's longest railway tunnel. Delivered by Webuild-led consortium
+  <strong>COCIV</strong> for RFI, it slashes Genoa&ndash;Milan rail journeys to
+  <strong>~50 minutes</strong> while providing a flat-gradient freight artery
+  linking the Port of Genoa directly into Europe's Rhine&ndash;Alpine TEN-T
+  corridor toward Switzerland and Germany. Roughly <strong>96% excavated</strong>,
+  the tunnel wraps up excavation in spring 2027 ahead of phased activation in
+  <strong>2028&ndash;2029</strong>.</p>
+tags:
+  - flagship
+  - tunnel
+  - high-speed-rail
+  - freight
+  - italy
+  - 2027-2030
+related:
+  - milan-venice-brescia-verona-padua
+  - naples-bari-high-speed-line

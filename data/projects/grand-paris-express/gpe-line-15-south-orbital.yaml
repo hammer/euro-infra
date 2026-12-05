@@ -1,0 +1,56 @@
+name: Grand Paris Express Line 15 South (Pont de Sèvres – Noisy-Champs)
+slug: gpe-line-15-south-orbital
+programme: grand-paris-express
+country: france
+type: tunnel
+status: testing
+location: Pont de Sèvres – Villejuif – Créteil – Champigny – Noisy-Champs (Southern Île-de-France), France
+contractor: "Société des grands projets (SGP) with Bouygues, VINCI, Eiffage, Siemens Mobility (CBTC) & Alstom (MR6V)"
+date: 2026-10-20
+target_window: "Autumn 2027"
+flagship: true
+rank: 1
+sources:
+  - label: Grand Paris Express — Official Line 15 South Portal
+    url: https://www.grandparisexpress.fr/
+  - label: Wikipedia — Grand Paris Express
+    url: https://en.wikipedia.org/wiki/Grand_Paris_Express
+specs:
+  length_km: 33
+  platforms: 16
+  key_metrics:
+    - label: Stations & Depth
+      value: "16 subterranean stations (up to 52 m deep at Saint-Maur–Créteil), serving 22 municipalities"
+    - label: Ridership & Frequency
+      value: "300,000+ daily passengers · GoA4 driverless 6-car Alstom trains every 2 minutes"
+    - label: Schedule Role
+      value: "Opening Autumn 2027 — its shared CBTC automation core paces Lines 16 & 17"
+milestones:
+  - date: "2016–2023"
+    label: All 33 km of deep-bore tunnels excavated across 10 TBMs and heavy civil station boxes structurally completed
+    status: completed
+  - date: "2024–2026"
+    label: Track laying, architectural station fit-out, Alstom MR6V rolling stock delivery, and Siemens GoA4 CBTC dynamic testing
+    status: in-progress
+  - date: "2027-Q4"
+    label: Scheduled passenger opening of Line 15 South (Autumn 2027), cutting Pont de Sèvres–Noisy-Champs to 37 minutes
+    status: upcoming
+description: >
+  <p><strong>Line 15 South</strong> is the operational backbone of the Grand
+  Paris Express: a <strong>33 km, 16-station</strong> fully underground
+  automated orbital metro slicing across Paris's dense southern suburbs from
+  <strong>Pont de Sèvres to Noisy-Champs</strong> in 37 minutes. Because
+  Lines 15, 16, and 17 share Siemens Mobility's unified driverless CBTC
+  train-control platform, Line 15 South's commissioning in
+  <strong>Autumn 2027</strong> anchors the entire northern/eastern rollout.</p>
+tags:
+  - flagship
+  - tunnel
+  - automated-metro
+  - france
+  - paris
+  - 2027-2030
+related:
+  - gpe-line-18-saclay-orly
+  - gpe-line-16-northeast
+  - gpe-line-15-east-and-west

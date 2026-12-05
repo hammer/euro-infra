@@ -1,0 +1,130 @@
+name: Grand Paris Express (Lines 15, 16, 17 & 18)
+slug: grand-paris-express
+url: https://www.grandparisexpress.fr/
+wikipedia: https://en.wikipedia.org/wiki/Grand_Paris_Express
+country: france
+region: western-europe
+sector: transit
+status: under-construction
+sponsor: French State & Île-de-France Region (Île-de-France Mobilités)
+operator: Société des grands projets (SGP) · RATP / Keolis / Transdev (Line Operators)
+announced: "2010"
+construction_start: "2015"
+target_opening: "2026–2031 (Line 18 Dec 2026/2027 · Line 15S Autumn 2027 · Lines 16 & 17 2028–2030 · Line 15E/W ~2031)"
+length_km: 200
+budget:
+  amount: "€36.1B–€36.8B+"
+  currency: EUR
+  price_base: "Official SGP updated envelope (~€5B/yr capex; +€3B EIB loan late 2026)"
+  date: "2026-11"
+  note: "Official updated cost stands at €36.1B (with site-pressure forecasts nearing €36.8B+), backed by dedicated regional tax revenues, green bonds, and a €3B late-2026 European Investment Bank loan for Line 15 West."
+journey_times:
+  - route: Pont de Sèvres – Noisy-Champs (Line 15 South)
+    before: "~1h 10m (via central Paris)"
+    after: "37 min (direct orbital)"
+    savings: "−33 min"
+    note: "Bypasses central Paris entirely, linking 22 southern suburban municipalities across 33 km and 16 stations (opening Autumn 2027)."
+  - route: Massy-Palaiseau – Orly Airport (Line 18)
+    before: "~40–50 min (bus / RER transfer)"
+    after: "15 min (direct automated metro)"
+    savings: "−30 min"
+    note: "Saclay–Massy opens late 2026 / early 2027, reaching Orly Airport in Autumn 2027."
+  - route: Saint-Denis Pleyel – Noisy-Champs (Line 16)
+    before: "~55–65 min (via Châtelet)"
+    after: "26 min"
+    savings: "−35 min"
+    note: "Connects Seine-Saint-Denis hubs directly without funneling passengers into central RER bottlenecks (2028–2029)."
+  - route: Saint-Denis Pleyel – Le Bourget / CDG Corridor (Line 17)
+    before: "~45–55 min"
+    after: "15–25 min"
+    savings: "−25 min"
+    note: "Reaches Le Bourget Airport in Autumn 2028, Villepinte in Autumn 2029, and Le Mesnil-Amelot in late 2030."
+funding:
+  - source: Société des grands projets (SGP) Dedicated Tax & Green Bond Programme
+    amount: "€33B+ core financing"
+    share: "Dedicated Île-de-France taxes & long-term green bonds"
+    period: "2015–2031+"
+    note: "Sustains ~€5B annual capital expenditure across 68 new stations and 200 km of mostly automated subterranean metro."
+    url: https://www.societedesgrandsprojets.fr/
+  - source: European Investment Bank (EIB) — Line 15 West Facility
+    amount: "€3.0B (signed late 2026)"
+    share: "EU multilateral lending"
+    period: "2026–2031"
+    note: "Additional €3B financing pact signed late 2026 supporting Line 15 West construction from Pont de Sèvres to Saint-Denis Pleyel."
+    url: https://www.grandparisexpress.fr/
+description: >
+  <p>The <strong>Grand Paris Express (GPE)</strong> is Europe's single largest
+  rail and urban transit construction programme by capital value
+  (<strong>€36.1&ndash;€36.8B+</strong>, investing roughly €5B per year).
+  Delivered by the <strong>Société des grands projets (SGP)</strong> under
+  Executive Board Chairman <a href="/people/jean-francois-monteils">Jean-François
+  Monteils</a> (whose mandate was renewed in March 2026), it adds
+  <strong>200 km of fully automated metro lines</strong> and <strong>68 new
+  stations</strong> encircling Paris — transforming a historically radial rail
+  network into a true metropolitan ring.</p>
+
+  <p>After Line 14's Olympic extensions opened in 2024, the core wave of four
+  brand-new automated lines delivers across <strong>2026&ndash;2031</strong>:
+  <a href="/projects/grand-paris-express/gpe-line-18-saclay-orly">Line 18</a>
+  opens first between Massy-Palaiseau and Christ de Saclay (late 2026 / early
+  2027) before reaching Orly Airport in Autumn 2027;
+  <a href="/projects/grand-paris-express/gpe-line-15-south-orbital">Line 15
+  South</a> (33 km, 16 stations) launches in <strong>Autumn 2027</strong>;
+  <a href="/projects/grand-paris-express/gpe-line-16-northeast">Line 16</a> and
+  <a href="/projects/grand-paris-express/gpe-line-17-le-bourget-cdg">Line 17</a>
+  follow from <strong>Autumn 2028 through 2030</strong>; and
+  <a href="/projects/grand-paris-express/gpe-line-15-east-and-west">Line 15
+  East &amp; West</a> complete the 75 km full orbital loop around
+  <strong>2031</strong>.</p>
+contractors:
+  - name: Bouygues / VINCI / Eiffage / NGE / Webuild / Implenia Civil Consortia
+    role: Deep-Bore TBM Tunnelling & 68 Underground Station Boxes
+    country: france
+    members:
+      - Bouygues Travaux Publics
+      - VINCI Construction Grands Projets
+      - Eiffage Génie Civil
+      - NGE
+      - Webuild
+      - Implenia
+    section: Over 20 TBMs deployed across Lines 15, 16, 17, and 18 (deep stations up to 52 m underground)
+    url: https://www.grandparisexpress.fr/
+  - name: Alstom / Siemens Mobility (Rolling Stock & CBTC Automation)
+    role: Automated Metro Fleets (MR3V/MR6V & MRV) & Driverless Signalling
+    country: france
+    members:
+      - Alstom
+      - Siemens Mobility
+    section: Shared GoA4 driverless CBTC control systems for Lines 15/16/17 (Siemens) & Alstom Metropolis fleets
+    url: https://www.societedesgrandsprojets.fr/
+people:
+  - name: Jean-François Monteils
+    role: Chairman of the Executive Board (Président du Directoire), Société des grands projets (renewed Mar 2026)
+    urls:
+      - label: Société des grands projets — Governance Portal
+        url: https://www.societedesgrandsprojets.fr/
+    description: >
+      <p>Heads the Société des grands projets (SGP), overseeing the €36.1B+
+      Grand Paris Express construction and commissioning programme; mandate
+      renewed by French government decree in March 2026 alongside board members
+      Bernard Cathelain and Frédéric Brédillot.</p>
+news:
+  - title: "SGP Secures €3 Billion European Investment Bank Loan Supporting Grand Paris Express Line 15 West"
+    url: https://www.grandparisexpress.fr/
+    source: Société des grands projets
+    date: 2026-11-15
+  - title: "Line 18 Massy-Palaiseau to Christ de Saclay Enters Final Automated Pre-Opening Clearance for Late 2026 / Early 2027 Launch"
+    url: https://www.grandparisexpress.fr/
+    source: Grand Paris Express (SGP)
+    date: 2026-10-20
+  - title: "Jean-François Monteils Renewed as Chairman of Société des grands projets Executive Board"
+    url: https://www.societedesgrandsprojets.fr/
+    source: Société des grands projets
+    date: 2026-03-18
+tags:
+  - urban-transit
+  - automated-metro
+  - tunnel
+  - france
+  - paris
+  - 2027-2030

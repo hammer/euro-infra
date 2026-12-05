@@ -1,0 +1,112 @@
+name: Italy PNRR High-Speed Rail Wave (Terzo Valico, Milan–Venice & Naples–Bari)
+slug: italy-pnrr-hsl
+url: https://www.rfi.it/en.html
+wikipedia: https://en.wikipedia.org/wiki/High-speed_rail_in_Italy
+country: italy
+region: southern-europe
+sector: rail
+status: under-construction
+sponsor: Italian Ministry of Infrastructure and Transport (MIT) & EU NextGenerationEU (PNRR)
+operator: Rete Ferroviaria Italiana (RFI — FS Italiane Group)
+announced: "2021-04"
+construction_start: "2013"
+target_opening: "2026–2029 (Naples–Cancello Jul 2026 · Brescia–Verona Q1 2027 · Terzo Valico 2028–2029 · Sicily 2027–2030)"
+length_km: 470
+budget:
+  amount: "€30B+ (Terzo Valico €8.4B–€10.6B · Milan–Venice €11B+ · Naples–Bari €6.2B · Sicily €11B)"
+  currency: EUR
+  price_base: "Nominal PNRR / RFI multi-corridor investment programme (2025–2026 updates)"
+  date: "2026-10"
+  note: "Accelerated by EU NextGenerationEU (PNRR) and Italian state co-funding; combines Northern TEN-T port/east-west gaps (Terzo Valico, Brescia–Verona–Padua) with Southern Italy high-speed lines (Naples–Bari & Palermo–Catania–Messina)."
+journey_times:
+  - route: Genoa – Milan (via Terzo Valico dei Giovi)
+    before: "~1h 35m – 1h 45m"
+    after: "~50 min"
+    savings: "−45 to 50 min"
+    note: "27 km Valico Tunnel beneath the Apennines unlocks fast passenger trains and heavy Rhine–Alpine port freight (phased 2028–2029)."
+  - route: Naples – Bari (Southern High-Speed Line)
+    before: "~3h 40m – 4h 00m"
+    after: "~2h 00m"
+    savings: "−1h 45m"
+    note: "First section (Naples–Cancello) opened July 2026; remaining Apennine tunnel lots complete through 2027–2029."
+  - route: Milan – Venice (via Brescia–Verona–Padua HSL)
+    before: "~2h 25m"
+    after: "~1h 50m (full buildout)"
+    savings: "−35 min"
+    note: "Brescia–Verona section began dynamic test runs mid-2026 ahead of Q1 2027 passenger opening."
+  - route: Palermo – Catania (Sicily High-Speed Upgrade)
+    before: "~3h 00m"
+    after: "~2h 00m"
+    savings: "−1h 00m"
+    note: "Replaces winding single-track mountain line with double-track 200 km/h tunnels across central Sicily (phased 2027–2030)."
+funding:
+  - source: EU NextGenerationEU — Italian PNRR Rail Package & State Budget
+    amount: "€25B+ rail tranche (within €30B+ total corridor envelope)"
+    share: "EU PNRR grants/loans + Italian MIT"
+    period: "2021–2029"
+    note: "Strict PNRR delivery milestones accelerated tunnelling and contract riders (incl. €700M Terzo Valico rider and late-2026 state allocations)."
+    url: https://www.fsitaliane.it/en.html
+description: >
+  <p>Backed by the European Union's <strong>PNRR (NextGenerationEU)</strong>
+  recovery plan and Italian state budgets, <strong>Rete Ferroviaria Italiana
+  (RFI)</strong> and tier-one builders led by <strong>Webuild</strong> are
+  delivering Europe's largest wave of near-term high-speed railway openings
+  between <strong>2026 and 2029</strong>.</p>
+
+  <p>In the North, two strategic TEN-T links are nearing commissioning:
+  <a href="/projects/italy-pnrr-hsl/milan-venice-brescia-verona-padua">Brescia&ndash;Verona</a>
+  on the Milan&ndash;Venice Mediterranean Corridor enters service in
+  <strong>Q1 2027</strong> after mid-2026 test runs, while the
+  <strong>€8.4&ndash;€10.6B</strong>
+  <a href="/projects/italy-pnrr-hsl/terzo-valico-dei-giovi-genoa-milan">Terzo
+  Valico dei Giovi</a> (featuring Italy's longest railway tunnel, the 27 km
+  Valico Tunnel) reached 96% excavation ahead of <strong>2028&ndash;2029</strong>
+  activation, linking the Port of Genoa to Milan and the Swiss Gotthard spine.
+  In the South, the <strong>€6.2B</strong>
+  <a href="/projects/italy-pnrr-hsl/naples-bari-high-speed-line">Naples&ndash;Bari
+  HSL</a> opened its Naples&ndash;Cancello stretch in <strong>July 2026</strong>,
+  while <a href="/projects/italy-pnrr-hsl/palermo-catania-messina-hsl">Palermo&ndash;Catania&ndash;Messina</a>
+  doubles Sicily's core trunk across 2027&ndash;2030.</p>
+contractors:
+  - name: Consorzio COCIV / Cepav Due / Iricav Due (Webuild-Led Consortia)
+    role: Terzo Valico dei Giovi, Milan–Venice (Brescia–Verona–Padua) & Southern HSL Main Works
+    country: italy
+    members:
+      - Webuild (lead)
+      - Ghella
+      - Pizzarotti
+      - Hitachi Rail
+      - Saipem
+    section: 27 km Valico Tunnel, Brescia–Verona–Vicenza HSL, Naples–Bari Apennine lots & Sicily tunnels
+    contract_value: "€20B+ combined lots"
+    url: https://www.webuildgroup.com/en/
+people:
+  - name: Pietro Salini
+    role: Chief Executive Officer, Webuild S.p.A. (Lead Contractor Across Italian PNRR HSL Lots)
+    urls:
+      - label: Webuild Group — Italian High-Speed Rail Portfolio
+        url: https://www.webuildgroup.com/en/
+    description: >
+      <p>Chief Executive of Webuild, the prime civil-engineering contractor
+      leading COCIV on Terzo Valico dei Giovi, Cepav Due on Brescia&ndash;Verona,
+      and major tunnelling lots across Naples&ndash;Bari and Palermo&ndash;Catania.</p>
+news:
+  - title: "Brescia–Verona High-Speed Line Advances Dynamic Test Runs Ahead of Q1 2027 Opening"
+    url: https://www.fsitaliane.it/en.html
+    source: FS Italiane / RFI
+    date: 2026-10-15
+  - title: "Terzo Valico dei Giovi Reaches 96% Tunnelling Completion With Phased Genoa–Milan Activation Targeted for 2028–2029"
+    url: https://www.terzovalico.it/
+    source: COCIV / Terzo Valico
+    date: 2026-09-20
+  - title: "First Major Section of Naples–Bari High-Speed Line (Naples–Cancello & Acerra) Enters Service"
+    url: https://www.webuildgroup.com/en/
+    source: Webuild / RFI
+    date: 2026-07-15
+tags:
+  - high-speed-rail
+  - pnrr
+  - tunnel
+  - freight
+  - italy
+  - 2027-2030

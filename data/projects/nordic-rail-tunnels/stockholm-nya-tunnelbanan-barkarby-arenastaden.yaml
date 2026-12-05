@@ -1,0 +1,52 @@
+name: Stockholm Nya Tunnelbanan — Blue Line Barkarby & Green Line Arenastaden
+slug: stockholm-nya-tunnelbanan-barkarby-arenastaden
+programme: nordic-rail-tunnels
+country: sweden
+type: tunnel
+status: fit-out
+location: Akalla – Barkarbystaden – Barkarby & Odenplan – Hagastaden – Södra Hagalund – Arenastaden (Stockholm), Sweden
+contractor: "Region Stockholm (Förvaltning för utbyggd tunnelbana) with Implenia, Subterra, NCC & Skanska"
+date: 2026-09-25
+target_window: "End-2028 (Barkarby) · End-2029 (Arenastaden)"
+flagship: true
+rank: 2
+sources:
+  - label: Region Stockholm — Nya Tunnelbanan Official Portal
+    url: https://nyatunnelbanan.se/en/
+  - label: Wikipedia — Stockholm Metro (Expansion)
+    url: https://en.wikipedia.org/wiki/Stockholm_Metro
+specs:
+  length_km: 8.1
+  platforms: 5
+  key_metrics:
+    - label: Blue Line to Barkarby (4 km)
+      value: "2 new stations (Barkarbystaden & Barkarby regional rail interchange) — opening end-2028"
+    - label: Green Line to Arenastaden (4.1 km)
+      value: "3 new underground stations (Hagastaden, Södra Hagalund, Arenastaden) — opening end-2029"
+milestones:
+  - date: "2018–2025"
+    label: Hard-rock drill-and-blast tunnel excavation completed across Barkarby and Arenastaden extensions
+    status: completed
+  - date: "2026–2028"
+    label: Track installation, station architecture, escalators, traction power, and signalling fit-out underway
+    status: in-progress
+  - date: "2028–2029"
+    label: Passenger openings for Blue Line to Barkarby (end-2028) and Green Line to Arenastaden (end-2029)
+    status: upcoming
+description: >
+  <p>The first two waves of Stockholm's historic <strong>Nya Tunnelbanan</strong>
+  expansion add <strong>8.1 km</strong> of hard-rock metro tunnels and five
+  underground stations serving major northern growth districts: the
+  <strong>Blue Line extension to Barkarby</strong> (opening
+  <strong>end-2028</strong> with a direct regional-rail interchange) and the
+  <strong>Green Line branch from Odenplan through Hagastaden to
+  Arenastaden</strong> (opening <strong>end-2029</strong>).</p>
+tags:
+  - flagship
+  - tunnel
+  - metro
+  - sweden
+  - 2027-2030
+related:
+  - stockholm-nya-tunnelbanan-nacka-yellow-line
+  - vastlanken-gothenburg-west-link

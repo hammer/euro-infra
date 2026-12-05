@@ -1,0 +1,55 @@
+name: Semmering Base Tunnel (27.3 km Gloggnitz–Mürzzuschlag)
+slug: semmering-base-tunnel
+programme: alpine-base-tunnels
+country: austria
+type: tunnel
+status: fit-out
+location: Gloggnitz (Lower Austria) – Mürzzuschlag (Styria), Austria
+contractor: "ÖBB-Infrastruktur AG with Implenia, Swietelsky, PORR, Marti & Rhomberg Bahntechnik"
+date: 2026-06-15
+target_window: "December 2029"
+flagship: true
+rank: 2
+sources:
+  - label: ÖBB-Infrastruktur — Semmering Base Tunnel Official Portal
+    url: https://infrastruktur.oebb.at/en/projects-for-austria/railway-lines/southern-line-vienna-villach/semmering-base-tunnel
+  - label: Wikipedia — Semmering Base Tunnel
+    url: https://en.wikipedia.org/wiki/Semmering_Base_Tunnel
+specs:
+  length_km: 27.3
+  cost: "€3.9B–€4.2B (updated ÖBB forecast reflecting alpine geology & inflation)"
+  key_metrics:
+    - label: Excavation Complete
+      value: "Full 27.3 km twin-bore breakthrough completed late 2024; now in rail-systems fit-out"
+    - label: Scheduled Opening
+      value: "December 2029 timetable change (230 km/h passenger / heavy Baltic–Adriatic freight)"
+    - label: Journey Time Impact
+      value: "Cuts Vienna–Graz from 2h 35m to 1h 50m (−45 min) and Vienna–Klagenfurt to ~2h 40m"
+milestones:
+  - date: "2012–2024"
+    label: 12 years of complex fault-zone tunnelling culminate in final twin-bore breakthrough in late 2024
+    status: completed
+  - date: "2025–2028"
+    label: Inner concrete lining, slab track, ventilation shafts, 15 kV catenary, safety cross-passages, and ETCS Level 2 fit-out
+    status: in-progress
+  - date: "2029-12"
+    label: Scheduled opening to commercial passenger and freight service on Austria's Southern Railway
+    status: upcoming
+description: >
+  <p>The <strong>27.3 km Semmering Base Tunnel</strong> (€3.9&ndash;€4.2B)
+  bypasses the historic 1854 Semmering mountain pass between Gloggnitz and
+  Mürzzuschlag with a flat twin-bore alpine tunnel. Following final excavation
+  breakthrough in late 2024, ÖBB is deep into concrete lining, slab track,
+  ventilation, and ETCS fit-out for its <strong>December 2029 opening</strong>
+  — pairing with the already-operational
+  <a href="/projects/alpine-base-tunnels/koralm-railway-and-base-tunnel">Koralm
+  Railway</a> to cut Vienna&ndash;Graz below 2 hours.</p>
+tags:
+  - flagship
+  - tunnel
+  - fit-out
+  - austria
+  - 2027-2030
+related:
+  - koralm-railway-and-base-tunnel
+  - brenner-base-tunnel-bbt

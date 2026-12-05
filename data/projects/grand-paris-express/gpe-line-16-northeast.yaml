@@ -1,0 +1,55 @@
+name: Grand Paris Express Line 16 (Saint-Denis Pleyel – Noisy-Champs)
+slug: gpe-line-16-northeast
+programme: grand-paris-express
+country: france
+type: tunnel
+status: fit-out
+location: Saint-Denis Pleyel – Le Bourget – Parc du Blanc-Mesnil – Clichy-Montfermeil – Noisy-Champs, France
+contractor: "Société des grands projets (SGP) with Eiffage, Webuild, NGE, Alstom & Siemens Mobility"
+date: 2026-10-20
+target_window: "Autumn 2028 (Pleyel–Blanc-Mesnil) · Autumn 2029 (to Noisy-Champs)"
+flagship: true
+rank: 3
+sources:
+  - label: Grand Paris Express — Official Portal
+    url: https://www.grandparisexpress.fr/
+  - label: Société des grands projets — Line 16 Progress
+    url: https://www.societedesgrandsprojets.fr/
+specs:
+  length_km: 29
+  platforms: 10
+  key_metrics:
+    - label: Phased Opening
+      value: "Autumn 2028 (Saint-Denis Pleyel–Parc du Blanc-Mesnil) · Autumn 2029 (to Noisy-Champs)"
+    - label: Equity Impact
+      value: "Brings high-capacity rapid transit to underserved Seine-Saint-Denis hubs (Clichy-Montfermeil, Aulnay)"
+    - label: Shared Trunk
+      value: "Shares Saint-Denis Pleyel–Le Bourget RER trunk and Siemens CBTC automation with Line 17"
+milestones:
+  - date: "2024–2025"
+    label: Mainline 29 km twin-track tunnel boring completed across northern/eastern packages; track & power fit-out advances
+    status: completed
+  - date: "2026–2028"
+    label: Station architecture, MEP systems, and automated train testing following Line 15 South CBTC commissioning
+    status: in-progress
+  - date: "2028–2029"
+    label: Staged passenger openings from Saint-Denis Pleyel to Blanc-Mesnil (Autumn 2028) and Noisy-Champs (Autumn 2029)
+    status: upcoming
+description: >
+  <p><strong>Line 16</strong> carves a <strong>29 km, 10-station</strong>
+  underground arc across Paris's underserved northeastern suburbs from the
+  mega-hub at <strong>Saint-Denis Pleyel</strong> through Le Bourget, Aulnay,
+  and Clichy-Montfermeil to <strong>Noisy-Champs</strong>. Following heavy
+  tunnelling completion, stations and tracks are in active fit-out ahead of
+  staged openings in <strong>Autumn 2028</strong> (to Parc du Blanc-Mesnil)
+  and <strong>Autumn 2029</strong> (full route to Noisy-Champs).</p>
+tags:
+  - flagship
+  - tunnel
+  - automated-metro
+  - france
+  - paris
+  - 2027-2030
+related:
+  - gpe-line-17-le-bourget-cdg
+  - gpe-line-15-south-orbital

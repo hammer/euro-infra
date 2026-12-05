@@ -1,6 +1,8 @@
 name: Brenner North Approach (Brenner-Nordzulauf)
 slug: brenner-north-approach
-programme: germany-rail-svik
+programme:
+  - germany-rail-svik
+  - alpine-base-tunnels
 countries:
   - germany
   - austria

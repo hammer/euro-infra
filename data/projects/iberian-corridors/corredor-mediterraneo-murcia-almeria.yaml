@@ -1,0 +1,47 @@
+name: Corredor Mediterráneo — Murcia–Almería High-Speed Line (200 km)
+slug: corredor-mediterraneo-murcia-almeria
+programme: iberian-corridors
+country: spain
+type: mainline
+status: under-construction
+location: Murcia del Carmen – Lorca – Pulpí – Vera – Almería (Murcia & Andalusia), Spain
+contractor: "Adif Alta Velocidad with Sacyr, FCC, Dragados, Ferrovial & Acciona"
+date: 2026-05-10
+target_window: "2027–2028"
+flagship: true
+rank: 2
+sources:
+  - label: Wikipedia — Mediterranean Corridor
+    url: https://en.wikipedia.org/wiki/Mediterranean_Corridor
+  - label: Wikipedia — High-Speed Rail in Spain
+    url: https://en.wikipedia.org/wiki/High-speed_rail_in_Spain
+specs:
+  length_km: 200
+  cost: "~€3.5B+"
+  key_metrics:
+    - label: Time Savings
+      value: "Cuts Murcia–Almería from ~3h 30m+ to ~1h 15m and brings Almería onto Spain's AVE network"
+    - label: Civil Structures
+      value: "Includes Sorbas Tunnel (7.5 km), Lorca urban undergrounding & Almería station integration"
+milestones:
+  - date: "2019–2026"
+    label: Platform earthworks, viaducts, Lorca underground integration, and Sorbas tunnel trackbed advance across all civil lots
+    status: in-progress
+  - date: "2027–2028"
+    label: Track laying, 25 kV AC electrification, ERTMS testing, and commercial opening to Almería
+    status: upcoming
+description: >
+  <p>Extending standard-gauge high-speed rail <strong>200 km</strong> south
+  from Murcia through Lorca and Vera to <strong>Almería</strong> (~€3.5B+),
+  this Corredor Mediterráneo flagship finally connects Almería to Spain's AVE
+  network — cutting Murcia&ndash;Almería to ~1h 15m across phased
+  <strong>2027&ndash;2028</strong> openings.</p>
+tags:
+  - flagship
+  - high-speed-rail
+  - mainline
+  - spain
+  - 2027-2030
+related:
+  - corredor-mediterraneo-valencia-barcelona
+  - madrid-extremadura-lisbon-hsl
