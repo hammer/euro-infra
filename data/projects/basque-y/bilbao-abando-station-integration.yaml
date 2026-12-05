@@ -1,0 +1,68 @@
+name: Bilbao Abando Station Integration & Provisional Surface Entry
+slug: bilbao-abando-station-integration
+programme: basque-y
+type: station
+status: planned
+location: Central Bilbao (Abando Indalecio Prieto) & Basauri (Lapatza), Bizkaia, Spain
+contractor: Adif Alta Velocidad & Euskal Trenbide Sarea (ETS) — institutional agreement May 2026
+date: 2026-05-11
+target_window: "2027–2032 (provisional); 2030s+ (underground)"
+flagship: true
+rank: 3
+sources:
+  - label: ETS — Institutional Addendum Approving Provisional Surface High-Speed Entry to Bilbao Abando (May 11, 2026)
+    url: https://www.ets-rfv.euskadi.eus/noticia/2026/acuerdo-para-adelantar-la-llegada-de-la-alta-velocidad-a-la-estacion-de-bilbao-abando-con-una-solucion-provisional-en-superficie/webets00-noticia/es/
+  - label: Wikipedia — Basque Y
+    url: https://en.wikipedia.org/wiki/Basque_Y
+specs:
+  key_metrics:
+    - label: May 2026 Strategy Shift
+      value: "Provisional surface-level HSR entry approved to accelerate arrival into downtown Bilbao"
+    - label: Lapatza Maintenance Relocation
+      value: "Relocating Bilbao maintenance base to Lapatza (Basauri) frees ~40,000 m² of urban rail land"
+    - label: Long-Term Vision
+      value: "Fully compatible with definitive underground Abando station burial (soterramiento)"
+milestones:
+  - date: "2022–2025"
+    label: Complex underground station burial studies and Basauri–Abando tunnel designs face multi-year cost and schedule hurdles
+    status: completed
+  - date: "2026-05"
+    label: Ministry of Transport, Adif AV & Basque Government sign addendum (May 11, 2026) approving provisional surface entry into Bilbao Abando
+    status: completed
+  - date: "2026–2029"
+    label: Relocation of Bilbao railway maintenance depot to Lapatza (Basauri) and surface-entry platform/track adaptation at Abando
+    status: in-progress
+  - date: "2030–2032"
+    label: High-speed AVE trains begin serving central Bilbao Abando via the provisional surface configuration
+    status: upcoming
+  - date: "2030s+"
+    label: Definitive underground Abando station and urban redevelopment phased without delaying initial high-speed services
+    status: upcoming
+description: >
+  <p><strong>Bilbao Abando (Indalecio Prieto)</strong> is the flagship western
+  terminus of the Basque Y — and for years its most difficult urban bottleneck,
+  as burying the entire multi-track approach and historic station beneath
+  dense central Bilbao threatened to delay high-speed train arrival well past
+  completion of the mountain corridor.</p>
+
+  <p>On <strong>May 11, 2026</strong>, Spain's Secretary of State for Transport
+  <a href="/people/jose-antonio-santano">José Antonio Santano</a>, Adif AV
+  President <a href="/people/luis-pedro-marco-de-la-pena">Luis Pedro Marco de
+  la Peña</a>, and Basque Mobility Minister
+  <a href="/people/susana-garcia-chueca">Susana García Chueca</a> approved a
+  decisive institutional addendum adopting a <strong>provisional surface-level
+  high-speed entry into Bilbao Abando</strong>. By moving Bilbao's existing
+  maintenance base to <strong>Lapatza in Basauri</strong> (liberating roughly
+  <strong>40,000 m²</strong> of central railway land), standard-gauge high-speed
+  trains can enter downtown Bilbao years earlier while remaining completely
+  compatible with the eventual underground station burial.</p>
+tags:
+  - flagship
+  - station
+  - bilbao
+  - spain
+  - 2027-2030
+related:
+  - bergara-knot-junction
+  - vitoria-bilbao-branch-and-superstructure
+  - donostia-atotxa-station

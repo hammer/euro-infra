@@ -1,0 +1,60 @@
+name: Navarre High-Speed Connection (Pamplona–Alsasua & Vitoria vs. Ezkio Link)
+slug: navarre-pamplona-basque-y-link
+programme: basque-y
+type: mainline
+status: planned
+location: Pamplona – Alsasua – Vitoria (Arkaute) / Ezkio-Itsaso (Navarre, Álava & Gipuzkoa), Spain
+contractor: Spanish Ministry of Transport & Adif AV (Information Study & Aralar geological drilling)
+date: 2026-05-11
+target_window: "2027–2035+"
+rank: 8
+sources:
+  - label: Euskal Trenbide Sarea (ETS) — Basque Rail Infrastructure Portal
+    url: https://www.ets-rfv.euskadi.eus/inicio/
+  - label: Wikipedia — Basque Y
+    url: https://en.wikipedia.org/wiki/Basque_Y
+specs:
+  length_km: 50
+  key_metrics:
+    - label: Pamplona–Alsasua Study
+      value: "~50 km corridor placed on public consultation in Dec 2025 (compatible with either junction)"
+    - label: Competing Junctions
+      value: "Vitoria / Arkaute (lower cost & simpler terrain) vs. Ezkio-Itsaso (deep tunnel under Sierra de Aralar)"
+    - label: Strategic Network Role
+      value: "Connects Zaragoza–Pamplona Mediterranean/Ebro axis directly onto the Basque Y & Atlantic Corridor"
+milestones:
+  - date: "2025-12"
+    label: Ministry of Transport submits ~50 km Pamplona–Alsasua Information Study to public consultation (compatible with both Vitoria and Ezkio options)
+    status: completed
+  - date: "2026"
+    label: Exploratory geological core drilling (catas) in Sierra de Aralar advances to inform definitive Vitoria vs. Ezkio junction decision
+    status: in-progress
+  - date: "2027–2035+"
+    label: Final route selection, detailed design, and construction linking Navarre's high-speed corridor into the Basque Y
+    status: upcoming
+description: >
+  <p>Linking <strong>Pamplona and the Navarre high-speed corridor</strong>
+  (running north from Zaragoza and the Mediterranean/Ebro basin) into the
+  Basque Y has been one of Spain's longest-running regional infrastructure
+  debates, split between a simpler, lower-cost western tie-in at
+  <strong>Vitoria-Gasteiz (Arkaute Knot)</strong> and a direct northern link
+  to <strong>Ezkio-Itsaso</strong> in Gipuzkoa requiring a long, deep tunnel
+  beneath the environmentally sensitive <strong>Sierra de Aralar</strong>.</p>
+
+  <p>To prevent that dispute from stalling Navarre's northward progress, the
+  Spanish Ministry of Transport placed the <strong>~50 km Pamplona&ndash;Alsasua
+  Information Study</strong> out for public consultation in <strong>December
+  2025</strong> using alignments compatible with either final junction, while
+  exploratory geological drilling in the Sierra de Aralar continued through
+  2026 to establish the technical and economic viability of the Ezkio option
+  ahead of a definitive decision.</p>
+tags:
+  - mainline
+  - junction
+  - spain
+  - navarre
+  - pamplona
+related:
+  - vitoria-gasteiz-integration-and-arkaute-knot
+  - bergara-knot-junction
+  - burgos-vitoria-high-speed-line

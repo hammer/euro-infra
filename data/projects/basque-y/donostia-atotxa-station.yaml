@@ -1,0 +1,67 @@
+name: Donostia–San Sebastián (Atotxa) High-Speed & Intermodal Station
+slug: donostia-atotxa-station
+programme: basque-y
+type: station
+status: fit-out
+location: Donostia–San Sebastián (Atotxa / Egia), Gipuzkoa, Spain
+contractor: Euskal Trenbide Sarea (ETS) & Adif Alta Velocidad
+date: 2026-05-11
+target_window: "2025–2028"
+flagship: true
+rank: 4
+sources:
+  - label: Euskal Trenbide Sarea (ETS) — Basque Rail Infrastructure Portal
+    url: https://www.ets-rfv.euskadi.eus/inicio/
+  - label: Revista iTransporte — Major Efforts to Complete the Basque Y
+    url: https://www.revistaitransporte.com/major-efforts-to-complete-the-basque-y/
+  - label: Wikipedia — Basque Y
+    url: https://en.wikipedia.org/wiki/Basque_Y
+specs:
+  platforms: 6
+  key_metrics:
+    - label: Gauge Configuration
+      value: "Mixed-gauge (1,435 mm standard + 1,668 mm Iberian) serving high-speed & Cercanías"
+    - label: Urban Integration
+      value: "Integrates Tabakalera cultural hub, underground bus station & elevated public plaza deck"
+    - label: Phased Delivery
+      value: "Cercanías modules active; long-distance/HSR halls, platforms & walkways nearing final completion"
+milestones:
+  - date: "2020"
+    label: ETS commences major reconstruction and expansion of historic San Sebastián–Atotxa station under live rail traffic
+    status: completed
+  - date: "2024–2025"
+    label: New commuter (Cercanías) concourse modules and street-level access open to passengers
+    status: completed
+  - date: "2026–2027"
+    label: Completion of main high-speed/long-distance platforms, elevated urban plaza connecting Egia/Tabakalera, and third-rail integration
+    status: in-progress
+  - date: "2030–2032"
+    label: Direct 1,435 mm Basque Y high-speed services launch linking Donostia to Bilbao (~40 min), Vitoria (~35 min), and Madrid (~2h 45m)
+    status: upcoming
+description: >
+  <p><strong>Donostia&ndash;San Sebastián (Atotxa)</strong> is the most
+  advanced of the three Basque capital high-speed stations, rebuilt under live
+  rail operations by <strong>Euskal Trenbide Sarea (ETS)</strong> on behalf of
+  Adif AV. Situated beside the Tabakalera cultural centre and the city's
+  underground intercity bus station, the expanded six-track hub integrates
+  <strong>1,435 mm European standard-gauge</strong> high-speed platforms with
+  <strong>1,668 mm Iberian-gauge</strong> commuter rail beneath a vast new
+  pedestrian plaza bridging the Egia district and the Urumea riverfront.</p>
+
+  <p>With new Cercanías commuter modules already open and remaining
+  long-distance halls, expanded platforms, and urban walkways advancing
+  through 2026&ndash;2027, Atotxa will be ready well ahead of full Basque Y
+  commissioning and links immediately north onto the
+  <a href="/projects/basque-y/astigarraga-irun-third-rail-border">Astigarraga&ndash;Irún
+  third-rail</a> international border section.</p>
+tags:
+  - flagship
+  - station
+  - san-sebastian
+  - spain
+  - 2027-2030
+related:
+  - astigarraga-irun-third-rail-border
+  - vitoria-bilbao-branch-and-superstructure
+  - bergara-knot-junction
+  - bilbao-abando-station-integration

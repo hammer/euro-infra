@@ -1,0 +1,79 @@
+name: Burgos–Vitoria High-Speed Line (93 km Madrid Connector)
+slug: burgos-vitoria-high-speed-line
+programme: basque-y
+type: mainline
+status: under-construction
+location: Burgos – Briviesca – Pancorbo – Miranda de Ebro – Vitoria-Gasteiz (Castile and León & Álava), Spain
+contractor: FCC / Convensa / Ferrovial (€391M Pancorbo–Ameyugo); OHLA / Sando / Altuna y Uria / CHM (€241.6M Manzanos–La Puebla); Adif AV
+date: 2026-09-17
+target_window: "2025–2032"
+flagship: true
+rank: 7
+sources:
+  - label: European Investment Bank (EIB) — €1.7B Loan for 93 km Burgos–Vitoria High-Speed Line (Nov 20, 2025)
+    url: https://www.eib.org/en/press/all/2025-462-eib-will-finance-with-eur1-7-billion-the-burgos-vitoria-high-speed-line-in-spain
+  - label: FCC Construcción — First Section Pancorbo–Ameyugo Contract Award (€391M)
+    url: https://www.fccco.com/en/w/fcc-construccion-wins-the-first-section-of-the-burgos-vitoria-high-speed-rail-line
+  - label: Wikipedia — Venta de Baños–Burgos–Vitoria High-Speed Rail Line
+    url: https://en.wikipedia.org/wiki/Venta_de_Ba%C3%B1os%E2%80%93Burgos%E2%80%93Vitoria_high-speed_rail_line
+specs:
+  length_km: 93
+  cost: "€1.7B EIB financing approved (Nov 2025); €769M+ in first 3 civil lots awarded 2025–2026"
+  key_metrics:
+    - label: Pioneer Lot (Pancorbo–Ameyugo)
+      value: "8.4 km · €391M (FCC/Convensa/Ferrovial) · 77% tunnels & viaducts (incl. 4 km Pancorbo Tunnel)"
+    - label: 2026 Civil Awards
+      value: "Burgos Variant–Valle de las Navas (16.7 km, €136.6M, Jul 2026) & Manzanos–La Puebla (7 km, €241.6M, Sep 2026)"
+    - label: Strategic Purpose
+      value: "Closes the 93 km gap between Madrid–Burgos AVE and the Basque Y, cutting Bilbao–Madrid to ~2h 30m"
+milestones:
+  - date: "2022-07"
+    label: Venta de Baños–Burgos high-speed rail extension opens, bringing AVE trains to Burgos
+    status: completed
+  - date: "2025-06"
+    label: Adif AV awards first 8.4 km Pancorbo–Ameyugo section (€391M) to FCC Construcción, Convensa & Ferrovial
+    status: completed
+  - date: "2025-11"
+    label: European Investment Bank (EIB) approves €1.7 billion loan financing the entire 93 km Burgos–Vitoria HSL (Nov 20, 2025)
+    status: completed
+  - date: "2026-07"
+    label: 16.7 km Burgos Variant–Valle de las Navas civil contract awarded (€136.6M)
+    status: completed
+  - date: "2026-09"
+    label: 7 km Manzanos–La Puebla de Arganzón awarded (€241.6M, OHLA/Sando/Altuna y Uria/CHM); Ameyugo & Pancorbo tunnels actively excavating
+    status: in-progress
+  - date: "2027–2032"
+    label: Award and construction of remaining 4 platform lots (incl. 22.7 km Piérnigas–Pancorbo & Miranda de Ebro bypass), track, and ERTMS
+    status: upcoming
+description: >
+  <p>Without the <strong>93 km Burgos&ndash;Vitoria High-Speed Line</strong>,
+  the Basque Y would remain an isolated northern island disconnected from
+  Spain's extensive 1,435 mm AVE network (which currently terminates at Burgos).
+  Divided into seven civil platform sections across Castile and León and Álava,
+  the corridor received massive financial momentum on <strong>November 20,
+  2025</strong>, when the <strong>European Investment Bank (EIB)</strong>
+  approved a landmark <strong>€1.7 billion loan</strong> to Adif AV — one of
+  the Bank's largest rail commitments on the Atlantic Corridor.</p>
+
+  <p>Construction moved rapidly off the drawing board across 2025 and 2026:
+  work broke ground on the pioneer 8.4 km <strong>Pancorbo&ndash;Ameyugo</strong>
+  lot (€391M, <strong>FCC Construcción, Convensa, and Ferrovial</strong> —
+  77% tunnels and viaducts including the 4 km Pancorbo Tunnel through the
+  Montes Obarenes, actively tunnelling by September 2026), followed by
+  <strong>Burgos Variant&ndash;Valle de las Navas</strong> (16.7 km, €136.6M,
+  July 2026) and <strong>Manzanos&ndash;La Puebla de Arganzón</strong> (7 km,
+  €241.6M, <strong>OHLA, Sando, Altuna y Uria, and CHM</strong>, September
+  2026). Once complete, it slashes <strong>Vitoria&ndash;Madrid to ~2h 00m</strong>
+  and <strong>Bilbao&ndash;Madrid to ~2h 30m</strong>.</p>
+tags:
+  - flagship
+  - mainline
+  - tunnel
+  - spain
+  - eib
+  - 2027-2030
+related:
+  - vitoria-gasteiz-integration-and-arkaute-knot
+  - vitoria-bilbao-branch-and-superstructure
+  - bergara-knot-junction
+  - astigarraga-irun-third-rail-border

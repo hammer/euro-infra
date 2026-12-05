@@ -1,0 +1,62 @@
+name: Vitoria-Gasteiz Underground Integration & Arkaute Knot
+slug: vitoria-gasteiz-integration-and-arkaute-knot
+programme: basque-y
+type: station
+status: planned
+location: Vitoria-Gasteiz & Arkaute (Álava), Spain
+contractor: Adif Alta Velocidad & Euskal Trenbide Sarea (ETS — Arkaute design assignment)
+date: 2026-05-11
+target_window: "2027–2033"
+rank: 5
+sources:
+  - label: Euskal Trenbide Sarea (ETS) — Basque Rail Infrastructure Portal
+    url: https://www.ets-rfv.euskadi.eus/inicio/
+  - label: EIB — €1.7B Financing for Burgos–Vitoria High-Speed Line Connecting to Basque Y
+    url: https://www.eib.org/en/press/all/2025-462-eib-will-finance-with-eur1-7-billion-the-burgos-vitoria-high-speed-line-in-spain
+  - label: Wikipedia — Basque Y
+    url: https://en.wikipedia.org/wiki/Basque_Y
+specs:
+  key_metrics:
+    - label: Southern Gateway Role
+      value: "Junction between 93 km Burgos–Vitoria HSL, Basque Y north arm, and potential Navarre/Pamplona spur"
+    - label: Urban Integration
+      value: "Planned rail burial through central Vitoria-Gasteiz & rebuilt Dato underground station"
+    - label: Arkaute Node (Nudo de Arkaute)
+      value: "High-speed junction east of Vitoria designed by ETS to integrate multiple corridors"
+milestones:
+  - date: "2023–2025"
+    label: Bilateral agreement assigns Arkaute Knot design work to Basque rail manager ETS alongside Vitoria urban integration studies
+    status: completed
+  - date: "2025–2026"
+    label: Detailed technical design of Arkaute Knot advances, compatible with both Burgos–Vitoria arrival and potential Vitoria-route Navarre connection
+    status: in-progress
+  - date: "2027–2033"
+    label: Construction of Arkaute Knot tie-in and phased Vitoria-Gasteiz high-speed station integration
+    status: upcoming
+description: >
+  <p><strong>Vitoria-Gasteiz and the Arkaute Knot (<em>Nudo de Arkaute</em>)</strong>
+  form the southern gateway of the Basque Y, stitching together the
+  high-speed spine arriving from Madrid via the 93 km
+  <a href="/projects/basque-y/burgos-vitoria-high-speed-line">Burgos&ndash;Vitoria
+  High-Speed Line</a> with the northward mountain arm climbing toward the
+  Bergara Knot, Bilbao, and Donostia&ndash;San Sebastián.</p>
+
+  <p>Under institutional agreements between the Spanish Ministry of Transport,
+  Adif AV, and the Basque Government, <strong>ETS</strong> is advancing the
+  technical design of the <strong>Arkaute Knot</strong> immediately east of
+  the city — engineered so that it can also seamlessly receive the
+  <a href="/projects/basque-y/navarre-pamplona-basque-y-link">Navarre / Pamplona
+  high-speed connection</a> should Madrid select the Vitoria alignment over
+  Ezkio-Itsaso — alongside the urban rail burial and station upgrade through
+  central Vitoria-Gasteiz.</p>
+tags:
+  - station
+  - junction
+  - vitoria
+  - spain
+  - 2027-2030
+related:
+  - burgos-vitoria-high-speed-line
+  - bergara-knot-junction
+  - navarre-pamplona-basque-y-link
+  - vitoria-bilbao-branch-and-superstructure

@@ -1,0 +1,62 @@
+name: Bergara Knot (Nudo de Bergara) High-Speed Y-Junction
+slug: bergara-knot-junction
+programme: basque-y
+type: junction
+status: under-construction
+location: Elorrio – Mondragón / Arrasate – Bergara (Bizkaia & Gipuzkoa), Spain
+contractor: Adif Alta Velocidad civil contractors
+date: 2026-05-11
+target_window: "2025–2030"
+flagship: true
+rank: 1
+sources:
+  - label: EIB — €430M Loan Supporting Basque Y Core Construction
+    url: https://www.eib.org/en/press/all/2024-301-eib-and-adif-av-agree-eur430-million-loan-for-the-construction-of-the-y-vasca-high-speed-rail-line-in-spain
+  - label: Wikipedia — Basque Y
+    url: https://en.wikipedia.org/wiki/Basque_Y
+specs:
+  key_metrics:
+    - label: Network Function
+      value: "Triangular high-speed junction linking Bilbao, Vitoria-Gasteiz & Donostia–San Sebastián"
+    - label: Civil Engineering
+      value: "Multi-level grade-separated tunnel bifurcations & deep-valley mountain viaducts"
+    - label: Strategic Bottleneck
+      value: "Final remaining civil platform core required before continuous track-laying across all 3 arms"
+milestones:
+  - date: "2018–2023"
+    label: Re-tendered Bergara Knot lots (Elorrio–Bergara, Mondragón–Elorrio–Bergara) enter heavy tunnel and viaduct excavation
+    status: completed
+  - date: "2024–2026"
+    label: Final civil platform stretches of Bergara Knot approach completion while Adif AV advances track-laying blueprints
+    status: in-progress
+  - date: "2027–2030"
+    label: Track installation, 25 kV AC catenary, high-speed turnouts, and ERTMS Level 2 commissioning through the junction
+    status: upcoming
+description: >
+  <p>The <strong>Bergara Knot (<em>Nudo de Bergara</em>)</strong> is the
+  structural heart of the Basque Y — the triangular, grade-separated railway
+  junction buried largely inside mountainous tunnels and spanning deep river
+  valleys between Elorrio, Arrasate/Mondragón, and Bergara where the
+  <strong>Vitoria-Gasteiz, Bilbao, and Donostia&ndash;San Sebastián</strong>
+  branches converge.</p>
+
+  <p>Delayed for years by geotechnical complexity and contract retenderings,
+  the Bergara Knot is the final major civil platform gap tying Adif AV's
+  Vitoria&ndash;Bilbao arm directly into ETS's already-finished Gipuzkoa
+  platform. With final civil works advancing through 2025&ndash;2026 alongside
+  Adif AV's track-laying design and turnout procurement packages, finishing
+  the Bergara Knot unlocks continuous 220&ndash;240 km/h operations across all
+  three Basque capitals (30&ndash;45 minutes city-to-city).</p>
+tags:
+  - flagship
+  - junction
+  - tunnel
+  - viaduct
+  - spain
+  - basque-country
+  - 2027-2030
+related:
+  - vitoria-bilbao-branch-and-superstructure
+  - bilbao-abando-station-integration
+  - donostia-atotxa-station
+  - vitoria-gasteiz-integration-and-arkaute-knot

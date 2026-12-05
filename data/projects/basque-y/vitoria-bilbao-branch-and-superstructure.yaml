@@ -1,0 +1,76 @@
+name: Basque Y Mountain Corridors & Rail Superstructure (172 km)
+slug: vitoria-bilbao-branch-and-superstructure
+programme: basque-y
+type: mainline
+status: under-construction
+location: Álava, Bizkaia & Gipuzkoa (Vitoria–Bilbao & Bergara–Astigarraga), Spain
+contractor: Adif Alta Velocidad (Vitoria–Bilbao platforms & full-network track/OLE/ERTMS) & ETS (Gipuzkoa platforms)
+date: 2026-05-11
+target_window: "2026–2032"
+flagship: true
+rank: 2
+sources:
+  - label: EIB — €430M Loan for Basque Y High-Speed Rail Construction
+    url: https://www.eib.org/en/press/all/2024-301-eib-and-adif-av-agree-eur430-million-loan-for-the-construction-of-the-y-vasca-high-speed-rail-line-in-spain
+  - label: Euskal Trenbide Sarea (ETS) — Basque Rail Infrastructure Portal
+    url: https://www.ets-rfv.euskadi.eus/inicio/
+  - label: Wikipedia — Basque Y
+    url: https://en.wikipedia.org/wiki/Basque_Y
+specs:
+  length_km: 172
+  key_metrics:
+    - label: Tunnel & Viaduct Share
+      value: "~60% underground (over 100 km of mountain tunnels + ~44 viaducts)"
+    - label: Gauge & Speed
+      value: "1,435 mm standard gauge · 220–240 km/h passenger / 120 km/h mixed freight"
+    - label: Gipuzkoa Platform Status
+      value: "Vast majority of ETS Bergara–Astigarraga civil platforms completed & handed over to Adif AV"
+    - label: Superstructure Phase (2025–2026)
+      value: "Track-laying blueprints, switch procurement & assembly bases tendered across Bilbao & Gipuzkoa arms"
+milestones:
+  - date: "2006–2024"
+    label: Civil platform construction completed across almost all Vitoria–Bilbao (Adif AV) and Gipuzkoa Bergara–Astigarraga (ETS) subsections
+    status: completed
+  - date: "2024-09"
+    label: EIB and Adif AV sign €430M loan agreement backing final platforms and rail superstructure
+    status: completed
+  - date: "2025–2026"
+    label: ETS wraps up auxiliary tunnel exits & Astigarraga works; Adif AV drafts track-laying projects, procures high-speed switches & tenders track assembly bases
+    status: in-progress
+  - date: "2027–2031"
+    label: Full-corridor track installation (slab track inside long tunnels), 25 kV AC electrification, and ERTMS Level 2 signalling
+    status: upcoming
+  - date: "2030–2032"
+    label: Dynamic testing and phased opening of Basque Y high-speed services before 2033
+    status: upcoming
+description: >
+  <p>Carved through some of Europe's steepest coastal mountain ranges, the
+  <strong>172 km Basque Y core network</strong> combines two primary
+  sub-corridors: the <strong>Vitoria-Gasteiz&ndash;Bilbao</strong> arm built by
+  <strong>Adif Alta Velocidad</strong> and the <strong>Gipuzkoa branch</strong>
+  (Bergara&ndash;Tolosa&ndash;Hernani&ndash;Astigarraga) built by Basque
+  infrastructure manager <strong>Euskal Trenbide Sarea (ETS)</strong>. Over
+  60% of the route lies inside tunnels (including long double-track mountain
+  bores requiring slab track) punctuated by more than 40 high viaducts.</p>
+
+  <p>With the vast majority of civil platforms in Gipuzkoa and Álava/Bizkaia
+  now completed and handed over, 2025&ndash;2026 marks the decisive pivot from
+  heavy civils to <strong>rail superstructure</strong>: Adif AV (under
+  President <a href="/people/luis-pedro-marco-de-la-pena">Luis Pedro Marco de
+  la Peña</a>) is advancing track-laying engineering blueprints for both the
+  Bilbao and Gipuzkoa branches, procuring high-speed turnouts, and establishing
+  track-assembly logistics bases ahead of 25 kV AC electrification and ERTMS
+  Level 2 installation.</p>
+tags:
+  - flagship
+  - mainline
+  - tunnel
+  - rail-systems
+  - spain
+  - basque-country
+  - 2027-2030
+related:
+  - bergara-knot-junction
+  - bilbao-abando-station-integration
+  - donostia-atotxa-station
+  - burgos-vitoria-high-speed-line

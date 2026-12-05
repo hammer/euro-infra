@@ -1,0 +1,201 @@
+name: Basque Y (Y Vasca / Euskal Y High-Speed Rail Network)
+slug: basque-y
+url: https://www.ets-rfv.euskadi.eus/inicio/
+wikipedia: https://en.wikipedia.org/wiki/Basque_Y
+country: spain
+region: southern-europe
+sector: rail
+status: under-construction
+sponsor: Spanish Ministry of Transport and Sustainable Mobility & Basque Government
+operator: Adif Alta Velocidad (Adif AV) & Euskal Trenbide Sarea (ETS)
+announced: "2006"
+construction_start: "2006"
+target_opening: "Before 2033 (provisional surface Bilbao entry & progressive openings late 2020s–early 2030s)"
+length_km: 172
+budget:
+  amount: "€6.0B+ (Basque Y core & urban entries) + €1.7B+ EIB-backed Burgos–Vitoria HSL"
+  currency: EUR
+  price_base: "Nominal / cumulative state, Basque Cupo, EIB & EU CEF allocations"
+  date: "2026-05"
+  note: "Co-financed via Spanish central budgets, Basque Country Cupo tax deductions (Gipuzkoa branch), EU CEF TEN-T Atlantic Corridor grants, and EIB loans (€430M for Y Vasca in 2024; €1.7B for Burgos–Vitoria in Nov 2025)."
+journey_times:
+  - route: Bilbao – Vitoria-Gasteiz
+    before: "~2h 00m+ (indirect rail via Miranda)"
+    after: "~30 min"
+    savings: "−1h 30m"
+    note: "First direct standard-gauge high-speed rail link between Bizkaia and Álava (vs ~1h intercity coach)."
+  - route: Vitoria-Gasteiz – Donostia–San Sebastián
+    before: "1h 35m – 1h 50m"
+    after: "~35–40 min"
+    savings: "−1h 05m"
+    note: "Direct 220–240 km/h transit via the Bergara Knot mountain tunnels."
+  - route: Bilbao – Donostia–San Sebastián
+    before: "~2h 40m (Euskotren metre-gauge)"
+    after: "~39–45 min"
+    savings: "−2h 00m"
+    note: "Eliminates the slow coastal metre-gauge journey (no direct Renfe/ADIF line exists today)."
+  - route: Vitoria-Gasteiz – Madrid
+    before: "3h 40m – 4h 00m"
+    after: "~2h 00m"
+    savings: "−1h 50m"
+    note: "Requires completion of the 93 km Burgos–Vitoria High-Speed Line connecting into Spain's operational Madrid–Burgos AVE corridor."
+  - route: Bilbao – Madrid
+    before: "4h 35m – 5h 00m"
+    after: "~2h 30m"
+    savings: "−2h 15m"
+    note: "Combines the Basque Y with the Burgos–Vitoria HSL and Bilbao Abando surface/underground access."
+  - route: Donostia–San Sebastián – Madrid
+    before: "5h 10m – 5h 30m"
+    after: "~2h 45m"
+    savings: "−2h 35m"
+    note: "Direct 1,435 mm AVE service into Atotxa station, extending to Irún/Hendaye via the Astigarraga–Irún third rail."
+funding:
+  - source: European Investment Bank (EIB) — Burgos–Vitoria & Basque Y Loans
+    amount: "€1.7B (Burgos–Vitoria) + €430M (Y Vasca)"
+    share: "EIB long-term financing"
+    period: "2024–2030+"
+    note: "EIB approved €430M for Adif AV Y Vasca works (2024) and €1.7B on Nov 20, 2025 for the 93 km Burgos–Vitoria southern connector."
+    url: https://www.eib.org/en/press/all/2025-462-eib-will-finance-with-eur1-7-billion-the-burgos-vitoria-high-speed-line-in-spain
+  - source: EU Connecting Europe Facility (CEF) — TEN-T Atlantic Corridor
+    amount: "Multi-tranche EU grants"
+    share: "EU co-financing"
+    period: "2014–2030"
+    note: "Priority cross-border European standard-gauge (1,435 mm) rail link integrating Spain & Portugal with France via Irún/Hendaye."
+    url: https://cinea.ec.europa.eu/featured-projects/connecting-spain-and-france-through-high-speed-rail_en
+  - source: Spanish Central Budget & Basque Cupo Agreement
+    amount: "€6.0B+ cumulative"
+    share: "State & Basque Government"
+    period: "2006–2033"
+    note: "Under the 2006 bilateral agreement, Adif AV delivers Vitoria–Bilbao and Bergara while the Basque Government (ETS) executes the Gipuzkoa branch offset against the Cupo."
+    url: https://www.ets-rfv.euskadi.eus/inicio/
+description: >
+  <p>The <strong>Basque Y</strong> (<em>Y Vasca</em> / <em>Euskal Y</em>) is
+  Spain's most topographically demanding high-speed railway — a <strong>172 km
+  European standard-gauge (1,435 mm)</strong> mixed passenger-and-freight
+  network shaped like a "Y" uniting the three Basque capitals of
+  <strong>Bilbao, Vitoria-Gasteiz, and Donostia&ndash;San Sebastián</strong>
+  around the mountain nexus of the <strong>Bergara Knot</strong>. Designed for
+  <strong>220&ndash;240 km/h passenger trains</strong> and <strong>120 km/h
+  freight</strong> linking the Ports of Bilbao and Pasaia onto the EU TEN-T
+  Atlantic Corridor, roughly <strong>60% of the network runs through tunnels</strong>
+  and viaducts carved across the Cantabrian/Basque mountains.</p>
+
+  <p>Under the 2006 state&ndash;regional governance pact, <strong>Adif Alta
+  Velocidad</strong> (led by President <a href="/people/luis-pedro-marco-de-la-pena">Luis
+  Pedro Marco de la Peña</a>, formerly head of Basque rail manager ETS)
+  delivers the Vitoria&ndash;Bilbao branch, the Bergara Knot, and overall track,
+  electrification, and ERTMS superstructure, while the Basque Government's
+  <strong>Euskal Trenbide Sarea (ETS)</strong> (under Mobility Minister
+  <a href="/people/susana-garcia-chueca">Susana García Chueca</a>) has built
+  the Gipuzkoa branch civil platforms and Atotxa station works. To break years
+  of urban-entry delays, central and Basque authorities signed a landmark
+  addendum on <strong>May 11, 2026</strong> approving a <strong>provisional
+  surface-level entry into Bilbao Abando</strong> so high-speed trains can
+  reach central Bilbao well ahead of the complex underground burial, with
+  overall network opening targeted <strong>before 2033</strong>.</p>
+
+  <p>Equally decisive are the <strong>connecting corridors</strong> turning the
+  Basque Y into a true Iberian&ndash;European spine: to the south, Adif AV
+  accelerated the <strong>93 km Burgos&ndash;Vitoria High-Speed Line</strong>
+  (backed by a <strong>€1.7B EIB loan</strong> in November 2025, with core
+  civil contracts awarded in 2025&ndash;2026 for Pancorbo&ndash;Ameyugo,
+  Burgos Variant&ndash;Valle de las Navas, and Manzanos&ndash;La Puebla de
+  Arganzón) to slash <strong>Bilbao&ndash;Madrid to ~2h 30m</strong>; to the
+  north, Adif AV and Ineco are installing a <strong>20 km dual-gauge third
+  rail</strong> between Astigarraga and Irún/Hendaye to cross the French
+  border; and to the east, the Ministry advanced the <strong>Pamplona&ndash;Alsasua</strong>
+  study in December 2025 ahead of the final <strong>Vitoria vs. Ezkio</strong>
+  Navarre junction decision.</p>
+contractors:
+  - name: FCC Construcción / Convensa / Ferrovial JV
+    role: Burgos–Vitoria HSL Pioneer Section (Pancorbo–Ameyugo, 8.4 km)
+    members:
+      - FCC Construcción
+      - Convensa
+      - Ferrovial
+    section: 3 tunnels (incl. 4 km Pancorbo Tunnel) & 3 viaducts (77% structures)
+    contract_value: "€391M (incl. VAT)"
+    url: https://www.fccco.com/en/w/fcc-construccion-wins-the-first-section-of-the-burgos-vitoria-high-speed-rail-line
+  - name: OHLA / Sando / Altuna y Uria / CHM JV
+    role: Burgos–Vitoria HSL Section (Manzanos–La Puebla de Arganzón, 7 km)
+    members:
+      - OHLA
+      - Sando
+      - Altuna y Uria
+      - CHM
+    section: Southern Álava approach toward Vitoria-Gasteiz (awarded Sep 2026)
+    contract_value: "€241.6M"
+    url: https://www.eib.org/en/press/all/2025-462-eib-will-finance-with-eur1-7-billion-the-burgos-vitoria-high-speed-line-in-spain
+  - name: Adif AV & Ineco (Astigarraga–Irún Third Rail)
+    role: Mixed-Gauge International Border Adaptation (19.6 km)
+    members:
+      - Adif Alta Velocidad
+      - Ineco
+    section: Third rail (1,435/1,668 mm), Gaintxurizketa tunnel widening under live 3 kV DC catenary & stations
+    url: https://www.revistaitransporte.com/major-efforts-to-complete-the-basque-y/
+  - name: Euskal Trenbide Sarea (ETS) Civil Contractors
+    role: Gipuzkoa Branch Platforms & Atotxa Station
+    members:
+      - Euskal Trenbide Sarea (ETS)
+      - Basque & Spanish civil consortia
+    section: Bergara–Astigarraga tunnels/viaducts, Donostia–Atotxa rebuild & Arkaute design
+    url: https://www.ets-rfv.euskadi.eus/inicio/
+people:
+  - name: Luis Pedro Marco de la Peña
+    role: President, Adif & Adif Alta Velocidad (appointed Sep 2024)
+    formerly: Vice-Minister of Transport, Basque Government; Director-General, Euskal Trenbide Sarea (ETS)
+    urls:
+      - label: ETS / Bilbao Abando Agreement (May 2026)
+        url: https://www.ets-rfv.euskadi.eus/noticia/2026/acuerdo-para-adelantar-la-llegada-de-la-alta-velocidad-a-la-estacion-de-bilbao-abando-con-una-solucion-provisional-en-superficie/webets00-noticia/es/
+    description: >
+      <p>Former head of Basque rail manager ETS and Basque Vice-Minister of
+      Transport appointed President of Spain's national rail infrastructure
+      manager Adif and Adif Alta Velocidad in September 2024. Leads national
+      delivery of the Basque Y superstructure, the Bergara Knot, Bilbao Abando's
+      accelerated entry, and the €1.7B EIB-backed Burgos&ndash;Vitoria
+      high-speed line.</p>
+  - name: Susana García Chueca
+    role: Minister of Sustainable Mobility, Basque Government (Eusko Jaurlaritza)
+    urls:
+      - label: ETS / Basque Sustainable Mobility Portal
+        url: https://www.ets-rfv.euskadi.eus/inicio/
+    description: >
+      <p>Leads the Basque Government's Department of Sustainable Mobility and
+      oversees Euskal Trenbide Sarea (ETS), coordinating the Gipuzkoa branch
+      handover, Donostia&ndash;Atotxa station completion, Arkaute integration,
+      and the May 2026 provisional Bilbao Abando surface-entry agreement.</p>
+  - name: José Antonio Santano
+    role: Secretary of State for Transport and Sustainable Mobility, Spain
+    formerly: Mayor of Irún (2002–2023)
+    urls:
+      - label: Bilbao Abando Institutional Commission (May 2026)
+        url: https://www.ets-rfv.euskadi.eus/noticia/2026/acuerdo-para-adelantar-la-llegada-de-la-alta-velocidad-a-la-estacion-de-bilbao-abando-con-una-solucion-provisional-en-superficie/webets00-noticia/es/
+    description: >
+      <p>Spain's Secretary of State for Transport (and former Mayor of border
+      rail hub Irún), representing the central Ministry on the Basque Y
+      monitoring commissions, the May 2026 Bilbao Abando surface-entry
+      addendum, and the Navarre/Pamplona high-speed junction decision.</p>
+news:
+  - title: "Adif AV Awards €241.6M Manzanos–La Puebla de Arganzón Contract and Inspects Active Pancorbo Tunneling on Burgos–Vitoria HSL"
+    url: https://www.fccco.com/en/w/fcc-construccion-wins-the-first-section-of-the-burgos-vitoria-high-speed-rail-line
+    source: Adif AV / FCC Construcción
+    date: 2026-09-17
+  - title: "Spanish Ministry, Adif AV & Basque Government Sign Addendum Approving Provisional Surface Entry to Bilbao Abando Station"
+    url: https://www.ets-rfv.euskadi.eus/noticia/2026/acuerdo-para-adelantar-la-llegada-de-la-alta-velocidad-a-la-estacion-de-bilbao-abando-con-una-solucion-provisional-en-superficie/webets00-noticia/es/
+    source: Euskal Trenbide Sarea (ETS)
+    date: 2026-05-11
+  - title: "European Investment Bank Approves €1.7 Billion Loan to Finance 93 km Burgos–Vitoria High-Speed Rail Connector to Basque Y"
+    url: https://www.eib.org/en/press/all/2025-462-eib-will-finance-with-eur1-7-billion-the-burgos-vitoria-high-speed-line-in-spain
+    source: European Investment Bank (EIB)
+    date: 2025-11-20
+  - title: "EIB and Adif Alta Velocidad Sign €430 Million Financing Agreement for Basque Y High-Speed Rail Construction"
+    url: https://www.eib.org/en/press/all/2024-301-eib-and-adif-av-agree-eur430-million-loan-for-the-construction-of-the-y-vasca-high-speed-rail-line-in-spain
+    source: European Investment Bank (EIB)
+    date: 2024-09-09
+tags:
+  - high-speed-rail
+  - spain
+  - basque-country
+  - atlantic-corridor
+  - ten-t
+  - 2027-2030

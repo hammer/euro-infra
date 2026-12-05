@@ -1,0 +1,74 @@
+name: Astigarraga–Irún–Hendaye Mixed-Gauge Third Rail (20 km French Border Link)
+slug: astigarraga-irun-third-rail-border
+programme: basque-y
+countries:
+  - spain
+  - france
+type: rail-systems
+status: under-construction
+location: Astigarraga – Donostia – Pasaia – Irún (Gipuzkoa, Spain) – Hendaye (France)
+contractor: Adif Alta Velocidad & Ineco (infrastructure, track, catenary & safety adaptation)
+date: 2026-05-11
+target_window: "2024–2029"
+flagship: true
+rank: 6
+sources:
+  - label: Revista iTransporte — Major Efforts to Complete the Basque Y (Astigarraga–Irún Third Rail)
+    url: https://www.revistaitransporte.com/major-efforts-to-complete-the-basque-y/
+  - label: EU CINEA — Connecting Spain and France Through High-Speed Rail (Atlantic Corridor)
+    url: https://cinea.ec.europa.eu/featured-projects/connecting-spain-and-france-through-high-speed-rail_en
+  - label: Wikipedia — Basque Y
+    url: https://en.wikipedia.org/wiki/Basque_Y
+specs:
+  length_km: 19.6
+  key_metrics:
+    - label: Gauge Solution
+      value: "Dual-gauge third rail (tercer carril: 1,435 mm standard + 1,668 mm Iberian)"
+    - label: Toughest Engineering Structure
+      value: "535.5 m Gaintxurizketa Tunnel widening under live 3,000 V DC catenary & traffic"
+    - label: Freight & Port Access
+      value: "Links Port of Pasaia & Irún international border hub directly to European gauge"
+    - label: French Side Context
+      value: "Connects to Hendaye/SNCF; dedicated French GPSO HSR south of Dax remains long-term (2040s+)"
+milestones:
+  - date: "2020–2024"
+    label: Third-rail installation, station adaptations, and metallic bridge upgrades launched along 19.6 km Astigarraga–Irún corridor
+    status: completed
+  - date: "2024–2026"
+    label: Complex widening of 535.5 m Gaintxurizketa Tunnel under live 3,000 V DC overhead wires and Irún international station rebuild progress
+    status: in-progress
+  - date: "2027–2029"
+    label: Commissioning of mixed-gauge 1,435 mm / 1,668 mm tracks, ERTMS/signalling, and seamless Hendaye cross-border rail access
+    status: upcoming
+description: >
+  <p>The <strong>19.6 km Astigarraga&ndash;Irún third-rail project</strong>
+  (<em>tercer carril</em>) is the critical international bridge extending the
+  Basque Y from Donostia&ndash;San Sebastián all the way to the French border
+  at <strong>Irún and Hendaye</strong> along the TEN-T Atlantic Corridor.
+  Executed by <strong>Adif Alta Velocidad</strong> with technical engineering
+  from <strong>Ineco</strong>, the package retrofits the busy, densely urban
+  conventional Madrid&ndash;Hendaye railway with a third rail supporting both
+  <strong>1,435 mm European standard gauge</strong> and <strong>1,668 mm Iberian
+  broad gauge</strong>, enabling AVE/TGV passenger trains and Port of Pasaia
+  freight to cross into France without a break of gauge.</p>
+
+  <p>Because works take place under continuous commuter and long-distance
+  traffic, civil execution has been exceptionally intricate — led by widening
+  the <strong>535.5-metre Gaintxurizketa Tunnel</strong> using a bespoke
+  provisional catenary arrangement compatible with live <strong>3,000 V DC</strong>
+  overhead lines. While this Spanish border link unlocks seamless cross-border
+  standard-gauge running into Hendaye, France's corresponding dedicated
+  high-speed line south of Bordeaux/Dax (GPSO) remains years further out.</p>
+tags:
+  - flagship
+  - rail-systems
+  - tunnel
+  - cross-border
+  - spain
+  - france
+  - irun
+  - 2027-2030
+related:
+  - donostia-atotxa-station
+  - vitoria-bilbao-branch-and-superstructure
+  - burgos-vitoria-high-speed-line
