@@ -1,0 +1,85 @@
+name: York–Church Fenton–Cross Gates Electrification & Resignalling (TRU East)
+slug: church-fenton-york-and-cross-gates-electrification
+programme: transpennine-route-upgrade
+country: uk
+type: mainline
+status: under-construction
+location: York – Colton Junction – Church Fenton – Micklefield – Garforth – Cross Gates (North & West Yorkshire), UK
+contractor: "TRU East Alliance (Network Rail, VolkerRail, J. Murphy & Sons, Siemens Mobility, SYSTRA)"
+date: 2026-12-01
+target_window: "Aug 2025 (York–Church Fenton) · Dec 26, 2026 (Cross Gates–Church Fenton) · 2027–2029 (Leeds tie-in)"
+flagship: true
+rank: 3
+sources:
+  - label: "Transpennine Route Upgrade — Notification of Live Energisation: Cross Gates to Church Fenton (Dec 26, 2026)"
+    url: https://thetrupgrade.co.uk/energisation/
+  - label: Transpennine Route Upgrade — E1 Electrification Portal (York–Church Fenton)
+    url: https://thetrupgrade.co.uk/e1-electrification/
+  - label: VolkerRail — TRU East Alliance Project Overview
+    url: https://www.volkerrail.co.uk/en/projects/transpennine-route-upgrade-east-leeds
+  - label: SYSTRA — Transpennine Route Upgrade East
+    url: https://www.systra.com/uk/project/transpennine-route-upgrade-east/
+specs:
+  length_km: 32
+  key_metrics:
+    - label: Aug 2025 Milestone
+      value: "York–Church Fenton (E1) 25 kV AC wires live — brought overall TRU corridor to 25% electrified"
+    - label: Dec 26, 2026 Milestone
+      value: "Cross Gates–Church Fenton overhead wires energised LIVE, extending wires nearly into central Leeds"
+    - label: Line Speed Upgrade
+      value: "Up to 125 mph (200 km/h) electric running between Church Fenton, Colton Junction & York"
+    - label: Church Fenton Overhaul
+      value: "32-day Dec 2025–Jan 2026 blockade: 70 new signals, >3 km remodelled track, Platforms 3 & 4 realigned & Common Lane bridge replaced (Nov 2026)"
+milestones:
+  - date: "2021-02"
+    label: Overhead line equipment (OLE) mast installation begins between York and Church Fenton (E1)
+    status: completed
+  - date: "2025-08"
+    label: York–Church Fenton & Colton Junction 25 kV AC electrification officially completed and commissioned (reaching 25% of full TRU route)
+    status: completed
+  - date: "2026-01"
+    label: 32-day Christmas/New Year blockade at Church Fenton installs & tests 70 new signals, >3 km of track, and realigns Platforms 3 & 4
+    status: completed
+  - date: "2026-11"
+    label: Nine-day Church Fenton possession replaces 1901 Common Lane bridge and finalises OLE wiring westward toward Cross Gates
+    status: completed
+  - date: "2026-12-26"
+    label: Live 25 kV AC energisation of overhead wires between Cross Gates and Church Fenton (via Garforth & Micklefield)
+    status: upcoming
+  - date: "2027–2029"
+    label: Final Cross Gates–Neville Hill–Leeds electrification, Grade II Crawshaw Woods Bridge raising, level crossing replacements & ETCS integration
+    status: upcoming
+description: >
+  <p>Delivered by the <strong>TRU East Alliance</strong> (Network Rail,
+  VolkerRail, J. Murphy &amp; Sons, Siemens Mobility, and SYSTRA), the eastern
+  corridor upgrade transforms the busy intercity trunk between <strong>Leeds,
+  Cross Gates, Garforth, Church Fenton, Colton Junction, and York</strong> into
+  a fully electrified, high-speed <strong>125 mph (200 km/h)</strong> railway.
+  It also eliminates key level crossings (replacing three around Church Fenton
+  with a new road bridge to extend the passing loop, plus an accessible
+  footbridge at Garforth) and restores and raises Grade II listed
+  <strong>Crawshaw Woods Bridge</strong> for overhead-line clearance.</p>
+
+  <p>Electrification has progressed rapidly westward from the East Coast Main
+  Line junction at Colton. In <strong>August 2025</strong>, the
+  <strong>York&ndash;Church Fenton (E1)</strong> section was officially
+  completed and energised, bringing <strong>25% of the entire TRU route under
+  25 kV AC overhead wires</strong>. A major <strong>32-day blockade</strong>
+  over Christmas 2025&ndash;January 2026 installed 70 new signals and over 3 km
+  of remodelled track at Church Fenton, followed by the November 2026
+  replacement of the 1901 Common Lane bridge. On <strong>December 26,
+  2026</strong>, 25 kV AC wires between <strong>Cross Gates and Church
+  Fenton</strong> go live — extending electric operations almost all the way
+  into Leeds.</p>
+tags:
+  - flagship
+  - mainline
+  - electrification
+  - signalling
+  - uk
+  - yorkshire
+related:
+  - morley-batley-and-leeds-approaches
+  - tru-etcs-digital-signalling-and-power
+  - manchester-victoria-stalybridge-electrification
+  - transpennine-freight-w12-and-diversionary-routes

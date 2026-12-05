@@ -1,0 +1,70 @@
+name: Morley Tunnel, Batley & Leeds Station Approaches (W5 / E2–E3)
+slug: morley-batley-and-leeds-approaches
+programme: transpennine-route-upgrade
+country: uk
+type: mainline
+status: under-construction
+location: Dewsbury – Batley – Morley – Cottingley – Leeds Station – Neville Hill – Cross Gates (West Yorkshire), UK
+contractor: "TRU West & TRU East Alliances (Network Rail, BAM Nuttall, Amey, VolkerRail, J. Murphy & Sons, Siemens Mobility)"
+date: 2026-06-01
+target_window: "2023–2031"
+flagship: false
+rank: 6
+sources:
+  - label: Transpennine Route Upgrade — Official Projects Overview
+    url: https://thetrupgrade.co.uk/projects/
+  - label: VolkerRail — TRU East Alliance (Leeds Approaches & Neville Hill)
+    url: https://www.volkerrail.co.uk/en/projects/transpennine-route-upgrade-east-leeds
+  - label: Wikipedia — Transpennine Route Upgrade
+    url: https://en.wikipedia.org/wiki/Transpennine_Route_Upgrade
+specs:
+  length_km: 24
+  key_metrics:
+    - label: Morley Station & Tunnel
+      value: "Morley Station relocated with longer accessible platforms; Morley Tunnel track lowering & bridge clearances for 25 kV OLE"
+    - label: Heritage Viaducts
+      value: "Strengthening and clearance works across Victorian viaducts at Dewsbury and Batley"
+    - label: Leeds Core & Neville Hill
+      value: "Leeds station capacity enhancements & track remodelling reducing conflicts around Neville Hill depot (E2/E3)"
+    - label: Electrification Bridge
+      value: "Links TRU West 4-tracking at Dewsbury to TRU East live wires at Cross Gates (energised Dec 26, 2026)"
+milestones:
+  - date: "2023"
+    label: Relocated accessible Morley Station opens with longer platforms and upgraded footbridge/lifts
+    status: completed
+  - date: "2024–2026"
+    label: Track lowering, bridge clearance modifications, and detailed design progress through Morley, Batley, and Leeds eastern approaches
+    status: in-progress
+  - date: "2027–2031"
+    label: 25 kV AC electrification from Westtown/Dewsbury through Morley Tunnel into Leeds and east past Neville Hill to Cross Gates
+    status: upcoming
+description: >
+  <p>This central West Yorkshire package bridges TRU's western four-tracking
+  at Dewsbury with the newly electrified eastern trunk at Cross Gates, carrying
+  intercity services through <strong>Batley, the 2-mile Morley Tunnel,
+  Cottingley, Leeds Station, and Neville Hill</strong>. Because Leeds is the
+  busiest rail hub in the North of England — and the point where Transpennine
+  trains converge with East Coast Main Line, CrossCountry, and West Yorkshire
+  commuter services — relieving approach bottlenecks is essential to achieving
+  six fast Manchester&ndash;Leeds trains per hour.</p>
+
+  <p>Key completed and active works include the relocation and full
+  accessibility upgrade of <strong>Morley Station</strong>, track lowering and
+  overbridge modifications through Batley and Morley for <strong>25 kV AC
+  overhead-line and W12 freight clearance</strong>, structural works on the
+  historic Dewsbury and Batley viaducts, and <strong>E2/E3 eastern approach
+  improvements</strong> out of Leeds to reduce conflicting train movements
+  around <strong>Neville Hill depot</strong> as live wires advance westward
+  from Cross Gates.</p>
+tags:
+  - mainline
+  - tunnel
+  - station
+  - electrification
+  - uk
+  - west-yorkshire
+related:
+  - huddersfield-westtown-four-tracking-and-ravensthorpe
+  - church-fenton-york-and-cross-gates-electrification
+  - tru-etcs-digital-signalling-and-power
+  - transpennine-freight-w12-and-diversionary-routes

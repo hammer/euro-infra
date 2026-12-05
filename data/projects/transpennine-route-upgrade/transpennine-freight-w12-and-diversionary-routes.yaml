@@ -1,0 +1,73 @@
+name: Transpennine W12 Freight Gauge Clearance & £100M+ Diversionary Routes
+slug: transpennine-freight-w12-and-diversionary-routes
+programme: transpennine-route-upgrade
+country: uk
+type: mainline
+status: under-construction
+location: M62 Rail Corridor (Manchester–Leeds–York) & Calder Valley / Wakefield / Castleford Diversionary Routes, UK
+contractor: "Network Rail with TRU West & TRU East Alliances"
+date: 2025-12-30
+target_window: "2023–2025 (Diversionary routes active) · 2025–2035 (Full W12 freight clearance)"
+flagship: false
+rank: 9
+sources:
+  - label: Transpennine Route Upgrade — 2025 Progress Review (£100M Diversionary Investment & 12,000 Diverted Trains)
+    url: https://thetrupgrade.co.uk/tru-news/transpennine-route-upgrade-look-back-on-2025-as-progress-continues-at-pace/
+  - label: Transpennine Route Upgrade — Programme Benefits (Freight & M62 Modal Shift)
+    url: https://thetrupgrade.co.uk/benefits/
+  - label: Wikipedia — Transpennine Route Upgrade (W12 Freight Gauge & IRP Scope)
+    url: https://en.wikipedia.org/wiki/Transpennine_Route_Upgrade
+specs:
+  cost: "£100M+ dedicated diversionary route upgrades (within £9.0B–£11.5B TRU envelope)"
+  key_metrics:
+    - label: Freight Loading Gauge
+      value: "Full W12 gauge clearance for 9 ft 6 in × 8 ft 6 in (2.9 m × 2.6 m) high-cube maritime containers"
+    - label: M62 Road Relief
+      value: "Capacity for up to 15 extra freight trains/day — removing over 1,000 HGVs/day from the M62 motorway"
+    - label: Diversionary Resilience
+      value: "£100M+ upgrades enabled 12,000+ diverted passenger services in 2025 alone during TRU blockades"
+    - label: Key Freight Features
+      value: "Huddersfield–Marsden bi-directional crawler lane, extended Church Fenton loops & electric freight traction"
+milestones:
+  - date: "2021-11"
+    label: UK Integrated Rail Plan locks in full W12 high-cube container gauge clearance across the entire Manchester–Leeds–York route
+    status: completed
+  - date: "2023–2025"
+    label: £100M+ upgrades to diversionary routes (Calder Valley, Wakefield, Castleford) completed — keeping 12,000+ diverted train services running in 2025 during Huddersfield & Church Fenton closures
+    status: completed
+  - date: "2025–2035"
+    label: Progressive W12 bridge, tunnel, and viaduct gauge clearance alongside 25 kV electrification and Huddersfield–Marsden freight crawler lane
+    status: in-progress
+description: >
+  <p>Alongside faster passenger services, the Transpennine Route Upgrade is a
+  strategic <strong>east&ndash;west rail freight transformation</strong> linking
+  the major maritime ports of Liverpool/Merseyside and the Humber. Under the
+  Integrated Rail Plan scope, TRU clears the entire 76-mile spine to
+  <strong>W12 loading gauge</strong> (accommodating standard 9 ft 6 in high-cube
+  shipping containers on regular flat wagons), adds a bi-directional freight
+  crawler lane climbing up to
+  <a href="/projects/transpennine-route-upgrade/standedge-tunnels-and-stalybridge-huddersfield">Standedge
+  Tunnel</a>, and provides electric traction and passing loops — unlocking
+  capacity for up to <strong>15 additional freight trains per day</strong> to
+  take heavy goods vehicles off the chronically congested M62 motorway.</p>
+
+  <p>Equally critical to delivering a decade of heavy construction without
+  severing northern rail links is TRU's <strong>£100 million+ investment in
+  diversionary routes</strong> across the Calder Valley, Wakefield, and
+  Castleford lines. By strengthening signalling, track, and turnback capacity on
+  these alternative corridors upfront, Network Rail and TransPennine Express
+  ran <strong>12,000 diverted passenger train services in 2025 alone</strong>
+  during major blockades at Huddersfield and Church Fenton — preserving direct
+  cross-Pennine rail journeys rather than relying solely on rail-replacement
+  buses.</p>
+tags:
+  - freight
+  - mainline
+  - resilience
+  - uk
+  - north-of-england
+related:
+  - standedge-tunnels-and-stalybridge-huddersfield
+  - huddersfield-westtown-four-tracking-and-ravensthorpe
+  - church-fenton-york-and-cross-gates-electrification
+  - hillhouse-depot-huddersfield

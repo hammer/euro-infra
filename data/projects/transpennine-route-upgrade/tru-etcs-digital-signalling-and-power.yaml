@@ -1,0 +1,80 @@
+name: TRU Corridor ETCS Level 2 Digital Signalling & 25 kV Traction Power
+slug: tru-etcs-digital-signalling-and-power
+programme: transpennine-route-upgrade
+country: uk
+type: rail-systems
+status: under-construction
+location: Ashton-under-Lyne / Stalybridge East – Huddersfield – Leeds Approaches – Colton South Junction (Full 76-Mile Corridor), UK
+contractor: "Siemens Mobility with Network Rail (across TRU West & TRU East Alliances)"
+date: 2026-10-05
+target_window: "2026–2028 (ETCS development) · 2029–2036+ (ETCS rollout & full power)"
+flagship: true
+rank: 7
+sources:
+  - label: Transpennine Route Upgrade — Benefits & Digital Signalling Overview
+    url: https://thetrupgrade.co.uk/benefits/
+  - label: SYSTRA — TRU East Signalling & Electrification Engineering
+    url: https://www.systra.com/uk/project/transpennine-route-upgrade-east/
+  - label: Wikipedia — Transpennine Route Upgrade (Electrification, Power & ETCS Resignalling)
+    url: https://en.wikipedia.org/wiki/Transpennine_Route_Upgrade
+specs:
+  length_km: 122
+  key_metrics:
+    - label: Digital Signalling Scope
+      value: "ETCS Level 2 in-cab signalling: overlay at Ashton/Guide Bridge; signals-away from Stalybridge East to Colton South Jct (excl. Leeds core)"
+    - label: ETCS Schedule
+      value: "Core ETCS system development 2026–2028; corridor installation from 2029 onward"
+    - label: Traction Power Substations
+      value: "Heyrod grid feeder (Stalybridge) + Ravensthorpe Static Frequency Converter (SFC) + East Coast Main Line tie-in"
+    - label: Electrification Progress
+      value: "25%+ route electrified by Aug 2025; Cross Gates–Church Fenton energised Dec 26, 2026; 1,000+ OLE foundations built in 2025"
+milestones:
+  - date: "2024-12"
+    label: Heyrod grid feeder energises Manchester Victoria–Stalybridge 25 kV AC overhead lines
+    status: completed
+  - date: "2025-08"
+    label: York–Church Fenton 25 kV AC energisation completes (25% of TRU route electrified); 1,000+ OLE foundations & 30 miles of signalling troughing installed in 2025
+    status: completed
+  - date: "2026-12-26"
+    label: Cross Gates–Church Fenton 25 kV AC overhead wires energised live
+    status: upcoming
+  - date: "2026–2028"
+    label: Core ETCS Level 2 digital signalling development, fleet fitment coordination, and Ravensthorpe Static Frequency Converter delivery
+    status: in-progress
+  - date: "2029–2036+"
+    label: Phased ETCS Level 2 signals-away commissioning across the Pennine corridor unlocking full 6 tph intercity capacity
+    status: upcoming
+description: >
+  <p>Underpinning every civil intervention on the Transpennine Route Upgrade is
+  a full systems transition from Victorian/legacy colour-light signalling and
+  diesel traction to <strong>25 kV AC electrification</strong> and
+  <strong>ETCS Level 2 in-cab digital signalling</strong>, delivered with
+  <strong>Siemens Mobility</strong> embedded inside both the TRU West and TRU
+  East alliances. By replacing traditional lineside signals with continuous
+  cab-based movement authorities, ETCS allows express passenger and heavy
+  freight trains to run at tighter headways with far fewer knock-on delays.</p>
+
+  <p>The digital signalling architecture deploys an <strong>ETCS Overlay</strong>
+  from Ashton-under-Lyne and Guide Bridge North Junction, switching to full
+  <strong>signals-away ETCS Level 2</strong> from the eastern portal of
+  Stalybridge Tunnel all the way to Colton South Junction near York (with the
+  complex Leeds station core between Copley Hill and Neville Hill West
+  junctions retained outside ETCS). Core ETCS system development runs from
+  <strong>2026 to 2028</strong> ahead of installation starting in
+  <strong>2029</strong>. Meanwhile, corridor traction power is anchored by the
+  <strong>Heyrod grid feeder</strong> at Stalybridge, a planned
+  <strong>Static Frequency Converter (SFC) near Ravensthorpe</strong>, and East
+  Coast Main Line power feeds supporting the December 26, 2026 Cross
+  Gates&ndash;Church Fenton energisation.</p>
+tags:
+  - flagship
+  - rail-systems
+  - etcs
+  - electrification
+  - power
+  - uk
+related:
+  - church-fenton-york-and-cross-gates-electrification
+  - manchester-victoria-stalybridge-electrification
+  - huddersfield-westtown-four-tracking-and-ravensthorpe
+  - standedge-tunnels-and-stalybridge-huddersfield

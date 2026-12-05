@@ -1,0 +1,79 @@
+name: Huddersfield–Westtown (Dewsbury) Four-Tracking & Ravensthorpe Flyover
+slug: huddersfield-westtown-four-tracking-and-ravensthorpe
+programme: transpennine-route-upgrade
+country: uk
+type: mainline
+status: under-construction
+location: Huddersfield – Deighton – Mirfield – Ravensthorpe / Thornhill Junction – Westtown Dewsbury (West Yorkshire), UK
+contractor: "TRU West Alliance (Network Rail, BAM Nuttall, Amey, Arup, Siemens Mobility)"
+date: 2026-10-05
+target_window: "2024–2030 (Ravensthorpe Station rebuild through 2028)"
+flagship: true
+rank: 2
+sources:
+  - label: Transpennine Route Upgrade — Ravensthorpe Station Rebuild & Closure Portal
+    url: https://thetrupgrade.co.uk/yourstation/ravensthorpe/
+  - label: Network Rail Media Centre — Huddersfield & Deighton 16-Day Works Completed (Oct 2026)
+    url: https://www.networkrailmediacentre.co.uk/news/16-days-of-tru-improvement-works-completed-in-huddersfield
+  - label: Arup — Transpennine Route Upgrade West Alliance Overview
+    url: https://www.arup.com/projects/transpennine-route-upgrade/
+specs:
+  length_km: 13
+  key_metrics:
+    - label: Four-Track Expansion
+      value: "Doubles 8 miles (13 km) from 2 tracks to 4 tracks so fast intercity trains overtake local stoppers"
+    - label: Grade Separation
+      value: "New Thornhill L.N.W. Junction flyover & Baker Viaduct removing Calder Valley flat-junction conflicts"
+    - label: Stations Rebuilt
+      value: "4 stations transformed: Deighton (new accessible footbridge), Mirfield, rebuilt Ravensthorpe (closed to 2028) & Dewsbury approaches"
+    - label: Bridges & Crossings
+      value: "12 bridges demolished/replaced incl. Whitacre Street; Lady Anne level crossing closed"
+milestones:
+  - date: "2022-06-27"
+    label: UK Transport Secretary grants Transport and Works Act Order (TWAO) for Huddersfield–Westtown (Dewsbury) four-tracking
+    status: completed
+  - date: "2025-12"
+    label: Track realignments and new signalling installed in Mirfield; demolition of Whitacre Street overbridge begins in Deighton
+    status: completed
+  - date: "2026-10"
+    label: Deighton platform extensions and new accessible footbridge installed during 16-day blockade; Ravensthorpe Station closed through 2028 for full reconstruction & Baker Viaduct/flyover civils
+    status: in-progress
+  - date: "2027–2028"
+    label: Completion of Ravensthorpe rebuilt station, Thornhill L.N.W. grade-separated flyover, and Baker Viaduct structures
+    status: upcoming
+  - date: "2028–2030"
+    label: Full 8-mile four-track electrified corridor commissioned between Huddersfield and Westtown (Dewsbury)
+    status: upcoming
+description: >
+  <p>The <strong>8-mile (13 km) Huddersfield&ndash;Westtown (Dewsbury)
+  Four-Tracking</strong> package (W3/W4) is the single most important capacity
+  intervention on the entire Transpennine Route Upgrade. Today, express
+  Manchester&ndash;Leeds&ndash;York intercity trains, local Northern stopping
+  services, and heavy freight all share a cramped twin-track railway through
+  Kirklees. Widening the corridor from <strong>two tracks to four</strong>
+  creates dedicated fast and slow lines, enabling up to six fast trains per
+  hour to overtake stopping services without timetable bottlenecks.</p>
+
+  <p>Authorised via a Transport and Works Act Order in June 2022, the package
+  involves replacing 12 bridges (including Whitacre Street in Deighton),
+  closing Lady Anne level crossing, and completely rebuilding stations at
+  <strong>Deighton</strong> (where platform extensions and a new accessible
+  footbridge were installed in October 2026), <strong>Mirfield</strong>, and
+  <strong>Ravensthorpe</strong>. Ravensthorpe station is closed through
+  <strong>2028</strong> while engineers construct a relocated accessible
+  station, new viaduct structures including <strong>Baker Viaduct</strong>,
+  and a <strong>grade-separated flyover at Thornhill L.N.W. Junction</strong>
+  — eliminating flat-junction conflicts between Huddersfield&ndash;Leeds trains
+  and Calder Valley services running between Brighouse and Wakefield.</p>
+tags:
+  - flagship
+  - mainline
+  - viaduct
+  - junction
+  - uk
+  - west-yorkshire
+related:
+  - huddersfield-station-and-viaduct
+  - morley-batley-and-leeds-approaches
+  - tru-etcs-digital-signalling-and-power
+  - hillhouse-depot-huddersfield

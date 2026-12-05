@@ -1,0 +1,76 @@
+name: Huddersfield Station Remodelling, Roof Restoration & Viaduct
+slug: huddersfield-station-and-viaduct
+programme: transpennine-route-upgrade
+country: uk
+type: station
+status: under-construction
+location: Huddersfield Town Centre (West Yorkshire), United Kingdom
+contractor: "TRU West Alliance (Network Rail, BAM Nuttall, Amey, Arup, Siemens Mobility)"
+date: 2026-10-05
+target_window: "2024–2028"
+flagship: true
+rank: 1
+sources:
+  - label: Network Rail Media Centre — 16 Days of TRU Improvement Works Completed in Huddersfield (Oct 2026)
+    url: https://www.networkrailmediacentre.co.uk/news/16-days-of-tru-improvement-works-completed-in-huddersfield
+  - label: Transpennine Route Upgrade — 2025 Progress Review (30-Day Closure & Viaduct Span 1)
+    url: https://thetrupgrade.co.uk/tru-news/transpennine-route-upgrade-look-back-on-2025-as-progress-continues-at-pace/
+  - label: Network Rail Media Centre — Huddersfield Autumn Transformation Update
+    url: https://www.networkrailmediacentre.co.uk/news/major-transpennine-route-upgrade-works-to-drive-forward-huddersfield-station-transformation-this-autumn
+specs:
+  platforms: 6
+  key_metrics:
+    - label: Heritage Protection
+      value: "Grade I listed Victorian station — historic iron roof canopy restored & bespoke low-impact OLE design"
+    - label: Sep 2025 Blockade
+      value: "30-day full station closure: new bridge beams on Span 1 of Huddersfield Viaduct & platform reconfiguration"
+    - label: Sep–Oct 2026 Blockade
+      value: "16-day blockade (Sep 19 – Oct 4, 2026): >2 km new track (2 new lines), 1.3 km renewals & 50+ OLE masts"
+    - label: Capacity & Access
+      value: "Longer platforms for 6-car+ intercity trains, extended subway, lifts & new accessible footbridge"
+milestones:
+  - date: "2024–2025"
+    label: Scaffolding erected across historic Grade I station canopy; early platform, subway, and viaduct strengthening begins
+    status: completed
+  - date: "2025-09"
+    label: Major 30-day Huddersfield Station blockade installs new bridge beams across Span 1 of Huddersfield Viaduct and reconfigures tracks and platforms
+    status: completed
+  - date: "2026-10-04"
+    label: 16-day continuous blockade (Sep 19 – Oct 4, 2026) lays >2 km of new track (2 new through lines), installs 50+ OLE masts, and advances roof canopy & subway extensions
+    status: completed
+  - date: "2026–2028"
+    label: Completion of Grade I roof canopy restoration, final platform extensions, accessible footbridge with lifts, bespoke 25 kV OLE wiring, and four-track eastern throat tie-in
+    status: in-progress
+description: >
+  <p>The transformation of <strong>Grade I listed Huddersfield Station</strong>
+  and the adjacent <strong>Huddersfield Viaduct</strong> is the architectural
+  and operational centrepiece of the Transpennine Route Upgrade's western half.
+  Delivered by the <strong>TRU West Alliance</strong>, the works completely
+  remodel the station's Victorian track layout to accommodate longer electric
+  intercity trains and connect seamlessly into the new four-track corridor
+  eastward toward Dewsbury, while preserving the landmark 1847 Neo-Classical
+  facade and restoring its wrought-iron Euston-style train shed roof canopy.</p>
+
+  <p>Execution relies on intensively choreographed engineering blockades while
+  keeping regional passengers moving via £100M+ diversionary routes. During a
+  <strong>30-day station closure in September 2025</strong>, engineers lifted
+  new bridge beams onto Span 1 of Huddersfield Viaduct and reconfigured core
+  platforms. A follow-on <strong>16-day blockade from September 19 to October 4,
+  2026</strong> laid <strong>over 2 km of new track</strong> forming two new
+  through lines, renewed 1.3 km of existing track and 900 m of drainage,
+  installed <strong>more than 50 overhead line equipment (OLE) masts</strong>
+  and steel structures, and progressed subway extensions, roof glazing
+  restoration, and A62 Leeds Road bridge preparations ahead of final
+  electrification.</p>
+tags:
+  - flagship
+  - station
+  - viaduct
+  - heritage
+  - uk
+  - west-yorkshire
+related:
+  - huddersfield-westtown-four-tracking-and-ravensthorpe
+  - hillhouse-depot-huddersfield
+  - standedge-tunnels-and-stalybridge-huddersfield
+  - tru-etcs-digital-signalling-and-power

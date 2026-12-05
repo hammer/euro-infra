@@ -1,0 +1,53 @@
+name: Hillhouse Train Maintenance Centre / Depot (Huddersfield)
+slug: hillhouse-depot-huddersfield
+programme: transpennine-route-upgrade
+country: uk
+type: depot
+status: operational
+location: Hillhouse, Huddersfield (West Yorkshire), United Kingdom
+contractor: "TRU West Alliance & Network Rail"
+date: 2025-12-30
+target_window: "Oct 2025 (Operational)"
+flagship: false
+rank: 8
+sources:
+  - label: Transpennine Route Upgrade — 2025 Progress Review (Opening of £46M Hillhouse Depot in Oct 2025)
+    url: https://thetrupgrade.co.uk/tru-news/transpennine-route-upgrade-look-back-on-2025-as-progress-continues-at-pace/
+  - label: Transpennine Route Upgrade — Official Programme Portal
+    url: https://thetrupgrade.co.uk/
+specs:
+  cost: "£46M"
+  key_metrics:
+    - label: Opening Date
+      value: "Opened October 2025 — operational train servicing & maintenance facility in Huddersfield"
+    - label: Strategic Role
+      value: "Supports stabling, cleaning & maintenance of longer regional/Transpennine fleets across Yorkshire"
+    - label: Corridor Synergy
+      value: "Located immediately east of Huddersfield Station & Viaduct, supporting 4-track service growth"
+milestones:
+  - date: "2023–2024"
+    label: Civil construction of new sidings, maintenance shed, and servicing infrastructure at Hillhouse site in Huddersfield
+    status: completed
+  - date: "2025-10"
+    label: £46M Hillhouse Train Maintenance Centre formally opens for operational fleet servicing across Yorkshire
+    status: completed
+description: >
+  <p>Opened in <strong>October 2025</strong> at a cost of
+  <strong>£46 million</strong>, the new <strong>Hillhouse Train Maintenance
+  Centre</strong> in Huddersfield provides vital stabling, servicing, and
+  maintenance capacity right at the geographic midpoint of the Transpennine
+  corridor. Built alongside the major
+  <a href="/projects/transpennine-route-upgrade/huddersfield-station-and-viaduct">Huddersfield
+  Station &amp; Viaduct</a> remodelling, the depot helps keep Yorkshire
+  passenger services running reliably during multi-week TRU engineering
+  blockades and prepares the corridor for higher-frequency, longer electric
+  and bi-mode train formations.</p>
+tags:
+  - depot
+  - operational
+  - uk
+  - west-yorkshire
+related:
+  - huddersfield-station-and-viaduct
+  - huddersfield-westtown-four-tracking-and-ravensthorpe
+  - transpennine-freight-w12-and-diversionary-routes

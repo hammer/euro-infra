@@ -1,0 +1,74 @@
+name: Manchester Victoria–Stalybridge Electrification & Upgrade (TRU W1)
+slug: manchester-victoria-stalybridge-electrification
+programme: transpennine-route-upgrade
+country: uk
+type: mainline
+status: operational
+location: Manchester Victoria – Miles Platting – Ashton-under-Lyne – Stalybridge (Greater Manchester), UK
+contractor: "TRU West Alliance (Network Rail, BAM Nuttall, Amey, Arup, Siemens Mobility)"
+date: 2025-08-15
+target_window: "Dec 2024 (Electrified & Operational)"
+flagship: true
+rank: 4
+sources:
+  - label: Transpennine Route Upgrade — 2025 Progress Review (Manchester–Stalybridge Electrified)
+    url: https://thetrupgrade.co.uk/tru-news/transpennine-route-upgrade-look-back-on-2025-as-progress-continues-at-pace/
+  - label: Transpennine Route Upgrade — Official Projects Overview
+    url: https://thetrupgrade.co.uk/projects/
+  - label: Wikipedia — Transpennine Route Upgrade
+    url: https://en.wikipedia.org/wiki/Transpennine_Route_Upgrade
+specs:
+  length_km: 13
+  key_metrics:
+    - label: Operational Status
+      value: "First fully electrified TRU section — electric passenger services running since December 2024"
+    - label: Traction Power Supply
+      value: "25 kV AC overhead wires fed from Heyrod grid feeder substation near Stalybridge"
+    - label: Stalybridge Remodelling
+      value: "Major 26-day junction & track layout overhaul (2023) with new crossovers, platforms & resignalling"
+    - label: Bridge Clearances
+      value: "Dantzic Street, Queens Road (Miles Platting), Oldham Road & Ashton-under-Lyne overbridges raised/modified"
+milestones:
+  - date: "2015–2022"
+    label: Early civil clearances, Heyrod grid feeder station works, and Ashton-under-Lyne/Manchester bridge raisings completed
+    status: completed
+  - date: "2023-04"
+    label: 26-day Stalybridge station and junction remodelling installs new high-speed track layout, 13 new signals, and upgraded platforms
+    status: completed
+  - date: "2024-12"
+    label: 25 kV AC overhead wires energised and first electric passenger trains enter regular service between Manchester Victoria and Stalybridge
+    status: completed
+  - date: "2026–2030"
+    label: Future ETCS Level 2 overlay integration from Ashton-under-Lyne / Guide Bridge North Junction east into Stalybridge Tunnel
+    status: upcoming
+description: >
+  <p>The <strong>Manchester Victoria&ndash;Stalybridge (W1)</strong> upgrade is
+  the first major completed operational section of the Transpennine Route
+  Upgrade. Connecting directly into the pre-existing 25 kV AC overhead wiring
+  at Manchester Victoria, this <strong>8-mile (13 km)</strong> western gateway
+  through Miles Platting and Ashton-under-Lyne to Stalybridge required
+  extensive urban Victorian bridge alterations (including Dantzic Street,
+  Queens Road, Bromley Street subway, and Oldham Road), a comprehensive
+  remodelling of Stalybridge's busy track layout and junction in 2023, and
+  traction power fed from the <strong>Heyrod grid feeder station</strong>.</p>
+
+  <p>Following live 25 kV AC energisation, the first regular <strong>electric
+  passenger services</strong> launched between Manchester Victoria and
+  Stalybridge in <strong>December 2024</strong> — delivering immediate carbon,
+  noise, and acceleration benefits for Greater Manchester commuters and
+  establishing the western anchor for TRU's next push eastward through
+  Mossley, Greenfield, and the
+  <a href="/projects/transpennine-route-upgrade/standedge-tunnels-and-stalybridge-huddersfield">Standedge
+  Tunnels</a> toward Huddersfield.</p>
+tags:
+  - flagship
+  - mainline
+  - electrification
+  - operational
+  - uk
+  - greater-manchester
+related:
+  - standedge-tunnels-and-stalybridge-huddersfield
+  - church-fenton-york-and-cross-gates-electrification
+  - tru-etcs-digital-signalling-and-power
+  - huddersfield-station-and-viaduct

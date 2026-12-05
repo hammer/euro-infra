@@ -1,0 +1,212 @@
+name: Transpennine Route Upgrade (TRU)
+slug: transpennine-route-upgrade
+url: https://thetrupgrade.co.uk/
+wikipedia: https://en.wikipedia.org/wiki/Transpennine_Route_Upgrade
+country: uk
+region: uk-ireland
+sector: rail
+status: under-construction
+sponsor: UK Department for Transport (DfT)
+operator: Network Rail (TRU West & TRU East Alliances) with TransPennine Express & Northern
+announced: "2011-11"
+construction_start: "2015-03"
+target_opening: "2024–2031 (phased electrification & four-tracking); 2036–2041 (full ETCS & final scope)"
+length_km: 122
+budget:
+  amount: "£9.0B–£11.5B"
+  currency: GBP
+  price_base: "Nominal / outturn multi-decade programme envelope (DfT / NAO)"
+  date: "2026-01"
+  note: "Total multi-phase UK government programme envelope of ~£9B–£11.5B, backed by £3.9B funding boost (Dec 2023), £3.5B Spending Review 2025 allocation (Jun 2025), and £1.1B Northern Powerhouse Rail development funding building on TRU foundations (Jan 2026)."
+journey_times:
+  - route: Manchester – Leeds (Fastest Intercity)
+    before: "50–55 min"
+    after: "41–42 min"
+    savings: "−9 to 13 min"
+    note: "Up to 6 fast trains per hour (up from 2–4 tph), enabled by 4-tracking Huddersfield–Dewsbury, 25 kV AC electrification & ETCS."
+  - route: Manchester – York (Fastest Intercity)
+    before: "1h 18m – 1h 25m"
+    after: "63–66 min"
+    savings: "−15 to 19 min"
+    note: "Full 76-mile (122 km) electrified corridor with 125 mph (200 km/h) east-of-Leeds running and grade-separated junctions."
+  - route: Leeds – York (Fastest Intercity)
+    before: "24–26 min"
+    after: "19–21 min"
+    savings: "−5 min"
+    note: "York–Church Fenton electrified Aug 2025 and Cross Gates–Church Fenton energised Dec 26, 2026, unlocking 125 mph electric running."
+  - route: Huddersfield – Leeds (Express)
+    before: "20–24 min"
+    after: "~14–16 min"
+    savings: "−6 to 8 min"
+    note: "8-mile (13 km) four-tracking between Huddersfield and Westtown (Dewsbury) separates fast intercity services from local stoppers."
+  - route: Liverpool – Newcastle / Hull (Cross-Pennine Corridor)
+    before: "~3h 05m (Liverpool–Newcastle)"
+    after: "~2h 45m – 2h 50m"
+    savings: "−15 to 20 min"
+    note: "Eliminates the central Pennine bottleneck and cuts knock-on delays across the North of England's east–west spine."
+funding:
+  - source: UK Department for Transport — Dec 2023 Funding Package
+    amount: "£3.9B"
+    share: "Core acceleration tranche"
+    period: "2024–2029"
+    note: "Multi-billion DfT funding approval unlocking full-route electrification, Huddersfield–Dewsbury four-tracking, and ETCS digital signalling design."
+    url: https://www.gov.uk/government/news/service-announcement-39-billion-boost-for-more-reliable-train-journeys-in-the-north
+  - source: UK HM Treasury — Spending Review 2025 Allocation
+    amount: "£3.5B"
+    share: "Multi-year capital settlement"
+    period: "2025–2029"
+    note: "June 2025 Spending Review settlement sustaining TRU heavy civils, electrification, and Leeds–Manchester capacity delivery toward 41-minute journeys."
+    url: https://thetrupgrade.co.uk/benefits/
+  - source: UK HM Treasury — Northern Powerhouse Rail (NPR) Foundation Package
+    amount: "£1.1B"
+    share: "Adjacent NPR development"
+    period: "2026–2029"
+    note: "Announced Jan 14, 2026 by Chancellor Rachel Reeves for NPR planning & design, directly building on TRU's upgraded Manchester–Leeds–York spine."
+    url: https://www.networkrailmediacentre.co.uk/news/transpennine-route-upgrade-lays-the-foundations-for-a-better-connected-north-as-npr-funding-is-confirmed
+  - source: Prior DfT Committed Tranches (2021–2022) & Diversionary Route Fund
+    amount: "£1.9B+ (incl. £589M, £317M, £959M & £100M diversionary routes)"
+    share: "Early phases & resilience"
+    period: "2021–2025"
+    note: "Financed Manchester–Stalybridge electrification, York–Church Fenton works, Morley Station, Hillhouse Depot (£46M), and £100M+ diversionary route upgrades."
+    url: https://www.nao.org.uk/reports/the-transpennine-route-upgrade-programme/
+description: >
+  <p>The <strong>Transpennine Route Upgrade (TRU)</strong> is a flagship
+  <strong>£9.0&ndash;£11.5 billion</strong> railway modernisation programme
+  transforming the <strong>76-mile (122 km)</strong> Victorian rail spine
+  between <strong>Manchester, Huddersfield, Leeds, and York</strong> — the
+  North of England's primary east&ndash;west intercity and freight artery
+  (carrying up to 50 million passenger journeys annually). Delivered by
+  <strong>Network Rail</strong> through the <strong>TRU West</strong> and
+  <strong>TRU East</strong> alliances under Managing Director
+  <a href="/people/james-richardson">James Richardson</a>, the programme
+  combines full <strong>25 kV AC electrification</strong>, major four-tracking,
+  grade-separated junctions, <strong>ETCS Level 2 digital signalling</strong>,
+  <strong>W12 high-cube freight gauge clearance</strong>, and comprehensive
+  station rebuilds.</p>
+
+  <p>Rather than waiting for a single big-bang opening, TRU delivers phased
+  benefits across the corridor. By late 2026, <strong>over 25% of the route
+  was already electrified</strong> — with
+  <a href="/projects/transpennine-route-upgrade/manchester-victoria-stalybridge-electrification">Manchester
+  Victoria&ndash;Stalybridge</a> operating electric trains since December 2024,
+  <a href="/projects/transpennine-route-upgrade/church-fenton-york-and-cross-gates-electrification">York&ndash;Church
+  Fenton</a> energised in August 2025, and overhead wires between
+  <strong>Cross Gates and Church Fenton</strong> going live on
+  <strong>December 26, 2026</strong>. The £46 million
+  <a href="/projects/transpennine-route-upgrade/hillhouse-depot-huddersfield">Hillhouse
+  Depot</a> in Huddersfield opened in October 2025, while intensive multi-week
+  blockades at
+  <a href="/projects/transpennine-route-upgrade/huddersfield-station-and-viaduct">Huddersfield
+  Station</a> (September 2025 and September&ndash;October 2026) and
+  <a href="/projects/transpennine-route-upgrade/huddersfield-westtown-four-tracking-and-ravensthorpe">Ravensthorpe
+  &amp; Mirfield</a> are carving out an 8-mile four-track corridor.</p>
+
+  <p>Once fully delivered alongside
+  <a href="/projects/transpennine-route-upgrade/standedge-tunnels-and-stalybridge-huddersfield">Standedge
+  Tunnel upgrades</a> and
+  <a href="/projects/transpennine-route-upgrade/tru-etcs-digital-signalling-and-power">corridor-wide
+  ETCS Level 2</a> (anticipated overall completion <strong>2036&ndash;2041</strong>),
+  TRU will cut fastest <strong>Manchester&ndash;Leeds</strong> journeys to
+  <strong>41&ndash;42 minutes</strong> and <strong>Manchester&ndash;York</strong>
+  to <strong>63&ndash;66 minutes</strong> with up to <strong>6 fast trains per
+  hour</strong>, while shifting up to 15 extra daily freight trains off the
+  congested M62 motorway.</p>
+contractors:
+  - name: TRU West Alliance
+    role: Western Corridor Civil Engineering, Four-Tracking, Stations & Electrification (Manchester–Huddersfield–Leeds)
+    members:
+      - Network Rail
+      - BAM Nuttall
+      - Amey
+      - Arup
+      - Siemens Mobility
+    section: Manchester–Stalybridge, Standedge–Huddersfield, Grade I Huddersfield Station, Huddersfield–Westtown 4-tracking & Ravensthorpe flyover
+    url: https://www.arup.com/projects/transpennine-route-upgrade/
+  - name: TRU East Alliance
+    role: Eastern Corridor Track, Civils, Signalling & Electrification (Leeds–Church Fenton–York)
+    members:
+      - Network Rail
+      - VolkerRail
+      - J. Murphy & Sons
+      - Siemens Mobility
+      - SYSTRA
+    section: Leeds–Cross Gates–Church Fenton–York 25 kV AC electrification, Colton Junction, Church Fenton remodelling & bridge replacements
+    url: https://www.volkerrail.co.uk/en/projects/transpennine-route-upgrade-east-leeds
+  - name: Siemens Mobility (Digital Signalling & Control Partner)
+    role: Corridor-Wide ETCS Level 2 Digital Signalling, Telecoms & Traction Power Integration
+    members:
+      - Siemens Mobility
+    section: Full-corridor ETCS Level 2 from Ashton-under-Lyne/Stalybridge East to Colton South Junction (excl. Leeds core)
+    url: https://www.systra.com/uk/project/transpennine-route-upgrade-east/
+people:
+  - name: James Richardson
+    role: Managing Director, Transpennine Route Upgrade (appointed early 2025)
+    formerly: Managing Director, Skanska Costain STRABAG JV (HS2 London Tunnels)
+    urls:
+      - label: TRU 2025 Year-in-Review & Leadership Statement
+        url: https://thetrupgrade.co.uk/tru-news/transpennine-route-upgrade-look-back-on-2025-as-progress-continues-at-pace/
+      - label: Network Rail Media Centre — Huddersfield 16-Day Blockade (Oct 2026)
+        url: https://www.networkrailmediacentre.co.uk/news/16-days-of-tru-improvement-works-completed-in-huddersfield
+    description: >
+      <p>Appointed Managing Director of the Transpennine Route Upgrade in early
+      2025 (succeeding Neil Holm), bringing major tunnelling and megaproject
+      delivery experience from leading the Skanska Costain STRABAG JV on HS2's
+      London tunnels. Oversees 5,000+ staff across the TRU West and East
+      alliances, local supply-chain spending surpassing £1 billion, and the
+      phased electrification and four-tracking rollout.</p>
+  - name: Neil Holm
+    role: Former Managing Director, Transpennine Route Upgrade (2023–2025; later Chief Programme Officer, HS2 Ltd)
+    formerly: Programme Director, Transpennine Route Upgrade (2021–2023)
+    urls:
+      - label: NAO Report on the Transpennine Route Upgrade Programme
+        url: https://www.nao.org.uk/reports/the-transpennine-route-upgrade-programme/
+    description: >
+      <p>Led TRU as Programme Director (2021&ndash;2023) and Managing Director
+      (2023&ndash;2025), guiding the programme through Transport and Works Act
+      Orders, the £3.9B December 2023 funding settlement, and the first
+      Manchester&ndash;Stalybridge electrification milestone before moving on
+      to become Chief Programme Officer at HS2 in 2026.</p>
+  - name: Chris Nutton
+    role: Major Projects & TRU Director, TransPennine Express
+    urls:
+      - label: Network Rail Media Centre — Huddersfield Autumn Works Update
+        url: https://www.networkrailmediacentre.co.uk/news/major-transpennine-route-upgrade-works-to-drive-forward-huddersfield-station-transformation-this-autumn
+    description: >
+      <p>Leads TransPennine Express's operational integration with Network Rail
+      across TRU, managing timetable transitions onto newly electrified
+      sections, £100M+ diversionary route services during major blockades, and
+      rolling-stock readiness for faster Manchester&ndash;Leeds&ndash;York
+      operations.</p>
+news:
+  - title: "Overhead Wires Between Cross Gates and Church Fenton Set for Live 25 kV Energisation on December 26, 2026"
+    url: https://thetrupgrade.co.uk/energisation/
+    source: Transpennine Route Upgrade (Network Rail)
+    date: 2026-12-01
+  - title: "16-Day Huddersfield & Deighton Blockade Completes With 2+ km New Track, 50+ OLE Masts & Grade I Roof Restoration Progress"
+    url: https://www.networkrailmediacentre.co.uk/news/16-days-of-tru-improvement-works-completed-in-huddersfield
+    source: Network Rail Media Centre
+    date: 2026-10-05
+  - title: "TRU Lays Foundations for Better-Connected North as Chancellor Confirms £1.1B Northern Powerhouse Rail Development Package"
+    url: https://www.networkrailmediacentre.co.uk/news/transpennine-route-upgrade-lays-the-foundations-for-a-better-connected-north-as-npr-funding-is-confirmed
+    source: Network Rail Media Centre
+    date: 2026-01-14
+  - title: "TRU Marks 2025 Milestones: 25% Route Electrified (York–Church Fenton), £46M Hillhouse Depot Open & 30-Day Huddersfield Blockade"
+    url: https://thetrupgrade.co.uk/tru-news/transpennine-route-upgrade-look-back-on-2025-as-progress-continues-at-pace/
+    source: Transpennine Route Upgrade (Network Rail)
+    date: 2025-12-30
+  - title: "York–Church Fenton (E1) 25 kV AC Electrification Completed, Bringing 25% of TRU Corridor Under Overhead Wires"
+    url: https://thetrupgrade.co.uk/e1-electrification/
+    source: Transpennine Route Upgrade (Network Rail)
+    date: 2025-08-15
+  - title: "UK Department for Transport Announces £3.9 Billion Funding Boost to Accelerate Transpennine Route Upgrade"
+    url: https://www.gov.uk/government/news/service-announcement-39-billion-boost-for-more-reliable-train-journeys-in-the-north
+    source: UK Department for Transport (GOV.UK)
+    date: 2023-12-19
+tags:
+  - rail
+  - electrification
+  - etcs
+  - uk
+  - north-of-england
+  - freight
+  - 2027-2030

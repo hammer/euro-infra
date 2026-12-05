@@ -1,0 +1,75 @@
+name: Standedge Tunnels & Stalybridge–Huddersfield Pennine Crossing (W2b/W2c)
+slug: standedge-tunnels-and-stalybridge-huddersfield
+programme: transpennine-route-upgrade
+country: uk
+type: tunnel
+status: planned
+location: Stalybridge – Mossley – Greenfield – Diggle – Standedge Tunnel – Marsden – Slaithwaite – Gledholt / Huddersfield, UK
+contractor: "TRU West Alliance (Network Rail, BAM Nuttall, Amey, Arup, Siemens Mobility)"
+date: 2026-12-02
+target_window: "Late 2020s – Mid 2030s"
+flagship: true
+rank: 5
+sources:
+  - label: Transpennine Route Upgrade — Official Projects Overview
+    url: https://thetrupgrade.co.uk/projects/
+  - label: Wikipedia — Transpennine Route Upgrade (Standedge & W2b/W2c)
+    url: https://en.wikipedia.org/wiki/Transpennine_Route_Upgrade
+  - label: Arup — Transpennine Route Upgrade West Alliance
+    url: https://www.arup.com/projects/transpennine-route-upgrade/
+specs:
+  length_km: 29
+  key_metrics:
+    - label: Standedge Tunnel
+      value: "3-mile (4.8 km) Victorian Pennine summit tunnel — rigid overhead conductor rail & drainage/lining upgrades"
+    - label: Freight Crawler Lane
+      value: "New bi-directional third track between Huddersfield and Marsden for climbing heavy freight trains"
+    - label: Late 2026 Milestone
+      value: "Public consultation on Standedge-to-Gledholt design refinements & Lees Mill Lane hub closed Dec 2, 2026"
+    - label: Heritage & Topography
+      value: "Includes Milnsbridge Viaduct, Marsden & Slaithwaite stations, and Stalybridge–Diggle realignments"
+milestones:
+  - date: "2021–2024"
+    label: Outline design and environmental surveys for Pennine summit electrification, Standedge Tunnel clearance, and W2b/W2c alignments
+    status: completed
+  - date: "2026-12-02"
+    label: Public consultation closes on updated Standedge-to-Gledholt proposals (bridge/drainage works, highway changes & Lees Mill Lane construction compound)
+    status: completed
+  - date: "2027–2028"
+    label: Transport and Works Act Order (TWAO) filings and final detailed design for Stalybridge–Diggle–Standedge–Huddersfield sections
+    status: upcoming
+  - date: "2029–2035"
+    label: Construction of Huddersfield–Marsden freight crawler lane, Standedge Tunnel 25 kV rigid-bar electrification, W12 gauge clearance, and ETCS commissioning
+    status: upcoming
+description: >
+  <p>The <strong>Stalybridge&ndash;Huddersfield Pennine Crossing
+  (W2b/W2c)</strong> is the most topographically demanding stretch of the
+  Transpennine Route Upgrade, climbing over the Pennine watershed through
+  steep valleys, Victorian masonry viaducts (including Milnsbridge Viaduct),
+  and the historic <strong>3-mile (4.8 km) Standedge Railway Tunnel</strong> —
+  one of Britain's longest rail tunnels. Electrifying this mountain section
+  with 25 kV AC power while clearing it for <strong>W12 high-cube intermodal
+  containers</strong> requires precision tunnel floor lowering, rigid overhead
+  conductor bars, extensive drainage remediation, and bridge modifications.</p>
+
+  <p>To prevent heavy eastbound freight trains grinding uphill from delaying
+  100+ mph intercity expresses, the scheme adds a <strong>bi-directional third
+  'crawler lane' track</strong> between Huddersfield and Marsden alongside
+  track realignments between Stalybridge and Diggle and upgrades at Mossley,
+  Greenfield, Marsden, and Slaithwaite. Public consultation on updated
+  <strong>Standedge-to-Gledholt</strong> proposals (covering local bridge and
+  drainage changes and the Lees Mill Lane construction hub) ran through
+  <strong>December 2, 2026</strong>, paving the way for Transport and Works
+  Act Order submission and major Pennine construction into the 2030s.</p>
+tags:
+  - flagship
+  - tunnel
+  - electrification
+  - freight
+  - uk
+  - pennines
+related:
+  - manchester-victoria-stalybridge-electrification
+  - huddersfield-station-and-viaduct
+  - transpennine-freight-w12-and-diversionary-routes
+  - tru-etcs-digital-signalling-and-power
