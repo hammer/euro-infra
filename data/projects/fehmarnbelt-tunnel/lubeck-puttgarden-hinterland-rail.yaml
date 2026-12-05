@@ -1,12 +1,14 @@
 name: Lübeck–Puttgarden German Rail Hinterland Upgrade (88 km)
 slug: lubeck-puttgarden-hinterland-rail
-programme: fehmarnbelt-tunnel
+programme:
+  - fehmarnbelt-tunnel
+  - germany-rail-svik
 country: germany
 type: mainline
 status: under-construction
 location: Lübeck – Bad Schwartau – Oldenburg in Holstein – Großenbrode – Puttgarden (Schleswig-Holstein), Germany
 contractor: DB InfraGO AG with alliance partners (incl. Bahnallianz Lübeck–Lensahn & Fehmarn rail lots)
-date: 2026-05-17
+date: 2026-06-15
 target_window: "2024–2035"
 flagship: true
 rank: 7
@@ -19,7 +21,7 @@ sources:
     url: https://en.wikipedia.org/wiki/Fehmarnbelt_tunnel
 specs:
   length_km: 88
-  cost: "€5.9B–€10.7B+ (escalated total German hinterland estimates incl. Fehmarnsund & noise protection)"
+  cost: ">€10.7B (June 2026 Federal Audit Office / Bundesrechnungshof assessment incl. Fehmarnsund & expanded noise protection; up from €3.5B original estimate)"
   key_metrics:
     - label: Alignment Split
       value: "~55 km new double-track alignment (bypassing Baltic resorts) + ~33 km upgraded line"
@@ -35,6 +37,9 @@ milestones:
     status: completed
   - date: "2025-07"
     label: German Federal Ministry of Transport confirms German rail hinterland cannot enter service in 2029 due to lengthy permit procedures
+    status: completed
+  - date: "2026-06"
+    label: German Federal Audit Office (Bundesrechnungshof) projects total German rail hinterland costs exceeding €10.7B — more than triple earlier €3.5B estimates
     status: completed
   - date: "2025–2026"
     label: Earthworks, trackbed preparation on Fehmarn, and multi-section Planfeststellung approvals progress under DB InfraGO alliance structure
@@ -62,12 +67,14 @@ description: >
   (<em>Planfeststellungsabschnitte</em>)</strong>, the corridor became mired
   in multi-year permitting, environmental reviews, and local litigation. In
   <strong>July 2025</strong>, Germany's Federal Ministry of Transport formally
-  confirmed that the rail hinterland would miss 2029, while federal budget and
-  audit estimates between late 2025 and 2026 showed total German hinterland
-  costs escalating sharply toward <strong>€5.9B&ndash;€10.7B+</strong>
-  (inclusive of the Fehmarnsund crossing and expanded scope). Although track
-  and earthworks on Fehmarn itself are advancing, complete corridor opening
-  between Lübeck and Puttgarden is projected for <strong>2032&ndash;2035</strong>.</p>
+  confirmed that the rail hinterland would miss 2029, and in
+  <strong>June 2026</strong> Germany's Federal Audit Office
+  (<em>Bundesrechnungshof</em>) projected total German hinterland costs
+  exceeding <strong>€10.7 billion</strong> — a sharp increase from earlier
+  €3.5 billion estimates driven by the immersed Fehmarnsund Tunnel, expanded
+  noise mitigation, and prolonged permitting. Although track and earthworks on
+  Fehmarn itself are advancing, complete corridor opening between Lübeck and
+  Puttgarden is projected for <strong>2032&ndash;2035</strong>.</p>
 tags:
   - flagship
   - mainline

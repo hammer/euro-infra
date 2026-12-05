@@ -1,0 +1,242 @@
+name: Germany Federal Rail Push (SVIK & €83B LV InfraGO)
+slug: germany-rail-svik
+url: https://www.dbinfrago.com/
+wikipedia: https://en.wikipedia.org/wiki/Deutsche_Bahn
+country: germany
+region: western-europe
+sector: rail
+status: under-construction
+sponsor: German Federal Ministry for Digital and Transport (BMDV) & German Bundestag
+operator: DB InfraGO AG (Deutsche Bahn Group)
+announced: "2025-03"
+construction_start: "2025"
+target_opening: "2026–2031 (LV InfraGO & Rastatt/S21); 2032–2040s (NBS & tunnels)"
+budget:
+  amount: "€100B+ (2025–2029 rail fiscal plan) · €83B LV InfraGO (2027–2031)"
+  currency: EUR
+  price_base: "Nominal federal allocations from €500B SVIK (Mar 2025) & Bedarfsplan Schiene"
+  date: "2026-11"
+  note: "Combines the March 2025 €500B Special Fund for Infrastructure & Climate Neutrality (SVIK) with the Nov 18, 2026 €83B Leistungsvereinbarung InfraGO (Bestandsnetz renewal, 13 corridor renovations, 500 stations, >1,000 km digitalisation) plus Bedarfsplan Schiene and GVFG expansion megaprojects."
+journey_times:
+  - route: Dresden – Prague (via Ore Mountains Base Tunnel)
+    before: "2h 15m – 2h 30m"
+    after: "~1h 00m"
+    savings: "−1h 20m"
+    note: "Cross-border 30 km Ore Mountains base tunnel (Bundestag approved May 2026; construction targeted 2032); cuts Berlin–Prague to ~2h 30m."
+  - route: Berlin – Prague (via Dresden–Prague HSL)
+    before: "~4h 15m"
+    after: "~2h 30m"
+    savings: "−1h 45m"
+    note: "Transforms Central European north–south rail and shifts heavy freight out of the Elbe Valley."
+  - route: Frankfurt – Mannheim (via NBS Rhein/Main–Rhein/Neckar)
+    before: "~37 min (congested Riedbahn)"
+    after: "~29 min"
+    savings: "−8 min (+ major capacity)"
+    note: "70 km 300 km/h line relieving Germany's busiest mixed-traffic rail bottleneck for Deutschlandtakt 30-minute intervals."
+  - route: Stuttgart – Ulm / Munich (via Stuttgart 21 + Wendlingen–Ulm)
+    before: "~2h 15m (Stuttgart–Munich pre-S21)"
+    after: "~1h 40m – 1h 45m"
+    savings: "−30 min"
+    note: "Full node speed & turnaround gains unlock when Stuttgart's underground through-station opens (revised to Dec 2031)."
+  - route: Karlsruhe – Basel (via 4-Track Rhine Valley & Rastatt Tunnel)
+    before: "~1h 40m (2-track bottlenecks)"
+    after: "~1h 10m (full buildout)"
+    savings: "−30 min"
+    note: "4.3 km 250 km/h Rastatt Tunnel opens Dec 13, 2026 as key milestone toward full 4-track Swiss/Gotthard corridor separation."
+  - route: Munich – Innsbruck / Brenner (via Brenner North Approach)
+    before: "~1h 45m (mixed Inntal tracks)"
+    after: "~1h 05m – 1h 10m"
+    savings: "−35 min"
+    note: "63–64 km new Bavarian twin-track approach linking Munich to the Brenner Base Tunnel (cutting Munich–Verona from 5h 30m to ~3h)."
+  - route: Hamburg – Berlin (278 km General Renovation)
+    before: "~1h 45m (chronic delays)"
+    after: "~1h 42m (restored reliability)"
+    savings: "High-reliability 230 km/h"
+    note: "Full-closure overhaul reopened June 2026 — template for 13 further LV InfraGO corridor renovations (2027–2031)."
+funding:
+  - source: Special Fund for Infrastructure & Climate Neutrality (SVIK)
+    amount: "€500B total (€300B federal; >€100B rail through 2029)"
+    share: "12-year constitutional fund"
+    period: "2025–2036"
+    note: "Passed via constitutional amendment in March 2025; delivers ~€22B in 2025 and record transport budgets in 2026 alongside core federal funds."
+    url: https://www.tagesspiegel.de/politik/83-milliarden-euro-bis-2031-so-will-verkehrsminister-bilger-die-bahn-sanieren-16299569.html
+  - source: Leistungsvereinbarung InfraGO (LV InfraGO — Bestandsnetz)
+    amount: "€83.0B"
+    share: "SVIK 5-year performance pact"
+    period: "2027–2031"
+    note: "Unveiled Nov 18, 2026 by Transport Minister Steffen Bilger; funds 7,600 km track renewal, 13 corridor renovations, 500 stations & >1,000 km digitalisation under Swiss-style KPIs & penalties."
+    url: https://www.tagesspiegel.de/politik/83-milliarden-euro-bis-2031-so-will-verkehrsminister-bilger-die-bahn-sanieren-16299569.html
+  - source: Bedarfsplan Schiene & GVFG (New-Build & Urban Rail Expansion)
+    amount: "Multi-billion annual (GVFG €2B+/yr)"
+    share: "Federal expansion + states"
+    period: "2025–2040s"
+    note: "Finances major new-build lines (Aus- und Neubau) including Karlsruhe–Basel, Fehmarnbelt hinterland, Brenner North, Frankfurt–Mannheim, Dresden–Prague, Frankfurt Tunnel & 60% of Munich 2. Stammstrecke."
+    url: https://www.2.stammstrecke-muenchen.de/gesamtprojekt/finanzierung-projektbeteiligte.html
+  - source: Digital Rail Germany (DSD) Framework & Annual SVIK Tranches
+    amount: "€6.3B framework (+ €2.5B SVIK in 2026)"
+    share: "Federal & DB InfraGO"
+    period: "2025–2032"
+    note: "March 2025 industry volume contract for 15,500 DSTW/ETCS units supplemented by dedicated 2026 SVIK and 2027–2031 LV InfraGO allocations."
+    url: https://digitale-schiene-deutschland.de/de/aktuelles/2025/volumenvertrag
+description: >
+  <p>Germany has launched the largest rail infrastructure investment surge in
+  the Federal Republic's history, anchored by two interlocking funding pillars:
+  the <strong>€500 billion Special Fund for Infrastructure and Climate
+  Neutrality (<em>Sondervermögen für Infrastruktur und Klimaneutralität</em>,
+  SVIK)</strong> enacted by constitutional amendment in <strong>March 2025</strong>
+  (putting combined federal rail spending above <strong>€100 billion through
+  2029</strong>), and the <strong>€83 billion <em>Leistungsvereinbarung
+  InfraGO</em> (LV InfraGO)</strong> unveiled on <strong>November 18, 2026</strong>
+  by Federal Transport Minister <a href="/people/steffen-bilger">Steffen Bilger</a>
+  for 2027&ndash;2031.</p>
+
+  <p>Taking effect January 1, 2027 (subject to parliamentary and board approval),
+  LV InfraGO introduces a Swiss-inspired governance model with 40 binding
+  performance KPIs and financial penalties for missed targets — financing the
+  existing network (<em>Bestandsnetz</em>): renewal of nearly <strong>7,600 km
+  of track</strong>, <strong>13 major corridor general renovations</strong>
+  (following the June 2026 reopening of
+  <a href="/projects/germany-rail-svik/hamburg-berlin-and-corridor-renovations">Hamburg&ndash;Berlin</a>
+  and October 2026 launch of Lehrte&ndash;Berlin), <strong>500 station upgrades</strong>,
+  and over <strong>1,000 route-km of digitalisation</strong>. In parallel,
+  major new-build and urban expansion megaprojects (<em>Aus- und Neubau</em>)
+  are funded via the <strong>Bedarfsplan Schiene</strong>, <strong>GVFG</strong>
+  (€2B+/yr), and broader SVIK allocations.</p>
+
+  <p>Together, this portfolio spans <strong>Germany's 10 largest rail
+  megaprojects</strong> — from late-stage mega-builds like
+  <a href="/projects/germany-rail-svik/stuttgart-21">Stuttgart 21</a> (~€14.5B,
+  revised to Dec 2031), the
+  <a href="/projects/germany-rail-svik/rhine-valley-karlsruhe-basel">Karlsruhe&ndash;Basel
+  Rhine Valley Railway</a> (~€14.2B, with the 4.3 km Rastatt Tunnel opening
+  December 13, 2026), and
+  <a href="/projects/germany-rail-svik/munich-second-sbahn-trunk-line">Munich's
+  2nd S-Bahn Trunk Line</a> (~€10.9B, 2035&ndash;2037), to critical European
+  cross-border feeders — the >€10.7B
+  <a href="/projects/fehmarnbelt-tunnel/lubeck-puttgarden-hinterland-rail">Fehmarnbelt
+  Rail Hinterland</a>, the €8.6B&ndash;€16.2B
+  <a href="/projects/germany-rail-svik/brenner-north-approach">Brenner North
+  Approach</a>, and the €5.6B&ndash;€8.0B
+  <a href="/projects/germany-rail-svik/dresden-prague-high-speed-line">Dresden&ndash;Prague
+  Ore Mountains Base Tunnel</a> — alongside core domestic bottleneck busters
+  (<a href="/projects/germany-rail-svik/frankfurt-mannheim-high-speed-line">Frankfurt&ndash;Mannheim
+  NBS</a>, <a href="/projects/germany-rail-svik/frankfurt-long-distance-rail-tunnel">Frankfurt
+  Long-Distance Tunnel</a>, and
+  <a href="/projects/germany-rail-svik/digital-rail-germany-dsd">Digital Rail
+  Germany</a>).</p>
+contractors:
+  - name: Siemens Mobility / Alstom / Hitachi Rail / MerMec (DSD Framework)
+    role: Digital Rail Germany (DSTW & ETCS) Volume Framework Suppliers
+    members:
+      - Siemens Mobility
+      - Alstom
+      - Hitachi Rail
+      - MerMec
+    section: Nationwide rollout of 15,500 Digital Interlocking (DSTW) & ETCS signalling units through 2032
+    contract_value: "€6.3B (Mar 2025 framework)"
+    url: https://digitale-schiene-deutschland.de/de/aktuelles/2025/volumenvertrag
+  - name: ARGE Tunnel Rastatt / Porr / Züblin / STRABAG / Wayss & Freytag
+    role: Major Civil Tunnelling & Station Contractors (S21, Karlsruhe–Basel, Munich 2. Stammstrecke)
+    members:
+      - Ed. Züblin AG (STRABAG)
+      - PORR
+      - Wayss & Freytag Ingenieurbau
+      - Max Bögl
+      - Implenia
+    section: Stuttgart 21 underground chalice station & tunnels, Rastatt Tunnel, Munich 48 m deep S-Bahn tubes
+    url: https://www.dbinfrago.com/
+  - name: Spitzke / Leonhard Weiss / Wiebe / Bahnbau Gruppe
+    role: High-Performance Corridor General Renovations (Generalsanierungen)
+    members:
+      - SPITZKE SE
+      - Leonhard Weiss
+      - H.F. Wiebe
+      - DB Bahnbau Gruppe
+    section: 278 km Hamburg–Berlin overhaul (completed Jun 2026), Lehrte–Berlin (from Oct 2026) & LV InfraGO corridors
+    url: https://hamburg-berlin.deutschebahn.com/
+  - name: Fehmarnsund Tunnel Alliance (VP 1–7)
+    role: Fehmarnbelt German Rail Hinterland & Fehmarnsund Crossing
+    members:
+      - STRABAG AG
+      - Ed. Züblin AG
+      - Johann Bunte
+      - Eiffage Infra-Nordwest
+      - Wayss & Freytag
+    section: 2.2 km Fehmarnsund immersed tunnel & Lübeck–Puttgarden 88 km double-track electrification
+    contract_value: "~€850M–€1.8B+ (Fehmarnsund lots)"
+    url: https://www.anbindung-fbq.de/
+people:
+  - name: Steffen Bilger
+    role: Federal Minister for Digital and Transport, Germany
+    urls:
+      - label: €83B LV InfraGO Announcement (Nov 2026)
+        url: https://www.tagesspiegel.de/politik/83-milliarden-euro-bis-2031-so-will-verkehrsminister-bilger-die-bahn-sanieren-16299569.html
+    description: >
+      <p>German Federal Transport Minister who unveiled the landmark
+      <strong>€83 billion <em>Leistungsvereinbarung InfraGO</em></strong> on
+      November 18, 2026, introducing Swiss-style binding performance metrics
+      and financial penalties to govern DB InfraGO's 2027&ndash;2031 SVIK rail
+      renewal programme.</p>
+  - name: Evelyn Palla
+    role: Chief Executive Officer (Vorstandsvorsitzende), Deutsche Bahn AG (appointed Oct 2025)
+    formerly: Board Member for Regional Transport (DB Regio), Deutsche Bahn AG; ÖBB
+    urls:
+      - label: DB InfraGO Corporate Portal
+        url: https://www.dbinfrago.com/
+    description: >
+      <p>Appointed Chief Executive Officer of Deutsche Bahn AG on October 1,
+      2025 (succeeding Richard Lutz), steering DB Group through the SVIK
+      investment ramp-up, the June 2026 Stuttgart 21 reset, and the November
+      2026 €83B LV InfraGO performance agreement.</p>
+  - name: Philipp Nagl
+    role: Chief Executive Officer (Vorstandsvorsitzender), DB InfraGO AG
+    formerly: Chairman of DB Netz AG (2022–2023); Senior Vice President Operations, ÖBB
+    urls:
+      - label: DB InfraGO Corporate Portal
+        url: https://www.dbinfrago.com/
+    description: >
+      <p>Heads DB InfraGO AG — Germany's public-interest national rail
+      infrastructure company — executing the corridor general renovations
+      (Hamburg&ndash;Berlin, Lehrte&ndash;Berlin, and 13 LV InfraGO corridors),
+      Digital Rail Germany, and major federal rail expansion megaprojects.</p>
+news:
+  - title: "4.3 km Rastatt Tunnel on Karlsruhe–Basel Rhine Valley Corridor Celebrates Inauguration Ahead of December 13, 2026 Timetable Opening"
+    url: https://www.karlsruhe-basel.de/
+    source: DB InfraGO (Karlsruhe–Basel)
+    date: 2026-12-03
+  - title: "Federal Transport Minister Steffen Bilger Unveils €83B Leistungsvereinbarung InfraGO (2027–2031) From SVIK With Swiss-Style Performance KPIs"
+    url: https://www.tagesspiegel.de/politik/83-milliarden-euro-bis-2031-so-will-verkehrsminister-bilger-die-bahn-sanieren-16299569.html
+    source: Der Tagesspiegel
+    date: 2026-11-18
+  - title: "DB InfraGO Presents Preferred Eastern Connection Variant for Frankfurt Long-Distance Rail Tunnel at 7th Dialogue Forum"
+    url: https://www.deutschebahn.com/de/presse/presse-regional/pr-frankfurt-de/presseinformationen-regional/Fernbahntunnel-Frankfurt-DB-InfraGO-stellt-Vorzugsvariante-fuer-oestliche-Anbindung-vor-14094250
+    source: Deutsche Bahn / DB InfraGO
+    date: 2026-11-12
+  - title: "Lehrte–Berlin General Corridor Renovation Launches Following June 2026 Reopening of 278 km Hamburg–Berlin Trunk Line"
+    url: https://www.bahn.de/service/fahrplaene/bd2338e3-2150-4ff6-945b-6cda3692cdd6
+    source: Deutsche Bahn
+    date: 2026-10-02
+  - title: "DB InfraGO Submits Preferred Route & Updated €8.57B–€16.16B Costings for Brenner North Approach; Bundestag Defers Final Decision to 2027"
+    url: https://www.brennernordzulauf.eu/
+    source: DB InfraGO (Brenner-Nordzulauf)
+    date: 2026-07-15
+  - title: "Deutsche Bahn Revises Stuttgart 21 Cost Forecast Up by ~€3B to ~€14.5B With Underground Station Opening Pushed to December 2031"
+    url: https://en.wikipedia.org/wiki/Stuttgart_21
+    source: Deutsche Bahn / Public Filings
+    date: 2026-06-18
+  - title: "German Bundestag Approves Preliminary Planning for €5.6B–€8.0B Dresden–Prague High-Speed Line & 30 km Ore Mountains Base Tunnel"
+    url: https://www.bundestag.de/dokumente/textarchiv/2026/kw21-de-neubaustrecken-1174752
+    source: Deutscher Bundestag
+    date: 2026-05-22
+  - title: "Deutsche Bahn Signs €6.3B Volume Framework Contract With Industry Suppliers for Digital Rail Germany (15,500 DSTW & ETCS Units)"
+    url: https://digitale-schiene-deutschland.de/de/aktuelles/2025/volumenvertrag
+    source: Digitale Schiene Deutschland (DB)
+    date: 2025-03-04
+tags:
+  - high-speed-rail
+  - germany
+  - svik
+  - lv-infrago
+  - digital-rail
+  - generalsanierung
+  - 2027-2030

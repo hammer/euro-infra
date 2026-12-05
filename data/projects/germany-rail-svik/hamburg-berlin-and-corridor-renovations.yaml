@@ -1,0 +1,85 @@
+name: Hamburg–Berlin General Renovation & 13 LV InfraGO Corridor Overhauls
+slug: hamburg-berlin-and-corridor-renovations
+programme: germany-rail-svik
+country: germany
+type: mainline
+status: under-construction
+location: Hamburg–Berlin (278 km, completed Jun 2026) & 13 Follow-On High-Performance Corridors Nationwide (2026–2031)
+contractor: "DB InfraGO AG with SPITZKE SE, Leonhard Weiss, H.F. Wiebe & DB Bahnbau Gruppe"
+date: 2026-11-18
+target_window: "Jun 2026 (Hamburg–Berlin open) · 2026–2031 (13 LV InfraGO corridors)"
+flagship: true
+rank: 13
+sources:
+  - label: Deutsche Bahn — Generalsanierung Hamburg–Berlin (Official Corridor Portal)
+    url: https://hamburg-berlin.deutschebahn.com/
+  - label: Deutsche Bahn — Lehrte–Berlin Corridor Renovation Timetable & Works (Launched Oct 2026)
+    url: https://www.bahn.de/service/fahrplaene/bd2338e3-2150-4ff6-945b-6cda3692cdd6
+  - label: Der Tagesspiegel — €83B LV InfraGO Funding 13 Corridor Renovations (Nov 18, 2026)
+    url: https://www.tagesspiegel.de/politik/83-milliarden-euro-bis-2031-so-will-verkehrsminister-bilger-die-bahn-sanieren-16299569.html
+specs:
+  length_km: 278
+  cost: "€2.5B–€2.7B (Hamburg–Berlin) + Lehrte–Berlin (€1.3B+) & 13 corridors inside €83B LV InfraGO (2027–2031)"
+  key_metrics:
+    - label: Hamburg–Berlin Scope
+      value: "278 km trunk overhaul: ~180+ km new track, 200+ switches, catenary, 28 stations & upgraded signalling"
+    - label: Hamburg–Berlin Reopening
+      value: "Reopened June 2026 — largest single corridor general renovation completed in Germany to date"
+    - label: Follow-On Wave (2026–2031)
+      value: "13 further LV InfraGO corridors starting with Lehrte–Berlin (Oct 2026), Rosenheim–Salzburg & Fulda–Hanau"
+    - label: Later LV InfraGO Corridors
+      value: "Includes Cologne–Koblenz (Left/Right Rhine) and Hamburg–Hanover within the 2027–2031 €83B pact"
+milestones:
+  - date: "2024-12"
+    label: Pilot 70 km Riedbahn (Frankfurt–Mannheim) five-month general renovation completed, proving the full-closure overhaul template
+    status: completed
+  - date: "2025-08-01"
+    label: Full-closure Generalsanierung begins on the 278 km Hamburg–Berlin high-speed trunk line (~230 km/h)
+    status: completed
+  - date: "2026-06"
+    label: €2.5B–€2.7B Hamburg–Berlin corridor reopens to full passenger and freight service — largest SVIK-monitored corridor renovation completed to date
+    status: completed
+  - date: "2026-10-02"
+    label: Next major corridor renovation launches on Lehrte–Berlin (initially estimated €1.3B+), opening the next wave of nationwide overhauls
+    status: in-progress
+  - date: "2027–2031"
+    label: €83B LV InfraGO funds 13 major corridor general renovations — incl. Rosenheim–Salzburg, Fulda–Hanau, Cologne–Koblenz & Hamburg–Hanover — plus 7,600 km track & 500 stations
+    status: upcoming
+description: >
+  <p>The <strong>Hamburg&ndash;Berlin Corridor General Renovation
+  (<em>Generalsanierung Hamburg&ndash;Berlin</em>)</strong> was a
+  <strong>€2.5&ndash;€2.7 billion</strong>, full-closure top-to-bottom overhaul
+  of Germany's premier 230 km/h northern trunk line (<strong>278 km</strong>),
+  simultaneously renewing tracks, turnouts, overhead catenary, signalling,
+  level crossings, and 28 stations so the route can operate construction-free
+  for years. Directly monitored and financed under Germany's SVIK rail surge,
+  the line <strong>reopened in June 2026</strong> as the largest single
+  corridor general renovation completed in Germany to date.</p>
+
+  <p>Hamburg&ndash;Berlin serves as the industrial blueprint for the
+  <strong>13 further major corridor general renovations</strong> anchored in
+  Federal Transport Minister <a href="/people/steffen-bilger">Steffen
+  Bilger's</a> November 18, 2026 <strong>€83 billion <em>Leistungsvereinbarung
+  InfraGO</em> (LV InfraGO)</strong> for 2027&ndash;2031 — executed by
+  <a href="/people/philipp-nagl">Philipp Nagl's</a> DB InfraGO under binding
+  Swiss-style performance metrics and financial penalties. The follow-on wave
+  began on <strong>October 2, 2026</strong> with <strong>Lehrte&ndash;Berlin</strong>
+  (initially estimated at <strong>€1.3 billion+</strong>) and continues through
+  <strong>Rosenheim&ndash;Salzburg</strong>, <strong>Fulda&ndash;Hanau</strong>,
+  <strong>Cologne&ndash;Koblenz</strong>, and
+  <strong>Hamburg&ndash;Hanover</strong> alongside the renewal of nearly
+  7,600 km of track, 500 stations, and over 1,000 route-km of
+  <a href="/projects/germany-rail-svik/digital-rail-germany-dsd">Digital Rail
+  Germany</a> signalling.</p>
+tags:
+  - flagship
+  - mainline
+  - generalsanierung
+  - svik
+  - lv-infrago
+  - germany
+related:
+  - digital-rail-germany-dsd
+  - lubeck-puttgarden-hinterland-rail
+  - frankfurt-mannheim-high-speed-line
+  - dresden-prague-high-speed-line

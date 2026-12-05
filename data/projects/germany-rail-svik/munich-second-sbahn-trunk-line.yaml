@@ -1,0 +1,82 @@
+name: Munich Second S-Bahn Trunk Line (2. Stammstrecke München)
+slug: munich-second-sbahn-trunk-line
+programme: germany-rail-svik
+country: germany
+type: tunnel
+status: under-construction
+location: Laim – Munich Hauptbahnhof – Marienhof – Ostbahnhof – Leuchtenbergring (Bavaria), Germany
+contractor: "DB InfraGO AG with Ed. Züblin AG, Implenia, PORR, Wayss & Freytag, Max Bögl & Bauer Spezialtiefbau"
+date: 2026-06-01
+target_window: "2035–2037"
+flagship: true
+rank: 3
+sources:
+  - label: DB InfraGO — 2. Stammstrecke München (Financing & Project Partners)
+    url: https://www.2.stammstrecke-muenchen.de/gesamtprojekt/finanzierung-projektbeteiligte.html
+  - label: DB InfraGO AG — Corporate Portal
+    url: https://www.dbinfrago.com/
+specs:
+  length_km: 10
+  cost: "~€10.9B nominal incl. inflation through 2035–2037 (€9.4B at 2024 prices; 60% eligible costs via federal GVFG)"
+  key_metrics:
+    - label: Tunnel Depth & Length
+      value: "~10 km total route incl. ~7 km deep-bore twin tubes up to 48 m below central Munich"
+    - label: New Underground Stations
+      value: "3 deep caverns: Hauptbahnhof (42 m), Marienhof (41 m), Ostbahnhof + rebuilt Laim & Leuchtenbergring junctions"
+    - label: Federal Financing
+      value: "60% of eligible construction costs via federal GVFG + Bavarian state & Munich city co-funding"
+    - label: Capacity Impact
+      value: "Doubles core S-Bahn redundancy and enables Express S-Bahn services to Munich Airport & regional spokes"
+milestones:
+  - date: "2017-04-05"
+    label: Groundbreaking ceremony held at Marienhof in central Munich
+    status: completed
+  - date: "2022–2024"
+    label: Major cost and schedule reassessment reflects complex urban geology, deep station shafts, and construction inflation
+    status: completed
+  - date: "2025"
+    label: DB updates total projected outturn cost to ~€10.9B (€9.4B in 2024 prices) with target commissioning in 2035–2037
+    status: completed
+  - date: "2025–2026"
+    label: Deep diaphragm walls and station box excavation advance at Hauptbahnhof and Marienhof alongside Laim western junction rebuild and TBM launch preparations
+    status: in-progress
+  - date: "2027–2034"
+    label: Main TBM drives beneath historic Munich, underground station cavern fit-out, Ostbahnhof tie-in, and ETCS digital signalling installation
+    status: upcoming
+  - date: "2035–2037"
+    label: Target passenger opening of Munich's second S-Bahn trunk line
+    status: upcoming
+description: >
+  <p>The <strong>Munich Second S-Bahn Trunk Line (<em>2. Stammstrecke
+  München</em>)</strong> is Europe's largest urban commuter rail tunnelling
+  project outside Paris and London, adding a parallel <strong>10 km
+  deep-bore trunk route</strong> across central Munich to relieve the heavily
+  overloaded 1972 S-Bahn tunnel. Reaching depths of up to <strong>48 metres
+  underground</strong> to clear existing U-Bahn lines, utilities, and historic
+  foundations, the project constructs three monumental subterranean stations
+  (<strong>Hauptbahnhof</strong>, <strong>Marienhof</strong>, and
+  <strong>Ostbahnhof</strong>) and rebuilds the western and eastern surface
+  junctions at <strong>Laim</strong> and <strong>Leuchtenbergring</strong>.</p>
+
+  <p>Financed <strong>60% by Germany's federal government</strong> under the
+  Municipal Transport Financing Act (<strong>GVFG</strong>, backed by SVIK
+  allocations starting at €2B+ annually) alongside the Free State of Bavaria
+  and the City of Munich, the project has experienced major cost growth from
+  its original €3.85B estimate. Deutsche Bahn's 2025 cost review placed total
+  projected costs at <strong>~€10.9 billion including inflation through
+  completion in 2035&ndash;2037</strong> (<strong>€9.4 billion at 2024
+  prices</strong>). Once operational, the second tunnel provides vital
+  network resilience and unlocks fast Express S-Bahn services linking
+  outer Bavaria directly to central Munich and Munich Airport.</p>
+tags:
+  - flagship
+  - tunnel
+  - urban-transit
+  - s-bahn
+  - germany
+  - bavaria
+related:
+  - brenner-north-approach
+  - stuttgart-21
+  - digital-rail-germany-dsd
+  - frankfurt-long-distance-rail-tunnel

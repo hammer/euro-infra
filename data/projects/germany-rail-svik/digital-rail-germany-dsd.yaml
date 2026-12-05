@@ -1,0 +1,81 @@
+name: Digital Rail Germany (Digitale Schiene Deutschland — DSTW & ETCS)
+slug: digital-rail-germany-dsd
+programme: germany-rail-svik
+country: germany
+type: rail-systems
+status: under-construction
+location: Nationwide German Rail Network (33,000+ route-km; initial focus TEN-T corridors, Stuttgart node & LV InfraGO corridors)
+contractor: "DB InfraGO AG with Siemens Mobility, Alstom, Hitachi Rail & MerMec (€6.3B Mar 2025 Volume Framework)"
+date: 2026-11-18
+target_window: "2025–2032 (Framework) · 2027–2031 (LV InfraGO >1,000 route-km)"
+flagship: true
+rank: 10
+sources:
+  - label: Digitale Schiene Deutschland (DB) — €6.3B Volume Framework Contract Signed (Mar 2025)
+    url: https://digitale-schiene-deutschland.de/de/aktuelles/2025/volumenvertrag
+  - label: Der Tagesspiegel — €83B LV InfraGO Digitalisation Targets (Nov 18, 2026)
+    url: https://www.tagesspiegel.de/politik/83-milliarden-euro-bis-2031-so-will-verkehrsminister-bilger-die-bahn-sanieren-16299569.html
+  - label: DB InfraGO AG — Corporate Portal
+    url: https://www.dbinfrago.com/
+specs:
+  cost: "€6.3B supplier framework contract (Mar 2025) + €2.5B SVIK 2026 + LV InfraGO (2027–2031) allocations"
+  key_metrics:
+    - label: Framework Scope
+      value: "15,500 Digital Interlocking (DSTW) & ETCS signalling/switch control units through 2032"
+    - label: Annual SVIK Allocation
+      value: "€2.5B earmarked for rail signalling in 2026 alone from SVIK & core federal budgets"
+    - label: LV InfraGO Target
+      value: "Over 1,000 additional route-km digitalised under the €83B 2027–2031 performance pact"
+    - label: Core Suppliers
+      value: "Siemens Mobility, Alstom, Hitachi Rail, and MerMec (standardised IP-based architecture)"
+milestones:
+  - date: "2024–2025"
+    label: Standardised Digital Interlocking (DSTW) & ETCS Level 2 technical architecture finalised to replace legacy mechanical and relay signal boxes
+    status: completed
+  - date: "2025-03-04"
+    label: Deutsche Bahn signs €6.3B multi-supplier volume framework contract (Volumenvertrag) covering 15,500 signalling and switch units through 2032
+    status: completed
+  - date: "2026"
+    label: €2.5B SVIK signalling tranche deployed across TEN-T corridors, Digital Node Stuttgart, and corridor general renovations
+    status: in-progress
+  - date: "2026-11-18"
+    label: €83B LV InfraGO locks in binding 2027–2031 KPIs to digitalise >1,000 additional route-km under Swiss-style performance penalties
+    status: completed
+  - date: "2027–2032"
+    label: Scaled nationwide deployment of DSTW, ETCS Level 2, and standardised control platforms across Germany's high-performance network
+    status: upcoming
+description: >
+  <p><strong>Digital Rail Germany (<em>Digitale Schiene Deutschland</em>,
+  DSD)</strong> is Germany's nationwide programme to replace thousands of
+  ageing mechanical, electromechanical, and relay signal boxes with
+  standardised, IP-based <strong>Digital Interlockings (DSTW)</strong>, the
+  <strong>European Train Control System (ETCS)</strong>, and modern automated
+  traffic control platforms. By allowing trains to run closer together with
+  continuous cab signalling and real-time conflict resolution, DSD targets
+  double-digit capacity gains across Germany's saturated network without
+  laying new track everywhere.</p>
+
+  <p>In <strong>March 2025</strong>, Deutsche Bahn signed a landmark
+  <strong>€6.3 billion volume framework contract</strong> with
+  <strong>Siemens Mobility, Alstom, Hitachi Rail, and MerMec</strong> covering
+  <strong>15,500 signalling and switch units</strong> through 2032 — moving
+  away from bespoke one-off tenders to serial industrial procurement. Under
+  Germany's federal rail push, the SVIK allocates <strong>€2.5 billion for
+  rail signalling in 2026 alone</strong>, while the November 2026
+  <strong>€83 billion LV InfraGO</strong> performance agreement funds the
+  digitalisation of <strong>over 1,000 additional route-kilometres</strong>
+  between 2027 and 2031 alongside major corridor general renovations and
+  <a href="/projects/germany-rail-svik/stuttgart-21">Stuttgart 21</a>.</p>
+tags:
+  - flagship
+  - digital-rail
+  - etcs
+  - rail-systems
+  - germany
+  - svik
+  - lv-infrago
+related:
+  - stuttgart-21
+  - hamburg-berlin-and-corridor-renovations
+  - rhine-valley-karlsruhe-basel
+  - frankfurt-mannheim-high-speed-line

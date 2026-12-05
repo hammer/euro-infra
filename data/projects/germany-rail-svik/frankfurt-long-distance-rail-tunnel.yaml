@@ -1,0 +1,82 @@
+name: Frankfurt Long-Distance Rail Tunnel (Fernbahntunnel Frankfurt)
+slug: frankfurt-long-distance-rail-tunnel
+programme: germany-rail-svik
+country: germany
+type: tunnel
+status: planned
+location: Frankfurt am Main Hauptbahnhof – East/West Main Approaches (Hesse), Germany
+contractor: "DB InfraGO AG (concept & preferred-route planning phase; construction tenders future)"
+date: 2026-11-12
+target_window: "2040s"
+flagship: false
+rank: 12
+sources:
+  - label: DB InfraGO — Fernbahntunnel Frankfurt (Official Project Portal)
+    url: https://www.fernbahntunnel-frankfurt.de/
+  - label: Deutsche Bahn Press Release — Preferred Eastern Connection Variant Presented at 7th Dialogue Forum (Nov 12, 2026)
+    url: https://www.deutschebahn.com/de/presse/presse-regional/pr-frankfurt-de/presseinformationen-regional/Fernbahntunnel-Frankfurt-DB-InfraGO-stellt-Vorzugsvariante-fuer-oestliche-Anbindung-vor-14094250
+  - label: Wikipedia (DE) — Fernbahntunnel Frankfurt am Main
+    url: https://de.wikipedia.org/wiki/Fernbahntunnel_Frankfurt_am_Main
+specs:
+  length_km: 8.5
+  cost: "~€3.6B initial federal feasibility estimate (updated costings pending following Nov 2026 concept design)"
+  platforms: 4
+  key_metrics:
+    - label: Underground Station
+      value: "4-track deep underground through-station (~35 m deep) beneath historic Frankfurt Hbf terminus"
+    - label: Operational Advantage
+      value: "Preserves all 24 surface terminus tracks while eliminating ~8 min ICE reversal bottlenecks"
+    - label: Nov 2026 Milestone
+      value: "DB InfraGO presents preferred eastern approach variant (Hanau/Fulda tie-in) at 7th Dialogue Forum"
+    - label: Capacity Gain
+      value: "+20% total Frankfurt node capacity supporting Deutschlandtakt 30-minute long-distance hub"
+milestones:
+  - date: "2021-06"
+    label: Federal feasibility study confirms technical viability of a ~€3.6B underground through-station & tunnel beneath Frankfurt Hauptbahnhof
+    status: completed
+  - date: "2024–2025"
+    label: Variant evaluations for western (Niederrad/Griesheim) and eastern (Mainkur/Hanau/Offenbach) portal tie-ins progress through public dialogue
+    status: completed
+  - date: "2026-11-12"
+    label: DB InfraGO presents preferred eastern connection variant at 7th Dialogue Forum; updated project cost estimate pending ahead of Bundestag dossier
+    status: completed
+  - date: "2027–2030s"
+    label: Preliminary planning completion, updated cost-benefit assessment, Bundestag route approval, and Planfeststellung
+    status: upcoming
+  - date: "2040s"
+    label: Projected construction and commissioning of underground long-distance through-station and tunnel
+    status: upcoming
+description: >
+  <p>The <strong>Frankfurt Long-Distance Rail Tunnel
+  (<em>Fernbahntunnel Frankfurt</em>)</strong> is a planned <strong>~8.5 km</strong>
+  subterranean rail corridor and <strong>4-track underground
+  through-station</strong> roughly 35 metres beneath Frankfurt am Main
+  Hauptbahnhof — Germany's busiest long-distance rail hub (~490,000 daily
+  passengers). Crucially unlike
+  <a href="/projects/germany-rail-svik/stuttgart-21">Stuttgart 21</a>,
+  Frankfurt's tunnel <strong>retains all 24 existing surface terminus
+  platforms</strong> for regional and terminating services while routing
+  through-running ICE trains straight under the city, eliminating 7&ndash;8
+  minute head-end reversals and conflicting throat crossovers.</p>
+
+  <p>Initially estimated at <strong>~€3.6 billion</strong> in federal
+  feasibility studies (with updated costings pending to reflect inflation and
+  refined portal alignments), concept planning advanced meaningfully in
+  <strong>November 2026</strong> when DB InfraGO presented its preferred
+  eastern connection variant toward Hanau and Fulda at the 7th Dialogue Forum.
+  Paired with the
+  <a href="/projects/germany-rail-svik/frankfurt-mannheim-high-speed-line">Frankfurt&ndash;Mannheim
+  NBS</a>, the tunnel is designed to expand Frankfurt's hub capacity by roughly
+  20% for <em>Deutschlandtakt</em>, with opening currently projected for the
+  <strong>2040s</strong>.</p>
+tags:
+  - tunnel
+  - station
+  - high-speed-rail
+  - germany
+  - hesse
+related:
+  - frankfurt-mannheim-high-speed-line
+  - stuttgart-21
+  - munich-second-sbahn-trunk-line
+  - digital-rail-germany-dsd

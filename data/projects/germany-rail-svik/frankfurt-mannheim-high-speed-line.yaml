@@ -1,0 +1,78 @@
+name: Frankfurt–Mannheim New High-Speed Line (NBS Rhein/Main–Rhein/Neckar)
+slug: frankfurt-mannheim-high-speed-line
+programme: germany-rail-svik
+country: germany
+type: mainline
+status: planned
+location: Frankfurt Stadion/Zeppelinheim – Darmstadt Bypass – Lorsch – Mannheim-Waldhof (Hesse & Baden-Württemberg), Germany
+contractor: "DB InfraGO AG (parliamentary approval phase; construction tenders pending)"
+date: 2026-12-02
+target_window: "2030s"
+flagship: true
+rank: 9
+sources:
+  - label: DB InfraGO — Neubaustrecke Frankfurt–Mannheim (Bundestag Milestone, 2026)
+    url: https://www.frankfurt-mannheim.de/neuigkeiten-reader/naechster-schritt-fuer-die-neubaustrecke-im-deutschen-bundestag.html
+  - label: Deutscher Bundestag — Transport Committee Hearings on Frankfurt–Mannheim NBS (Dec 2026)
+    url: https://www.bundestag.de/ausschuesse/verkehr/sitzungen/1222698-1222698
+specs:
+  length_km: 70
+  cost: "~€6.61B at 2022 prices (€5.43B construction + €1.18B planning)"
+  key_metrics:
+    - label: Design Speed
+      value: "300 km/h passenger (high-speed) + night freight capability; ETCS Level 2"
+    - label: Bottleneck Relieved
+      value: "Relieves Germany's busiest rail corridor (Riedbahn & Main-Neckar-Bahn, ~650+ trains/day)"
+    - label: Key Civil Structures
+      value: "Parallel A5/A67 motorway corridor, Darmstadt connection/bypass & Lorsch–Mannheim tunnel sections"
+    - label: Deutschlandtakt Gain
+      value: "Cuts Frankfurt–Mannheim from ~37 min to ~29 min, unlocking 30-minute national clockface intervals"
+milestones:
+  - date: "2020–2024"
+    label: Preferred alignment bundled alongside A5 and A67 motorways selected following regional dialogue; legacy Riedbahn undergoes 2024 general renovation
+    status: completed
+  - date: "2026-07"
+    label: Federal Transport Ministry (BMDV) submits preliminary planning report and updated €6.61B (2022 prices) costings to German Bundestag
+    status: completed
+  - date: "2026-12"
+    label: Bundestag Transport Committee holds public expert hearings on routing, tunnel noise protection, and parliamentary funding authorisation
+    status: in-progress
+  - date: "2027–2029"
+    label: Formal Bundestag decision, Planfeststellung (plan-approval) filings, and construction procurement
+    status: upcoming
+  - date: "2030s"
+    label: Construction and phased commissioning of 70 km high-speed bypass relieving the Rhine–Main / Rhine–Neckar nexus
+    status: upcoming
+description: >
+  <p>The <strong>Frankfurt&ndash;Mannheim New High-Speed Line
+  (<em>Neubaustrecke Rhein/Main&ndash;Rhein/Neckar</em>)</strong> is a planned
+  <strong>~70 km, 300 km/h</strong> twin-track railway designed to break
+  Germany's single most congested trunk-rail bottleneck. Today, long-distance
+  ICEs, regional express trains, S-Bahn services, and trans-European freight
+  share the twin-track Riedbahn and Main-Neckar-Bahn between Frankfurt and
+  Mannheim; even after the 2024 Riedbahn general renovation, capacity remains
+  saturated well past 125%.</p>
+
+  <p>Bundled largely alongside the A5 and A67 motorways with underground
+  sections near Lorsch and Mannheim-Waldhof, the new line cuts
+  Frankfurt&ndash;Mannheim journey times below <strong>30 minutes</strong> — a
+  structural prerequisite for Germany's <em>Deutschlandtakt</em> 30-minute
+  national timetable — while freeing existing tracks for freight and commuter
+  trains. At <strong>2022 price levels</strong>, federal filings estimate total
+  costs at <strong>~€6.61 billion</strong> (€5.43B construction plus €1.18B
+  planning). Following submission of the preliminary planning dossier in July
+  2026, the German Bundestag's Transport Committee held public hearings in
+  <strong>December 2026</strong> ahead of formal parliamentary route approval
+  and funding clearance under the <em>Bedarfsplan Schiene</em>.</p>
+tags:
+  - flagship
+  - high-speed-rail
+  - mainline
+  - germany
+  - hesse
+  - baden-wuerttemberg
+related:
+  - frankfurt-long-distance-rail-tunnel
+  - rhine-valley-karlsruhe-basel
+  - stuttgart-21
+  - digital-rail-germany-dsd

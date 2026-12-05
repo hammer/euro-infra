@@ -1,0 +1,81 @@
+name: Rhine Valley Railway Expansion (ABS/NBS Karlsruhe–Basel)
+slug: rhine-valley-karlsruhe-basel
+programme: germany-rail-svik
+country: germany
+type: mainline
+status: under-construction
+location: Karlsruhe – Rastatt – Offenburg – Freiburg – Müllheim – Basel (Baden-Württemberg), Germany
+contractor: "DB InfraGO AG with ARGE Tunnel Rastatt (Ed. Züblin AG, Wayss & Freytag Ingenieurbau), PORR, Implenia & civil lot consortia"
+date: 2026-12-03
+target_window: "Dec 2026 (Rastatt Tunnel) · Phased through 2040s"
+flagship: true
+rank: 2
+sources:
+  - label: DB InfraGO — Ausbau- und Neubaustrecke Karlsruhe–Basel (Official Portal)
+    url: https://www.karlsruhe-basel.de/
+  - label: Wikipedia — Karlsruhe–Basel High-Speed Railway
+    url: https://en.wikipedia.org/wiki/Karlsruhe%E2%80%93Basel_high-speed_railway
+  - label: DB InfraGO AG — Corporate Portal
+    url: https://www.dbinfrago.com/
+specs:
+  length_km: 182
+  cost: "~€14.2B (2025–2026 total multi-decade federal corridor estimate)"
+  key_metrics:
+    - label: Corridor Configuration
+      value: "Four-track separation (250 km/h passenger high-speed + dedicated heavy freight tracks)"
+    - label: Dec 2026 Milestone
+      value: "4.3 km twin-bore Rastatt Tunnel enters service at Dec 13, 2026 timetable change"
+    - label: European Corridor Role
+      value: "Northern approach to Switzerland's Gotthard & Lötschberg Base Tunnels (Rhine–Alpine TEN-T)"
+    - label: Major Future Tunnels
+      value: "Offenburg Tunnel (7–11 km freight bypass) & Freiburg freight bypass (phased into 2040s)"
+milestones:
+  - date: "1987–2012"
+    label: Initial four-track sections (Rastatt South–Offenburg & 9.4 km Katzenberg Tunnel) constructed and commissioned
+    status: completed
+  - date: "2017-08"
+    label: Ground collapse during TBM drive at Rastatt causes seven-week European Rhine–Alpine freight outage and multi-year tunnel redesign
+    status: completed
+  - date: "2024–2025"
+    label: Civil structure, slab track, catenary, and ETCS commissioning completed on 4.3 km Rastatt Tunnel and southern Auggen–Schliengen upgrades
+    status: completed
+  - date: "2026-12-13"
+    label: 4.3 km, 250 km/h Rastatt Tunnel enters regular passenger and freight service at December 2026 timetable change
+    status: in-progress
+  - date: "2027–2040s"
+    label: Phased construction of remaining four-track sections, Offenburg freight tunnel, Freiburg motorway-corridor freight bypass, and Müllheim–Basel final link
+    status: upcoming
+description: >
+  <p>The <strong>Rhine Valley Railway Expansion (<em>Aus- und Neubaustrecke
+  Karlsruhe&ndash;Basel</em>)</strong> is a <strong>182 km</strong>,
+  multi-decade upgrade converting Europe's busiest north&ndash;south rail
+  freight and passenger artery into a full <strong>four-track corridor</strong>.
+  Separating 250 km/h ICE and EuroCity services from heavy intermodal freight
+  trains feeding Switzerland's Gotthard and Lötschberg Base Tunnels, the
+  project carries an updated total cost estimate of roughly
+  <strong>€14.2 billion</strong> under Germany's federal
+  <em>Bedarfsplan Schiene</em> and SVIK budgets.</p>
+
+  <p>In <strong>December 2026</strong>, the corridor reaches its highest-profile
+  milestone in over a decade: following extensive recovery works after the
+  notorious August 2017 TBM subsidence incident, the <strong>4.3 km twin-bore
+  Rastatt Tunnel</strong> enters regular commercial operation at the
+  <strong>December 13, 2026 timetable change</strong>, eliminating a critical
+  two-track bottleneck south of Karlsruhe. Further south, major four-track
+  packages — including the freight bypasses around Offenburg and Freiburg
+  parallel to the A5 motorway and approaches into Basel — remain in phased
+  permitting and construction extending into the <strong>2040s</strong>, long
+  after Switzerland completed its side of the NEAT alpine crossing.</p>
+tags:
+  - flagship
+  - mainline
+  - tunnel
+  - freight
+  - germany
+  - baden-wuerttemberg
+  - ten-t
+related:
+  - frankfurt-mannheim-high-speed-line
+  - stuttgart-21
+  - brenner-north-approach
+  - digital-rail-germany-dsd

@@ -1,0 +1,85 @@
+name: Dresden–Prague New High-Speed Line & Ore Mountains Base Tunnel (NBS Dresden–Prag)
+slug: dresden-prague-high-speed-line
+programme: germany-rail-svik
+countries:
+  - germany
+  - czechia
+type: tunnel
+status: planned
+location: Heidenau / Dresden (Saxony, Germany) – Ore Mountains Base Tunnel – Ústí nad Labem – Prague (Czechia)
+contractor: "DB InfraGO AG & Správa železnic (joint German–Czech cross-border planning; construction tenders targeted ~2030)"
+date: 2026-05-22
+target_window: "Construction from 2032 · Opening 2040s"
+flagship: true
+rank: 11
+sources:
+  - label: Deutscher Bundestag — Parliamentary Approval for Dresden–Prague High-Speed Line (May 2026)
+    url: https://www.bundestag.de/dokumente/textarchiv/2026/kw21-de-neubaustrecken-1174752
+  - label: DB InfraGO & Správa železnic — Bundestag Gives Green Light for Dresden–Prague Rail Project (May 2026)
+    url: https://www.dresden-praha.eu/de/bundestag-gibt-gruenes-licht-fuer-bahnprojekt-dresden-prag
+specs:
+  length_km: 42
+  cost: "€5.6B base German section forecast (up to €8.0B maximum incl. full risk buffers — May 2026 Bundestag report)"
+  key_metrics:
+    - label: Base Tunnel Length
+      value: "~30 km twin-bore Ore Mountains (Erzgebirge/Krušné hory) Base Tunnel (~18 km DE / ~12 km CZ)"
+    - label: Journey Time Impact
+      value: "Cuts Dresden–Prague from ~2h 15m–2h 30m to ~1h 00m; Berlin–Prague to ~2h 30m"
+    - label: Freight Relief
+      value: "Shifts heavy Elbe Valley freight (150+ trains/day) underground out of flood-prone Saxon Switzerland gorge"
+    - label: Parliamentary Approval
+      value: "German Bundestag approved continued planning May 21–22, 2026; construction start targeted 2032"
+milestones:
+  - date: "2024"
+    label: DB InfraGO & Czech Správa železnic complete joint preliminary planning (Vorplanung) for the ~30 km Ore Mountains Base Tunnel
+    status: completed
+  - date: "2026-05-22"
+    label: German Bundestag approves Dresden–Prague NBS (€5.6B base; up to €8.0B max forecast) to proceed into detailed design & plan-approval phase
+    status: completed
+  - date: "2026–2031"
+    label: Detailed geological exploration, environmental impact assessment, intergovernmental treaty finalisation, and Planfeststellung
+    status: in-progress
+  - date: "2032"
+    label: Target construction start for the ~30 km Ore Mountains Base Tunnel and Heidenau/Dresden northern approach
+    status: upcoming
+  - date: "2040s"
+    label: Target commissioning of Dresden–Prague cross-border high-speed passenger and heavy freight corridor
+    status: upcoming
+description: >
+  <p>The <strong>Dresden&ndash;Prague New High-Speed Line
+  (<em>Neubaustrecke Dresden&ndash;Prag</em>)</strong> is a flagship
+  German&ndash;Czech TEN-T cross-border railway anchored by a
+  <strong>~30 km twin-bore Ore Mountains Base Tunnel
+  (<em>Erzgebirgstunnel</em>)</strong> between Heidenau south of Dresden
+  and Chabařovice/Ústí nad Labem in Czechia. Jointly developed by
+  <strong>DB InfraGO AG</strong> and Czech rail infrastructure manager
+  <strong>Správa železnic</strong>, the new mixed-traffic high-speed line
+  bypasses the winding, flood-prone Elbe River valley through Saxon
+  Switzerland — cutting <strong>Dresden&ndash;Prague</strong> journey times
+  from roughly 2h 15m&ndash;2h 30m to <strong>~1 hour</strong> and
+  <strong>Berlin&ndash;Prague</strong> from ~4h 15m to
+  <strong>~2h 30m</strong>, while removing up to 150 noisy freight trains per
+  day from the scenic Elbe gorge.</p>
+
+  <p>In <strong>May 2026</strong>, the German Bundestag formally approved
+  advancing the project into detailed engineering and plan-approval
+  proceedings following a federal pre-planning assessment that put German
+  base costs at <strong>€5.6 billion</strong> — and up to <strong>€8.0
+  billion</strong> including maximum risk buffers. With geological boreholes
+  and cross-border treaty work underway across Saxony and northern Bohemia,
+  main tunnel construction is targeted to begin in <strong>2032</strong> with
+  full opening in the <strong>2040s</strong>.</p>
+tags:
+  - flagship
+  - tunnel
+  - high-speed-rail
+  - cross-border
+  - ten-t
+  - germany
+  - czechia
+  - saxony
+related:
+  - brenner-north-approach
+  - hamburg-berlin-and-corridor-renovations
+  - frankfurt-mannheim-high-speed-line
+  - lubeck-puttgarden-hinterland-rail

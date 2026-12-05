@@ -1,0 +1,85 @@
+name: Stuttgart 21 (Stuttgart–Ulm Underground Rail Node)
+slug: stuttgart-21
+programme: germany-rail-svik
+country: germany
+type: station
+status: under-construction
+location: Stuttgart Hauptbahnhof, Filder Plain & Stuttgart–Wendlingen (Baden-Württemberg), Germany
+contractor: "DB Projekt Stuttgart–Ulm GmbH with Ed. Züblin AG (STRABAG), PORR, Wayss & Freytag, Max Bögl, Implenia & Thales/Hitachi Rail (Digital Node Stuttgart)"
+date: 2026-06-18
+target_window: "Late 2031 (Dec 2031)"
+flagship: true
+rank: 1
+sources:
+  - label: Bahnprojekt Stuttgart–Ulm (Official Programme Portal)
+    url: https://www.bahnprojekt-stuttgart-ulm.de/
+  - label: Wikipedia — Stuttgart 21
+    url: https://en.wikipedia.org/wiki/Stuttgart_21
+  - label: DB InfraGO AG — Corporate & Infrastructure Portal
+    url: https://www.dbinfrago.com/
+specs:
+  length_km: 57
+  cost: "~€14.5B (June 2026 DB revised forecast; ~€3B upward revision from €11.5B)"
+  platforms: 8
+  key_metrics:
+    - label: Tunnelling Scope
+      value: "~59 km of single- and twin-bore rail tunnels across 16 tunnel tubes"
+    - label: Signature Architecture
+      value: "Ingenhoven-designed underground through-station with 28 concrete 'chalice' skylights"
+    - label: Digital Signalling
+      value: "Digital Node Stuttgart (DKS) — Germany's first ETCS Level 2 + ATO high-density rail node"
+    - label: Revised Opening
+      value: "December 2031 (following five-year schedule reset and June 2026 cost revision)"
+milestones:
+  - date: "2010-02-02"
+    label: Official construction launch of Stuttgart 21 rail node overhaul
+    status: completed
+  - date: "2022-12-11"
+    label: Companion 60 km Wendlingen–Ulm high-speed line opens to 250 km/h passenger service
+    status: completed
+  - date: "2024–2025"
+    label: Structural concrete shell of 28 chalice columns, tunnel excavation (~59 km), and new Neckar/Sulzbachtal bridges completed
+    status: completed
+  - date: "2026-06"
+    label: Deutsche Bahn revises projected total cost upward by ~€3B to ~€14.5B alongside five-year opening delay to late 2031 due to Digital Node Stuttgart (DKS) ETCS/signalling integration
+    status: completed
+  - date: "2026–2030"
+    label: Station interior fit-out, track laying, Digital Node Stuttgart (DSTW/ETCS/ATO) software integration, and phased commissioning
+    status: in-progress
+  - date: "2031-12"
+    label: Target full passenger opening of Stuttgart underground through-station, airport link, and Digital Node Stuttgart
+    status: upcoming
+description: >
+  <p><strong>Stuttgart 21</strong> is the centrepiece of the
+  Stuttgart&ndash;Ulm rail node reorganisation and Germany's single costliest
+  rail megaproject. It converts Stuttgart's historic 16-track above-ground
+  terminus (<em>Kopfbahnhof</em>) into an <strong>8-track subterranean
+  through-station</strong> rotated 90 degrees beneath the existing concourse,
+  crowned by 28 sculptural concrete chalice columns (<em>Kelchstützen</em>)
+  designed by Ingenhoven Architects. Four new high-speed and regional approaches
+  feed the station through roughly <strong>59 km of rail tunnels</strong>,
+  connecting directly to Stuttgart Airport, the Filder Plain, and the already
+  operational <strong>Wendlingen&ndash;Ulm high-speed line</strong>.</p>
+
+  <p>While heavy civil engineering — including the chalice roof shell, major
+  tunnel drives (Filder, Boßler, Steinbühl, Bad Cannstatt, and Feuerbach), and
+  new bridges — reached advanced structural completion by 2025, integration of
+  the pioneering <strong>Digital Node Stuttgart (DKS)</strong> ETCS Level 2 and
+  Automated Train Operation (ATO) system triggered severe schedule and budget
+  pressures. In <strong>June 2026</strong>, Deutsche Bahn (under CEO
+  <a href="/people/evelyn-palla">Evelyn Palla</a>) revised projected total
+  costs upward by roughly <strong>€3 billion to ~€14.5 billion</strong>,
+  reflecting a five-year delay that pushed full underground through-station
+  commissioning to <strong>late 2031</strong>.</p>
+tags:
+  - flagship
+  - station
+  - tunnel
+  - digital-rail
+  - germany
+  - baden-wuerttemberg
+related:
+  - rhine-valley-karlsruhe-basel
+  - digital-rail-germany-dsd
+  - frankfurt-mannheim-high-speed-line
+  - frankfurt-long-distance-rail-tunnel

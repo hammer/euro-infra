@@ -1,6 +1,8 @@
 name: Fehmarnsund Immersed Tunnel (German Rail & Road Sound Crossing)
 slug: fehmarnsund-tunnel
-programme: fehmarnbelt-tunnel
+programme:
+  - fehmarnbelt-tunnel
+  - germany-rail-svik
 country: germany
 type: tunnel
 status: planned

@@ -1,0 +1,83 @@
+name: Brenner North Approach (Brenner-Nordzulauf)
+slug: brenner-north-approach
+programme: germany-rail-svik
+countries:
+  - germany
+  - austria
+type: mainline
+status: planned
+location: Grafing – Ostermünchen – Rosenheim Bypass – Kirnstein / Kiefersfelden–Schaftenau (Bavaria, Germany & Tyrol, Austria)
+contractor: "DB InfraGO AG & ÖBB-Infrastruktur AG (joint German–Austrian planning; construction contracts pending Bundestag route vote)"
+date: 2026-07-15
+target_window: "Late 2030s – Early 2040s"
+flagship: true
+rank: 8
+sources:
+  - label: DB InfraGO & ÖBB — Brenner-Nordzulauf (Official Project Portal)
+    url: https://www.brennernordzulauf.eu/
+  - label: DB InfraGO AG — Corporate Portal
+    url: https://www.dbinfrago.com/
+specs:
+  length_km: 64
+  cost: "€8.57B base planning/construction cost (up to €16.16B incl. €1.11B risk & €6.48B inflation reserves — Jul 2026 DB submission)"
+  key_metrics:
+    - label: Alignment Scope
+      value: "63–64 km twin-track high-capacity line (Violett/preferred route) with ~60% in tunnel"
+    - label: Speed & Traffic
+      value: "230 km/h passenger / 120 km/h heavy intermodal freight feeding the 64 km Brenner Base Tunnel"
+    - label: Parliamentary Status
+      value: "DB submitted preferred route & costings Jul 2026; Bundestag deferred route/funding vote to 2027+"
+    - label: Strategic Bottleneck
+      value: "Brenner Base Tunnel opens ~2032, leaving existing German Inntal tracks as northern choke point until completion"
+milestones:
+  - date: "2021-04"
+    label: DB & ÖBB select preferred alignment ('Violett' variant) bypassing Rosenheim with high tunnel share through Inn Valley
+    status: completed
+  - date: "2024–2025"
+    label: Preliminary planning (Vorplanung) completed for Grafing–Ostermünchen–Austrian border sections alongside Austrian Unterinntalbahn tie-in
+    status: completed
+  - date: "2026-07"
+    label: DB InfraGO submits preferred route and updated costings (€8.57B base; up to €16.16B with maximum risk & inflation buffers) to federal government
+    status: completed
+  - date: "2027"
+    label: Deferred German Bundestag route approval and full funding decision expected (after 2026 deferral)
+    status: upcoming
+  - date: "2030s–2040s"
+    label: Plan-approval (Planfeststellung), long-tunnel excavation, and commissioning as northern feeder to the Brenner Base Tunnel
+    status: upcoming
+description: >
+  <p>The <strong>Brenner North Approach (<em>Brenner-Nordzulauf</em>)</strong>
+  is a planned <strong>63&ndash;64 km</strong> twin-track high-capacity railway
+  through southern Bavaria connecting the Munich region (Grafing&ndash;Ostermünchen)
+  via a bypass of Rosenheim to the Austrian border near Kiefersfelden/Schaftenau,
+  where it links into Austria's four-track Lower Inn Valley line and the
+  <strong>64 km Brenner Base Tunnel</strong> toward Italy. With roughly 60% of
+  the preferred alignment placed in tunnels to protect Inn Valley communities
+  from freight noise, it is designed for 230 km/h passenger trains and heavy
+  trans-Alpine freight.</p>
+
+  <p>In <strong>July 2026</strong>, DB InfraGO submitted its finalised
+  preferred route and updated costings to Berlin, putting base planning and
+  construction costs at <strong>€8.57 billion</strong> — rising up to
+  <strong>€16.16 billion</strong> when maximum risk reserves (€1.11B) and
+  long-horizon construction inflation (€6.48B) are included. However, the
+  German Bundestag deferred its formal route and construction-funding vote
+  until at least <strong>2027</strong>. Because Austria and Italy target
+  opening the Brenner Base Tunnel around 2032, Germany's delayed northern
+  feeder risks remaining the primary bottleneck on the Scandinavian&ndash;Mediterranean
+  TEN-T rail corridor for up to a decade, echoing the German hinterland gap at
+  <a href="/projects/fehmarnbelt-tunnel/lubeck-puttgarden-hinterland-rail">Fehmarnbelt</a>.</p>
+tags:
+  - flagship
+  - mainline
+  - tunnel
+  - cross-border
+  - ten-t
+  - germany
+  - austria
+  - bavaria
+related:
+  - munich-second-sbahn-trunk-line
+  - rhine-valley-karlsruhe-basel
+  - lubeck-puttgarden-hinterland-rail
+  - dresden-prague-high-speed-line
