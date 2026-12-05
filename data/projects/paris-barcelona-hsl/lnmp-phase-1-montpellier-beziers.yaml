@@ -1,0 +1,85 @@
+name: LNMP Phase 1 — Montpellier to Béziers New High-Speed Line (52.3 km)
+slug: lnmp-phase-1-montpellier-beziers
+programme: paris-barcelona-hsl
+country: france
+type: mainline
+status: planned
+location: Lattes / Montpellier Sud-de-France – Sète Bypass – Agde – Béziers (Hérault, Occitanie), France
+contractor: "SNCF Réseau (€1.634B Design-Build competitive dialogue closing Oct 2026; up to 4 consortia)"
+date: 2026-10-15
+target_window: "2029–2034 (Construction 2029; Opening 2034)"
+flagship: true
+rank: 1
+sources:
+  - label: LNMP Official Portal — Project Overview & Phase 1 Scope
+    url: https://www.ligne-montpellier-perpignan.com/
+  - label: LNMP — Cost & Tripartite Financing (40% State / 40% SLNMP / 20% EU)
+    url: https://www.ligne-montpellier-perpignan.com/le-cout-et-le-financement
+  - label: SNCF Réseau €1.634B Montpellier–Béziers Design-Build Procurement Notice (2026)
+    url: https://www.montpellierimmo9.com/actualites/transports/lgv-montpellier-perpignan-marche-sncf-reseau-montpellier-beziers
+  - label: Région Occitanie — SLNMP 2026 Budget & 2029–2034 Schedule
+    url: https://www.laregion.fr/Ligne-Nouvelle-Montpellier-Perpignan-gouvernance-renouvelee-budget-2026-adopte-et
+specs:
+  length_km: 52.3
+  cost: "€2.04B total (Jan 2020 prices); €1.634B excl. tax Design-Build contract tender (2026)"
+  key_metrics:
+    - label: Time Savings
+      value: "~18 minutes saved on Paris–Barcelona & Montpellier–Perpignan TGV journeys upon 2034 opening"
+    - label: Traffic Profile
+      value: "Mixed high-speed passenger & heavy Mediterranean freight (52.3 km new line + 7 km classic connectors)"
+    - label: Legal & Procurement Status
+      value: "Declaration of Public Utility (DUP) granted Feb 2023; €1.634B Design-Build dialogue Oct 2026"
+    - label: Financing Split
+      value: "40% French State · 40% Local Authorities (SLNMP) · 20% EU Connecting Europe Facility"
+milestones:
+  - date: "2023-02"
+    label: French State grants Declaration of Public Utility (DUP) for LNMP Phase 1 (Montpellier–Béziers)
+    status: completed
+  - date: "2026-06"
+    label: SLNMP adopts 2026 budget affirming €66.7M local studies through 2028; Sète Agglopôle lifts funding freeze
+    status: completed
+  - date: "2026-10"
+    label: SNCF Réseau closes applications for €1.634B Design-Build (Conception-Réalisation) competitive dialogue
+    status: completed
+  - date: "2027–2028"
+    label: Competitive dialogue award, detailed engineering, environmental authorisations, and land acquisition
+    status: in-progress
+  - date: "2029–2033"
+    label: Heavy civil construction of 52.3 km inland alignment bypassing coastal lagoons near Sète and Agde
+    status: upcoming
+  - date: "2034"
+    label: Target commercial opening of Montpellier–Béziers high-speed & freight line (−18 min)
+    status: upcoming
+description: >
+  <p><strong>LNMP Phase 1 (Montpellier&ndash;Béziers)</strong> is the first
+  construction phase closing Europe's high-speed rail gap between France and
+  Spain. Extending south-west from the already operational Nîmes&ndash;Montpellier
+  bypass (CNM), this <strong>52.3 km</strong> mixed passenger-and-freight line
+  (plus 7 km of connections to the classic network) moves high-speed TGVs and
+  heavy Mediterranean freight inland away from the vulnerable, coastal-lagoon
+  19th-century railway through Sète and Agde — trimming roughly
+  <strong>18 minutes</strong> off Paris&ndash;Barcelona and
+  Montpellier&ndash;Perpignan timings while freeing coastal tracks for
+  high-frequency regional TER services.</p>
+
+  <p>Backed by a <strong>Declaration of Public Utility (DUP)</strong> granted in
+  February 2023 and tripartite funding (40% French State, 40% Occitanie local
+  authorities via <a href="/people/carole-delga">Carole Delga's</a> SLNMP, and
+  20% EU CEF) on a <strong>€2.04 billion</strong> (Jan 2020 prices) baseline,
+  the project reached a decisive procurement milestone in 2026: SNCF Réseau
+  launched a <strong>€1.634 billion (excl. tax) Design-Build
+  (<em>Conception-Réalisation</em>)</strong> competitive dialogue (closing
+  applications in October 2026) to select consortia ahead of heavy construction
+  in <strong>2029</strong> and commissioning in <strong>2034</strong>.</p>
+tags:
+  - flagship
+  - high-speed-rail
+  - mainline
+  - freight
+  - france
+  - occitanie
+related:
+  - lnmp-phase-2-beziers-perpignan
+  - lnmp-beziers-and-narbonne-tgv-stations
+  - montpellier-sud-de-france-tramway-t1
+  - perpignan-figueres-perthus-tunnel

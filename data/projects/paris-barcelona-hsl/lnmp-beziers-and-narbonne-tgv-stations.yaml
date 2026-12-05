@@ -1,0 +1,59 @@
+name: New LNMP TGV Stations — Béziers (Biterrois) & Narbonne (Narbonnais)
+slug: lnmp-beziers-and-narbonne-tgv-stations
+programme: paris-barcelona-hsl
+country: france
+type: station
+status: planned
+location: Villeneuve-lès-Béziers / Béziers-Est (Hérault) & Narbonne Interchange (Aude), Occitanie, France
+contractor: "SNCF Réseau & SNCF Gares & Connexions (station siting & multimodal consultation phase)"
+date: 2026-11-20
+target_window: "2027 (Consultations) · 2034 (Béziers) / 2040s (Narbonne)"
+flagship: false
+rank: 3
+sources:
+  - label: Info Occitanie — Béziers & Narbonne LNMP Stations Validated by Nov 2026 COPIL
+    url: https://infoccitanie.fr/beziers-emplacement-cout-calendrier-ce-que-l-on-sait-sur-la-future-gare-lnmp/
+  - label: LNMP Official Portal
+    url: https://www.ligne-montpellier-perpignan.com/
+specs:
+  key_metrics:
+    - label: Nov 2026 Decision
+      value: "COPIL formally validated the principle of two new TGV stations (Biterrois & Narbonnais)"
+    - label: Béziers Candidate Site
+      value: "Béziers-Est / A75 interchange area (Villeneuve-lès-Béziers) — consultation slated late 2027"
+    - label: Narbonne Hub Role
+      value: "Interchange connecting Paris–Barcelona TGVs with Toulouse–Narbonne–Marseille cross-country services"
+milestones:
+  - date: "2026-11"
+    label: LNMP Steering Committee (COPIL) formally validates principle of two new LNMP stations serving Béziers and Narbonne
+    status: completed
+  - date: "2027-H2"
+    label: Public consultations scheduled on exact station locations (incl. Béziers-Est / A75 site) and TER multimodal links
+    status: upcoming
+  - date: "2034–2040s"
+    label: Phased delivery tied to LNMP Phase 1 (Béziers) and Phase 2 (Narbonne) commissioning
+    status: upcoming
+description: >
+  <p>To ensure the new high-speed line serves intermediate Occitanie cities
+  without slowing non-stop Paris&ndash;Barcelona expresses, the
+  <strong>November 2026 LNMP Steering Committee (COPIL)</strong> formally
+  validated the principle of building <strong>two new TGV stations</strong>:
+  one serving the <strong>Biterrois (Béziers-Est / A75 corridor)</strong> and
+  a second serving the <strong>Narbonnais</strong> — where the Mediterranean
+  Paris&ndash;Barcelona axis intersects the transverse Bordeaux&ndash;Toulouse&ndash;Marseille
+  corridor.</p>
+
+  <p>Public consultations on exact station footprints, park-and-ride
+  interchanges, and classic-line TER rail connections (drawing lessons from
+  the decade-long tram gap at
+  <a href="/projects/paris-barcelona-hsl/montpellier-sud-de-france-tramway-t1">Montpellier
+  Sud-de-France</a>) are scheduled for <strong>late 2027</strong>.</p>
+tags:
+  - station
+  - high-speed-rail
+  - france
+  - occitanie
+related:
+  - lnmp-phase-1-montpellier-beziers
+  - lnmp-phase-2-beziers-perpignan
+  - montpellier-sud-de-france-tramway-t1

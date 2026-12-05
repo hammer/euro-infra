@@ -1,0 +1,70 @@
+name: LGV+ Paris–Lyon ERTMS Level 2 Digital Signalling Upgrade (460 km)
+slug: lgv-plus-paris-lyon-ertms
+programme: paris-barcelona-hsl
+country: france
+type: rail-systems
+status: under-construction
+location: Paris Gare de Lyon Approaches – LGV Sud-Est (460 km) – Lyon Centralised Command Tower, France
+contractor: "SNCF Réseau with Hitachi Rail & SYSTRA"
+date: 2026-06-01
+target_window: "2024–2030 (16 trains/hr capacity by 2030)"
+flagship: true
+rank: 4
+sources:
+  - label: LGV+ Paris–Lyon ERTMS Upgrade (€820M Budget, 13 to 16 tph Capacity)
+    url: https://www.intramuros.org/ecole-valentin/actualites/520201
+  - label: Wikipedia — LGV Sud-Est (ERTMS Modernisation)
+    url: https://en.wikipedia.org/wiki/LGV_Sud-Est
+  - label: Wikipedia — Alstom Avelia Horizon (TGV M Next-Gen Fleet)
+    url: https://en.wikipedia.org/wiki/Avelia_Horizon
+specs:
+  length_km: 460
+  cost: "€820M (€700M SNCF Réseau + €120M EU Connecting Europe Facility)"
+  key_metrics:
+    - label: Peak Capacity Gain
+      value: "+25% throughput — expanding from 13 to 16 high-speed trains/hour per direction by 2030"
+    - label: Core Technology
+      value: "Replaces 1981 TVM-300/430 cab signalling with European standard ERTMS Level 2"
+    - label: Engineering Cutover
+      value: "Historic 101-hour continuous blockade cut over 58 computerised interlockings into Lyon command tower"
+    - label: Cross-Border Impact
+      value: "Unlocks standard ERTMS paths for Paris–Barcelona TGV M, Renfe & multi-operator international trains"
+milestones:
+  - date: "2024-11"
+    label: Historic 101-hour total closure mobilises ~1,000 engineers to cut over 58 computerised interlockings into Lyon's centralised control centre
+    status: completed
+  - date: "2025–2026"
+    label: Progressive ERTMS Level 2 commissioning, trackside balise testing, and multi-operator path expansion (SNCF, Trenitalia, Renfe)
+    status: in-progress
+  - date: "2030"
+    label: Full ERTMS Level 2 operational capacity reaches 16 trains/hour per direction (+25%) on Europe's busiest high-speed artery
+    status: upcoming
+description: >
+  <p>The first <strong>460 km</strong> of every Paris&ndash;Barcelona high-speed
+  train runs down France's original 1981 <strong>LGV Sud-Est
+  (Paris&ndash;Lyon)</strong> — Europe's busiest high-speed railway, long
+  capped at 13 trains per hour per direction under its legacy TVM signalling.
+  SNCF Réseau's <strong>€820 million LGV+ modernisation</strong> (€700M SNCF
+  Réseau plus €120M EU Connecting Europe Facility) replaces those 1980s systems
+  with pan-European <strong>ERTMS Level 2</strong> digital signalling and
+  centralised traffic control in Lyon.</p>
+
+  <p>Following a landmark <strong>101-hour continuous cutover</strong> migrating
+  58 computerised interlockings, LGV+ progressively lifts corridor capacity by
+  <strong>25% — to 16 trains per hour per direction by 2030</strong>. Alongside
+  the introduction of Alstom's higher-capacity, ERTMS-native
+  <strong>TGV M (Avelia Horizon)</strong> trains, the upgrade removes the
+  northern path bottleneck constraining frequency growth and open-access
+  competition on Paris&ndash;Lyon&ndash;Montpellier&ndash;Barcelona
+  international services.</p>
+tags:
+  - flagship
+  - rail-systems
+  - ertms
+  - high-speed-rail
+  - france
+  - 2027-2030
+related:
+  - lnmp-phase-1-montpellier-beziers
+  - montpellier-sud-de-france-tramway-t1
+  - barcelona-la-sagrera-hsl-station

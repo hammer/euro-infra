@@ -25,6 +25,7 @@ export interface ProgrammeMapSpec {
     | 'east-west-rail'
     | 'transpennine-route-upgrade'
     | 'basque-y'
+    | 'paris-barcelona-hsl'
     | 'turin-lyon'
     | 'fehmarnbelt-tunnel'
     | 'germany-rail-svik'
@@ -137,10 +138,10 @@ export const PROGRAMME_MAP_SPECS: ProgrammeMapSpec[] = [
     accent: '#dc2626',
     accentSoft: '#fee2e2',
     illustration: 'basque-y',
-    cardX: 120,
-    cardY: 478,
+    cardX: 112,
+    cardY: 488,
     anchorLonLat: [-2.68, 43.18],
-    leaderCurveOffset: [18, 20],
+    leaderCurveOffset: [16, 18],
     corridors: [
       {
         points: [
@@ -309,6 +310,50 @@ export const PROGRAMME_MAP_SPECS: ProgrammeMapSpec[] = [
       { label: 'Munich', lon: 11.58, lat: 48.14, dx: 7, dy: 2, anchor: 'start' },
       { label: 'Basel', lon: 7.59, lat: 47.56, dx: -7, dy: 5, anchor: 'end' },
       { label: 'Prague', lon: 14.44, lat: 50.08, dx: 6, dy: 11, anchor: 'start' },
+    ],
+  },
+  {
+    slug: 'paris-barcelona-hsl',
+    shortName: 'Paris–Barcelona',
+    subtitle: 'LNMP · LGV+ · La Sagrera',
+    accent: '#be185d',
+    accentSoft: '#fce7f3',
+    illustration: 'paris-barcelona-hsl',
+    cardX: 270,
+    cardY: 414,
+    anchorLonLat: [3.22, 43.34],
+    leaderCurveOffset: [-8, 24],
+    corridors: [
+      // Paris – Lyon (LGV+ ERTMS upgrade) – Montpellier
+      {
+        points: [
+          [2.35, 48.86], // Paris Gare de Lyon
+          [4.84, 45.76], // Lyon
+          [3.88, 43.61], // Montpellier Sud-de-France
+        ],
+      },
+      // LNMP Missing Link: Montpellier – Béziers – Perpignan (dashed high-speed gap/new build)
+      {
+        points: [
+          [3.88, 43.61], // Montpellier
+          [3.22, 43.34], // Béziers (Phase 1)
+          [2.90, 42.69], // Perpignan (Phase 2)
+        ],
+        tunnel: true,
+      },
+      // Perpignan – Perthus Tunnel – Barcelona La Sagrera
+      {
+        points: [
+          [2.90, 42.69], // Perpignan
+          [2.86, 42.46], // Perthus Tunnel
+          [2.17, 41.39], // Barcelona La Sagrera / Sants
+        ],
+      },
+    ],
+    cities: [
+      { label: 'Paris', lon: 2.35, lat: 48.86, dx: 8, dy: 2, anchor: 'start' },
+      { label: 'Montpellier', lon: 3.88, lat: 43.61, dx: 7, dy: 4, anchor: 'start' },
+      { label: 'Barcelona', lon: 2.17, lat: 41.39, dx: 8, dy: 3, anchor: 'start' },
     ],
   },
   {

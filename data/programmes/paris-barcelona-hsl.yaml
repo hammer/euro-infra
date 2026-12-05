@@ -1,0 +1,206 @@
+name: Paris–Barcelona High-Speed Corridor (LNMP & Upgrades)
+slug: paris-barcelona-hsl
+url: https://www.ligne-montpellier-perpignan.com/
+wikipedia: https://en.wikipedia.org/wiki/LGV_Montpellier%E2%80%93Perpignan
+countries:
+  - france
+  - spain
+region: western-europe
+sector: rail
+status: under-construction
+sponsor: French State (DGITM), Occitanie Region / SLNMP, Spanish Ministry of Transport & EU (CEF Mediterranean Corridor)
+operator: SNCF Réseau (France) · LFP Perthus (Cross-Border) · Adif Alta Velocidad (Spain)
+announced: "2010"
+construction_start: "2024"
+target_opening: "2025–2030 (Montpellier Tram 1, LGV+ ERTMS); 2034 (LNMP Ph. 1); 2040–2045 (LNMP Ph. 2)"
+length_km: 150
+budget:
+  amount: "€8.2B+ (€6.12B LNMP + €820M LGV+ Paris–Lyon + €1.26B+ La Sagrera)"
+  currency: EUR
+  price_base: "LNMP in Jan 2020 prices (€2.04B Ph. 1 + €4.08B Ph. 2); LGV+ & La Sagrera nominal"
+  date: "2026-11"
+  note: "Combines the 150 km missing high-speed link Ligne Nouvelle Montpellier–Perpignan (€6.12B base; €1.634B Phase 1 Design-Build tendered 2026), €820M LGV+ Paris–Lyon ERTMS Level 2 upgrade, and €1.26B+ Barcelona La Sagrera high-speed station."
+country_segments:
+  - country: france
+    length_km: 150
+    implementer: SNCF Réseau & SLNMP (Société de la Ligne Nouvelle Montpellier–Perpignan)
+    status: "LGV+ ERTMS & Montpellier Tram 1 active/open; LNMP Phase 1 Design-Build dialogue (2026), construction 2029"
+    target_opening: "2030 (LGV+ 16 tph) · 2034 (LNMP Ph. 1) · 2040–2045 (LNMP Ph. 2)"
+    note: "Closes the sole 150 km conventional-line gap between Montpellier and Perpignan while boosting Paris–Lyon capacity +25%."
+    url: https://www.ligne-montpellier-perpignan.com/
+  - country: spain
+    length_km: 152
+    implementer: Adif Alta Velocidad & Barcelona Sagrera Alta Velocitat (BSAV)
+    status: "Figueres–Barcelona AVE operational; La Sagrera 8 HSL tracks laid & trains passing through since Mar 2025"
+    target_opening: "Post-2032 (La Sagrera full passenger opening)"
+    note: "High-speed spine from Perthus Tunnel to Barcelona Sants already runs at 300 km/h; La Sagrera adds northern Barcelona hub & ZTTT depot."
+    url: https://barcelonasagrera.com/
+journey_times:
+  - route: Paris – Barcelona (Direct TGV / AVE)
+    before: "6h 40m – 6h 50m"
+    after: "~5h 55m – 6h 05m (full LNMP)"
+    savings: "−39 to 45 min"
+    note: "Breaks the 6-hour barrier once the 150 km Montpellier–Perpignan conventional gap is replaced by 300–320 km/h LNMP (−18 min after Phase 1 in 2034)."
+  - route: Montpellier – Perpignan (LNMP Missing Link)
+    before: "1h 25m – 1h 35m"
+    after: "~50 min"
+    savings: "−39 min"
+    note: "Replaces the flood-prone 19th-century coastal railway through Sète, Béziers, and Narbonne with dedicated high-speed tracks."
+  - route: Paris – Perpignan (Direct TGV)
+    before: "5h 01m – 5h 15m"
+    after: "~4h 20m – 4h 30m"
+    savings: "−39 min"
+    note: "Phase 1 (Montpellier–Béziers, 2034) delivers the first ~18-minute gain; Phase 2 (Béziers–Perpignan) unlocks the remaining ~21 minutes."
+  - route: Lyon – Barcelona (Direct AVE / TGV)
+    before: "~5h 00m"
+    after: "~4h 15m – 4h 20m"
+    savings: "−39 min"
+    note: "Directly benefits from both LNMP in Occitanie and ERTMS Level 2 capacity upgrades on the Rhône corridor."
+  - route: Paris – Lyon (LGV+ ERTMS Trunk)
+    before: "1h 56m (13 tph peak cap)"
+    after: "1h 56m (16 tph peak, +25%)"
+    savings: "+25% peak paths"
+    note: "Unlocks extra train paths for multi-operator international services (SNCF TGV M, Renfe, Trenitalia) feeding Barcelona."
+funding:
+  - source: LNMP Tripartite Financing Plan (French State / SLNMP / EU CEF)
+    amount: "€6.12B (Jan 2020 prices: €2.04B Ph. 1 + €4.08B Ph. 2)"
+    share: "40% State · 40% Local (SLNMP) · 20% EU"
+    period: "2023–2045"
+    note: "SLNMP unites 11 Occitanie local authorities (chaired by Carole Delga); adopted 2026 budget affirming €66.7M local studies through 2028."
+    url: https://www.ligne-montpellier-perpignan.com/le-cout-et-le-financement
+  - source: LGV+ Paris–Lyon ERTMS Level 2 Co-Financing
+    amount: "€820M (€700M SNCF Réseau + €120M EU CEF)"
+    share: "85% SNCF Réseau · 15% EU CEF"
+    period: "2020–2030"
+    note: "Replaces 1981 TVM signalling with European ERTMS Level 2 across 460 km, adding +25% high-speed capacity."
+    url: https://www.intramuros.org/ecole-valentin/actualites/520201
+  - source: Barcelona La Sagrera High-Speed Hub (Adif Alta Velocidad)
+    amount: "€1.26B+ contracted (>€1.1B executed + €340M pipeline)"
+    share: "Spanish State / Adif AV & EU"
+    period: "2010–2032+"
+    note: "Finances the 8-track high-speed station core, 10-track ZTTT train servicing complex, and northern Barcelona multimodal hub."
+    url: https://barcelonasagrera.com/
+description: >
+  <p>Today's <strong>Paris&ndash;Barcelona</strong> high-speed rail journey
+  (~1,073 km) takes roughly <strong>6 hours 40&ndash;50 minutes</strong>
+  despite having 300 km/h high-speed lines along more than 85% of the route —
+  from Paris Gare de Lyon all the way to Montpellier, and again from Perpignan
+  through the 8.3 km
+  <a href="/projects/paris-barcelona-hsl/perpignan-figueres-perthus-tunnel">Perthus
+  Tunnel</a> to Barcelona. The decisive bottleneck is a <strong>150 km
+  missing high-speed link in Occitanie</strong> between Montpellier and
+  Perpignan, where TGVs drop onto a flood-prone 19th-century coastal railway
+  capped at 140&ndash;160 km/h and shared with regional and freight trains.</p>
+
+  <p>The centrepiece project to slash Paris&ndash;Barcelona below
+  <strong>6 hours</strong> is the <strong>€6.12 billion <em>Ligne Nouvelle
+  Montpellier&ndash;Perpignan</em> (LNMP)</strong>, cutting up to
+  <strong>39 minutes</strong> end-to-end. In 2026,
+  <a href="/projects/paris-barcelona-hsl/lnmp-phase-1-montpellier-beziers">Phase
+  1 (Montpellier&ndash;Béziers, 52.3 km, −18 min)</a> entered competitive
+  dialogue for its <strong>€1.634 billion Design-Build contract</strong>
+  ahead of a 2029 construction start and <strong>2034 opening</strong>, while
+  a November 2026 Steering Committee (COPIL) confirmed the roadmap for
+  <a href="/projects/paris-barcelona-hsl/lnmp-phase-2-beziers-perpignan">Phase
+  2 (Béziers&ndash;Perpignan, 97.7 km)</a> and two new TGV stations at
+  <a href="/projects/paris-barcelona-hsl/lnmp-beziers-and-narbonne-tgv-stations">Béziers
+  and Narbonne</a>.</p>
+
+  <p>While LNMP advances toward heavy civils, three major supporting upgrades
+  are already delivering capacity and door-to-door speed along the
+  Paris&ndash;Barcelona spine: SNCF Réseau's <strong>€820 million</strong>
+  <a href="/projects/paris-barcelona-hsl/lgv-plus-paris-lyon-ertms">LGV+
+  Paris&ndash;Lyon ERTMS Level 2</a> modernisation (+25% peak capacity to 16
+  trains/hour by 2030), the October 2025 opening of
+  <a href="/projects/paris-barcelona-hsl/montpellier-sud-de-france-tramway-t1">Montpellier
+  Sud-de-France Tramway Line 1</a>, and Adif's <strong>€1.26B+</strong>
+  <a href="/projects/paris-barcelona-hsl/barcelona-la-sagrera-hsl-station">Barcelona
+  La Sagrera high-speed hub</a> — through which Paris&ndash;Barcelona trains
+  have been running since March 2025.</p>
+contractors:
+  - name: LNMP Phase 1 Design-Build Consortia (Competitive Dialogue)
+    role: Montpellier–Béziers 52.3 km Mixed High-Speed Line (Conception-Réalisation)
+    country: france
+    section: 52.3 km new line + 7 km classic tie-ins (up to 4 consortia shortlisted; award ahead of 2029 civils)
+    contract_value: "€1.634B (excl. tax)"
+    url: https://www.montpellierimmo9.com/actualites/transports/lgv-montpellier-perpignan-marche-sncf-reseau-montpellier-beziers
+  - name: SNCF Réseau / Hitachi Rail / SYSTRA (LGV+ ERTMS)
+    role: LGV Sud-Est Paris–Lyon ERTMS Level 2 & Computerised Interlockings
+    country: france
+    members:
+      - SNCF Réseau
+      - Hitachi Rail
+      - SYSTRA
+    section: 460 km Paris–Lyon ERTMS Level 2, 58 computerised interlockings & Lyon centralised control tower
+    contract_value: "€820M"
+    url: https://www.intramuros.org/ecole-valentin/actualites/520201
+  - name: Adif Alta Velocidad / Dragados / Acciona / FCC / Comsa (La Sagrera UTEs)
+    role: Barcelona La Sagrera High-Speed Station Structure, Tracks & ZTTT Complex
+    country: spain
+    members:
+      - Dragados (ACS)
+      - Acciona
+      - FCC Construcción
+      - Comsa
+    section: 8 standard-gauge high-speed tracks, station deck slab, 10-track ZTTT servicing hub & multimodal interchange
+    contract_value: "€1.26B+"
+    url: https://barcelonasagrera.com/
+people:
+  - name: Carole Delga
+    role: President of the Occitanie Region & Chair of SLNMP (Société de la Ligne Nouvelle Montpellier–Perpignan)
+    urls:
+      - label: Région Occitanie — SLNMP 2026 Budget & Governance Update
+        url: https://www.laregion.fr/Ligne-Nouvelle-Montpellier-Perpignan-gouvernance-renouvelee-budget-2026-adopte-et
+    description: >
+      <p>Chairs the <em>Société de la Ligne Nouvelle Montpellier&ndash;Perpignan</em>
+      (SLNMP) uniting 11 Occitanie local authorities co-financing 40% of LNMP,
+      and co-chaired the November 2026 Steering Committee (COPIL) confirming
+      Phase 2 studies and the Béziers and Narbonne TGV stations.</p>
+  - name: Fabrice Rigoulet-Roze
+    role: Prefect of the Occitanie Region & State Co-Chair, LNMP Steering Committee (COPIL)
+    urls:
+      - label: LNMP Official Portal — State & Regional Steering Committee
+        url: https://www.ligne-montpellier-perpignan.com/
+    description: >
+      <p>Represents the French State as co-chair of the LNMP Steering
+      Committee alongside Carole Delga, overseeing Phase 1 environmental
+      authorisations, Design-Build procurement, and Phase 2 alignment and
+      station consultations.</p>
+  - name: Jean-Luc Gibelin
+    role: Vice-President for Mobility & Transport Infrastructure, Occitanie Region
+    urls:
+      - label: Région Occitanie — Brussels EU Corridor Delegation & SLNMP 2026 Budget
+        url: https://www.laregion.fr/Ligne-Nouvelle-Montpellier-Perpignan-gouvernance-renouvelee-budget-2026-adopte-et
+    description: >
+      <p>Leads Occitanie's rail infrastructure portfolio and Brussels EU
+      Mediterranean Corridor advocacy, securing European Commission backing and
+      coordinating local authority co-financing across the LNMP route.</p>
+news:
+  - title: "LNMP Steering Committee (COPIL) Confirms Phase 2 Béziers–Perpignan Roadmap & Validates Two New TGV Stations (Béziers & Narbonne)"
+    url: https://infoccitanie.fr/beziers-emplacement-cout-calendrier-ce-que-l-on-sait-sur-la-future-gare-lnmp/
+    source: Info Occitanie / LNMP COPIL
+    date: 2026-11-20
+  - title: "SNCF Réseau Closes Applications for €1.634B LNMP Phase 1 (Montpellier–Béziers) Design-Build Competitive Dialogue"
+    url: https://www.montpellierimmo9.com/actualites/transports/lgv-montpellier-perpignan-marche-sncf-reseau-montpellier-beziers
+    source: SNCF Réseau / Public Procurement
+    date: 2026-10-15
+  - title: "SLNMP Adopts 2026 Budget Confirming €66.7M Local Authority Studies Through 2028 & Lifts Sète Agglopôle Funding Freeze"
+    url: https://www.laregion.fr/Ligne-Nouvelle-Montpellier-Perpignan-gouvernance-renouvelee-budget-2026-adopte-et
+    source: Région Occitanie
+    date: 2026-06-30
+  - title: "Montpellier Tramway Line 1 Extension to Gare Montpellier Sud-de-France Inaugurated, Cutting City-Centre TGV Transfer to ~20 Minutes"
+    url: https://en.wikipedia.org/wiki/LGV_Montpellier%E2%80%93Perpignan
+    source: TaM Montpellier / SNCF Gares & Connexions
+    date: 2025-10-18
+  - title: "High-Speed AVE & International Trains Begin Passing Through Barcelona La Sagrera Station Box With All 8 Standard-Gauge Tracks Laid"
+    url: https://www.thenewbarcelonapost.com/en/ave-trains-will-begin-to-circulate-through-la-sagrera-at-the-end-of-the-year/
+    source: The New Barcelona Post / Adif AV
+    date: 2025-03-15
+tags:
+  - high-speed-rail
+  - cross-border
+  - mediterranean-corridor
+  - france
+  - spain
+  - ertms
+  - 2027-2030

@@ -1,0 +1,74 @@
+name: Barcelona La Sagrera High-Speed Mega-Station & ZTTT Complex
+slug: barcelona-la-sagrera-hsl-station
+programme: paris-barcelona-hsl
+country: spain
+type: station
+status: under-construction
+location: Sant Andreu / La Sagrera, Northern Barcelona (Catalonia), Spain
+contractor: "Adif Alta Velocidad & BSAV with Dragados (ACS), Acciona, FCC Construcción & Comsa UTEs"
+date: 2026-06-01
+target_window: "Mar 2025 (HSL trains passing through) · Post-2032 (Full passenger opening)"
+flagship: true
+rank: 5
+sources:
+  - label: Barcelona Sagrera Alta Velocitat (BSAV) — Official Project Portal
+    url: https://barcelonasagrera.com/
+  - label: The New Barcelona Post — High-Speed AVE Trains Passing Through La Sagrera
+    url: https://www.thenewbarcelonapost.com/en/ave-trains-will-begin-to-circulate-through-la-sagrera-at-the-end-of-the-year/
+  - label: Wikipedia — Barcelona Sagrera Railway Station
+    url: https://en.wikipedia.org/wiki/Barcelona_Sagrera_railway_station
+specs:
+  cost: "€1.26B+ contracted (>€1.1B executed + €340M architecture/access pipeline)"
+  platforms: 8
+  key_metrics:
+    - label: High-Speed Tracks
+      value: "All 8 standard-gauge (1,435 mm) high-speed tracks laid; AVE & Paris–Barcelona TGVs passing through since Mar 2025"
+    - label: Train Servicing Complex (ZTTT)
+      value: "10-track Technical Train Treatment Zone (partially operational for servicing, cleaning & crew turnarounds)"
+    - label: Strategic Gateway Role
+      value: "Barcelona's second high-speed hub directly on the France–Figueres–Girona–Barcelona corridor, relieving Barcelona Sants"
+    - label: Multimodal Hub
+      value: "Integrates AVE/TGV high-speed, Rodalies commuter lines, Barcelona Metro (L4/L9/L10), regional buses & 4 km linear park"
+milestones:
+  - date: "2010–2024"
+    label: Massive multi-level concrete station box, Rodalies subterranean rerouting, and high-speed roof deck constructed across Sant Andreu–La Sagrera
+    status: completed
+  - date: "2025-03"
+    label: High-speed AVE and international Paris–Barcelona trains begin circulating through the La Sagrera station core (non-stop); all 8 standard-gauge tracks installed
+    status: completed
+  - date: "2025–2026"
+    label: Track verification testing advances; 10-track ZTTT train servicing complex enters partial operational use; >€1.1B executed
+    status: in-progress
+  - date: "2027–2032+"
+    label: €340M+ station interior architecture, concourses, urban access roads, and linear park completion ahead of full passenger opening post-2032
+    status: upcoming
+description: >
+  <p><strong>Barcelona La Sagrera</strong> is Spain's largest railway station
+  construction project and the northern high-speed gateway into Barcelona on
+  the <strong>Barcelona&ndash;Girona&ndash;Figueres&ndash;France</strong>
+  standard-gauge line. Built by <strong>Adif Alta Velocidad</strong> and
+  <strong>Barcelona Sagrera Alta Velocitat (BSAV)</strong> with over
+  <strong>€1.26 billion</strong> contracted (more than €1.1B physically
+  executed), the multi-level hub relieves capacity saturation at Barcelona
+  Sants and provides a direct northern terminal and interchange for
+  Paris&ndash;Barcelona and Lyon&ndash;Barcelona high-speed trains.</p>
+
+  <p>Heavy rail infrastructure crossed a major threshold in
+  <strong>March 2025</strong> when high-speed AVE and international TGV trains
+  began running directly through the covered La Sagrera station box (without
+  stopping yet), with all <strong>8 standard-gauge high-speed tracks</strong>
+  now laid and the adjacent 10-track <strong>Technical Train Treatment Zone
+  (ZTTT)</strong> entering partial operations for servicing and turnarounds.
+  With roughly <strong>€340 million</strong> in station architecture,
+  concourse fit-out, and urban access packages still to execute, full
+  multimodal passenger opening is projected <strong>post-2032</strong>.</p>
+tags:
+  - flagship
+  - station
+  - high-speed-rail
+  - spain
+  - catalonia
+related:
+  - perpignan-figueres-perthus-tunnel
+  - lnmp-phase-2-beziers-perpignan
+  - lgv-plus-paris-lyon-ertms

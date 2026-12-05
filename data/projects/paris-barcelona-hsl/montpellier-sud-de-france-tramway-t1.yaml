@@ -1,0 +1,55 @@
+name: Montpellier Sud-de-France TGV Station & Tramway Line 1 Link
+slug: montpellier-sud-de-france-tramway-t1
+programme: paris-barcelona-hsl
+country: france
+type: station
+status: operational
+location: Montpellier Sud-de-France (Hérault, Occitanie), France
+contractor: "TaM Montpellier / Montpellier Méditerranée Métropole & SNCF Gares & Connexions"
+date: 2025-10-18
+target_window: "Oct 18, 2025 (Operational)"
+flagship: false
+rank: 6
+sources:
+  - label: Wikipedia — LGV Montpellier–Perpignan (Montpellier Sud-de-France Hub)
+    url: https://en.wikipedia.org/wiki/LGV_Montpellier%E2%80%93Perpignan
+  - label: LNMP Official Portal — Montpellier–Béziers Connection Point
+    url: https://www.ligne-montpellier-perpignan.com/
+specs:
+  length_km: 1.3
+  key_metrics:
+    - label: Tram Inauguration
+      value: "Inaugurated October 18, 2025 — 1.3 km TaM Tramway Line 1 extension directly to TGV concourse"
+    - label: Door-to-Door Impact
+      value: "~20 min direct tram from Place de la Comédie & Gare Saint-Roch (eliminating shuttle-bus transfers)"
+    - label: Corridor Role
+      value: "Eastern anchor of LNMP Phase 1 (Montpellier–Béziers) on the 300 km/h Nîmes–Montpellier bypass"
+milestones:
+  - date: "2018-07"
+    label: Gare Montpellier Sud-de-France opens on the new Nîmes–Montpellier high-speed bypass (CNM), initially served only by bus shuttles
+    status: completed
+  - date: "2025-10-18"
+    label: 1.3 km extension of Montpellier Tramway Line 1 opens directly to Gare Sud-de-France, linking high-speed trains to central Montpellier in ~20 min
+    status: completed
+description: >
+  <p>Located on the 300 km/h Nîmes&ndash;Montpellier high-speed bypass (CNM)
+  and serving as the eastern launchpad for
+  <a href="/projects/paris-barcelona-hsl/lnmp-phase-1-montpellier-beziers">LNMP
+  Phase 1</a>, <strong>Gare Montpellier Sud-de-France</strong> long suffered
+  from poor last-mile connectivity after opening in 2018 without rail transit.
+  On <strong>October 18, 2025</strong>, Montpellier inaugurated the long-awaited
+  <strong>1.3 km extension of Tramway Line 1</strong> directly into the TGV
+  station forecourt — replacing bus transfers with a seamless ~20-minute tram
+  ride to Place de la Comédie and historic Gare Saint-Roch and allowing more
+  Paris&ndash;Barcelona and Paris&ndash;Perpignan TGVs to stay on the faster
+  high-speed bypass without diverting into central Montpellier.</p>
+tags:
+  - station
+  - urban-transit
+  - operational
+  - france
+  - occitanie
+related:
+  - lnmp-phase-1-montpellier-beziers
+  - lnmp-beziers-and-narbonne-tgv-stations
+  - lgv-plus-paris-lyon-ertms

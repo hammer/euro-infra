@@ -1,0 +1,73 @@
+name: Perpignan–Figueres High-Speed Line & 8.3 km Perthus Tunnel (LFP Perthus)
+slug: perpignan-figueres-perthus-tunnel
+programme: paris-barcelona-hsl
+countries:
+  - france
+  - spain
+type: tunnel
+status: operational
+location: Le Soler / Perpignan (France) – 8.3 km Perthus Pyrenean Tunnel – Figueres-Vilafant (Spain)
+contractor: "LFP Perthus (joint SNCF Réseau / Adif Alta Velocidad infrastructure manager)"
+date: 2026-06-01
+target_window: "Operational (since Dec 2010 / Direct Paris–Barcelona Dec 2013)"
+flagship: false
+rank: 7
+sources:
+  - label: LFP Perthus — Official Cross-Border Infrastructure Manager Portal
+    url: https://www.lfpperthus.com/
+  - label: Wikipedia — LGV Perpignan–Figueres
+    url: https://en.wikipedia.org/wiki/LGV_Perpignan%E2%80%93Figueres
+  - label: Wikipedia — Perthus Tunnel
+    url: https://en.wikipedia.org/wiki/Perthus_Tunnel
+specs:
+  length_km: 44.4
+  cost: "~€1.1B (original build; managed by public binational LFP Perthus since 2016)"
+  key_metrics:
+    - label: Perthus Base Tunnel
+      value: "8.3 km twin-bore Pyrenean border tunnel (7.3 km France / 1.0 km Spain)"
+    - label: Design Speed & Gauge
+      value: "300–350 km/h · Standard 1,435 mm European gauge · 25 kV AC · ERTMS Level 1 & 2"
+    - label: Under-Utilised Capacity
+      value: "Built for mixed high-speed passenger & freight; awaits LNMP to remove northern French coastal bottleneck"
+milestones:
+  - date: "2010-12"
+    label: 44.4 km Perpignan–Figueres standard-gauge cross-border line and 8.3 km Perthus Tunnel open to traffic
+    status: completed
+  - date: "2013-12-15"
+    label: Direct Paris–Barcelona through-running high-speed trains launch following Figueres–Barcelona AVE completion
+    status: completed
+  - date: "2016-12"
+    label: Binational public company LFP Perthus (50% SNCF Réseau / 50% Adif) assumes operation after TP Ferro concession insolvency
+    status: completed
+  - date: "2034–2045"
+    label: LNMP Phase 1 & Phase 2 tie directly into the northern Perpignan portal, unlocking continuous 300 km/h Paris–Barcelona running
+    status: upcoming
+description: >
+  <p>The <strong>44.4 km Perpignan&ndash;Figueres High-Speed Line</strong> and
+  its centrepiece <strong>8.3 km twin-bore Perthus Tunnel</strong> under the
+  eastern Pyrenees already form Europe's only standard-gauge (1,435 mm)
+  cross-border rail link between France and Spain. Managed since 2016 by
+  <strong>LFP Perthus</strong> (a 50/50 subsidiary of SNCF Réseau and Adif
+  Alta Velocidad), the 25 kV AC, ERTMS-equipped railway connects Spain's AVE
+  network from Barcelona directly to Perpignan at up to 300 km/h.</p>
+
+  <p>Because the French high-speed network still terminates 150 km north at
+  Montpellier, the Perthus Tunnel has operated well below its design capacity
+  for over a decade. Completing
+  <a href="/projects/paris-barcelona-hsl/lnmp-phase-1-montpellier-beziers">LNMP
+  Phase 1</a> and
+  <a href="/projects/paris-barcelona-hsl/lnmp-phase-2-beziers-perpignan">Phase
+  2</a> will finally plug this cross-border alpine-style artery seamlessly into
+  France's LGV network, unlocking sub-6-hour Paris&ndash;Barcelona passenger
+  services and Mediterranean freight corridors.</p>
+tags:
+  - tunnel
+  - cross-border
+  - high-speed-rail
+  - operational
+  - france
+  - spain
+related:
+  - lnmp-phase-2-beziers-perpignan
+  - barcelona-la-sagrera-hsl-station
+  - lnmp-phase-1-montpellier-beziers

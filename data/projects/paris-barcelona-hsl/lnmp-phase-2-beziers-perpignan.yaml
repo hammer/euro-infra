@@ -1,0 +1,80 @@
+name: LNMP Phase 2 — Béziers to Perpignan High-Speed Line (97.7 km)
+slug: lnmp-phase-2-beziers-perpignan
+programme: paris-barcelona-hsl
+country: france
+type: mainline
+status: planned
+location: Béziers – Narbonne Bypass – Corbières Massif – Rivesaltes / Perpignan (Hérault, Aude & Pyrénées-Orientales), France
+contractor: "SNCF Réseau (preliminary design & environmental studies; DUP & tenders planned late 2020s–2030s)"
+date: 2026-11-20
+target_window: "2040–2045"
+flagship: true
+rank: 2
+sources:
+  - label: LNMP Official Portal — Project Overview & Phase 2 Scope
+    url: https://www.ligne-montpellier-perpignan.com/
+  - label: LNMP — Cost & Financing (€4.08B Phase 2 Estimate, Jan 2020 Prices)
+    url: https://www.ligne-montpellier-perpignan.com/le-cout-et-le-financement
+  - label: Info Occitanie — Nov 2026 LNMP Steering Committee (COPIL) Confirms Phase 2 & Stations
+    url: https://infoccitanie.fr/beziers-emplacement-cout-calendrier-ce-que-l-on-sait-sur-la-future-gare-lnmp/
+  - label: Wikipedia — LGV Montpellier–Perpignan
+    url: https://en.wikipedia.org/wiki/LGV_Montpellier%E2%80%93Perpignan
+specs:
+  length_km: 97.7
+  cost: "€4.08B (Jan 2020 prices; mixed freight/Corbières options under review)"
+  key_metrics:
+    - label: Cumulative Time Saving
+      value: "Adds ~21 min on top of Phase 1 (total −39 min Montpellier–Perpignan; Paris–Barcelona <6h)"
+    - label: Alignment Challenge
+      value: "97.7 km bypassing Narbonne & flood-prone coastal lagoons, crossing the Corbières hills into Roussillon"
+    - label: International Tie-In
+      value: "Connects directly into the 300 km/h Perpignan–Figueres LGV & 8.3 km Perthus Tunnel"
+    - label: Nov 2026 Milestone
+      value: "Steering Committee (COPIL) reconfirmed Phase 2 roadmap & Narbonne/Béziers station consultations for late 2027"
+milestones:
+  - date: "2022–2025"
+    label: Preliminary alignment studies and mixed-traffic vs passenger-only assessments across Aude and Corbières massif
+    status: completed
+  - date: "2026-11"
+    label: LNMP Steering Committee (co-chaired by Prefect Fabrice Rigoulet-Roze & Carole Delga) reaffirms Phase 2 roadmap & station consultations for late 2027
+    status: completed
+  - date: "2027–2030"
+    label: Public consultations on Narbonne/Béziers stations, environmental dossier, and Declaration of Public Utility (DUP) inquiry
+    status: upcoming
+  - date: "2034–2045"
+    label: Heavy construction across Aude and the Corbières hills linking directly to the Perpignan–Figueres LGV (opening 2040–2045)
+    status: upcoming
+description: >
+  <p><strong>LNMP Phase 2 (Béziers&ndash;Perpignan)</strong> is the final
+  <strong>97.7 km</strong> link needed to create a continuous 300+ km/h
+  high-speed railway from Paris, Brussels, and London all the way to Barcelona
+  and Madrid. Running inland past Narbonne and crossing the rocky
+  <strong>Corbières massif</strong> before tying directly into the northern
+  approach of the
+  <a href="/projects/paris-barcelona-hsl/perpignan-figueres-perthus-tunnel">Perpignan&ndash;Figueres
+  LGV &amp; Perthus Tunnel</a>, Phase 2 eliminates the last slow coastal
+  bottleneck along the Mediterranean lagoons (Étang de Bages-Sigean and
+  Leucate) where storms and wave overtopping periodically sever rail links.</p>
+
+  <p>Estimated at <strong>€4.08 billion</strong> (Jan 2020 prices, with
+  ongoing evaluation of mixed passenger/freight capability through the
+  Corbières), Phase 2 delivers the remaining ~21 minutes of LNMP's
+  <strong>39-minute total time saving</strong> — bringing direct
+  <strong>Paris&ndash;Barcelona</strong> journeys below <strong>6 hours</strong>.
+  In <strong>November 2026</strong>, the LNMP Steering Committee (co-chaired by
+  Occitanie Prefect <a href="/people/fabrice-rigoulet-roze">Fabrice
+  Rigoulet-Roze</a> and Region President <a href="/people/carole-delga">Carole
+  Delga</a>) confirmed the Phase 2 roadmap ahead of late-2027 station
+  consultations and a targeted <strong>2040&ndash;2045</strong> opening.</p>
+tags:
+  - flagship
+  - high-speed-rail
+  - mainline
+  - france
+  - occitanie
+  - mediterranean-corridor
+related:
+  - lnmp-phase-1-montpellier-beziers
+  - lnmp-beziers-and-narbonne-tgv-stations
+  - perpignan-figueres-perthus-tunnel
+  - barcelona-la-sagrera-hsl-station
