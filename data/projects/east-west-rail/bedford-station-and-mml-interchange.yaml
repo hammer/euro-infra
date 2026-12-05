@@ -1,0 +1,64 @@
+name: Bedford Station Rebuild & Midland Main Line Interchange
+slug: bedford-station-and-mml-interchange
+programme: east-west-rail
+type: station
+status: planned
+location: Bedford (Bedford Midland & Bedford St Johns), Bedfordshire
+contractor: East West Railway Company (EWR Co) — DCO design & consultation phase
+date: 2026-06-09
+target_window: "2028–2035"
+rank: 6
+sources:
+  - label: East West Railway Company — Project Overview (Bedford Station Mid-2030s)
+    url: https://eastwestrail.co.uk/about-us/project-overview
+  - label: East West Railway Company — 2026 Public Consultation (Updated Bedford Designs)
+    url: https://eastwestrail.co.uk/previous-consultations/consultation2026
+  - label: UK Department for Transport — Autumn 2025 East West Rail Statement
+    url: https://www.gov.uk/government/speeches/east-west-rail-autumn-announcement-2025
+specs:
+  key_metrics:
+    - label: Mainline Interchange
+      value: "Connects East West Rail directly with Midland Main Line (EMR) & Thameslink"
+    - label: Western Capacity
+      value: "Supports up to 4 EWR trains/hour from Oxford, Bletchley & Stewartby"
+    - label: Target Delivery
+      value: "Mid-2030s (following autumn 2027 DCO application)"
+milestones:
+  - date: "2024–2025"
+    label: Route alignment through north Bedford and station rebuild options refined following Jan 2025 consultation feedback
+    status: completed
+  - date: "2026-06"
+    label: Updated Bedford station and Bedford St Johns designs included in final route-wide public consultation (closed Jun 9, 2026)
+    status: completed
+  - date: "2027-Q4"
+    label: Included in East West Rail's formal Development Consent Order (DCO) submission
+    status: upcoming
+  - date: "2029–2035"
+    label: Construction of rebuilt Bedford station hub, relocated Bedford St Johns, and northern viaduct/corridor tie-in toward Tempsford
+    status: upcoming
+description: >
+  <p><strong>Bedford Station</strong> is the central pivot of East West Rail,
+  joining the upgraded Marston Vale Line from the west with the brand-new
+  greenfield railway heading east to Tempsford and Cambridge while creating a
+  major north&ndash;south interchange with the <strong>Midland Main Line</strong>
+  (East Midlands Railway to Leicester/Nottingham/Sheffield and Thameslink to
+  Luton Airport and London St Pancras).</p>
+
+  <p>Because threading new East West Rail tracks north out of Bedford through
+  existing urban corridors and across the River Great Ouse proved the most
+  locally sensitive design challenge on the scheme, EWR Co iterated the
+  proposals extensively through its 2024&ndash;2025 and <strong>April&ndash;June
+  2026</strong> consultations. The updated plan delivers a rebuilt, expanded
+  Bedford Station (capable of handling up to <strong>four trains per hour</strong>
+  from the west) and a modernised Bedford St Johns by the <strong>mid-2030s</strong>,
+  cutting Oxford&ndash;Bedford travel time to roughly <strong>1 hour</strong>
+  and Bedford&ndash;Cambridge to <strong>~35 minutes</strong>.</p>
+tags:
+  - station
+  - junction
+  - bedford
+  - mml
+related:
+  - marston-vale-line-and-stewartby
+  - bedford-cambridge-new-railway
+  - bletchley-flyover-and-high-level-station

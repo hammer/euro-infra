@@ -1,0 +1,85 @@
+name: Bicester–Bletchley Mainline & Winslow Station (Connection Stage 1)
+slug: bicester-bletchley-varsity-line
+programme: east-west-rail
+type: mainline
+status: structurally-complete
+location: Oxfordshire & Buckinghamshire (Bicester – Claydon – Winslow – Bletchley)
+contractor: East West Rail Alliance (AtkinsRéalis, Laing O'Rourke, VolkerRail, Network Rail)
+date: 2026-11-29
+target_window: "2026–2027 (passenger launch)"
+flagship: true
+rank: 1
+sources:
+  - label: East West Railway Company — Project Overview
+    url: https://eastwestrail.co.uk/about-us/project-overview
+  - label: Network Rail — East West Rail Programme
+    url: https://www.networkrail.co.uk/our-work/railway-upgrade-plan/key-projects/east-west-rail/
+  - label: Chiltern Railways — Oxford to Milton Keynes
+    url: https://www.chilternrailways.co.uk/oxford-to-miltonkeynes
+  - label: Wikipedia — East West Rail
+    url: https://en.wikipedia.org/wiki/East_West_Rail
+specs:
+  length_km: 48
+  cost: "~£1.2B (Connection Stage 1 civil & rail-systems outturn)"
+  platforms: 2
+  key_metrics:
+    - label: Line Speed
+      value: "Up to 100 mph (160 km/h) double-track reinstated Varsity Line"
+    - label: New Station
+      value: "Winslow Station (2 platforms, fully step-free, first trains since 1968)"
+    - label: Operational Status (Dec 2026)
+      value: "Handed over Dec 2024; active freight; first passenger diversions Nov 28–29, 2026"
+    - label: Target Travel Time
+      value: "Under 45 min Oxford – Milton Keynes Central"
+milestones:
+  - date: "2016-12"
+    label: Western Phase 1 upgrade between Oxford and Bicester Village opens with Chiltern Railways
+    status: completed
+  - date: "2020-04"
+    label: Main civil engineering begins to reinstate the mothballed Bicester–Bletchley Varsity Line corridor
+    status: completed
+  - date: "2024-12"
+    label: Physical track, signalling, and Winslow Station completed on time/budget and handed over to Network Rail
+    status: completed
+  - date: "2025"
+    label: Line enters regular commercial freight service; scheduled Chiltern Railways passenger opening delayed by union staffing disputes
+    status: completed
+  - date: "2026-11"
+    label: First fare-paying passenger trains traverse the line (Nov 28–29) via diverted Great Western Railway Paddington–Euston services
+    status: completed
+  - date: "2026–2027"
+    label: Launch of regular scheduled Chiltern Railways passenger services between Oxford and Milton Keynes via Winslow
+    status: in-progress
+description: >
+  <p><strong>Connection Stage 1 (Bicester&ndash;Bletchley)</strong> reinstated
+  roughly <strong>48 km (30 miles)</strong> of the long-closed Oxford&ndash;Cambridge
+  Varsity Line into a modern, <strong>100 mph (160 km/h) double-track railway</strong>,
+  complete with a brand-new step-free station at <strong>Winslow</strong>
+  (restoring rail access to the Buckinghamshire town for the first time since
+  1968), 17 rebuilt or new bridges, new signalling, and a grade-separated
+  crossing over the HS2 corridor at Calvert.</p>
+
+  <p>Delivered on time and within its ~<strong>£1.2B</strong> capital envelope
+  by the <strong>East West Rail Alliance</strong> (AtkinsRéalis, Laing O'Rourke,
+  VolkerRail, and Network Rail) and handed over to Network Rail in
+  <strong>December 2024</strong>, the route quickly became an active freight
+  artery. Scheduled passenger operations by <strong>Chiltern Railways</strong>
+  (linking Oxford, Oxford Parkway, Bicester Village, Winslow, Bletchley, and
+  Milton Keynes Central in under 45 minutes) were held up through 2025 and 2026
+  by industrial disputes over onboard staffing models. On <strong>November
+  28&ndash;29, 2026</strong>, the corridor carried its <strong>first
+  fare-paying passengers</strong> via diverted Great Western Railway trains
+  rerouted into London Euston during Paddington engineering works, ahead of
+  scheduled Chiltern launch.</p>
+tags:
+  - flagship
+  - mainline
+  - station
+  - oxford
+  - milton-keynes
+  - winslow
+related:
+  - bletchley-flyover-and-high-level-station
+  - oxford-station-and-botley-road-upgrade
+  - marston-vale-line-and-stewartby
+  - ewr-discontinuous-electrification-and-fleet

@@ -43,6 +43,42 @@ country_segments:
     target_opening: "2030 target (2028–2034 Baltic MFF window)"
     note: "Most physically advanced corridor; Neris River Bridge (~50% built) re-tendered Nov 2026; Kaunas–Vilnius special plan approved Apr 2026."
     url: https://rail-baltica.lt/en/
+journey_times:
+  - route: Tallinn – Pärnu
+    before: "No direct rail (~2h bus)"
+    after: "42–54 min"
+    savings: "~1h 15m vs bus"
+    note: "54-minute domestic rail opening targeted by 2032 (42 min express at 249 km/h); restores passenger rail to Pärnu after 2018 legacy line closure."
+  - route: Tallinn – Riga
+    before: "~6h 00m (via Valga)"
+    after: "1h 42m"
+    savings: "−4h 18m"
+    note: "Replaces coordinated Elron/Vivi broad-gauge transfer at Valga (and ~4h 25m intercity coach) with direct 249 km/h electric service."
+  - route: Riga – Vilnius
+    before: "4h 15m – 4h 30m"
+    after: "~1h 55m – 2h 00m"
+    savings: "−2h 20m"
+    note: "High-speed 1,435 mm service via Panevėžys and the Kaunas–Vilnius branch, replacing LTG Link's broad-gauge diesel service."
+  - route: Tallinn – Vilnius
+    before: "~10h 30m – 11h 00m"
+    after: "3h 38m"
+    savings: "−7h 00m"
+    note: "Eliminates broad-gauge border transfers (Elron/Vivi/LTG Link) across all three Baltic capitals on one unified ERTMS Level 2 corridor."
+  - route: Kaunas – Warsaw
+    before: "~7h 30m – 8h 00m"
+    after: "~3h 30m"
+    savings: "−4h 15m"
+    note: "Replaces slow Mockava border transfer (LTG Link / PKP Intercity) with continuous electrified standard-gauge service."
+  - route: Vilnius – Warsaw
+    before: "~9h 00m – 10h 00m"
+    after: "~4h 05m – 4h 15m"
+    savings: "−5h 15m"
+    note: "Direct cross-border high-speed connection via the Kaunas–Vilnius branch and upgraded Kaunas–Polish border corridor."
+  - route: Tallinn – Warsaw
+    before: "~20h+ (multi-transfer)"
+    after: "6h 47m"
+    savings: "−13h+"
+    note: "First unbroken European standard-gauge high-speed rail link integrating Estonia and the Baltic states directly with Poland and Central Europe."
 funding:
   - source: EU Connecting Europe Facility (CEF) — Secured Grants
     amount: "~€4.5B"

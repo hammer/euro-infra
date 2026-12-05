@@ -1,0 +1,195 @@
+name: East West Rail (Oxford–Cambridge Corridor)
+slug: east-west-rail
+url: https://eastwestrail.co.uk/
+wikipedia: https://en.wikipedia.org/wiki/East_West_Rail
+country: uk
+region: uk-ireland
+sector: rail
+status: under-construction
+sponsor: UK Department for Transport (DfT)
+operator: East West Railway Company (EWR Co) with Network Rail & Chiltern Railways (CS1)
+announced: "2013"
+construction_start: "2020"
+target_opening: "2026–2027 (Oxford–Milton Keynes); early 2030s (Marston Vale); mid–late 2030s (Cambridge)"
+length_km: 145
+budget:
+  amount: "£6.0B–£7.0B (full scheme); £2.5B Spending Review 2025 allocation"
+  currency: GBP
+  price_base: "Nominal / NAO & HM Treasury Spending Review 2025 estimates"
+  date: "2025-11"
+  note: "Connection Stage 1 (Bicester–Bletchley) cost ~£1.2B (delivered on time/budget Dec 2024); HM Treasury's 2025 Spending Review committed £2.5B for next stages toward Bedford and Cambridge ahead of an autumn 2027 DCO submission."
+journey_times:
+  - route: Oxford – Milton Keynes Central
+    before: "~1h 50m+ (peak coach; no direct rail)"
+    after: "<45 min"
+    savings: "−1h 05m+"
+    note: "Connection Stage 1 via Oxford Parkway, Bicester Village, Winslow & Bletchley (track complete; Chiltern Railways passenger launch pending)."
+  - route: Oxford – Bedford
+    before: "~1h 45m – 2h 10m (via London / transfer)"
+    after: "~1h 00m"
+    savings: "−50 min+"
+    note: "Connection Stage 2 via upgraded, discontinuously electrified Marston Vale Line (early 2030s; up to 4 trains/hr Oxford–Stewartby)."
+  - route: Bedford – Cambridge
+    before: "~1h 30m – 1h 50m (via London or bus)"
+    after: "~35 min"
+    savings: "−1h 00m+"
+    note: "Brand-new greenfield railway (Connection Stage 3) via Tempsford (ECML interchange), Cambourne & Cambridge South."
+  - route: Milton Keynes Central – Cambridge
+    before: "~2h 00m – 2h 15m (via London)"
+    after: "~50–55 min"
+    savings: "−1h 10m"
+    note: "Direct cross-country link bypassing London Euston/King's Cross and connecting WCML, MML, and ECML north–south spines."
+  - route: Oxford – Cambridge (End-to-End)
+    before: "~2h 30m – 2h 50m (via central London)"
+    after: "~1h 35m"
+    savings: "−1h 05m"
+    note: "Restores unbroken Varsity Line rail connectivity between Oxford and Cambridge without changing across London."
+funding:
+  - source: HM Treasury Spending Review 2025 Allocation
+    amount: "£2.5B"
+    share: "Central government capital"
+    period: "2025–2030+"
+    note: "Confirmed in the 2025 Spending Review and DfT's November 2025 announcement to advance Marston Vale, Bedford, Tempsford, and the Bedford–Cambridge DCO."
+    url: https://www.gov.uk/government/speeches/east-west-rail-autumn-announcement-2025
+  - source: Connection Stage 1 Capital Outturn (Bicester–Bletchley)
+    amount: "~£1.2B"
+    share: "DfT / Network Rail funded"
+    period: "2020–2024"
+    note: "Rebuilt the closed Varsity Line between Bicester and Bletchley (incl. Winslow Station & Bletchley Flyover); handed over to Network Rail Dec 2024."
+    url: https://eastwestrail.co.uk/about-us/project-overview
+  - source: Cambridge South Station & Oxford Station Capacity Upgrades
+    amount: "~£411M+ combined"
+    share: "DfT / Network Rail enabling works"
+    period: "2022–2026"
+    note: "Includes £250M Cambridge South Station (opened Jun 28, 2026) and £161M+ Oxford Station / Botley Road bridge redevelopment (reopened Sep 20, 2026)."
+    url: https://www.gov.uk/government/news/cambridge-south-station-opens
+description: >
+  <p><strong>East West Rail (EWR)</strong> is a ~145 km (~90-mile) strategic
+  regional railway reconnecting <strong>Oxford, Milton Keynes, Bedford, and
+  Cambridge</strong> across the UK's high-growth "Oxford&ndash;Cambridge Arc",
+  interchanging with four major north&ndash;south main lines (Great Western,
+  Chiltern, West Coast, Midland, and East Coast Main Lines). Backed by the UK
+  Government to unlock up to <strong>100,000 new homes</strong> and an
+  estimated <strong>£6.7B annual economic boost by 2050</strong>, the railway
+  eliminates slow cross-London transfers and cuts <strong>Oxford&ndash;Cambridge</strong>
+  rail travel time from ~2h 30m&ndash;2h 50m down to <strong>~1h 35m</strong>.</p>
+
+  <p>Delivery is staged across three connection phases overseen by the
+  <strong>East West Railway Company (EWR Co)</strong> — led by CEO
+  <a href="/people/david-hughes">David Hughes</a> and Chair
+  <a href="/people/susan-cooklin">Susan Cooklin</a> (appointed November 2026) —
+  alongside Network Rail. <strong>Connection Stage 1</strong> (Oxford to
+  Bletchley and Milton Keynes via Bicester Village and new
+  <a href="/projects/east-west-rail/bicester-bletchley-varsity-line">Winslow Station</a>)
+  was physically completed and handed over to Network Rail in December 2024
+  (~£1.2B), carrying regular freight trains and — on <strong>November
+  28&ndash;29, 2026</strong> — its first fare-paying passengers via diverted
+  Great Western Railway services, while regular Chiltern Railways passenger
+  launch awaited final union staffing agreements. Two major enabling landmarks
+  also hit major milestones in 2026: the £250M
+  <a href="/projects/east-west-rail/cambridge-south-station">Cambridge South Station</a>
+  opened to passengers on <strong>June 28, 2026</strong>, and Oxford's
+  <a href="/projects/east-west-rail/oxford-station-and-botley-road-upgrade">Botley Road bridge</a>
+  reopened on <strong>September 20, 2026</strong>.</p>
+
+  <p>Following HM Treasury's <strong>£2.5B</strong> 2025 Spending Review
+  commitment, EWR Co ran its final route-wide public consultation from
+  <strong>14 April to 9 June 2026</strong> (>5,300 responses) on updated
+  proposals featuring <strong>discontinuous electrification</strong> with
+  hybrid battery-electric trains, an accelerated early-2030s
+  <a href="/projects/east-west-rail/marston-vale-line-and-stewartby">Marston Vale Line</a>
+  upgrade with a new Stewartby station serving the planned Universal UK theme
+  park resort, a new ECML interchange at <strong>Tempsford</strong> (starting
+  by 2030), a new station at <strong>Cambourne</strong>, and a formal
+  <strong>Development Consent Order (DCO)</strong> submission targeted for
+  <strong>autumn 2027</strong>.</p>
+contractors:
+  - name: East West Rail Alliance (EWRA)
+    role: Connection Stage 1 Design & Build (Bicester–Bletchley)
+    members:
+      - AtkinsRéalis
+      - Laing O'Rourke
+      - VolkerRail
+      - Network Rail
+    section: ~48 km Bicester–Bletchley Varsity Line rebuild, Winslow Station & Bletchley Flyover
+    contract_value: "~£1.2B (CS1 outturn)"
+    url: https://www.networkrail.co.uk/our-work/railway-upgrade-plan/key-projects/east-west-rail/
+  - name: J. Murphy & Sons (Murphy)
+    role: Enabling Station Design-Build
+    members:
+      - J. Murphy & Sons
+    section: Cambridge South Station (4-platform Biomedical Campus hub; opened Jun 2026)
+    contract_value: "~£250M (programme total)"
+    url: https://www.gov.uk/government/news/cambridge-south-station-opens
+  - name: Kier / Network Rail Oxford Phase 2 Partners
+    role: Oxford Station & Botley Road Bridge Redevelopment
+    members:
+      - Kier Transportation
+      - Network Rail
+    section: Botley Road bridge replacement, western station entrance & Oxford capacity expansion
+    contract_value: "~£161M+"
+    url: https://www.networkrailmediacentre.co.uk/news/botley-road-reopens-to-traffic-in-major-milestone-for-oxford-station-improvements
+  - name: Chiltern Railways
+    role: Initial Passenger Train Operator (Connection Stage 1)
+    members:
+      - Arriva UK Trains (Chiltern Railways)
+    section: Oxford – Bicester Village – Winslow – Bletchley – Milton Keynes Central passenger operations
+    url: https://www.chilternrailways.co.uk/oxford-to-miltonkeynes
+people:
+  - name: David Hughes
+    role: Chief Executive Officer, East West Railway Company (appointed Jun 2024)
+    formerly: Major Projects Director, Transport for London (TfL)
+    urls:
+      - label: EWR Co CEO Announcement
+        url: https://eastwestrail.co.uk/new-ceo-to-lead-next-phase-of-east-west-rail
+      - label: EWR Co Leadership
+        url: https://eastwestrail.co.uk/about-us/our-company
+    description: >
+      <p>Appointed Chief Executive Officer of East West Railway Company in June
+      2024, leading the scheme through the 2025 Spending Review (£2.5B
+      allocation), the shift to discontinuous electrification with hybrid
+      battery-electric trains, the April&ndash;June 2026 route-wide
+      consultation, and preparation of the autumn 2027 DCO application.</p>
+  - name: Susan Cooklin
+    role: Chair, East West Railway Company (appointed Nov 2026)
+    formerly: Group Chief Information Officer & Route Services Managing Director, Network Rail
+    urls:
+      - label: EWR Co Governance
+        url: https://eastwestrail.co.uk/about-us/our-company
+    description: >
+      <p>Appointed Chair of East West Railway Company effective November 5,
+      2026 (succeeding Neil Sachdev) to guide governance and delivery
+      readiness as the project moves toward its 2027 Development Consent Order
+      application and Marston Vale / Tempsford construction phases.</p>
+news:
+  - title: "First Fare-Paying Passenger Trains Traverse East West Rail Bicester–Bletchley Track via Diverted Great Western Railway Services"
+    url: https://en.wikipedia.org/wiki/East_West_Rail
+    source: Wikipedia / Rail Press Summary
+    date: 2026-11-29
+  - title: "Susan Cooklin Takes Office as Chair of East West Railway Company Succeeding Neil Sachdev"
+    url: https://eastwestrail.co.uk/about-us/our-company
+    source: East West Railway Company
+    date: 2026-11-05
+  - title: "Botley Road Reopens in Oxford Following Railway Bridge Replacement for Oxford Station & East West Rail Expansion"
+    url: https://www.networkrailmediacentre.co.uk/news/botley-road-reopens-to-traffic-in-major-milestone-for-oxford-station-improvements
+    source: Network Rail Media Centre
+    date: 2026-09-20
+  - title: "£250M Cambridge South Station Officially Opens to Passengers at Cambridge Biomedical Campus Ahead of Future East West Rail Services"
+    url: https://www.gov.uk/government/news/cambridge-south-station-opens
+    source: UK Department for Transport
+    date: 2026-06-28
+  - title: "East West Rail Closes Final Route-Wide Public Consultation (>5,300 Responses) Ahead of Autumn 2027 DCO Submission"
+    url: https://eastwestrail.co.uk/previous-consultations/consultation2026
+    source: East West Railway Company
+    date: 2026-06-09
+  - title: "DfT Autumn 2025 Statement Backs £2.5B Spending Review Allocation, Discontinuous Electrification, Tempsford & Stewartby Acceleration"
+    url: https://www.gov.uk/government/speeches/east-west-rail-autumn-announcement-2025
+    source: UK Department for Transport
+    date: 2025-11-19
+tags:
+  - rail
+  - uk
+  - oxford-cambridge
+  - varsity-line
+  - discontinuous-electrification
+  - 2027-2030

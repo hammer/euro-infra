@@ -1,0 +1,69 @@
+name: Discontinuous Electrification & Hybrid Battery-Electric Fleet Strategy
+slug: ewr-discontinuous-electrification-and-fleet
+programme: east-west-rail
+type: power
+status: planned
+location: Oxford – Bletchley – Bedford – Cambridge Corridor, UK
+contractor: East West Railway Company (EWR Co) — traction & rolling-stock procurement pipeline
+date: 2026-06-09
+target_window: "2027–2035"
+rank: 8
+sources:
+  - label: East West Railway Company — 2026 Public Consultation (Hybrid Electric / Battery Operations)
+    url: https://eastwestrail.co.uk/previous-consultations/consultation2026
+  - label: East West Railway Company — Project Overview
+    url: https://eastwestrail.co.uk/about-us/project-overview
+  - label: UK Department for Transport — Autumn 2025 East West Rail Statement
+    url: https://www.gov.uk/government/speeches/east-west-rail-autumn-announcement-2025
+specs:
+  length_km: 145
+  key_metrics:
+    - label: Electrification Architecture
+      value: "Discontinuous 25 kV AC overhead line equipment (OLE) on targeted charging/high-demand zones"
+    - label: Rolling Stock Strategy
+      value: "Hybrid battery-electric trainsets replacing interim diesel units (CS1 Chiltern Class 196)"
+    - label: Environmental & Cost Rationale
+      value: "Lowers bridge-clearance/OLE capital costs while eliminating diesel traction across the Arc"
+milestones:
+  - date: "2024–2025"
+    label: EWR Co evaluates full continuous OLE vs discontinuous electrification with battery-electric trains
+    status: completed
+  - date: "2025-11"
+    label: Discontinuous electrification and hybrid battery-electric train strategy confirmed in updated proposals
+    status: completed
+  - date: "2026-06"
+    label: Partial electrification zones and traction substation locations consulted on in April–June 2026 public consultation
+    status: completed
+  - date: "2028–2035"
+    label: Targeted 25 kV AC OLE installation along Marston Vale & Bedford–Cambridge sections alongside hybrid fleet procurement
+    status: upcoming
+description: >
+  <p>Originally built without overhead wires on Connection Stage 1
+  (Bicester&ndash;Bletchley, where Chiltern Railways plans initial diesel
+  operation), East West Rail faced intense parliamentary and regional pressure
+  not to lock a 21st-century railway into fossil-fuel traction. In response,
+  <strong>East West Railway Company</strong> adopted a landmark
+  <strong>discontinuous electrification</strong> strategy paired with
+  <strong>hybrid battery-electric trains</strong>, detailed in its late-2025
+  updates and <strong>April&ndash;June 2026</strong> consultation.</p>
+
+  <p>Rather than installing continuous 25 kV AC overhead line equipment (OLE)
+  through every heritage bridge, tunnel, and rural landscape along the 145 km
+  corridor, discontinuous electrification energises targeted sections — such as
+  station approaches, gradients, and charging zones along the upgraded Marston
+  Vale Line and new Bedford&ndash;Cambridge railway — allowing trains to
+  recharge dynamically on the move and run cleanly on battery power across
+  unwired gaps. This reduces capital cost and visual impact while delivering
+  zero-tailpipe-emission operations across the entire Oxford&ndash;Cambridge
+  corridor.</p>
+tags:
+  - power
+  - electrification
+  - rolling-stock
+  - battery-electric
+  - uk
+related:
+  - bicester-bletchley-varsity-line
+  - marston-vale-line-and-stewartby
+  - bedford-cambridge-new-railway
+  - oxford-station-and-botley-road-upgrade

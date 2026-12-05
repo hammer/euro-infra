@@ -1,0 +1,66 @@
+name: Cambridge South Station (Biomedical Campus Gateway)
+slug: cambridge-south-station
+programme: east-west-rail
+type: station
+status: operational
+location: Cambridge Biomedical Campus (Addenbrooke's), Cambridgeshire
+contractor: J. Murphy & Sons (Murphy) for Network Rail
+date: 2026-06-28
+target_window: "Operational (opened Jun 28, 2026)"
+flagship: true
+rank: 4
+sources:
+  - label: UK Department for Transport — £250M Cambridge South Station Opens (Jun 2026)
+    url: https://www.gov.uk/government/news/cambridge-south-station-opens
+  - label: Network Rail Media Centre — Cambridge South Secures ORR Opening Authorisation
+    url: https://www.networkrailmediacentre.co.uk/news/cambridge-south-secures-authorisation-for-station-opening
+  - label: East West Railway Company — Project Overview
+    url: https://eastwestrail.co.uk/about-us/project-overview
+specs:
+  cost: "£250M"
+  platforms: 4
+  key_metrics:
+    - label: Opening Date
+      value: "June 28, 2026 (ORR safety authorisation granted; live passenger service)"
+    - label: Campus Served
+      value: "Cambridge Biomedical Campus (Addenbrooke's, Royal Papworth Hospital & AstraZeneca)"
+    - label: Future EWR Role
+      value: "4-platform southern gateway feeding East West Rail trains into Cambridge"
+milestones:
+  - date: "2023-02"
+    label: Main construction begins on four-platform station along the West Anglia Main Line
+    status: completed
+  - date: "2024–2025"
+    label: Four-tracking of Shepreth Branch Junction approaches, platforms, footbridge, and station building constructed by Murphy
+    status: completed
+  - date: "2026-06"
+    label: Office of Rail and Road (ORR) grants final safety authorisation; Cambridge South officially opens to passengers on June 28, 2026
+    status: completed
+  - date: "2030s"
+    label: East West Rail trains from Bedford, Tempsford, and Cambourne join West Anglia Main Line via Shepreth Branch Junction to serve Cambridge South
+    status: upcoming
+description: >
+  <p><strong>Cambridge South Station</strong> is a £250M four-platform railway
+  station delivered by <strong>Network Rail</strong> and principal contractor
+  <strong>J. Murphy &amp; Sons</strong> on the West Anglia Main Line directly
+  adjacent to the <strong>Cambridge Biomedical Campus</strong> — Europe's
+  largest life-sciences cluster (home to Addenbrooke's Hospital, Royal Papworth
+  Hospital, and AstraZeneca's global R&amp;D centre).</p>
+
+  <p>Following final safety authorisation from the Office of Rail and Road (ORR),
+  Cambridge South <strong>officially opened to passengers on Sunday, June 28,
+  2026</strong>, served immediately by Greater Anglia, Great Northern,
+  Thameslink, and CrossCountry trains. Built from the outset with four
+  platforms and remodelled southern approaches specifically to accommodate
+  future East West Rail services entering Cambridge from the south via
+  Cambourne and Shepreth Branch Junction, it is already an operational pillar
+  of the Oxford&ndash;Cambridge rail corridor.</p>
+tags:
+  - flagship
+  - station
+  - operational
+  - cambridge
+related:
+  - bedford-cambridge-new-railway
+  - oxford-station-and-botley-road-upgrade
+  - ewr-discontinuous-electrification-and-fleet

@@ -1,0 +1,67 @@
+name: Bletchley Flyover Rebuild & High-Level Station
+slug: bletchley-flyover-and-high-level-station
+programme: east-west-rail
+type: viaduct
+status: structurally-complete
+location: Bletchley (Milton Keynes), Buckinghamshire
+contractor: East West Rail Alliance (AtkinsRéalis, Laing O'Rourke, VolkerRail, Network Rail)
+date: 2026-06-09
+target_window: "2026–2027 (passenger opening)"
+flagship: true
+rank: 2
+sources:
+  - label: Network Rail — East West Rail Programme (Bletchley Flyover & Station)
+    url: https://www.networkrail.co.uk/our-work/railway-upgrade-plan/key-projects/east-west-rail/
+  - label: East West Railway Company — Project Overview
+    url: https://eastwestrail.co.uk/about-us/project-overview
+  - label: Wikipedia — East West Rail
+    url: https://en.wikipedia.org/wiki/East_West_Rail
+specs:
+  platforms: 2
+  key_metrics:
+    - label: Core Civil Landmark
+      value: "Rebuilt multi-span concrete viaduct carrying EWR over 4-track West Coast Main Line"
+    - label: Station Interchange
+      value: "2 new elevated high-level EWR platforms linked by footbridge/lifts to WCML platforms"
+    - label: Strategic Role
+      value: "Grade-separated junction connecting Oxford–Bletchley to both Milton Keynes & Bedford"
+milestones:
+  - date: "2020–2021"
+    label: Life-expired 1959 Bletchley concrete flyover spans demolished over the live West Coast Main Line
+    status: completed
+  - date: "2022–2023"
+    label: New precast concrete beams installed and elevated twin-track viaduct deck reconstructed across WCML
+    status: completed
+  - date: "2024-12"
+    label: New Bletchley High-Level platforms, concourse footbridge, and double-track viaduct completed and handed over to Network Rail
+    status: completed
+  - date: "2026–2027"
+    label: High-level platforms open to Chiltern Railways Oxford–Milton Keynes passengers; future eastern entrance & Marston Vale works in early 2030s
+    status: in-progress
+description: >
+  <p>The <strong>Bletchley Flyover and High-Level Station</strong> is the
+  signature heavy civil engineering structure of Connection Stage 1, carrying
+  East West Rail's double tracks directly over the four-track, 125 mph
+  electrified <strong>West Coast Main Line (WCML)</strong> without conflicting
+  with intercity traffic between London Euston, Birmingham, and Manchester.</p>
+
+  <p>Because the original 1959 concrete flyover had deteriorated beyond repair,
+  the <strong>East West Rail Alliance</strong> demolished the old spans during
+  tightly choreographed WCML possessions, rebuilt the elevated viaduct using
+  modern precast concrete beams, and constructed <strong>two new high-level
+  EWR platforms</strong> linked directly into Bletchley's existing WCML station
+  via a new step-free pedestrian bridge and lifts. Handed over structurally
+  complete in <strong>December 2024</strong>, the hub enables both northward
+  chords into Milton Keynes Central (CS1) and straight-through eastbound
+  running onto the upgraded <a href="/projects/east-west-rail/marston-vale-line-and-stewartby">Marston
+  Vale Line</a> toward Stewartby, Bedford, and Cambridge.</p>
+tags:
+  - flagship
+  - viaduct
+  - station
+  - bletchley
+  - wcml
+related:
+  - bicester-bletchley-varsity-line
+  - marston-vale-line-and-stewartby
+  - bedford-station-and-mml-interchange

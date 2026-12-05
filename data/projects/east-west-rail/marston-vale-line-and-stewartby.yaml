@@ -1,0 +1,75 @@
+name: Marston Vale Line Upgrade & New Stewartby (Universal Resort) Station
+slug: marston-vale-line-and-stewartby
+programme: east-west-rail
+type: mainline
+status: planned
+location: Bletchley – Woburn Sands – Ridgmont – Lidlington – Stewartby – Bedford, Bedfordshire
+contractor: East West Railway Company (EWR Co) — accelerated early-2030s delivery scope
+date: 2026-06-09
+target_window: "2027–2032"
+flagship: true
+rank: 5
+sources:
+  - label: East West Railway Company — Project Overview (Marston Vale Acceleration)
+    url: https://eastwestrail.co.uk/about-us/project-overview
+  - label: East West Railway Company — 2026 Public Consultation
+    url: https://eastwestrail.co.uk/previous-consultations/consultation2026
+  - label: UK Department for Transport — Autumn 2025 East West Rail Statement
+    url: https://www.gov.uk/government/speeches/east-west-rail-autumn-announcement-2025
+specs:
+  length_km: 26
+  key_metrics:
+    - label: Service Frequency Target
+      value: "Up to 4 trains/hour between Oxford and Stewartby (accelerated early 2030s)"
+    - label: Station Modernisation
+      value: "4 modernised stations (Woburn Sands, Ridgmont, Lidlington, Stewartby) replacing 9 legacy stops"
+    - label: Strategic Demand Driver
+      value: "New Stewartby hub directly serving the planned Universal Destinations & Experiences UK resort"
+    - label: Traction Upgrade
+      value: "Discontinuous 25 kV AC electrification supporting hybrid battery-electric trains"
+milestones:
+  - date: "2025-11"
+    label: DfT backs £2.5B Spending Review allocation and EWR Co unveils accelerated Marston Vale & Stewartby plans
+    status: completed
+  - date: "2026-06"
+    label: Final route-wide public consultation closes (Apr 14 – Jun 9, 2026) covering Marston Vale stations, level crossings & electrification
+    status: completed
+  - date: "2027-Q4"
+    label: Target submission of Development Consent Order (DCO) application to the Planning Inspectorate
+    status: upcoming
+  - date: "2028–2032"
+    label: Accelerated Marston Vale track renewal, level-crossing closures/bridges, discontinuous electrification & new Stewartby station build
+    status: upcoming
+  - date: "2030–2032"
+    label: Early-2030s opening of upgraded Marston Vale Line with up to 4 trains/hour Oxford–Stewartby and services through to Bedford
+    status: upcoming
+description: >
+  <p><strong>Connection Stage 2 (Marston Vale Line)</strong> transforms the
+  26 km (16-mile) slow rural branch between Bletchley and Bedford — currently
+  hampered by numerous manual level crossings and closely spaced legacy stops —
+  into a high-capacity, discontinuously electrified regional mainline capable
+  of carrying up to <strong>four East West Rail trains per hour</strong> from
+  Oxford and Milton Keynes into Bedfordshire.</p>
+
+  <p>Under EWR Co's accelerated proposals confirmed in late 2025 and consulted
+  on in <strong>April&ndash;June 2026</strong>, nine aging request stops are
+  consolidated into <strong>four modern, accessible stations</strong> (Woburn
+  Sands, Ridgmont, Lidlington, and a major rebuilt/relocated hub at
+  <strong>Stewartby</strong>) specifically coordinated to serve the planned
+  <strong>Universal Destinations &amp; Experiences UK</strong> entertainment
+  resort near Kempston Hardwick/Stewartby. Paired with Bletchley eastern
+  enhancements, the accelerated Marston Vale upgrade is slated to deliver
+  Oxford&ndash;Stewartby services in the <strong>early 2030s</strong> ahead of
+  the full Cambridge opening.</p>
+tags:
+  - flagship
+  - mainline
+  - station
+  - bedfordshire
+  - stewartby
+  - 2027-2030
+related:
+  - bicester-bletchley-varsity-line
+  - bletchley-flyover-and-high-level-station
+  - bedford-station-and-mml-interchange
+  - ewr-discontinuous-electrification-and-fleet

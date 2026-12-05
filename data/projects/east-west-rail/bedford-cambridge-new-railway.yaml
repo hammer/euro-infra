@@ -1,0 +1,85 @@
+name: Bedford–Cambridge New Railway (Tempsford ECML Interchange & Cambourne)
+slug: bedford-cambridge-new-railway
+programme: east-west-rail
+type: mainline
+status: planned
+location: Bedford – Tempsford – Cambourne – Cambridge (Bedfordshire & Cambridgeshire)
+contractor: East West Railway Company (EWR Co) — DCO preparation (target submission autumn 2027)
+date: 2026-06-09
+target_window: "2027–2036"
+flagship: true
+rank: 7
+sources:
+  - label: East West Railway Company — 2026 Final Route-Wide Consultation
+    url: https://eastwestrail.co.uk/previous-consultations/consultation2026
+  - label: East West Railway Company — Project Overview (Tempsford & Mid–Late 2030s Timeline)
+    url: https://eastwestrail.co.uk/about-us/project-overview
+  - label: UK Department for Transport — Autumn 2025 East West Rail Announcement
+    url: https://www.gov.uk/government/speeches/east-west-rail-autumn-announcement-2025
+specs:
+  length_km: 60
+  cost: "Backed by £2.5B 2025 Spending Review allocation (within £6B–£7B full programme)"
+  key_metrics:
+    - label: Tempsford ECML Hub
+      value: "New interchange station with East Coast Main Line (ECML platforms starting by 2030)"
+    - label: Cambourne New Station
+      value: "Brand-new station serving Cambourne and western Cambridgeshire growth corridor"
+    - label: Cambridge Eastern Access
+      value: "Joins West Anglia Main Line via Cambridge South (opened Jun 2026) + new Cambridge entrance / proposed Cambridge East"
+    - label: Planning Milestone
+      value: "Final consultation closed Jun 9, 2026 (>5,300 responses); DCO submission autumn 2027"
+milestones:
+  - date: "2025-01"
+    label: Non-statutory consultation closes on Bedford–Cambridge alignment, Tempsford, and Cambourne designs
+    status: completed
+  - date: "2025-11"
+    label: DfT issues updated safeguarding directions and confirms £2.5B Spending Review backing
+    status: completed
+  - date: "2026-06"
+    label: Final 8-week route-wide public consultation closes (Apr 14 – Jun 9, 2026) with over 5,300 responses
+    status: completed
+  - date: "2027-Q4"
+    label: Target submission of formal Development Consent Order (DCO) application to Planning Inspectorate
+    status: upcoming
+  - date: "2030"
+    label: Construction planned to begin on Tempsford station's East Coast Main Line platforms serving proposed new town
+    status: upcoming
+  - date: "2034–2038"
+    label: Construction and commissioning of new Bedford–Tempsford–Cambourne–Cambridge railway, opening ~35 min Bedford–Cambridge & ~1h 35m Oxford–Cambridge rail
+    status: upcoming
+description: >
+  <p><strong>Connection Stage 3 (Bedford&ndash;Cambridge)</strong> is the
+  brand-new ~60 km greenfield railway completing the missing eastern half of
+  the Oxford&ndash;Cambridge link. Sweeping east from Bedford across
+  Bedfordshire and Cambridgeshire, the alignment creates two landmark new
+  stations: a strategic north&ndash;south/east&ndash;west interchange at
+  <strong>Tempsford</strong> where East West Rail crosses the
+  <strong>East Coast Main Line (ECML)</strong> (anchoring a government-backed
+  proposed new town), and a new station at <strong>Cambourne</strong> before
+  approaching Cambridge from the south via the newly opened
+  <a href="/projects/east-west-rail/cambridge-south-station">Cambridge South Station</a>
+  and Cambridge Central (with a new eastern station entrance and proposed
+  <strong>Cambridge East</strong> station).</p>
+
+  <p>Following HM Treasury's <strong>£2.5B</strong> Spending Review allocation
+  and updated DfT safeguarding directions in November 2025, EWR Co (under CEO
+  <a href="/people/david-hughes">David Hughes</a>) ran its final route-wide
+  consultation from <strong>14 April to 9 June 2026</strong>, gathering over
+  5,300 responses to refine station layouts, viaducts, and environmental
+  mitigation ahead of a formal <strong>Development Consent Order (DCO)</strong>
+  application in <strong>autumn 2027</strong>. Construction of Tempsford's ECML
+  platforms is slated to start by <strong>2030</strong>, with full EWR
+  through-running to Cambridge opening in the <strong>mid-to-late 2030s</strong>.</p>
+tags:
+  - flagship
+  - mainline
+  - dco
+  - tempsford
+  - cambourne
+  - cambridge
+  - 2027-2030
+related:
+  - bedford-station-and-mml-interchange
+  - cambridge-south-station
+  - marston-vale-line-and-stewartby
+  - ewr-discontinuous-electrification-and-fleet

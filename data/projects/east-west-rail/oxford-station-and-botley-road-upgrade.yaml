@@ -1,0 +1,68 @@
+name: Oxford Station Expansion & Botley Road Bridge
+slug: oxford-station-and-botley-road-upgrade
+programme: east-west-rail
+type: station
+status: under-construction
+location: Oxford, Oxfordshire
+contractor: Network Rail & Kier Transportation (Oxford Phase 2)
+date: 2026-09-20
+target_window: "2026–2028"
+flagship: true
+rank: 3
+sources:
+  - label: Network Rail Media Centre — Botley Road Reopens to Traffic in Major Oxford Station Milestone (Sep 20, 2026)
+    url: https://www.networkrailmediacentre.co.uk/news/botley-road-reopens-to-traffic-in-major-milestone-for-oxford-station-improvements
+  - label: Network Rail — East West Rail & Oxford Improvements
+    url: https://www.networkrail.co.uk/our-work/railway-upgrade-plan/key-projects/east-west-rail/
+  - label: Wikipedia — East West Rail
+    url: https://en.wikipedia.org/wiki/East_West_Rail
+specs:
+  cost: "~£161M+ (Oxford Phase 2 station & bridge expansion)"
+  key_metrics:
+    - label: Botley Road Bridge
+      value: "New wider railway bridge installed; Botley Road reopened Sep 20, 2026 (closed since Apr 2023)"
+    - label: Capacity Unlock
+      value: "New Platform 5, western station entrance & track/turnout remodelling for EWR services"
+    - label: Corridor Role
+      value: "Western terminus of East West Rail & interchange with Great Western Main Line"
+milestones:
+  - date: "2023-04"
+    label: Botley Road closes beneath Oxford railway bridge for complex Victorian utility diversions and bridge replacement
+    status: completed
+  - date: "2024–2025"
+    label: Complex Thames Water / utility relocations completed and new wider railway bridge deck prepared
+    status: completed
+  - date: "2026-09"
+    label: Botley Road officially reopens to traffic, buses, cyclists, and pedestrians on September 20, 2026 beneath the new railway bridge
+    status: completed
+  - date: "2026–2028"
+    label: Completion of new western station entrance, Platform 5, and track/signalling upgrades to support increased EWR frequencies
+    status: in-progress
+description: >
+  <p><strong>Oxford Station</strong> is the western anchor of East West Rail,
+  linking EWR services directly to the Great Western Main Line (London
+  Paddington, Reading, Didcot, Bristol) and CrossCountry routes. Because the
+  legacy station throat and cramped 19th-century Botley Road underbridge could
+  not accommodate frequent new East West Rail departures alongside existing
+  mainline trains, <strong>Network Rail</strong> launched a £161M+ Phase 2
+  expansion adding a wider replacement railway bridge, a new western station
+  entrance, and an additional through/turnback platform (Platform 5).</p>
+
+  <p>Following prolonged delays caused by unmapped Victorian water, power, and
+  telecoms utilities beneath the highway, Network Rail achieved a major
+  turnaround milestone on <strong>September 20, 2026</strong>, when
+  <strong>Botley Road officially reopened</strong> to buses, traffic, cyclists,
+  and pedestrians beneath the new bridge structure. Ongoing station fit-out
+  and track work through 2027&ndash;2028 unlocks the terminal capacity needed
+  for up to four East West Rail trains per hour toward Bicester, Milton Keynes,
+  Bedford, and ultimately Cambridge.</p>
+tags:
+  - flagship
+  - station
+  - bridge
+  - oxford
+  - 2027-2030
+related:
+  - bicester-bletchley-varsity-line
+  - cambridge-south-station
+  - ewr-discontinuous-electrification-and-fleet

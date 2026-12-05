@@ -18,6 +18,37 @@ budget:
   price_base: "2025 prices (£70.9B–£82.2B in 2019 prices)"
   date: "2026-05"
   note: "May 2026 Six-Monthly Report to Parliament following Mark Wild's programme reset"
+journey_times:
+  - route: London Old Oak Common – Birmingham Curzon Street
+    before: "1h 21m (from Euston)"
+    after: "~45 min"
+    savings: "−36 min"
+    note: "Initial Phase 1 service (May 2036–Oct 2039) at 320 km/h cap; requires ~10–15 min Elizabeth line transfer to central London until Euston opens."
+  - route: London Euston – Birmingham Curzon Street
+    before: "1h 21m"
+    after: "~49–52 min"
+    savings: "−30 min"
+    note: "Full Phase 1 city-centre service (May 2040–Dec 2043) on dedicated high-speed track; May 2026 320 km/h speed cap adds ~1–2 min vs 360 km/h."
+  - route: London Euston – Birmingham Interchange (Airport / NEC)
+    before: "1h 08m"
+    after: "~38 min"
+    savings: "−30 min"
+    note: "Direct 320 km/h link to Birmingham Airport and the NEC via automated people mover."
+  - route: London Euston – Manchester Piccadilly
+    before: "2h 05m"
+    after: "~1h 40m"
+    savings: "−25 min"
+    note: "Classic-compatible HS2 trainsets joining the existing West Coast Main Line at Handsacre Junction (2040–2043; Phase 2b dedicated northern leg cancelled 2023)."
+  - route: London Euston – Liverpool Lime Street
+    before: "2h 12m"
+    after: "~1h 45m"
+    savings: "−27 min"
+    note: "High-speed sprint to Lichfield before continuing north on the conventional West Coast Main Line once Handsacre Junction opens."
+  - route: London Euston – Glasgow Central
+    before: "4h 30m"
+    after: "~4h 00m"
+    savings: "−30 min"
+    note: "Through-running via Handsacre Junction onto the WCML; releases major southern WCML capacity for regional commuter and freight trains."
 description: >
   <p><strong>High Speed 2 (HS2)</strong> is the United Kingdom's flagship
   high-speed railway programme, constructing a dedicated 140-mile (~225 km)
