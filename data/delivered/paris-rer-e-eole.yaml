@@ -1,0 +1,53 @@
+name: Paris RER E West Extension (EOLE — La Défense)
+slug: paris-rer-e-eole
+country: france
+sector: transit
+operator: SNCF Réseau / SNCF Transilien
+length_km: 55
+rank: 7
+schedule:
+  construction_start: "2016"
+  planned_opening: "2022"
+  actual_opening: "May 2024"
+  delay_years: 2.0
+  baseline_note: "2014 baseline targeted 2022 for Nanterre–La Défense core; opened May 2024 (all-day late 2024), with outer Mantes-la-Jolie extension completing 2026–2027."
+cost:
+  initial: "€3.7B"
+  final: "€5.5B"
+  final_eur_bn: 5.5
+  overrun_pct: 49
+  price_base_note: "2014 initial funding baseline (~€3.7B–€3.8B) vs €5.4B–€5.6B final outturn (+€1.7B overrun incl. RER NG rolling stock, water-table works & pandemic delays)."
+utility:
+  metric: "RER A relief & western commuter capacity"
+  forecast: "Relieve Europe's busiest commuter line (RER A) by ~10–15%"
+  actual: "Operational to Nanterre–La Défense; full western ramp-up 2026–27"
+  verdict: ramping
+  journey_time: "La Défense–Magenta (Gare du Nord): ~20 min → 10 min (−50%)"
+  note: "Monumental CNIT–La Défense underground cavern and Porte Maillot hub opened in 2024; full corridor demand ramps once Mantes-la-Jolie through-running opens in 2026–2027."
+verdict_summary: "Hit +49% cost growth excavating beneath La Défense's live office towers and water tables, now relieving Paris's saturated RER A."
+description: >
+  <p><strong>EOLE (Est-Ouest Liaison Express)</strong> bored 8 km of new
+  deep-city tunnel beneath dense Parisian water tables and carved a monumental
+  cathedral-like subterranean station directly underneath the CNIT building at
+  <strong>La Défense</strong>, extending RER E west to Nanterre-la-Folie
+  (opened <strong>May 2024</strong>) and onward to Mantes-la-Jolie
+  (2026–2027).</p>
+
+  <p>Extreme urban geotechnical risks — notably groundwater infiltration at
+  Porte Maillot and foundation underpinning beneath La Défense skyscrapers —
+  drove costs up by roughly <strong>€1.7 billion</strong> to
+  <strong>€5.4–€5.6 billion</strong> and added 2 years to the central opening.</p>
+lessons:
+  - "Mining huge caverns directly underneath live high-rise districts (La Défense) carries severe geotechnical cost-escalation risk."
+  - "New cross-city relief trunks deliver vital network resilience even while outer suburban extensions finish."
+peer_programmes:
+  - grand-paris-express
+  - germany-rail-svik
+sources:
+  - label: Wikipedia — RER E (EOLE Western Extension)
+    url: https://en.wikipedia.org/wiki/RER_E
+tags:
+  - urban-transit
+  - tunnel
+  - france
+  - paris

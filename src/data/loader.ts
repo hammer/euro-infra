@@ -4,8 +4,10 @@ import { parse } from 'yaml';
 import {
   ProgrammeSchema,
   ProjectSchema,
+  DeliveredSchema,
   type Programme,
   type Project,
+  type DeliveredProject,
   type Person,
 } from '../schema.js';
 import { slugify, normalizeCountries } from '../utils.js';
@@ -18,6 +20,12 @@ export interface LoadedProgramme extends Omit<Programme, 'countries'> {
 export interface LoadedProject extends Omit<Project, 'countries'> {
   primaryProgramme: string;
   programmeSlugs: string[];
+  countries: string[];
+  isMultiCountry: boolean;
+  filePath: string;
+}
+
+export interface LoadedDelivered extends Omit<DeliveredProject, 'countries'> {
   countries: string[];
   isMultiCountry: boolean;
   filePath: string;
@@ -105,4 +113,29 @@ export function getPeople(): PersonRecord[] {
 
 export function getPersonBySlug(slug: string): PersonRecord | undefined {
   return getPeople().find((p) => p.slug === slug);
+}
+
+export function getDeliveredProjects(): LoadedDelivered[] {
+  const files = globSync('data/delivered/*.yaml').sort();
+  const items = files.map((file) => {
+    const raw = readFileSync(file, 'utf-8');
+    const parsed = DeliveredSchema.parse(parse(raw));
+    const countries = normalizeCountries(parsed.country, parsed.countries);
+    return {
+      ...parsed,
+      countries,
+      isMultiCountry: countries.length > 1,
+      filePath: file,
+    };
+  });
+  return items.sort((a, b) => {
+    const ra = a.rank ?? 999;
+    const rb = b.rank ?? 999;
+    if (ra !== rb) return ra - rb;
+    return b.cost.final_eur_bn - a.cost.final_eur_bn;
+  });
+}
+
+export function getDeliveredProjectBySlug(slug: string): LoadedDelivered | undefined {
+  return getDeliveredProjects().find((d) => d.slug === slug);
 }

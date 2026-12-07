@@ -1,7 +1,7 @@
 import { readFileSync } from 'fs';
 import { glob } from 'glob';
 import { parse } from 'yaml';
-import { ProgrammeSchema, ProjectSchema } from './schema.js';
+import { ProgrammeSchema, ProjectSchema, DeliveredSchema } from './schema.js';
 import { COUNTRY_LABELS, normalizeCountries } from './utils.js';
 
 async function main() {
@@ -113,7 +113,40 @@ async function main() {
     }
   }
 
-  console.log(`\n${programmes.size} programmes, ${projects.size} projects validated`);
+  // --- Validate delivered benchmarks ---
+  const delivered = new Map<string, string>();
+  const deliveredFiles = (await glob('data/delivered/*.yaml')).sort();
+  for (const file of deliveredFiles) {
+    const content = parse(readFileSync(file, 'utf-8'));
+    const result = DeliveredSchema.safeParse(content);
+    if (!result.success) {
+      console.error(`❌ ${file}:`);
+      for (const issue of result.error.issues) {
+        console.error(`   ${issue.path.join('.')}: ${issue.message}`);
+      }
+      errors++;
+    } else {
+      if (delivered.has(result.data.slug)) {
+        console.error(`❌ ${file}: duplicate delivered slug "${result.data.slug}"`);
+        errors++;
+      }
+      delivered.set(result.data.slug, file);
+      for (const c of normalizeCountries(result.data.country, result.data.countries)) {
+        if (!(c in COUNTRY_LABELS)) {
+          console.error(`❌ ${file}: unrecognized country code "${c}"`);
+          errors++;
+        }
+      }
+      for (const peer of result.data.peer_programmes ?? []) {
+        if (!programmes.has(peer)) {
+          console.error(`❌ ${file}: peer_programmes references unknown programme "${peer}"`);
+          errors++;
+        }
+      }
+    }
+  }
+
+  console.log(`\n${programmes.size} programmes, ${projects.size} projects, ${delivered.size} delivered benchmarks validated`);
   if (errors > 0) {
     console.error(`❌ ${errors} validation error(s)`);
     process.exit(1);

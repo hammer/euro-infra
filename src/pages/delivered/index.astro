@@ -1,0 +1,652 @@
+---
+import Layout from '../../components/Layout.astro';
+import CountryBadges from '../../components/CountryBadges.astro';
+import { getDeliveredProjects } from '../../data/loader';
+import { COUNTRY_LABELS, SECTOR_LABELS, formatCountries } from '../../utils';
+
+const delivered = getDeliveredProjects();
+
+// Headline scorecard calculations
+function median(nums: number[]): number {
+  const s = [...nums].sort((a, b) => a - b);
+  const mid = Math.floor(s.length / 2);
+  return s.length % 2 === 0 ? (s[mid - 1]! + s[mid]!) / 2 : s[mid]!;
+}
+
+const medianDelay = median(delivered.map((d) => d.schedule.delay_years));
+const medianOverrun = Math.round(median(delivered.map((d) => d.cost.overrun_pct)));
+const totalEurBn = Math.round(delivered.reduce((sum, d) => sum + d.cost.final_eur_bn, 0));
+const metOrBeatCount = delivered.filter(
+  (d) => d.utility.verdict === 'exceeded' || d.utility.verdict === 'met'
+).length;
+
+const countries = [...new Set(delivered.flatMap((d) => d.countries))].sort((a, b) =>
+  (COUNTRY_LABELS[a] ?? a).localeCompare(COUNTRY_LABELS[b] ?? b)
+);
+
+const VERDICT_META: Record<string, { label: string; color: string; bg: string }> = {
+  exceeded: { label: 'Beat Forecast', color: '#047857', bg: '#ecfdf5' },
+  met: { label: 'Met Target', color: '#1d4ed8', bg: '#eff6ff' },
+  ramping: { label: 'Ramping Up', color: '#b45309', bg: '#fffbeb' },
+  'below-forecast': { label: 'Lagged Model', color: '#b91c1c', bg: '#fef2f2' },
+};
+
+function fmtDelay(yrs: number): string {
+  if (yrs === 0) return 'On time';
+  if (yrs < 0) return `${Math.abs(yrs)} yr${Math.abs(yrs) === 1 ? '' : 's'} early`;
+  if (yrs < 1) return `+${Math.round(yrs * 12)} mos`;
+  return `+${yrs} yr${yrs === 1 ? '' : 's'}`;
+}
+
+function delayTone(yrs: number): string {
+  if (yrs <= 0) return 'delta-good';
+  if (yrs <= 2) return 'delta-mild';
+  if (yrs <= 5) return 'delta-warn';
+  return 'delta-bad';
+}
+
+function overrunTone(pct: number): string {
+  if (pct <= 10) return 'delta-good';
+  if (pct <= 30) return 'delta-mild';
+  if (pct <= 50) return 'delta-warn';
+  return 'delta-bad';
+}
+
+// Scatter chart geometry (viewBox 920 x 350)
+const CHART = { w: 920, h: 350, padL: 64, padR: 34, padT: 28, padB: 48 };
+const plotW = CHART.w - CHART.padL - CHART.padR;
+const plotH = CHART.h - CHART.padT - CHART.padB;
+
+// X domain: -4 to +18 years; Y domain: -5% to +135%
+const xMin = -4;
+const xMax = 18;
+const yMin = -8;
+const yMax = 135;
+
+const xPos = (yrs: number) => CHART.padL + ((yrs - xMin) / (xMax - xMin)) * plotW;
+const yPos = (pct: number) => CHART.padT + plotH - ((pct - yMin) / (yMax - yMin)) * plotH;
+
+// Hand-tuned clean label offsets [dx, dy, anchor] so none of the 11 labels overlap!
+const LABEL_OFFSETS: Record<string, [number, number, 'start' | 'end' | 'middle']> = {
+  'elizabeth-line-crossrail': [22, 4, 'start'],
+  'gotthard-base-tunnel': [-18, -8, 'end'],
+  'vde-8-berlin-munich': [-18, 4, 'end'],
+  'madrid-galicia-hsl': [18, 4, 'start'],
+  'lgv-sud-europe-atlantique': [16, 13, 'start'],
+  'koralm-railway': [-16, 4, 'end'],
+  'paris-rer-e-eole': [15, 4, 'start'],
+  'pajares-base-tunnel': [-15, 4, 'end'],
+  'paris-metro-line-14-extensions': [0, 22, 'middle'],
+  'follo-line-blix-tunnel': [-14, 4, 'end'],
+  'copenhagen-m3-cityringen': [13, 2, 'start'],
+};
+
+const SHORT_NAMES: Record<string, string> = {
+  'elizabeth-line-crossrail': 'Elizabeth line',
+  'gotthard-base-tunnel': 'Gotthard Base Tunnel',
+  'vde-8-berlin-munich': 'VDE 8 Berlin–Munich',
+  'madrid-galicia-hsl': 'Madrid–Galicia',
+  'lgv-sud-europe-atlantique': 'LGV Tours–Bordeaux',
+  'koralm-railway': 'Koralm Railway',
+  'paris-rer-e-eole': 'Paris RER E (EOLE)',
+  'pajares-base-tunnel': 'Pajares Base Tunnel',
+  'paris-metro-line-14-extensions': 'Paris Line 14 Ext.',
+  'follo-line-blix-tunnel': 'Follo Line (Oslo)',
+  'copenhagen-m3-cityringen': 'Copenhagen M3',
+};
+
+const xTicks = [-3, 0, 3, 6, 9, 12, 15, 18];
+const yTicks = [0, 25, 50, 75, 100, 125];
+---
+
+<Layout
+  title="Delivered Megaprojects (2016–2026) — Planned vs. Actual"
+  description="Track record of Europe's largest delivered rail and transit megaprojects (2016–2026): comparing intended vs. actual delivery dates, capital costs, and real-world ridership."
+>
+  <section class="hero">
+    <h1>Delivered Megaprojects (2016&ndash;2026)</h1>
+    <p class="hero-sub">
+      Accountability benchmark of Europe's largest completed rail and transit megaprojects &mdash;
+      comparing <strong>planned vs. actual</strong> delivery dates, budgets (with explicit baseline
+      notes), and real-world ridership once open.
+    </p>
+
+    <div class="stat-strip">
+      <div class="stat">
+        <span class="stat-val num">{delivered.length}</span>
+        <span class="stat-lbl">Delivered Benchmarks</span>
+      </div>
+      <div class="stat">
+        <span class="stat-val num">~€{totalEurBn}B</span>
+        <span class="stat-lbl">Combined Outturn Capex</span>
+      </div>
+      <div class="stat">
+        <span class="stat-val num">{medianDelay >= 0 ? `+${medianDelay}` : medianDelay} {Math.abs(medianDelay) === 1 ? 'yr' : 'yrs'}</span>
+        <span class="stat-lbl">Median Schedule Delta</span>
+      </div>
+      <div class="stat">
+        <span class="stat-val num">+{medianOverrun}%</span>
+        <span class="stat-lbl">Median Cost Overrun</span>
+      </div>
+      <div class="stat">
+        <span class="stat-val num">{metOrBeatCount}/{delivered.length}</span>
+        <span class="stat-lbl">Met or Beat Demand</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Visual Diagnostic Chart: Schedule Slip vs Cost Overrun vs Ridership Verdict -->
+  <section class="chart-card" aria-label="Planned vs actual schedule delay and cost overrun scatter chart">
+    <div class="chart-top">
+      <div>
+        <h2>Schedule Slip vs. Cost Overrun (Sized by Capital Cost)</h2>
+        <p class="muted" style="font-size:0.83rem; margin-top:0.15rem;">
+          Click any project bubble to open its full post-mortem dossier, baseline notes, and peer comparison.
+        </p>
+      </div>
+      <div class="chart-legend">
+        {Object.entries(VERDICT_META).map(([, meta]) => (
+          <span class="legend-chip">
+            <span class="legend-dot" style={`background:${meta.color};`}></span>
+            {meta.label}
+          </span>
+        ))}
+      </div>
+    </div>
+
+    <div class="chart-wrap">
+      <svg
+        class="scatter-svg"
+        viewBox={`0 0 ${CHART.w} ${CHART.h}`}
+        role="img"
+        aria-label="Scatter chart plotting schedule delay in years against cost overrun percentage for 11 delivered European rail megaprojects"
+      >
+        <!-- Shaded disciplined delivery zone (<= 1 yr delay, <= 25% overrun) -->
+        <rect
+          x={xPos(xMin)}
+          y={yPos(25)}
+          width={xPos(1) - xPos(xMin)}
+          height={yPos(yMin) - yPos(25)}
+          fill="#ecfdf5"
+          opacity="0.7"
+        />
+        <text x={xPos(xMin) + 8} y={yPos(25) + 14} class="zone-label">
+          ON-TIME / DISCIPLINED ZONE
+        </text>
+
+        <!-- Horizontal gridlines & Y ticks -->
+        {yTicks.map((t) => {
+          const y = yPos(t);
+          const isZero = t === 0;
+          return (
+            <g>
+              <line
+                x1={CHART.padL}
+                y1={y}
+                x2={CHART.w - CHART.padR}
+                y2={y}
+                stroke={isZero ? '#94a3b8' : '#e5e7eb'}
+                stroke-width={isZero ? '1.2' : '0.9'}
+                stroke-dasharray={isZero ? '4 3' : undefined}
+              />
+              <text x={CHART.padL - 10} y={y + 3.5} text-anchor="end" class="axis-tick">
+                {t === 0 ? '0%' : `+${t}%`}
+              </text>
+            </g>
+          );
+        })}
+
+        <!-- Vertical gridlines & X ticks -->
+        {xTicks.map((t) => {
+          const x = xPos(t);
+          const isZero = t === 0;
+          return (
+            <g>
+              <line
+                x1={x}
+                y1={CHART.padT}
+                x2={x}
+                y2={CHART.h - CHART.padB}
+                stroke={isZero ? '#94a3b8' : '#e5e7eb'}
+                stroke-width={isZero ? '1.2' : '0.9'}
+                stroke-dasharray={isZero ? '4 3' : undefined}
+              />
+              <text x={x} y={CHART.h - CHART.padB + 17} text-anchor="middle" class="axis-tick">
+                {t === 0 ? 'On time' : t > 0 ? `+${t}y` : `${t}y`}
+              </text>
+            </g>
+          );
+        })}
+
+        <!-- Axis titles -->
+        <text
+          x={CHART.padL + plotW / 2}
+          y={CHART.h - 8}
+          text-anchor="middle"
+          class="axis-title"
+        >
+          Schedule Delta vs. Planned Opening (Years)
+        </text>
+        <text
+          x="16"
+          y={CHART.padT + plotH / 2}
+          text-anchor="middle"
+          transform={`rotate(-90 16 ${CHART.padT + plotH / 2})`}
+          class="axis-title"
+        >
+          Cost Overrun (%)
+        </text>
+
+        <!-- Project Bubbles -->
+        {delivered.map((d) => {
+          const cx = xPos(d.schedule.delay_years);
+          const cy = yPos(d.cost.overrun_pct);
+          const r = Math.max(7.5, Math.min(20, 4.5 + Math.sqrt(d.cost.final_eur_bn) * 3.1));
+          const meta = VERDICT_META[d.utility.verdict]!;
+          const [dx, dy, anchor] = LABEL_OFFSETS[d.slug] ?? [14, 4, 'start'];
+          const shortName = SHORT_NAMES[d.slug] ?? d.name;
+          return (
+            <a
+              href={`/delivered/${d.slug}`}
+              class="scatter-node"
+              data-delivered={d.slug}
+              aria-label={`${d.name}: ${fmtDelay(d.schedule.delay_years)}, ${d.cost.overrun_pct >= 0 ? `+${d.cost.overrun_pct}%` : `${d.cost.overrun_pct}%`} cost, ${meta.label}`}
+            >
+              <title>{d.name} ({d.cost.final} · {fmtDelay(d.schedule.delay_years)} · +{d.cost.overrun_pct}%)</title>
+              <circle
+                cx={cx}
+                cy={cy}
+                r={r}
+                fill={meta.color}
+                fill-opacity="0.22"
+                stroke={meta.color}
+                stroke-width="2.2"
+                class="node-circle"
+              />
+              <circle cx={cx} cy={cy} r="3" fill={meta.color} />
+              <text
+                x={cx + dx}
+                y={cy + dy}
+                text-anchor={anchor}
+                class="node-label"
+              >
+                {shortName}
+              </text>
+            </a>
+          );
+        })}
+      </svg>
+    </div>
+  </section>
+
+  <!-- Filter Bar & Sortable Comparison Table -->
+  <div class="section-header">
+    <h2>Planned vs. Actual Delivery Ledger</h2>
+    <span class="muted" style="font-size:0.84rem;">Click any column header to sort · click a project for audit notes &amp; lessons</span>
+  </div>
+
+  <div class="filter-bar">
+    <input type="search" id="del-search" placeholder="Filter by project, country, operator, takeaway…" />
+    <select id="del-country" aria-label="Filter by country">
+      <option value="">All countries</option>
+      {countries.map((c) => <option value={c}>{COUNTRY_LABELS[c] ?? c}</option>)}
+    </select>
+    <select id="del-verdict" aria-label="Filter by demand verdict">
+      <option value="">All demand outcomes</option>
+      {Object.entries(VERDICT_META).map(([k, v]) => <option value={k}>{v.label}</option>)}
+    </select>
+    <span id="del-count" class="filter-count">{delivered.length} of {delivered.length} delivered projects</span>
+  </div>
+
+  <table class="data-table" id="delivered-table">
+    <thead>
+      <tr>
+        <th class="sortable" data-sort="name">Project</th>
+        <th class="col-hide-sm sortable" data-sort="country">Country</th>
+        <th class="sortable" data-sort="delay">Planned &rarr; Actual Date</th>
+        <th class="sortable" data-sort="overrun">Initial &rarr; Final Cost</th>
+        <th class="col-hide-sm sortable" data-sort="verdict">Utility / Ridership</th>
+        <th class="col-hide-md">Verdict</th>
+      </tr>
+    </thead>
+    <tbody>
+      {delivered.map((d) => {
+        const countryText = formatCountries(d.countries);
+        const vMeta = VERDICT_META[d.utility.verdict]!;
+        return (
+          <tr
+            data-delivered={d.slug}
+            data-name={d.name.toLowerCase()}
+            data-country={countryText.toLowerCase()}
+            data-countries={d.countries.join(',')}
+            data-delay={d.schedule.delay_years}
+            data-overrun={d.cost.overrun_pct}
+            data-cost={d.cost.final_eur_bn}
+            data-verdict={d.utility.verdict}
+            data-search={`${d.name} ${countryText} ${d.operator ?? ''} ${d.verdict_summary} ${d.utility.actual} ${d.utility.forecast} ${(d.tags ?? []).join(' ')}`.toLowerCase()}
+          >
+            <td>
+              <a href={`/delivered/${d.slug}`} class="row-title">{d.name}</a>
+              <div class="muted" style="font-size:0.77rem;">
+                {SECTOR_LABELS[d.sector] ?? d.sector}
+                {d.length_km ? ` · ${d.length_km} km` : ''}
+              </div>
+            </td>
+            <td class="col-hide-sm"><CountryBadges countries={d.countries} compact /></td>
+            <td class="num">
+              <div class="pair-line">
+                <span class="muted">{d.schedule.planned_opening}</span>
+                <span class="arrow">&rarr;</span>
+                <strong>{d.schedule.actual_opening}</strong>
+              </div>
+              <span class={`delta-pill ${delayTone(d.schedule.delay_years)}`}>
+                {fmtDelay(d.schedule.delay_years)}
+              </span>
+            </td>
+            <td class="num">
+              <div class="pair-line">
+                <span class="muted">{d.cost.initial}</span>
+                <span class="arrow">&rarr;</span>
+                <strong>{d.cost.final}</strong>
+              </div>
+              <span class={`delta-pill ${overrunTone(d.cost.overrun_pct)}`}>
+                {d.cost.overrun_pct === 0 ? 'On budget' : `+${d.cost.overrun_pct}%`}
+              </span>
+            </td>
+            <td class="col-hide-sm">
+              <div style="font-size:0.84rem;">
+                <strong>{d.utility.actual}</strong>
+              </div>
+              <div class="muted" style="font-size:0.76rem;">
+                vs. {d.utility.forecast}
+              </div>
+              <span
+                class="verdict-pill"
+                style={`color:${vMeta.color}; background:${vMeta.bg}; border-color:${vMeta.color}33;`}
+              >
+                {vMeta.label}
+              </span>
+            </td>
+            <td class="col-hide-md" style="font-size:0.83rem; color:#374151; max-width:280px;">
+              {d.verdict_summary}
+            </td>
+          </tr>
+        );
+      })}
+    </tbody>
+  </table>
+
+  <p class="methodology-note">
+    <strong>Methodology note:</strong> Megaproject cost and schedule deltas depend heavily on which baseline is cited
+    (early political concept vs. parliamentary funding approval vs. construction contract award) and whether initial
+    figures are stated in constant prices while final accounts are nominal. Every project dossier above documents its
+    exact baseline year, price-base caveat, and primary audit source.
+  </p>
+</Layout>
+
+<style>
+  .hero {
+    margin-bottom: 1.5rem;
+  }
+  .hero h1 {
+    font-size: 1.7rem;
+    letter-spacing: -0.02em;
+    line-height: 1.2;
+  }
+  .hero-sub {
+    color: var(--text-muted);
+    margin-top: 0.4rem;
+    max-width: 74ch;
+    font-size: 0.95rem;
+  }
+  .stat-strip {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.7rem;
+    margin-top: 1rem;
+  }
+  .stat {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 0.55rem 0.85rem;
+    display: flex;
+    align-items: baseline;
+    gap: 0.42rem;
+  }
+  .stat-val {
+    font-size: 1.15rem;
+    font-weight: 700;
+  }
+  .stat-lbl {
+    font-size: 0.79rem;
+    color: var(--text-muted);
+  }
+  .chart-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 1.1rem 1.2rem 0.9rem;
+    margin-bottom: 1.75rem;
+  }
+  .chart-top {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 0.75rem;
+    margin-bottom: 0.75rem;
+  }
+  .chart-top h2 {
+    font-size: 1.05rem;
+    font-weight: 700;
+  }
+  .chart-legend {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.65rem;
+    font-size: 0.78rem;
+    color: var(--text-muted);
+  }
+  .legend-chip {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.35rem;
+    white-space: nowrap;
+  }
+  .legend-dot {
+    width: 9px;
+    height: 9px;
+    border-radius: 50%;
+  }
+  .chart-wrap {
+    width: 100%;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+  }
+  .chart-wrap::-webkit-scrollbar {
+    display: none;
+  }
+  .scatter-svg {
+    display: block;
+    width: 100%;
+    height: auto;
+  }
+  .zone-label {
+    font-size: 8.5px;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    fill: #047857;
+    opacity: 0.8;
+  }
+  .axis-tick {
+    font-size: 10.5px;
+    fill: #64748b;
+  }
+  .axis-title {
+    font-size: 11px;
+    font-weight: 600;
+    fill: #475569;
+  }
+  .scatter-node {
+    cursor: pointer;
+    text-decoration: none;
+  }
+  .node-circle {
+    transition: fill-opacity 0.15s ease, stroke-width 0.15s ease;
+  }
+  .scatter-node:hover .node-circle,
+  .scatter-node.is-active .node-circle {
+    fill-opacity: 0.45;
+    stroke-width: 3.2;
+  }
+  .node-label {
+    font-size: 10.5px;
+    font-weight: 600;
+    fill: #1f2937;
+    paint-order: stroke;
+    stroke: rgba(255, 255, 255, 0.92);
+    stroke-width: 3px;
+    stroke-linejoin: round;
+  }
+  .row-title {
+    font-weight: 600;
+    color: var(--text);
+  }
+  .row-title:hover {
+    color: var(--accent);
+  }
+  .pair-line {
+    display: flex;
+    align-items: baseline;
+    gap: 0.28rem;
+    flex-wrap: wrap;
+    font-size: 0.85rem;
+  }
+  .arrow {
+    color: #9ca3af;
+    font-size: 0.78rem;
+  }
+  .delta-pill {
+    display: inline-block;
+    margin-top: 0.25rem;
+    padding: 0.08rem 0.45rem;
+    border-radius: 999px;
+    font-size: 0.72rem;
+    font-weight: 700;
+  }
+  .delta-good {
+    background: #ecfdf5;
+    color: #047857;
+  }
+  .delta-mild {
+    background: #eff6ff;
+    color: #1d4ed8;
+  }
+  .delta-warn {
+    background: #fffbeb;
+    color: #b45309;
+  }
+  .delta-bad {
+    background: #fef2f2;
+    color: #b91c1c;
+  }
+  .verdict-pill {
+    display: inline-block;
+    margin-top: 0.28rem;
+    padding: 0.08rem 0.46rem;
+    border-radius: 999px;
+    font-size: 0.72rem;
+    font-weight: 700;
+    border: 1px solid transparent;
+  }
+  :global(#delivered-table tbody tr.chart-row-highlight) {
+    background: #eff6ff;
+    box-shadow: inset 3px 0 0 var(--accent);
+  }
+  .methodology-note {
+    margin-top: 1.25rem;
+    font-size: 0.82rem;
+    color: var(--text-muted);
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 0.85rem 1rem;
+  }
+</style>
+
+<script>
+  const searchEl = document.getElementById('del-search') as HTMLInputElement | null;
+  const countryEl = document.getElementById('del-country') as HTMLSelectElement | null;
+  const verdictEl = document.getElementById('del-verdict') as HTMLSelectElement | null;
+  const countEl = document.getElementById('del-count');
+  const tbody = document.querySelector('#delivered-table tbody');
+
+  function applyFilter() {
+    if (!tbody) return;
+    const q = (searchEl?.value ?? '').trim().toLowerCase();
+    const c = countryEl?.value ?? '';
+    const v = verdictEl?.value ?? '';
+    const rows = Array.from(tbody.querySelectorAll('tr'));
+    let visible = 0;
+    for (const row of rows) {
+      const matchQ = !q || (row.dataset.search ?? '').includes(q);
+      const matchC = !c || (row.dataset.countries ?? '').split(',').includes(c);
+      const matchV = !v || row.dataset.verdict === v;
+      const show = matchQ && matchC && matchV;
+      row.hidden = !show;
+      if (show) visible++;
+    }
+    if (countEl) countEl.textContent = `${visible} of ${rows.length} delivered projects`;
+  }
+
+  searchEl?.addEventListener('input', applyFilter);
+  countryEl?.addEventListener('change', applyFilter);
+  verdictEl?.addEventListener('change', applyFilter);
+
+  // Table sorting
+  const table = document.getElementById('delivered-table');
+  if (table && tbody) {
+    let currentKey = '';
+    let asc = true;
+    table.querySelectorAll<HTMLTableCellElement>('th.sortable').forEach((th) => {
+      th.addEventListener('click', () => {
+        const key = th.dataset.sort!;
+        if (currentKey === key) asc = !asc;
+        else {
+          currentKey = key;
+          asc = true;
+        }
+        const rows = Array.from(tbody.querySelectorAll('tr'));
+        rows.sort((a, b) => {
+          const av = a.dataset[key] ?? '';
+          const bv = b.dataset[key] ?? '';
+          const an = Number(av);
+          const bn = Number(bv);
+          if (!Number.isNaN(an) && !Number.isNaN(bn) && av !== '' && bv !== '') {
+            return asc ? an - bn : bn - an;
+          }
+          return asc ? av.localeCompare(bv) : bv.localeCompare(av);
+        });
+        rows.forEach((r) => tbody.appendChild(r));
+      });
+    });
+  }
+
+  // Bidirectional highlight between scatter chart bubbles and table rows
+  function highlightDelivered(slug: string | null) {
+    document.querySelectorAll('.scatter-node').forEach((n) => {
+      n.classList.toggle('is-active', n.getAttribute('data-delivered') === slug);
+    });
+    document.querySelectorAll('#delivered-table tbody tr').forEach((r) => {
+      r.classList.toggle('chart-row-highlight', r.getAttribute('data-delivered') === slug);
+    });
+  }
+
+  document.querySelectorAll('.scatter-node, #delivered-table tbody tr').forEach((el) => {
+    const slug = el.getAttribute('data-delivered');
+    el.addEventListener('mouseenter', () => highlightDelivered(slug));
+    el.addEventListener('mouseleave', () => highlightDelivered(null));
+  });
+</script>

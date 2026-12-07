@@ -110,6 +110,14 @@ const progNameMap = new Map(programmes.map((p) => [p.slug, p.name]));
     </tbody>
   </table>
 
+  <div class="delivered-callout">
+    <div>
+      <strong>How do European megaprojects actually perform once built?</strong>
+      <span class="muted">Compare planned vs. actual opening dates, cost overruns, and ridership across 11 completed rail &amp; transit projects (2016&ndash;2026).</span>
+    </div>
+    <a href="/delivered" class="delivered-callout-link">View Delivered Track Record &rarr;</a>
+  </div>
+
   <div class="section-header">
     <h2>Major Civil Engineering Works &amp; Packages</h2>
     <a href="/projects" style="font-size:0.86rem;">Full works index &rarr;</a>
@@ -233,6 +241,29 @@ const progNameMap = new Map(programmes.map((p) => [p.slug, p.name]));
   :global(#programmes-table tbody tr.map-row-highlight) {
     background: #eff6ff;
     box-shadow: inset 3px 0 0 var(--accent);
+  }
+  .delivered-callout {
+    margin-top: 0.9rem;
+    padding: 0.85rem 1.05rem;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-left: 3px solid #1e3a8a;
+    border-radius: 8px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.6rem 1rem;
+    font-size: 0.87rem;
+  }
+  .delivered-callout > div {
+    display: flex;
+    flex-direction: column;
+    gap: 0.15rem;
+  }
+  .delivered-callout-link {
+    font-weight: 600;
+    white-space: nowrap;
   }
 </style>
 

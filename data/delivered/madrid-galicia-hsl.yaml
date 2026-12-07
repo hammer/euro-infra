@@ -1,0 +1,52 @@
+name: Madrid–Galicia High-Speed Line (Olmedo–Ourense)
+slug: madrid-galicia-hsl
+country: spain
+sector: rail
+operator: Adif Alta Velocidad / Renfe (AVE & Avlo)
+length_km: 315
+rank: 4
+schedule:
+  construction_start: "2005"
+  planned_opening: "2010"
+  actual_opening: "Dec 2021"
+  delay_years: 11.0
+  baseline_note: "Mid-2000s national plan targeted ~2010; phased construction through extreme mountain terrain reached Ourense on Dec 21, 2021."
+cost:
+  initial: "€9.0B"
+  final: "€10.0B+"
+  final_eur_bn: 10.0
+  overrun_pct: 11
+  price_base_note: "Aggregate multi-phase corridor baseline (~€9.0B) vs €10.0B+ total nominal investment across Olmedo–Zamora–Pedralba–Ourense."
+utility:
+  metric: "Corridor ridership & air-to-rail shift"
+  forecast: "Major modal shift from Madrid–Galicia flights"
+  actual: "Rapid growth + Avlo launch (Jul 2024)"
+  verdict: exceeded
+  journey_time: "Madrid–Ourense: ~4h 30m–5h → 2h 15m (−2h+)"
+  note: "Cutting Madrid–Ourense to 2h 15m triggered strong air-to-rail conversion, boosted further by Renfe's July 2024 Avlo low-cost entry and Talgo Avril Class 106 gauge-changing trains."
+verdict_summary: "11 years behind early political targets across brutal mountain terrain, but kept unit costs disciplined and reshaped northwest Spain."
+description: >
+  <p>Piercing the rugged mountain barrier separating Castile from Galicia with
+  dozens of twin-bore tunnels and tall concrete viaducts, the
+  <strong>Madrid&ndash;Galicia High-Speed Line</strong> took over 15 years to
+  deliver — opening to Ourense in <strong>December 2021</strong> at roughly
+  <strong>€10 billion+</strong> (remarkably lean per-kilometre unit costs by
+  European standards despite extreme topography).</p>
+
+  <p>Combined with Spain's Class 106 (Talgo Avril) gauge-changing trains and
+  July 2024 low-cost Avlo services reaching Vigo, A Coruña, and Santiago, the
+  corridor drove a decisive shift away from domestic aviation.</p>
+lessons:
+  - "Standardised Spanish viaduct/tunnel procurement keeps per-kilometre high-speed costs far below UK or German equivalents even in mountain terrain."
+  - "Low-cost high-speed competition (Avlo) dramatically accelerates ridership ramp-up once infrastructure opens."
+peer_programmes:
+  - basque-y
+  - iberian-corridors
+  - paris-barcelona-hsl
+sources:
+  - label: Wikipedia — Madrid–Galicia High-Speed Rail Line
+    url: https://en.wikipedia.org/wiki/Madrid%E2%80%93Galicia_high-speed_rail_line
+tags:
+  - high-speed-rail
+  - tunnel
+  - spain

@@ -1,0 +1,53 @@
+name: Koralm Railway & 33 km Koralm Base Tunnel
+slug: koralm-railway
+country: austria
+sector: rail
+operator: ÖBB-Infrastruktur AG / ÖBB Personenverkehr
+length_km: 130
+rank: 6
+schedule:
+  construction_start: "2001"
+  planned_opening: "Dec 2025"
+  actual_opening: "Dec 2025"
+  delay_years: 0
+  baseline_note: "Entered commercial service Dec 14, 2025 on ÖBB's long-held Dec 2025 timetable target (early 2010s conceptual target was ~2023)."
+cost:
+  initial: "€5.9B"
+  final: "€6.1B"
+  final_eur_bn: 6.1
+  overrun_pct: 5
+  price_base_note: "Austrian Court of Audit (Rechnungshof) baseline (€5.9B) vs €6.14B final nominal cost (~+5% including airport link & inflation)."
+utility:
+  metric: "Daily ridership & regional integration"
+  forecast: "Major commuter & Baltic–Adriatic freight shift"
+  actual: "~10,000 daily passengers (stabilised late 2026)"
+  verdict: met
+  journey_time: "Graz–Klagenfurt: ~2h 50m → 41–45 min (−2h 05m)"
+  note: "Stabilised at ~10,000 daily riders within its first full year (2026); full Vienna–Klagenfurt potential unlocks when Semmering Base Tunnel opens in Dec 2029."
+verdict_summary: "Delivered on its Dec 2025 timetable target within ~5% of baseline — merging Graz and Klagenfurt into a 41-minute rail metropolis."
+description: >
+  <p>Opening on <strong>December 14, 2025</strong>, ÖBB's <strong>130 km Koralm
+  Railway</strong> — anchored by the <strong>32.9 km Koralm Base Tunnel</strong>
+  — slashed rail travel between Graz and Klagenfurt from nearly three hours to
+  <strong>41–45 minutes</strong>. Audited by Austria's <em>Rechnungshof</em>
+  at roughly <strong>€6.1 billion</strong> (+5% over its €5.9B baseline despite
+  pandemic inflation and added scope), Koralm demonstrates disciplined Austrian
+  public-sector delivery.</p>
+
+  <p>Within its first year of operation (2026), passenger volumes stabilised
+  around <strong>10,000 daily riders</strong>, with a further step-change due
+  when its companion <strong>Semmering Base Tunnel</strong> opens in December
+  2029.</p>
+lessons:
+  - "Continuous multi-decade national rail framework plans (ÖBB Rahmenplan) build institutional tunnelling mastery that holds cost growth near 5%."
+  - "Phased regional openings build early ridership while the full corridor awaits sister tunnels."
+peer_programmes:
+  - alpine-base-tunnels
+  - turin-lyon
+sources:
+  - label: Wikipedia — Koralm Railway
+    url: https://en.wikipedia.org/wiki/Koralm_Railway
+tags:
+  - tunnel
+  - high-speed-rail
+  - austria

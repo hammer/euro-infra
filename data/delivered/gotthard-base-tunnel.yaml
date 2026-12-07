@@ -1,0 +1,55 @@
+name: Gotthard Base Tunnel (NEAT / AlpTransit)
+slug: gotthard-base-tunnel
+country: switzerland
+sector: rail
+operator: SBB CFF FFS (Swiss Federal Railways)
+length_km: 57.1
+rank: 2
+schedule:
+  construction_start: "1999"
+  planned_opening: "2017"
+  actual_opening: "Dec 2016"
+  delay_years: -0.5
+  baseline_note: "1998 FinöV financing referendum baseline targeted 2017; inaugurated Jun 1, 2016 and entered full timetable service Dec 11, 2016 (ahead of schedule)."
+cost:
+  initial: "CHF 9.7B"
+  final: "CHF 12.2B"
+  final_eur_bn: 12.8
+  overrun_pct: 26
+  price_base_note: "1998 base prices (CHF 9.7B excl. VAT/interest) vs CHF 12.2B final Gotthard construction cost (full NEAT programme incl. Lötschberg & Ceneri: ~CHF 23B)."
+utility:
+  metric: "Trans-Alpine rail freight share & capacity"
+  forecast: "260 freight + 65 passenger trains/day"
+  actual: "~70%+ Swiss Alpine rail freight modal share"
+  verdict: met
+  journey_time: "Zurich–Milan: ~4h 05m → ~3h 15m (−50 to 60 min)"
+  note: "Created Europe's first flat-gradient Alpine railway; carries ~70%+ of Swiss trans-Alpine freight (vs ~30% in Austria/France), though German Rhine Valley approach bottlenecks still constrain full corridor potential."
+verdict_summary: "Delivered 6 months ahead of its 2017 target with disciplined +26% real cost growth — Europe's gold standard for deep-tunnel governance."
+description: >
+  <p>Boring <strong>57.1 km</strong> beneath up to 2,300 metres of Alpine rock
+  (followed by the 15.4 km Ceneri Base Tunnel in 2020), the <strong>Gotthard
+  Base Tunnel</strong> replaced steep mountain ramps with a flat valley-floor
+  corridor capable of 250 km/h passenger trains and 750 m heavy freight trains.
+  Financed via Switzerland's dedicated, voter-approved <em>FinöV</em> rail fund
+  (backed by heavy-goods-vehicle road tolls), the tunnel opened ahead of its
+  2017 schedule with cost growth tightly audited by parliamentary oversight.</p>
+
+  <p>Its biggest strategic lesson for Europe today sits outside Switzerland's
+  borders: while the Swiss tunnels operate at high reliability, full north–south
+  capacity remains constrained by Germany's decades-late four-tracking of the
+  <strong>Karlsruhe–Basel Rhine Valley Railway</strong>.</p>
+lessons:
+  - "Ring-fenced, voter-backed multi-decade funding (FinöV + HGV road tolls) shields megaprojects from stop-start annual budgets."
+  - "Building the core base tunnel on time only unlocks full corridor utility if neighbouring countries deliver feeder approaches in sync."
+peer_programmes:
+  - alpine-base-tunnels
+  - turin-lyon
+  - germany-rail-svik
+sources:
+  - label: Wikipedia — Gotthard Base Tunnel
+    url: https://en.wikipedia.org/wiki/Gotthard_Base_Tunnel
+tags:
+  - tunnel
+  - high-speed-rail
+  - freight
+  - switzerland

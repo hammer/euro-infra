@@ -29,6 +29,7 @@ const path = Astro.url.pathname;
         <nav class="nav-links" aria-label="Main navigation">
           <a href="/" class={path === '/' ? 'active' : ''}>Programmes</a>
           <a href="/projects" class={path.startsWith('/projects') ? 'active' : ''}>Works</a>
+          <a href="/delivered" class={path.startsWith('/delivered') ? 'active' : ''}>Delivered</a>
           <a href="/timeline" class={path.startsWith('/timeline') ? 'active' : ''}>Timeline</a>
           <a href="/whats-new" class={path.startsWith('/whats-new') ? 'active' : ''}>What's New</a>
           <button id="nav-search-btn" class="nav-search-btn" type="button" title="Search (/)" aria-label="Search">
@@ -46,6 +47,7 @@ const path = Astro.url.pathname;
     <nav id="nav-menu-panel" class="nav-menu-panel" hidden aria-label="Mobile navigation">
       <a href="/">Programmes</a>
       <a href="/projects">Works</a>
+      <a href="/delivered">Delivered (2016–2026)</a>
       <a href="/timeline">Timeline</a>
       <a href="/whats-new">What's New</a>
     </nav>
@@ -256,6 +258,7 @@ const path = Astro.url.pathname;
       if (gTimer) clearTimeout(gTimer);
       if (e.key === 'h') window.location.href = '/';
       else if (e.key === 'w') window.location.href = '/projects';
+      else if (e.key === 'd') window.location.href = '/delivered';
       else if (e.key === 't') window.location.href = '/timeline';
       else if (e.key === 'n') window.location.href = '/whats-new';
     }

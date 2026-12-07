@@ -1,0 +1,54 @@
+name: LGV Sud Europe Atlantique (Tours–Bordeaux)
+slug: lgv-sud-europe-atlantique
+country: france
+sector: rail
+operator: LISEA (VINCI Concession) / SNCF Voyageurs
+length_km: 302
+rank: 5
+schedule:
+  construction_start: "2012"
+  planned_opening: "Jul 2017"
+  actual_opening: "Jul 2017"
+  delay_years: 0
+  baseline_note: "2011 PPP concession contract set July 2017 commissioning; delivered slightly ahead of schedule and opened July 2, 2017."
+cost:
+  initial: "€7.8B"
+  final: "€7.8B"
+  final_eur_bn: 7.8
+  overrun_pct: 0
+  price_base_note: "Fixed-price 2011 PPP design-build-finance-maintain concession (€7.7B–€7.8B total investment, VINCI / LISEA)."
+utility:
+  metric: "Annual corridor passengers"
+  forecast: "~15M–20M passengers/yr"
+  actual: "23M+ passengers/yr"
+  verdict: exceeded
+  journey_time: "Paris–Bordeaux: 3h 14m → 2h 04m (−1h 10m)"
+  note: "Surpassed 20M annual riders rapidly and climbed past 23M/yr, capturing dominant Paris–Bordeaux market share from short-haul aviation."
+verdict_summary: "Europe's standout benchmark: 302 km of 320 km/h high-speed rail built in 5 years on time, on budget, and carrying 23M+ riders/year."
+description: >
+  <p><strong>LGV Sud Europe Atlantique (Tours&ndash;Bordeaux)</strong> added
+  <strong>302 km</strong> of brand-new 320 km/h high-speed track (plus 38 km of
+  classic-line connectors) under Europe's largest-ever rail PPP concession
+  (<strong>LISEA</strong>, led by VINCI). Built across relatively gentle
+  rural topography with strong upfront land acquisition and single-point
+  design-build accountability, it opened on <strong>July 2, 2017</strong> on
+  schedule and on its <strong>€7.8 billion</strong> budget.</p>
+
+  <p>Slashing <strong>Paris–Bordeaux</strong> to <strong>2h 04m</strong>
+  unleashed massive passenger growth — exceeding 20M and scaling past
+  <strong>23 million annual passengers</strong> — though high track-access
+  charges required to service PPP debt remained a recurring policy debate.</p>
+lessons:
+  - "Clear rural alignments + unified design-build accountability can deliver 300 km of 320 km/h HSR in ~5 years on budget."
+  - "PPP financing transfers construction risk effectively, but high track-access tolls must be balanced against operator affordability."
+peer_programmes:
+  - paris-barcelona-hsl
+  - hs2
+  - basque-y
+sources:
+  - label: Wikipedia — LGV Sud Europe Atlantique
+    url: https://en.wikipedia.org/wiki/LGV_Sud_Europe_Atlantique
+tags:
+  - high-speed-rail
+  - ppp
+  - france

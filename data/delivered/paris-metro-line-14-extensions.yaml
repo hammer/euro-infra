@@ -1,0 +1,56 @@
+name: Grand Paris Express Line 14 Extensions (Saint-Denis Pleyel & Orly)
+slug: paris-metro-line-14-extensions
+country: france
+sector: transit
+operator: RATP / Société des grands projets (SGP)
+length_km: 15.6
+rank: 9
+schedule:
+  construction_start: "2016"
+  planned_opening: "2027"
+  actual_opening: "Jun 2024"
+  delay_years: -3.0
+  baseline_note: "Original GPE plan targeted 2027 for Orly Airport link; deliberately accelerated by 3 years to open June 24, 2024 ahead of the Paris 2024 Olympics."
+cost:
+  initial: "€2.6B"
+  final: "€2.8B"
+  final_eur_bn: 4.0
+  overrun_pct: 8
+  price_base_note: "Infrastructure budget (~€2.6B–€2.8B; +€1.3B MP14 automated rolling stock & systems = ~€4.0B total). Final EUR figure reflects total ~€4.0B system delivery."
+utility:
+  metric: "Daily ridership across Line 14"
+  forecast: "800k–1M daily riders as GPE network matures"
+  actual: "800k–820k+ daily riders immediately post-launch"
+  verdict: exceeded
+  journey_time: "Châtelet–Orly Airport: ~45–55 min → 25 min (−50%)"
+  note: "Opened 7 of 8 new stations on June 24, 2024 (Villejuif-Gustave Roussy followed shortly after), instantly carrying 800k+ daily riders on Paris's automated north–south backbone."
+verdict_summary: "Accelerated 3 years ahead of original plans to hit the Paris 2024 Olympics deadline — now carrying 800k+ daily automated riders."
+description: >
+  <p>Extending Paris's fully automated <strong>Métro Line 14</strong> north to
+  <strong>Saint-Denis Pleyel</strong> and 14 km south to <strong>Paris-Orly
+  Airport</strong> created the central north&ndash;south spine of the entire
+  Grand Paris Express. Originally slated for 2027, the French State and SGP
+  aggressively accelerated construction after winning the 2024 Olympic Games,
+  inaugurating passenger service on <strong>June 24, 2024</strong>.</p>
+
+  <p>Connecting Orly Airport to central Paris (Châtelet) in just
+  <strong>25 minutes</strong> on high-capacity 8-car automated MP14 trains,
+  Line 14 immediately jumped to <strong>800,000+ daily passengers</strong>
+  (heading toward 1 million/day as Lines 15, 16, and 17 plug in).</p>
+lessons:
+  - "Hard, politically immovable external deadlines (like the Olympic Games) can compress European megaproject delivery when paired with streamlined permitting."
+  - "Extending an existing automated metro platform avoids the multi-year software-integration trap that delayed Crossrail and Line 15 South."
+peer_programmes:
+  - grand-paris-express
+  - nordic-rail-tunnels
+sources:
+  - label: Grand Paris Express — Official Portal (Line 14)
+    url: https://www.grandparisexpress.fr/
+  - label: Wikipedia — Paris Métro Line 14
+    url: https://en.wikipedia.org/wiki/Paris_M%C3%A9tro_Line_14
+tags:
+  - urban-transit
+  - automated-metro
+  - airport-link
+  - france
+  - paris

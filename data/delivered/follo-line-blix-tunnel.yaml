@@ -1,0 +1,53 @@
+name: Follo Line & 20 km Blix Tunnel (Oslo–Ski)
+slug: follo-line-blix-tunnel
+country: norway
+sector: rail
+operator: Bane NOR / Vy
+length_km: 22
+rank: 10
+schedule:
+  construction_start: "2015"
+  planned_opening: "Dec 2021"
+  actual_opening: "Dec 2022"
+  delay_years: 1.0
+  baseline_note: "2014 KS2 parliamentary baseline targeted Dec 2021; opened Dec 11, 2022, suffered an immediate electrical-system shutdown, and resumed full stable service Mar 2023."
+cost:
+  initial: "NOK 26.0B"
+  final: "NOK 36.8B"
+  final_eur_bn: 3.4
+  overrun_pct: 42
+  price_base_note: "2014 Norwegian KS2 quality-assurance estimate (~NOK 26B) vs NOK 36.8B (~€3.4B) final outturn after contractor dispute/insolvency & electrical remediation."
+utility:
+  metric: "Corridor train capacity & speed"
+  forecast: "Double peak capacity & halve Oslo–Ski time to 11 min"
+  actual: "12 → 40 trains/hr capacity; 11 min Oslo–Ski"
+  verdict: met
+  journey_time: "Oslo S–Ski: 22 min → 11 min (−50%)"
+  note: "Despite an embarrassing 3-month post-opening electrical shutdown in winter 2022–23, the 20 km Blix Tunnel permanently halved Oslo–Ski commutes and tripled available corridor paths."
+verdict_summary: "1 year late, +42% over budget, and hit by a post-opening power failure — yet permanently halved Oslo–Ski times via Scandinavia's longest tunnel."
+description: >
+  <p>Boring four TBMs through hard Norwegian gneiss to construct the
+  <strong>20 km twin-bore Blix Tunnel</strong> (Scandinavia's longest railway
+  tunnel), the <strong>Follo Line</strong> gave Oslo a high-speed 250 km/h
+  southern gateway to Ski. Contractor insolvency (Condotte on Oslo S lots) and
+  electrical grounding faults pushed final costs from <strong>NOK 26B to
+  NOK 36.8B (~€3.4B)</strong> and forced a humiliating 10-week closure days
+  after its December 2022 inauguration.</p>
+
+  <p>Since reopening in March 2023, the tunnel has delivered its core promise:
+  <strong>11-minute Oslo&ndash;Ski</strong> non-stop trains and a dramatic
+  expansion of regional commuter capacity from 12 to up to 40 trains per hour.</p>
+lessons:
+  - "Never rush final winter commissioning of high-voltage tunnel power systems to hit a ceremonial December opening date."
+  - "Subcontractor/prime-contractor financial distress on EPC lots can rapidly add 30–40% to national rail budgets."
+peer_programmes:
+  - nordic-rail-tunnels
+  - fehmarnbelt-tunnel
+sources:
+  - label: Wikipedia — Follo Line
+    url: https://en.wikipedia.org/wiki/Follo_Line
+tags:
+  - tunnel
+  - high-speed-rail
+  - norway
+  - oslo

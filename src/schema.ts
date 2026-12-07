@@ -198,8 +198,61 @@ export const ProjectSchema = z.object({
   related: z.array(z.string()).optional(),
 });
 
+export const UtilityVerdictEnum = z.enum([
+  'exceeded',
+  'met',
+  'ramping',
+  'below-forecast',
+]);
+
+export const DeliveredSchema = z
+  .object({
+    name: z.string(),
+    slug: z.string().regex(/^[a-z0-9-]+$/, 'Slug must be lowercase alphanumeric with hyphens'),
+    country: z.string().optional(),
+    countries: z.array(z.string()).min(1).optional(),
+    sector: SectorEnum,
+    operator: z.string().optional(),
+    length_km: z.number().optional(),
+    rank: z.number().int().positive().optional(),
+    schedule: z.object({
+      construction_start: z.string(),
+      planned_opening: z.string(),
+      actual_opening: z.string(),
+      delay_years: z.number(),
+      baseline_note: z.string(),
+    }),
+    cost: z.object({
+      initial: z.string(),
+      final: z.string(),
+      final_eur_bn: z.number(),
+      overrun_pct: z.number(),
+      price_base_note: z.string(),
+    }),
+    utility: z.object({
+      metric: z.string(),
+      forecast: z.string(),
+      actual: z.string(),
+      verdict: UtilityVerdictEnum,
+      journey_time: z.string().optional(),
+      note: z.string(),
+    }),
+    verdict_summary: z.string(),
+    description: z.string(),
+    lessons: z.array(z.string()).optional(),
+    peer_programmes: z.array(z.string()).optional(),
+    sources: z.array(LinkSchema).min(1, 'At least one primary source URL is required'),
+    tags: z.array(z.string()).optional(),
+  })
+  .refine((p) => Boolean(p.country || (p.countries && p.countries.length > 0)), {
+    message: 'Delivered project must specify either "country" or "countries"',
+    path: ['countries'],
+  });
+
 export type Programme = z.infer<typeof ProgrammeSchema>;
 export type Project = z.infer<typeof ProjectSchema>;
+export type DeliveredProject = z.infer<typeof DeliveredSchema>;
+export type UtilityVerdict = z.infer<typeof UtilityVerdictEnum>;
 export type Person = z.infer<typeof PersonSchema>;
 export type NewsItem = z.infer<typeof NewsItemSchema>;
 export type FundingSource = z.infer<typeof FundingSourceSchema>;

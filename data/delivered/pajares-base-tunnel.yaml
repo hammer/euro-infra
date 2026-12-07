@@ -1,0 +1,54 @@
+name: Pajares Base Tunnel (Variante de Pajares)
+slug: pajares-base-tunnel
+country: spain
+sector: rail
+operator: Adif Alta Velocidad / Renfe (AVE & Avlo)
+length_km: 49.7
+rank: 8
+schedule:
+  construction_start: "2004"
+  planned_opening: "2010"
+  actual_opening: "Nov 2023"
+  delay_years: 13.0
+  baseline_note: "2003 construction contracts targeted 2010; catastrophic aquifer water ingress and gauge-policy debates delayed passenger opening to Nov 30, 2023."
+cost:
+  initial: "€1.8B"
+  final: "€4.0B"
+  final_eur_bn: 4.0
+  overrun_pct: 122
+  price_base_note: "2003 initial contract award (~€1.8B) vs ~€3.8B–€4.0B nominal final cost after 19 years of remediation and dual-gauge engineering."
+utility:
+  metric: "Annual Madrid–Asturias rail ridership"
+  forecast: "Triple historic ~230k/yr mountain-pass rail demand"
+  actual: "Scaling rapidly toward 600k+/yr (Talgo Avril + Avlo 2024–25)"
+  verdict: exceeded
+  journey_time: "Madrid–Oviedo: ~4h 30m → 3h 15m (−1h 15m)"
+  note: "Replaced the treacherous 1884 Pajares mountain ramp with a 24.7 km twin-bore base tunnel; May 2024 Talgo Avril and Avlo launches drove a dramatic ridership surge."
+verdict_summary: "Europe's cautionary hydrogeology tale — 13 years late and +122% over budget — yet immediately tripled Asturias rail demand once open."
+description: >
+  <p>The <strong>Variante de Pajares</strong> (anchored by the <strong>24.7 km
+  twin-bore Pajares Base Tunnel</strong> under the Cantabrian Mountains) is one
+  of European tunnelling's sharpest lessons in karst hydrogeology. TBM drives
+  punctured dozens of high-pressure mountain aquifers, triggering massive water
+  inflows that took over a decade to waterproof and remediate — pushing costs
+  from <strong>€1.8B to ~€4.0B</strong> and opening from 2010 to
+  <strong>November 30, 2023</strong>.</p>
+
+  <p>Once Renfe deployed variable-gauge Class 106 (<em>Talgo Avril</em>) and
+  low-cost <em>Avlo</em> services in 2024, Madrid&ndash;Oviedo fell to
+  <strong>3h 15m</strong> and Asturias passenger volumes surged toward
+  <strong>600,000+ annually</strong> (nearly triple pre-tunnel levels).</p>
+lessons:
+  - "Insufficient pre-construction exploratory boring in karst/aquifer rock is the single biggest driver of multi-decade tunnel overruns (why Brenner and Mont d'Ambin build exploratory tunnels first)."
+  - "Even severely delayed mountain bypasses transform regional connectivity once open."
+peer_programmes:
+  - alpine-base-tunnels
+  - turin-lyon
+  - basque-y
+sources:
+  - label: Wikipedia — Pajares Base Tunnel
+    url: https://en.wikipedia.org/wiki/Pajares_Base_Tunnel
+tags:
+  - tunnel
+  - high-speed-rail
+  - spain

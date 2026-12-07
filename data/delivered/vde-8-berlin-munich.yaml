@@ -1,0 +1,53 @@
+name: VDE 8 High-Speed Corridor (Berlin–Munich)
+slug: vde-8-berlin-munich
+country: germany
+sector: rail
+operator: DB InfraGO AG / DB Fernverkehr
+length_km: 230
+rank: 3
+schedule:
+  construction_start: "1996"
+  planned_opening: "2000"
+  actual_opening: "Dec 2017"
+  delay_years: 17.0
+  baseline_note: "Original 1991 German Unity Transport Project (VDE 8) targeted ~2000; halted by 1999–2002 federal construction freeze before opening Dec 10, 2017."
+cost:
+  initial: "€7.5B"
+  final: "€10.0B"
+  final_eur_bn: 10.0
+  overrun_pct: 33
+  price_base_note: "Late-1990s structured corridor baseline (~€7.0B–€8.0B midpoint €7.5B) vs ~€10.0B nominal final cost across Ebensfeld–Erfurt–Leipzig/Halle."
+utility:
+  metric: "Corridor demand & modal shift"
+  forecast: "Major air-to-rail shift (<4h Berlin–Munich)"
+  actual: "2M yr-1 riders; +25% ICE 4 seat expansion (2024–25)"
+  verdict: exceeded
+  journey_time: "Berlin–Munich: ~6h 00m → 3h 55m (−2h+)"
+  note: "Slashing Berlin–Munich below 4 hours doubled rail's share against domestic flights, forcing Deutsche Bahn to expand seating capacity by up to 25% in 2024–2025."
+verdict_summary: "Endured a 17-year stop-start political saga and +33% cost rise, then transformed Berlin–Munich by beating domestic aviation."
+description: >
+  <p><strong>Verkehrsprojekt Deutsche Einheit Nr. 8 (VDE 8)</strong> built
+  230 km of new 300 km/h high-speed track (including 22 tunnels and 29
+  viaducts across the Thuringian Forest) linking Nuremberg, Erfurt, and
+  Leipzig/Halle. After a politically motivated federal freeze halted
+  construction between 1999 and 2002, completion stretched to <strong>December
+  10, 2017</strong> at roughly <strong>€10 billion</strong>.</p>
+
+  <p>Operationally, VDE 8 proved the classic European 4-hour rail threshold:
+  cutting <strong>Berlin–Munich</strong> from roughly 6 hours to under 4 hours
+  triggered a surge in passenger volumes that prompted DB to add up to 25% more
+  seats via longer ICE 4 formations by 2024–2025.</p>
+lessons:
+  - "Political construction freezes multiply schedule delays and inflation costs far more than engineering geology alone."
+  - "Breaking the 4-hour city-pair threshold triggers a step-change modal shift from short-haul domestic flights to rail."
+peer_programmes:
+  - germany-rail-svik
+  - hs2
+sources:
+  - label: Wikipedia — Nuremberg–Erfurt High-Speed Railway (VDE 8)
+    url: https://en.wikipedia.org/wiki/Nuremberg%E2%80%93Erfurt_high-speed_railway
+tags:
+  - high-speed-rail
+  - tunnel
+  - viaduct
+  - germany
