@@ -1,0 +1,58 @@
+name: Sofia Offshore Wind Farm (RWE — 1.4 GW)
+slug: sofia-offshore-wind-farm
+url: https://sofiawindfarm.com/
+wikipedia: https://en.wikipedia.org/wiki/Sofia_Offshore_Wind_Farm
+country: uk
+region: uk-ireland
+sector: energy
+status: under-construction
+sponsor: UK DESNZ (CfD AR3)
+operator: RWE Renewables
+announced: 2010-01
+construction_start: 2021-06
+target_opening: 2026–2027
+length_km: 220
+capacity_mw: 1400
+capacity_label: 1.4 GW Offshore Wind
+budget:
+  amount: £3.0B+
+  currency: GBP
+  price_base: Nominal project capex (FID Mar 2021)
+  date: 2026-04
+  note: 100% owned by RWE; includes 100 × 14 MW Siemens Gamesa turbines (with recyclable blades) and a
+    220 km ±320 kV HVDC export cable to Teesside.
+map:
+  lon: 2.45
+  lat: 54.42
+  short_name: Sofia Wind (1.4 GW)
+  subtitle: 195 km Offshore · Teesside HVDC
+  accent: '#0284c7'
+  label_side: right
+  illustration: offshore-wind
+  corridors:
+  - points:
+    - - 2.45
+      - 54.42
+    - - 0.4
+      - 54.55
+    - - -1.07
+      - 54.61
+    tunnel: true
+description: <p><strong>Sofia Offshore Wind Farm</strong> (100% owned by RWE) sits on Dogger Bank <strong>195
+  km from the UK coast</strong> &mdash; one of the farthest-from-shore offshore wind farms in the world.
+  Featuring <strong>100 × Siemens Gamesa SG 14-222 DD (14 MW)</strong> turbines (half fitted with recyclable
+  blades) and a <strong>220 km ±320 kV HVDC export system</strong> landing at Redcar and connecting into
+  Lackenby substation on Teesside, Sofia is in its advanced offshore installation and commissioning phase
+  targeting full operation in <strong>2026&ndash;2027</strong>.</p>
+news:
+- title: Sofia Offshore Wind Farm Advances Offshore Turbine & HVDC Commissioning 195 km Off Teesside
+  url: https://sofiawindfarm.com/
+  source: RWE (Sofia Offshore Wind Farm)
+  date: '2026-04-15'
+tags:
+- energy
+- offshore-wind
+- rwe
+- hvdc
+- teesside
+- uk

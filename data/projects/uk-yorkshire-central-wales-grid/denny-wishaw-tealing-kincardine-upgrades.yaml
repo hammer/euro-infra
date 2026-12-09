@@ -1,0 +1,37 @@
+name: Denny–Wishaw & Tealing–Kincardine 400 kV Central Belt Upgrades
+slug: denny-wishaw-tealing-kincardine-upgrades
+programme: uk-yorkshire-central-wales-grid
+country: uk
+type: substation-ohl
+status: under-construction
+location: Central Belt (Falkirk, North Lanarkshire, Fife & Angus), Scotland, United Kingdom
+contractor: SP Energy Networks (SPEN)
+date: '2026-05-15'
+target_window: 2028–2030
+rank: 2
+sources:
+- label: Ofgem ASTI Early Construction Funding Update
+  url: https://www.ofgem.gov.uk/press-release/great-britain-gains-edge-race-secure-sought-after-components-ofgem-greenlight-early-construction-funding-key-energy-projects
+specs:
+  capacity_mw: 1000
+  key_metrics:
+  - label: Transfer Uplift
+    value: ~1,000 MW additional north–south Central Belt capacity
+milestones:
+- date: 2026-05
+  label: Ofgem ECF secured across SPEN Central Belt ASTI portfolio
+  status: completed
+- date: 2028–2030
+  label: Energisation of reinforced 400 kV Central Belt circuits
+  status: upcoming
+description: <p>SP Energy Networks' <strong>Denny&ndash;Wishaw</strong> and <strong>Tealing&ndash;Kincardine</strong>
+  400 kV reinforcements relieve Scotland's Central Belt pinch points, carrying ~1 GW of clean power south
+  from SSEN's Highland grid toward cross-border interconnectors and England.</p>
+tags:
+- 400kv
+- asti
+- scotland
+- uk
+related:
+- yorkshire-green-400kv
+- north-mid-wales-humber-asti

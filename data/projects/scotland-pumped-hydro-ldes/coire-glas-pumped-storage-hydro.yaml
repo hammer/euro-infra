@@ -1,0 +1,48 @@
+name: Coire Glas Pumped Storage Hydro (1.44 GW / 30–32 GWh — SSE)
+slug: coire-glas-pumped-storage-hydro
+programme: scotland-pumped-hydro-ldes
+country: uk
+type: pumped-hydro
+status: planned
+location: Loch Lochy (Great Glen, Scottish Highlands), Scotland, UK
+contractor: SSE Renewables (STRABAG exploratory tunnelling; BAM/Eiffage/Marti & Bechtel/Webuild civil
+  tenders)
+date: '2026-12-01'
+target_window: 2031–2034
+flagship: true
+rank: 2
+sources:
+- label: Coire Glas Official Project Portal (SSE Renewables)
+  url: https://www.coireglas.com/
+specs:
+  capacity_mw: 1440
+  storage_mwh: 30000
+  cost: £2.0B+ (subject to post-LDES FID review)
+  key_metrics:
+  - label: Head & Reservoir
+    value: ~500 m gross head; new upper dam above Loch Lochy + 1 km exploratory tunnel completed
+  - label: Regulatory Approval
+    value: Approved in Ofgem LDES Cap & Floor Final Determinations (Dec 2026); SSE evaluating final FID
+      terms
+milestones:
+- date: '2024'
+  label: STRABAG completes 1 km exploratory geological tunnel into mountain cavern zone
+  status: completed
+- date: 2026-12
+  label: Approved under Ofgem LDES Cap & Floor Window 1 Final Determinations
+  status: completed
+- date: 2027–2034
+  label: SSE Final Investment Decision, main dam & cavern excavation, and commissioning
+  status: upcoming
+description: <p><strong>Coire Glas</strong> (SSE Renewables, 1.44 GW / 30&ndash;32 GWh) is the most advanced
+  pumped hydro scheme in Great Britain, having completed a £100M+ exploratory tunnel into the Great Glen
+  rock mass ahead of Ofgem's December 2026 LDES Cap &amp; Floor determination.</p>
+tags:
+- flagship
+- pumped-hydro
+- ldes
+- scotland
+- uk
+related:
+- earba-pumped-storage-hydro
+- loch-kemp-pumped-storage-hydro

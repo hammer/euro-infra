@@ -1,0 +1,41 @@
+name: Dogger Bank A, B & C (3.6 GW HVDC Offshore Wind Farm)
+slug: dogger-bank-a-b-c
+programme: dogger-bank-offshore-wind
+country: uk
+type: offshore-wind
+status: under-construction
+location: Dogger Bank, Central North Sea (~130 km off Yorkshire/Teesside), UK
+contractor: SSE Renewables / Equinor / Vårgrønn (GE Vernova turbines, Hitachi Energy HVDC, NKT cables)
+date: '2026-06-01'
+target_window: 2026–2027
+flagship: true
+rank: 1
+sources:
+- label: Dogger Bank Wind Farm Official Portal
+  url: https://doggerbank.com/
+- label: Dogger Bank Wind Farm (Wikipedia)
+  url: https://en.wikipedia.org/wiki/Dogger_Bank_Wind_Farm
+specs:
+  capacity_mw: 3600
+  cost: ~£9B (project financed)
+  key_metrics:
+  - label: Turbines
+    value: 277 × GE Vernova Haliade-X 13 MW & 14 MW turbines
+  - label: Transmission
+    value: 3 × 1.2 GW HVDC offshore converter platforms to Creyke Beck & Teesside
+milestones:
+- date: 2023-10
+  label: First power generated from Dogger Bank A
+  status: completed
+- date: 2025–2027
+  label: Turbine installation and phased commissioning across Dogger Bank A, B & C
+  status: in-progress
+description: <p><strong>Dogger Bank A, B, and C</strong> (3 × 1.2 GW) pioneered HVDC transmission in UK
+  offshore wind and will supply ~5% of total UK electricity demand upon full commissioning in 2026&ndash;2027.</p>
+tags:
+- flagship
+- offshore-wind
+- hvdc
+- uk
+related:
+- dogger-bank-south-east-west

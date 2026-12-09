@@ -4,7 +4,7 @@ import StatusBadge from '../../../components/StatusBadge.astro';
 import TypeBadge from '../../../components/TypeBadge.astro';
 import CountryBadges from '../../../components/CountryBadges.astro';
 import { getProjects, getProgrammeBySlug, getProjectBySlug } from '../../../data/loader';
-import { formatDate } from '../../../utils';
+import { formatCapacity, formatDate } from '../../../utils';
 
 export function getStaticPaths() {
   const paths = [];
@@ -50,6 +50,12 @@ const relatedProjects = (project.related ?? [])
       <div class="spec card">
         <span class="spec-k">Contractor / JV</span>
         <strong class="spec-v">{project.contractor}</strong>
+      </div>
+    )}
+    {(project.specs?.capacity_mw || project.specs?.storage_mwh) && (
+      <div class="spec card">
+        <span class="spec-k">{project.specs?.storage_mwh ? 'Power / Storage Capacity' : 'Generation / Transfer Capacity'}</span>
+        <strong class="spec-v num">{formatCapacity(project.specs.capacity_mw, project.specs.storage_mwh)}</strong>
       </div>
     )}
     {project.specs?.length_km && (

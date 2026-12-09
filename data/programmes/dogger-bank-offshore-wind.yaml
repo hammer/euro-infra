@@ -1,0 +1,71 @@
+name: Dogger Bank Offshore Wind Zone (A/B/C & South)
+slug: dogger-bank-offshore-wind
+url: https://doggerbank.com/
+wikipedia: https://en.wikipedia.org/wiki/Dogger_Bank_Wind_Farm
+country: uk
+region: uk-ireland
+sector: energy
+status: partial-operation
+sponsor: UK DESNZ (Contracts for Difference — AR3 & AR7)
+operator: SSE Renewables / Equinor / Vårgrønn (A/B/C) & RWE / Masdar (Dogger Bank South)
+announced: 2010-01
+construction_start: 2020-01
+target_opening: 2026–2027 (A/B/C 3.6 GW); 2030–2032 (Dogger Bank South 3.0 GW)
+capacity_mw: 6600
+capacity_label: 6.6 GW Offshore Wind
+budget:
+  amount: £9B+ (A/B/C) + ~£11B (Dogger Bank South)
+  currency: GBP
+  price_base: Project finance capex (A/B/C) + estimated development capex (South)
+  date: 2026-01
+  note: Dogger Bank A, B & C reached ~£9B project finance; Dogger Bank South East & West (3.0 GW, RWE/Masdar)
+    secured CfDs at £91.20/MWh (2024 prices) in the historic Jan 2026 AR7 auction.
+map:
+  lon: 2.35
+  lat: 55.15
+  short_name: Dogger Bank Wind
+  subtitle: 6.6 GW (A/B/C + South)
+  accent: '#0284c7'
+  label_side: right
+  illustration: offshore-wind
+  corridors:
+  - points:
+    - - 2.35
+      - 55.15
+    - - 0.5
+      - 54.4
+    - - -0.45
+      - 53.85
+    tunnel: true
+  - points:
+    - - 2.35
+      - 55.15
+    - - 0.25
+      - 54.85
+    - - -1.15
+      - 54.62
+    tunnel: true
+description: <p>Located 130+ km off the Yorkshire and Teesside coasts in the central North Sea, the <strong>Dogger
+  Bank Offshore Wind Zone</strong> is the world's largest offshore wind complex. Its first three phases
+  &mdash; <strong>Dogger Bank A, B, and C (3.6 GW total)</strong>, built by SSE Renewables, Equinor, and
+  Vårgrønn using GE Vernova Haliade-X 13&ndash;14 MW turbines and HVDC export &mdash; are progressing
+  through phased commissioning into 2026&ndash;2027.</p><p>In January 2026's record <strong>Allocation
+  Round 7 (AR7)</strong> CfD auction, <strong>RWE and Masdar</strong> secured 20-year contracts for <strong>Dogger
+  Bank South East and West (3.0 GW)</strong> at £91.20/MWh (2024 prices), extending the zone's active
+  pre-2035 buildout to <strong>6.6 GW</strong>.</p>
+news:
+- title: Dogger Bank A, B & C Offshore Wind Farm Construction & Phased Power Delivery Portal
+  url: https://doggerbank.com/
+  source: Dogger Bank Wind Farm
+  date: '2026-06-01'
+- title: Dogger Bank South East & West (3.0 GW) Win Historic UK AR7 Offshore Wind CfD Contracts
+  url: https://doggerbanksouth.co.uk/
+  source: RWE / Masdar (Dogger Bank South)
+  date: '2026-01-14'
+tags:
+- energy
+- offshore-wind
+- north-sea
+- hvdc
+- ar7
+- uk

@@ -1,0 +1,35 @@
+name: Botley West Solar Project (840 MW — Refused DCO Nov 2026)
+slug: botley-west-solar-refused
+programme: east-south-midlands-solar-nsips
+country: uk
+type: solar
+status: cancelled
+location: West Oxfordshire / Cherwell / Vale of White Horse (Oxfordshire), UK
+contractor: Photovolt Development Partners
+date: '2026-11-10'
+target_window: Refused DCO (Nov 10, 2026)
+rank: 3
+sources:
+- label: Botley West Solar Project Official Website
+  url: https://botleywest.co.uk/Home-Botley-West.html
+specs:
+  capacity_mw: 840
+  key_metrics:
+  - label: Refusal Grounds
+    value: Blenheim Palace WHS heritage harm, Green Belt impact & Oxford Airport aviation safety
+milestones:
+- date: '2026-11-10'
+  label: UK DESNZ formally refuses Development Consent Order — Britain's first solar NSIP rejection
+  status: completed
+description: <p>Proposed at <strong>840 MW</strong> across Oxfordshire, <strong>Botley West</strong> became
+  the United Kingdom's first-ever refused solar NSIP on <strong>10 November 2026</strong> after ministers
+  agreed with the Planning Inspectorate that heritage harm around Blenheim Palace, Green Belt loss, and
+  aviation safety risks near Oxford Airport outweighed its generation benefits.</p>
+tags:
+- solar
+- nsip
+- cancelled
+- uk
+related:
+- sunnica-energy-farm
+- rosefield-solar-farm

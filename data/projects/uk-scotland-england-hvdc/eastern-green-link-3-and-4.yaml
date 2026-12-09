@@ -1,0 +1,47 @@
+name: Eastern Green Links 3 & 4 (4 GW Dual Scotland–East England HVDC)
+slug: eastern-green-link-3-and-4
+programme: uk-scotland-england-hvdc
+country: uk
+type: hvdc-link
+status: planned
+location: Peterhead & Westfield (Scotland) to Lincolnshire & Norfolk (England), United Kingdom
+contractor: SSEN Transmission, SP Energy Networks & NGET (Galliford Try early contractor on EGL4)
+date: '2026-05-15'
+target_window: By Aug 2034
+flagship: true
+rank: 3
+sources:
+- label: Ofgem ASTI Early Construction Funding Press Release
+  url: https://www.ofgem.gov.uk/press-release/great-britain-gains-edge-race-secure-sought-after-components-ofgem-greenlight-early-construction-funding-key-energy-projects
+specs:
+  capacity_mw: 4000
+  cost: Multi-billion £ ASTI portfolio (ECF approved)
+  key_metrics:
+  - label: Combined Transfer
+    value: 4.0 GW (2 × 2 GW 525 kV HVDC links)
+  - label: Ofgem Target
+    value: Updated ASTI target delivery date of August 2034 (incentivised earlier)
+milestones:
+- date: 2025–2026
+  label: Redesigned lower-impact routing approved by Ofgem; Early Construction Funding unlocked to secure
+    HVDC cables & converters
+  status: completed
+- date: 2027–2033
+  label: DCO consents, converter stations, and North Sea subsea cable installation
+  status: upcoming
+- date: 2034-08
+  label: Ofgem target commissioning date
+  status: upcoming
+description: <p><strong>Eastern Green Links 3 and 4 (EGL3 &amp; EGL4)</strong> form the second wave of
+  Britain's east-coast HVDC backbone, adding a further <strong>4.0 GW</strong> of subsea and underground
+  transfer capacity from Aberdeenshire and Fife down to Lincolnshire and Norfolk. Following environmental
+  routing optimisations endorsed by NESO and Ofgem, both links received Early Construction Funding to
+  reserve scarce global 525 kV cable and converter manufacturing slots ahead of a 2034 target delivery.</p>
+tags:
+- hvdc
+- asti
+- subsea
+- uk
+related:
+- eastern-green-link-2-peterhead-drax
+- eastern-green-link-1-torness-hawthorn-pit

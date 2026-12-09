@@ -1,0 +1,31 @@
+name: Tillbridge Solar Project (800 MW + 500 MW BESS)
+slug: tillbridge-solar-project
+programme: east-midlands-giga-solar-cluster
+country: uk
+type: solar
+status: planned
+location: East of Gainsborough (Lincolnshire), UK
+contractor: Recurrent Energy & Tribus Clean Energy
+date: '2025-10-20'
+target_window: 2027–2029
+flagship: true
+rank: 3
+sources:
+- label: Tillbridge Solar Official Portal
+  url: https://tillbridgesolar.com/
+specs:
+  capacity_mw: 800
+  storage_mwh: 1000
+milestones:
+- date: 2025-10
+  label: Development Consent Order (DCO) granted / key post-consent milestone
+  status: completed
+- date: 2027–2029
+  label: Construction mobilization, 400 kV substation tie-in & commissioning
+  status: upcoming
+description: '<p><strong>Tillbridge Solar Project (800 MW + 500 MW BESS)</strong>: Granted DCO in October
+  2025 for 800 MW solar PV and 500 MW co-located battery storage connecting into Cottam 400 kV substation.</p>'
+tags:
+- solar
+- nsip
+- uk

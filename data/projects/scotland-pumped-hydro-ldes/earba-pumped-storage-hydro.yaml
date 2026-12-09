@@ -1,0 +1,42 @@
+name: Earba Pumped Storage Hydro (1.8 GW / up to 40 GWh — Gilkes Energy)
+slug: earba-pumped-storage-hydro
+programme: scotland-pumped-hydro-ldes
+country: uk
+type: pumped-hydro
+status: planned
+location: Loch Earba & Loch Leamhain (Grampian Mountains, Highlands), Scotland, UK
+contractor: Gilkes Energy
+date: '2026-12-01'
+target_window: 2032–2035
+flagship: true
+rank: 1
+sources:
+- label: Earba Storage Official Website (Gilkes Energy)
+  url: https://earbastorage.co.uk/
+specs:
+  capacity_mw: 1800
+  storage_mwh: 40000
+  key_metrics:
+  - label: Storage Duration
+    value: Up to 22 hours (15–40 GWh configuration) between Loch Earba & Loch Leamhain
+  - label: Regulatory Approval
+    value: Approved in Ofgem LDES Cap & Floor Window 1 Final Determinations (Dec 2026)
+milestones:
+- date: 2026-12
+  label: Approved under Ofgem LDES Cap & Floor Window 1 Final Determinations
+  status: completed
+- date: 2027–2035
+  label: FID, dam/tunnel civils, underground powerhouse & early-to-mid 2030s commissioning
+  status: upcoming
+description: <p><strong>Earba</strong> (Gilkes Energy) is the UK's largest proposed pumped hydro plant
+  at <strong>1.8 GW / up to 40 GWh</strong>, pairing Loch Earba and Loch Leamhain in the Highlands. Cleared
+  under Ofgem's December 2026 LDES Final Determinations, it targets operation in the early-to-mid 2030s.</p>
+tags:
+- flagship
+- pumped-hydro
+- ldes
+- scotland
+- uk
+related:
+- coire-glas-pumped-storage-hydro
+- loch-kemp-pumped-storage-hydro

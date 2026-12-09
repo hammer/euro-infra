@@ -1,0 +1,43 @@
+name: Berwick Bank Offshore Wind Farm (4.1 GW — Phase B 1.38 GW AR7)
+slug: berwick-bank-offshore-wind
+programme: berwick-bank-firth-of-forth-wind
+country: uk
+type: offshore-wind
+status: planned
+location: Outer Firth of Forth (~38 km off East Lothian coast), Scotland, UK
+contractor: SSE Renewables
+date: '2026-01-14'
+target_window: Early 2030s
+flagship: true
+rank: 1
+sources:
+- label: Berwick Bank Official Website (SSE Renewables)
+  url: https://www.berwickbank.com/
+specs:
+  capacity_mw: 4100
+  key_metrics:
+  - label: AR7 Award
+    value: Berwick Bank Phase B won 1,380 MW CfD (Jan 2026) at £89.49/MWh (2024 prices)
+  - label: Scale
+    value: Up to 4.1 GW total consented capacity (~6 million UK homes equivalent)
+milestones:
+- date: '2025'
+  label: Scottish Government planning consent approved for 4.1 GW array
+  status: completed
+- date: '2026-01-14'
+  label: Berwick Bank Phase B (1.38 GW) awarded CfD in AR7 auction
+  status: completed
+- date: 2027–2033
+  label: FID, offshore construction and phased commissioning into Torness/Blyth grid hubs
+  status: upcoming
+description: <p><strong>Berwick Bank</strong> (SSE Renewables) is Scotland's flagship 4.1 GW offshore
+  wind megaproject in the outer Firth of Forth. Securing 1.38 GW for Phase B in the January 2026 AR7 auction
+  anchors its early-2030s delivery alongside Eastern Green Link 1 and 4.</p>
+tags:
+- flagship
+- offshore-wind
+- scotland
+- ar7
+- uk
+related:
+- inch-cape-offshore-wind

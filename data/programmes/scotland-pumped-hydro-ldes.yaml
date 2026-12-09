@@ -1,0 +1,54 @@
+name: Scottish Long-Duration Pumped Hydro (Earba, Coire Glas & Loch Kemp)
+slug: scotland-pumped-hydro-ldes
+url: https://www.coireglas.com/
+country: uk
+region: uk-ireland
+sector: energy
+status: planned
+sponsor: Ofgem & DESNZ (LDES Cap & Floor Window 1 — Final Determinations Dec 2026)
+operator: Gilkes Energy (Earba), SSE Renewables (Coire Glas) & Statera Energy (Loch Kemp)
+announced: 2024-10
+construction_start: 2027-06
+target_opening: 2031–2035
+capacity_mw: 3900
+storage_mwh: 75000
+capacity_label: 3.9 GW / ~75+ GWh Pumped Hydro
+budget:
+  amount: £6B+ (combined; Coire Glas £2B+, Earba £2.5B+, Loch Kemp £1B+)
+  currency: GBP
+  price_base: Nominal civil & hydro-mechanical capex estimates
+  date: 2026-12
+  note: In December 2026, Ofgem and DESNZ issued Final Determinations under LDES Cap & Floor Window 1
+    approving all three Scottish pumped hydro flagships (3.9 GW total), unlocking Britain's first new
+    pumped hydro construction in 40 years.
+map:
+  lon: -5.15
+  lat: 56.92
+  short_name: Scotland Pumped Hydro
+  subtitle: 3.9 GW / 75+ GWh Ofgem LDES
+  accent: '#0f766e'
+  label_side: left
+  illustration: pumped-hydro
+  corridors: []
+description: <p>In <strong>December 2026</strong>, Ofgem and DESNZ announced the <strong>Final Determinations
+  for Window 1 of the Long-Duration Electricity Storage (LDES) Cap &amp; Floor scheme</strong>, clearing
+  Britain's first new pumped hydro plants since Dinorwig opened in 1984. Three Highland megaprojects dominate
+  the 3.9 GW pumped hydro allocation:</p><ul><li><strong>Earba Storage Project (Gilkes Energy):</strong>
+  1,800 MW / up to 40 GWh in the Grampian Mountains.</li><li><strong>Coire Glas (SSE Renewables):</strong>
+  1,440 MW / 30&ndash;32 GWh above Loch Lochy in the Great Glen.</li><li><strong>Loch Kemp Storage (Statera
+  Energy):</strong> 660 MW on the shores of Loch Ness.</li></ul><p>Providing 15&ndash;24+ hours of bulk
+  wind shifting, synchronous inertia, and black-start resilience, these caverns and dams represent the
+  heavy-civil backbone of Britain's 2030s clean grid.</p>
+news:
+- title: Ofgem & DESNZ Approve Earba, Coire Glas & Loch Kemp (3.9 GW Pumped Hydro) in LDES Cap & Floor
+    Final Determinations
+  url: https://www.coireglas.com/
+  source: Ofgem / SSE / Gilkes / Statera
+  date: '2026-12-01'
+tags:
+- energy
+- pumped-hydro
+- ldes
+- scotland
+- ofgem
+- uk

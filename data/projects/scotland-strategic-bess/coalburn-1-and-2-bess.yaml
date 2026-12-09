@@ -1,0 +1,41 @@
+name: Coalburn 1 & 2 Battery Complex (1.0 GW / 2.0 GWh)
+slug: coalburn-1-and-2-bess
+programme: scotland-strategic-bess
+country: uk
+type: battery-storage
+status: under-construction
+location: Coalburn (South Lanarkshire), Scotland, United Kingdom
+contractor: Copenhagen Infrastructure Partners (CIP) / AIP Management / Alcemi (e-STORAGE / H&MV)
+date: '2026-09-15'
+target_window: Q3 2026 (Coalburn 1) · 2027 (Coalburn 2)
+flagship: true
+rank: 1
+sources:
+- label: Copenhagen Infrastructure Partners (CIP)
+  url: https://www.cip.com/
+specs:
+  capacity_mw: 1000
+  storage_mwh: 2000
+  key_metrics:
+  - label: Coalburn 1
+    value: 500 MW / 1,000 MWh — entered commercial operation Q3 2026
+  - label: Coalburn 2
+    value: 500 MW / 1,000 MWh — follow-on phase under construction
+milestones:
+- date: 2026-09
+  label: Coalburn 1 (500 MW / 1 GWh) enters commercial operation
+  status: completed
+- date: '2027'
+  label: Coalburn 2 (500 MW / 1 GWh) commissioning completes 1 GW / 2 GWh hub
+  status: in-progress
+description: <p><strong>Coalburn 1 &amp; 2</strong> (2 × 500 MW / 1 GWh) transforms a former South Lanarkshire
+  opencast coal site into Britain's first operational gigawatt-scale battery complex, storing curtailed
+  Scottish wind output at the heart of the Central Belt transmission corridor.</p>
+tags:
+- flagship
+- battery-storage
+- bess
+- scotland
+- uk
+related:
+- eccles-and-devilla-500mw-bess

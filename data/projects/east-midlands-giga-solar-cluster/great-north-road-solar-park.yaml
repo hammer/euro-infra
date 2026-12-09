@@ -1,0 +1,32 @@
+name: Great North Road Solar & Biodiversity Park (800 MW + 440 MW BESS)
+slug: great-north-road-solar-park
+programme: east-midlands-giga-solar-cluster
+country: uk
+type: solar
+status: planned
+location: Newark-on-Trent (Nottinghamshire), UK
+contractor: Elements Green
+date: '2026-10-27'
+target_window: 2027–2029
+flagship: true
+rank: 1
+sources:
+- label: Great North Road Solar Park Official Site
+  url: https://www.gnrsolarpark.co.uk/
+specs:
+  capacity_mw: 800
+  storage_mwh: 880
+milestones:
+- date: 2026-10
+  label: Development Consent Order (DCO) granted / key post-consent milestone
+  status: completed
+- date: 2027–2029
+  label: Construction mobilization, 400 kV substation tie-in & commissioning
+  status: upcoming
+description: '<p><strong>Great North Road Solar & Biodiversity Park (800 MW + 440 MW BESS)</strong>: Granted
+  DCO on 27 October 2026 by DESNZ; connects into Staythorpe 400 kV substation with 800 MW AC solar PV
+  plus 440 MW co-located BESS.</p>'
+tags:
+- solar
+- nsip
+- uk

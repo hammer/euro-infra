@@ -1,0 +1,67 @@
+name: Central Belt, Yorkshire & Wales 400 kV Reinforcements (ASTI)
+slug: uk-yorkshire-central-wales-grid
+url: https://www.ofgem.gov.uk/press-release/great-britain-gains-edge-race-secure-sought-after-components-ofgem-greenlight-early-construction-funding-key-energy-projects
+country: uk
+region: uk-ireland
+sector: grid
+status: under-construction
+sponsor: Ofgem (ASTI Framework)
+operator: National Grid Electricity Transmission (NGET) & SP Energy Networks (SPEN)
+announced: 2022-12
+construction_start: 2024-06
+target_opening: 2027–2031
+capacity_label: Multi-GW 400 kV Backbone
+budget:
+  amount: £3.5B+ (Yorkshire GREEN, SPEN Central Belt & Wales ASTI)
+  currency: GBP
+  price_base: Ofgem ASTI regulatory allowances
+  date: 2026-05
+  note: Encompasses Yorkshire GREEN (under construction), SPEN Denny–Wishaw and Tealing–Kincardine upgrades,
+    plus Humber/North East and North/Mid Wales ASTI reinforcements.
+map:
+  lon: -2.55
+  lat: 54.08
+  short_name: Yorks / Wales Grid
+  subtitle: Yorkshire GREEN & Central Belt
+  accent: '#ca8a04'
+  label_side: left
+  illustration: grid-400kv
+  corridors:
+  - points:
+    - - -3.91
+      - 56.02
+    - - -3.92
+      - 55.77
+    tunnel: false
+  - points:
+    - - -1.31
+      - 54.08
+    - - -1.08
+      - 53.96
+    - - -1.18
+      - 53.78
+    tunnel: false
+  - points:
+    - - -3.45
+      - 53.26
+    - - -2.95
+      - 52.85
+    tunnel: false
+description: <p>Alongside the coastal HVDC superhighways, Ofgem's ASTI portfolio funds major inland <strong>400
+  kV onshore reinforcements</strong> across Scotland's Central Belt, Yorkshire, the Humber, and Wales.
+  Flagship schemes include National Grid's <strong>Yorkshire GREEN</strong> (under active construction
+  near York and Leeds), SP Energy Networks' <strong>Denny&ndash;Wishaw</strong> (~1 GW transfer uplift)
+  and <strong>Tealing&ndash;Kincardine</strong> corridors, plus North/Mid-Wales and Humber network upgrades.</p>
+news:
+- title: Ofgem Greenlights Final Early Construction Funding Tranche Across All 26 ASTI Grid Projects
+  url: https://www.ofgem.gov.uk/press-release/great-britain-gains-edge-race-secure-sought-after-components-ofgem-greenlight-early-construction-funding-key-energy-projects
+  source: Ofgem
+  date: '2026-05-15'
+tags:
+- grid
+- asti
+- 400kv
+- yorkshire
+- scotland
+- wales
+- uk

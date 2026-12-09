@@ -1,0 +1,63 @@
+name: Hornsea Offshore Wind Zone (Hornsea 3 & 4)
+slug: hornsea-offshore-wind-zone
+url: https://en.wikipedia.org/wiki/Hornsea_Wind_Farm
+wikipedia: https://en.wikipedia.org/wiki/Hornsea_Wind_Farm
+country: uk
+region: uk-ireland
+sector: energy
+status: under-construction
+sponsor: UK DESNZ (CfD AR4 / AR6)
+operator: Ørsted
+announced: 2016-01
+construction_start: 2024-01
+target_opening: Late 2027 (Hornsea 3); Hornsea 4 Paused / Reconfiguring
+capacity_mw: 2900
+capacity_label: 2.9 GW Active (+2.4 GW Paused)
+budget:
+  amount: £8.0B–£8.5B (Hornsea 3; incl. £3.5B OFTO asset)
+  currency: GBP
+  price_base: Nominal capex (FID Dec 2023)
+  date: 2026-10
+  note: Hornsea 3 (2.9 GW) is in full construction with a record £3.5B Ofgem OFTO transmission tender
+    launched in late 2026; Hornsea 4 (2.4 GW) was discontinued in its AR6 configuration by Ørsted in May
+    2025 while retaining seabed/DCO rights.
+map:
+  lon: 2.15
+  lat: 53.75
+  short_name: Hornsea 3 & 4
+  subtitle: 2.9 GW Active · 2.4 GW Paused
+  accent: '#0369a1'
+  label_side: right
+  illustration: offshore-wind
+  corridors:
+  - points:
+    - - 2.15
+      - 53.75
+    - - 1.45
+      - 53.02
+    - - 1.29
+      - 52.63
+    tunnel: true
+description: '<p>Ørsted''s <strong>Hornsea Zone</strong> in the southern North Sea already hosts the operational
+  Hornsea 1 and 2 arrays (~2.5 GW) and is now delivering <strong>Hornsea 3 (2.9 GW)</strong> &mdash; the
+  world''s largest single-phase offshore wind farm under active construction, using Siemens Gamesa 14
+  MW+ turbines and an HVDC export cable into Norwich Main (supported by a record £3.5B Ofgem OFTO tender
+  in late 2026).</p><p>By contrast, <strong>Hornsea 4 (2.4&ndash;2.6 GW)</strong> highlights offshore
+  wind''s mid-2020s supply-chain squeeze: despite winning an AR6 CfD in 2024, Ørsted discontinued Hornsea
+  4 in its original form in <strong>May 2025</strong>, retaining its DCO and seabed rights for potential
+  future reconfiguration.</p>'
+news:
+- title: Ofgem Launches Record £3.5 Billion OFTO Transmission Tender for Hornsea 3 Offshore Wind Farm
+  url: https://en.wikipedia.org/wiki/Hornsea_Wind_Farm
+  source: Ofgem / Ørsted
+  date: '2026-10-15'
+- title: Ørsted Discontinues Hornsea 4 in Original AR6 Form While Retaining DCO & Seabed Rights
+  url: https://en.wikipedia.org/wiki/Hornsea_Wind_Farm
+  source: Ørsted
+  date: '2025-05-07'
+tags:
+- energy
+- offshore-wind
+- orsted
+- north-sea
+- uk

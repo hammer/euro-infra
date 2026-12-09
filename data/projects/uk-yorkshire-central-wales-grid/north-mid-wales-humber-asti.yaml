@@ -1,0 +1,37 @@
+name: North & Mid-Wales and Humber 400 kV ASTI Reinforcements
+slug: north-mid-wales-humber-asti
+programme: uk-yorkshire-central-wales-grid
+country: uk
+type: substation-ohl
+status: planned
+location: North & Mid-Wales (Bodelwyddan/Legacy) & Humber/Lincolnshire, United Kingdom
+contractor: National Grid Electricity Transmission & SP Energy Networks
+date: '2026-05-15'
+target_window: 2029–2031
+rank: 3
+sources:
+- label: Ofgem ASTI ECF Announcement
+  url: https://www.ofgem.gov.uk/press-release/great-britain-gains-edge-race-secure-sought-after-components-ofgem-greenlight-early-construction-funding-key-energy-projects
+specs:
+  key_metrics:
+  - label: Strategic Scope
+    value: Unlocks Irish Sea wind (Awel y Môr), MaresConnect & Humber/Lincolnshire solar/wind nodes
+milestones:
+- date: 2026-05
+  label: Early Construction Funding unlocked under Ofgem ASTI
+  status: completed
+- date: 2029–2031
+  label: Phased commissioning of Welsh and Humber 400 kV upgrades
+  status: upcoming
+description: <p>Regional 400 kV reinforcements across <strong>North &amp; Mid-Wales</strong> and the <strong>Humber
+  estuary</strong> strengthen western and eastern grid resilience, enabling new Irish Sea wind (Awel y
+  Môr), MaresConnect, and East Midlands solar/storage connections.</p>
+tags:
+- 400kv
+- asti
+- wales
+- humber
+- uk
+related:
+- yorkshire-green-400kv
+- denny-wishaw-tealing-kincardine-upgrades

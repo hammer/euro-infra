@@ -1,0 +1,45 @@
+name: Tarchon (1.4 GW UK–Germany) & MaresConnect (750 MW UK–Ireland)
+slug: tarchon-and-maresconnect-interconnectors
+programme: uk-europe-interconnectors
+countries:
+- uk
+- germany
+- ireland
+type: interconnector
+status: planned
+location: East Anglia–Niederlangen (DE) & Bodelwyddan (North Wales)–Dublin (IE)
+contractor: Tarchon Energy (UK–DE) & MaresConnect / ETG (UK–IE)
+date: '2025-10-01'
+target_window: 2028–2032
+rank: 4
+sources:
+- label: MaresConnect Official Website
+  url: https://maresconnect.ie/
+- label: Tarchon Energy Interconnector
+  url: https://tarchoninterconnector.com/
+specs:
+  capacity_mw: 2150
+  key_metrics:
+  - label: Tarchon (UK–DE)
+    value: 1,400 MW HVDC East Anglia to Niederlangen, Germany (by 2032)
+  - label: MaresConnect (UK–IE)
+    value: 750 MW HVDC Bodelwyddan (North Wales) to Ireland (2028–2032)
+milestones:
+- date: 2024-11
+  label: Both Tarchon and MaresConnect approved by Ofgem in Cap & Floor Window 3 IPA
+  status: completed
+- date: 2028–2032
+  label: Target commissioning window across Irish Sea & North Sea links
+  status: upcoming
+description: <p>Approved under Ofgem's Cap &amp; Floor Window 3 decision in November 2024, <strong>Tarchon</strong>
+  (1.4 GW East Anglia&ndash;Germany) and <strong>MaresConnect</strong> (750 MW North Wales&ndash;Ireland)
+  add 2.15 GW of further bi-directional European interconnection alongside NeuConnect, LionLink, and Nautilus.</p>
+tags:
+- interconnector
+- hvdc
+- uk
+- germany
+- ireland
+related:
+- neuconnect-uk-germany-interconnector
+- lionlink-uk-netherlands-oha

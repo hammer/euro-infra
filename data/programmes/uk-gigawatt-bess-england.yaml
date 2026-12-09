@@ -1,0 +1,60 @@
+name: England Gigawatt Battery Super-Sites (Thorpe Marsh, Trafford & Bicker Fen)
+slug: uk-gigawatt-bess-england
+url: https://fidraenergy.com/our-projects/
+country: uk
+region: uk-ireland
+sector: energy
+status: under-construction
+sponsor: Private Infrastructure Capital & UK National Wealth Fund
+operator: Fidra Energy (EIG) & Carlton Power
+announced: 2023-07
+construction_start: 2025-09
+target_opening: Q3 2027 (Thorpe Marsh); 2027–2030 (Trafford & Bicker Fen)
+capacity_mw: 3700
+storage_mwh: 7600
+capacity_label: 3.7–4.6 GW / 7.6–9.5 GWh BESS
+budget:
+  amount: £2.6B+ (~£1B Thorpe Marsh + £750M+ Trafford + ~£900M Bicker Fen)
+  currency: GBP
+  price_base: Nominal project finance / estimated capex
+  date: 2026-06
+  note: Thorpe Marsh (1.45 GW / 3.1 GWh) achieved ~£1B financial close in Sep 2025 backed by EIG & UK
+    National Wealth Fund; Trafford has ~2 GW total consented BESS (1.04 GW / 2.08 GWh flagship); Bicker
+    Fen 1 & 2 targets 1.2 GW / 2.4 GWh.
+map:
+  lon: -2.42
+  lat: 53.38
+  short_name: England GW BESS
+  subtitle: Thorpe Marsh · Trafford · Bicker Fen
+  accent: '#047857'
+  label_side: left
+  illustration: battery-storage
+  corridors: []
+description: <p>Britain's grid-scale battery storage fleet has leapt from sub-100 MW frequency assets
+  to <strong>multi-gigawatt, 2-to-4-hour super-sites</strong> positioned directly beside retired coal
+  power stations and 400 kV transmission hubs. Three landmark English developments anchor Europe's largest
+  standalone battery buildout:</p><ul><li><strong>Thorpe Marsh (South Yorkshire, Fidra Energy / EIG):</strong>
+  1.45 GW / 3.1 GWh &mdash; reached ~£1B financial close in September 2025 (backed by the UK National
+  Wealth Fund) and is actively under construction for <strong>Q3 2027</strong>.</li><li><strong>Trafford
+  Low Carbon Energy Park (Greater Manchester, Carlton Power):</strong> 1.04 GW / 2.08 GWh flagship BESS
+  within ~2 GW of consented battery capacity on the former Carrington coal site, co-located with green
+  hydrogen and Highview Power liquid-air storage.</li><li><strong>Bicker Fen 1 &amp; 2 (Lincolnshire,
+  Fidra Energy):</strong> 1.2 GW / 2.4 GWh adjacent to the key 400 kV Bicker Fen substation absorbing
+  North Sea wind and East Midlands solar flows.</li></ul>
+news:
+- title: Carlton Power Advances Multi-GW Trafford Low Carbon Energy Park Storage Hub in Greater Manchester
+  url: https://www.carltonpower.co.uk/
+  source: Carlton Power
+  date: '2026-02-01'
+- title: Fidra Energy Reaches ~£1B Financial Close on 1.45 GW / 3.1 GWh Thorpe Marsh BESS With National
+    Wealth Fund Backing
+  url: https://fidraenergy.com/our-projects/
+  source: Fidra Energy / National Wealth Fund
+  date: '2025-09-18'
+tags:
+- energy
+- battery-storage
+- bess
+- fidra
+- carlton-power
+- uk

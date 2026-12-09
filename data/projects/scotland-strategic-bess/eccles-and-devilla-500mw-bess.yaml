@@ -1,0 +1,36 @@
+name: Eccles & Devilla Transmission-Node BESS (1.0 GW / 2.0 GWh)
+slug: eccles-and-devilla-500mw-bess
+programme: scotland-strategic-bess
+country: uk
+type: battery-storage
+status: under-construction
+location: Eccles (Scottish Borders) & Devilla (Fife), Scotland, United Kingdom
+contractor: Copenhagen Infrastructure Partners (CIP) / Alcemi
+date: '2026-06-01'
+target_window: 2027–2029
+rank: 2
+sources:
+- label: Copenhagen Infrastructure Partners
+  url: https://www.cip.com/
+specs:
+  capacity_mw: 1000
+  storage_mwh: 2000
+  key_metrics:
+  - label: Sites
+    value: 500 MW / 1 GWh at Eccles 400 kV (Borders) + 500 MW / 1 GWh at Devilla (Fife)
+milestones:
+- date: 2025–2026
+  label: Consents & construction financing progressed across CIP/Alcemi Scottish portfolio
+  status: in-progress
+- date: 2027–2029
+  label: Target grid energisation across Borders & Fife transmission substations
+  status: upcoming
+description: <p>Paired with Coalburn, the 500 MW <strong>Eccles</strong> and 500 MW <strong>Devilla</strong>
+  transmission-connected batteries absorb wind surges directly at Scotland's key 400 kV boundary nodes.</p>
+tags:
+- battery-storage
+- bess
+- scotland
+- uk
+related:
+- coalburn-1-and-2-bess

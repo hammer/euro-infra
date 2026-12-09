@@ -1,0 +1,41 @@
+name: Western Isles (Arnish–Beauly) 1.8 GW HVDC Link
+slug: western-isles-hvdc-link
+programme: uk-north-scotland-400kv-backbone
+country: uk
+type: hvdc-link
+status: planned
+location: Isle of Lewis (Outer Hebrides) to Beauly (Highlands), Scotland, United Kingdom
+contractor: SSEN Transmission
+date: '2026-05-15'
+target_window: 2030–2031
+flagship: true
+rank: 2
+sources:
+- label: SSEN Transmission — Western Isles HVDC Connection
+  url: https://www.ssen-transmission.co.uk/projects/project-map/western-isles/
+- label: Ofgem ASTI ECF Press Release
+  url: https://www.ofgem.gov.uk/press-release/great-britain-gains-edge-race-secure-sought-after-components-ofgem-greenlight-early-construction-funding-key-energy-projects
+specs:
+  length_km: 160
+  capacity_mw: 1800
+  key_metrics:
+  - label: Route
+    value: Subsea cable across The Minch (Arnish to Dundonnell) + underground cable to Beauly
+milestones:
+- date: 2026-05
+  label: Ofgem ASTI Early Construction Funding secured
+  status: completed
+- date: 2027–2030
+  label: Converter stations and Minch subsea cable installation
+  status: upcoming
+description: <p>The <strong>1.8 GW Western Isles HVDC Link</strong> connects the wind-rich Outer Hebrides
+  (Isle of Lewis) across The Minch to mainland Scotland at Beauly, unlocking island onshore and Atlantic
+  offshore wind capacity long stranded without high-capacity grid export.</p>
+tags:
+- hvdc
+- asti
+- scotland
+- uk
+related:
+- spittal-peterhead-hvdc-link
+- beauly-peterhead-400kv-corridor

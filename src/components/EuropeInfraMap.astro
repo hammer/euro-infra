@@ -8,10 +8,17 @@ import {
   pinLeaderPath,
   resolveMapSpecs,
   layoutAtlasPills,
+  getCountryViewBoxMap,
   type IllustrationKey,
 } from '../data/mapData';
 import type { LoadedProgramme, LoadedProject } from '../data/loader';
-import { SECTOR_LABELS, STATUS_LABELS, formatCountryCodes } from '../utils';
+import {
+  COUNTRY_LABELS,
+  SECTOR_LABELS,
+  STATUS_LABELS,
+  formatCountryCodes,
+  getSectorDomain,
+} from '../utils';
 
 interface Props {
   programmes: LoadedProgramme[];
@@ -158,18 +165,64 @@ function vignetteSvgInner(key: IllustrationKey): string {
         <path d="M-24,-8 L-24,3 M-12,-14 L-12,3 M0,-16 L0,3 M12,-14 L12,3 M24,-8 L24,3" stroke="#059669" stroke-width="1.3"/>
         <line x1="-66" y1="3" x2="66" y2="3" stroke="#065f46" stroke-width="2.8"/>
         <path d="M-30,1 L26,1 Q34,1 36,-2 L26,-4 L-30,-4 Z" fill="#ffffff" stroke="#059669" stroke-width="1.4"/>`;
+    case 'offshore-wind':
     case 'sector:energy':
+      return `<rect x="-66" y="-38" width="132" height="52" fill="#e0f2fe"/>
+        <path d="M-66,2 Q-44,-3 -22,2 T22,2 T66,2 L66,14 L-66,14 Z" fill="#0284c7" opacity="0.72"/>
+        <line x1="-24" y1="3" x2="-24" y2="-16" stroke="#0f172a" stroke-width="2.2"/>
+        <path d="M-24,-16 L-36,-25 M-24,-16 L-11,-23 M-24,-16 L-24,-2" stroke="#0369a1" stroke-width="2" stroke-linecap="round"/>
+        <line x1="8" y1="4" x2="8" y2="-23" stroke="#0f172a" stroke-width="2.6"/>
+        <path d="M8,-23 L-8,-31 M8,-23 L24,-29 M8,-23 L8,-5" stroke="#0284c7" stroke-width="2.2" stroke-linecap="round"/>
+        <line x1="36" y1="3" x2="36" y2="-13" stroke="#0f172a" stroke-width="1.8"/>
+        <path d="M36,-13 L26,-20 M36,-13 L46,-19 M36,-13 L36,-2" stroke="#0369a1" stroke-width="1.7" stroke-linecap="round"/>`;
+    case 'solar':
       return `<rect x="-66" y="-38" width="132" height="52" fill="#fef3c7"/>
-        <rect x="-66" y="2" width="132" height="12" fill="#93c5fd" opacity="0.65"/>
-        <line x1="-22" y1="4" x2="-22" y2="-16" stroke="#b45309" stroke-width="2.4"/>
-        <path d="M-22,-16 L-34,-24 M-22,-16 L-10,-23 M-22,-16 L-22,-3" stroke="#d97706" stroke-width="2" stroke-linecap="round"/>
-        <line x1="16" y1="4" x2="16" y2="-22" stroke="#92400e" stroke-width="2.8"/>
-        <path d="M16,-22 L2,-30 M16,-22 L30,-28 M16,-22 L16,-6" stroke="#b45309" stroke-width="2.2" stroke-linecap="round"/>`;
+        <circle cx="38" cy="-24" r="10" fill="#f59e0b" opacity="0.88"/>
+        <rect x="-66" y="4" width="132" height="10" fill="#65a30d" opacity="0.5"/>
+        <polygon points="-48,4 -36,-12 -6,-12 -18,4" fill="#1e3a8a" stroke="#93c5fd" stroke-width="1.2"/>
+        <line x1="-31" y1="-12" x2="-40" y2="4" stroke="#93c5fd" stroke-width="0.9"/>
+        <line x1="-21" y1="-12" x2="-30" y2="4" stroke="#93c5fd" stroke-width="0.9"/>
+        <polygon points="-8,4 4,-12 34,-12 22,4" fill="#1e3a8a" stroke="#93c5fd" stroke-width="1.2"/>
+        <line x1="9" y1="-12" x2="0" y2="4" stroke="#93c5fd" stroke-width="0.9"/>
+        <line x1="19" y1="-12" x2="10" y2="4" stroke="#93c5fd" stroke-width="0.9"/>`;
+    case 'battery-storage':
+      return `<rect x="-66" y="-38" width="132" height="52" fill="#ecfdf5"/>
+        <rect x="-66" y="5" width="132" height="9" fill="#94a3b8" opacity="0.45"/>
+        <rect x="-46" y="-14" width="38" height="19" rx="2.5" fill="#065f46" stroke="#10b981" stroke-width="1.4"/>
+        <rect x="-40" y="-9" width="7" height="9" rx="1" fill="#34d399"/>
+        <rect x="-30" y="-9" width="7" height="9" rx="1" fill="#34d399"/>
+        <rect x="-20" y="-9" width="7" height="9" rx="1" fill="#6ee7b7"/>
+        <rect x="4" y="-14" width="38" height="19" rx="2.5" fill="#065f46" stroke="#10b981" stroke-width="1.4"/>
+        <rect x="10" y="-9" width="7" height="9" rx="1" fill="#34d399"/>
+        <rect x="20" y="-9" width="7" height="9" rx="1" fill="#34d399"/>
+        <rect x="30" y="-9" width="7" height="9" rx="1" fill="#6ee7b7"/>
+        <path d="M-2,-28 L-8,-18 L-1,-18 L-5,-10 L6,-21 L-1,-21 Z" fill="#059669"/>`;
+    case 'pumped-hydro':
+      return `<rect x="-66" y="-38" width="132" height="52" fill="#ccfbf1"/>
+        <path d="M-66,14 L-44,-24 L-12,-24 L18,4 L48,-12 L66,14 Z" fill="#0f766e" opacity="0.78"/>
+        <rect x="-44" y="-24" width="30" height="7" rx="1.5" fill="#38bdf8"/>
+        <path d="M-22,-17 L8,4" stroke="#bae6fd" stroke-width="3" stroke-linecap="round"/>
+        <rect x="2" y="4" width="64" height="10" fill="#0284c7" opacity="0.82"/>`;
+    case 'hvdc-subsea':
+      return `<rect x="-66" y="-38" width="132" height="52" fill="#dbeafe"/>
+        <rect x="-66" y="-4" width="132" height="18" fill="#1d4ed8" opacity="0.28"/>
+        <rect x="-54" y="-18" width="22" height="16" rx="2" fill="#1e3a8a"/>
+        <rect x="32" y="-18" width="22" height="16" rx="2" fill="#1e3a8a"/>
+        <path d="M-32,-8 Q0,12 32,-8" fill="none" stroke="#f59e0b" stroke-width="3.2" stroke-linecap="round"/>
+        <path d="M-32,-4 Q0,16 32,-4" fill="none" stroke="#1d4ed8" stroke-width="2.4" stroke-dasharray="4 3" stroke-linecap="round"/>`;
+    case 'interconnector':
+      return `<rect x="-66" y="-38" width="132" height="52" fill="#e0e7ff"/>
+        <rect x="-66" y="-2" width="132" height="16" fill="#4338ca" opacity="0.24"/>
+        <rect x="-52" y="-18" width="18" height="18" rx="2" fill="#3730a3"/>
+        <rect x="34" y="-18" width="18" height="18" rx="2" fill="#3730a3"/>
+        <path d="M-32,-10 L32,-10" stroke="#4f46e5" stroke-width="2.6" stroke-dasharray="5 3"/>
+        <path d="M-12,-22 L12,-22 M7,-26 L12,-22 L7,-18 M-7,-26 L-12,-22 L-7,-18" fill="none" stroke="#3730a3" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>`;
+    case 'grid-400kv':
     case 'sector:grid':
       return `<rect x="-66" y="-38" width="132" height="52" fill="#fefce8"/>
-        <path d="M-30,8 L-22,-22 L-14,8 M-28,-12 L-16,-12 M-32,-4 L-12,-4" fill="none" stroke="#a16207" stroke-width="2"/>
-        <path d="M14,8 L22,-22 L30,8 M16,-12 L28,-12 M12,-4 L32,-4" fill="none" stroke="#a16207" stroke-width="2"/>
-        <path d="M-22,-16 Q0,-6 22,-16 M-22,-8 Q0,2 22,-8" fill="none" stroke="#ca8a04" stroke-width="1.8"/>`;
+        <path d="M-32,8 L-24,-24 L-16,8 M-31,-14 L-17,-14 M-34,-6 L-14,-6" fill="none" stroke="#a16207" stroke-width="2.2"/>
+        <path d="M16,8 L24,-24 L32,8 M17,-14 L31,-14 M14,-6 L34,-6" fill="none" stroke="#a16207" stroke-width="2.2"/>
+        <path d="M-24,-18 Q0,-7 24,-18 M-24,-9 Q0,2 24,-9" fill="none" stroke="#d97706" stroke-width="2"/>`;
     case 'sector:water':
       return `<rect x="-66" y="-38" width="132" height="52" fill="#e0f2fe"/>
         <path d="M-66,2 Q-44,-4 -22,2 T22,2 T66,2 L66,14 L-66,14 Z" fill="#0284c7" opacity="0.65"/>
@@ -203,7 +256,54 @@ function vignetteSvgInner(key: IllustrationKey): string {
 }
 
 const resolvedSpecs = resolveMapSpecs(programmes);
-const placedPills = layoutAtlasPills(resolvedSpecs);
+
+// Compute dynamic tight bounding viewBox for Energy layer first so label collision uses actual zoomed scale
+const countryViewBoxes = getCountryViewBoxMap();
+const transportSpecs = resolvedSpecs.filter((s) => (s.domain ?? 'transport') === 'transport');
+const energySpecs = resolvedSpecs.filter((s) => s.domain === 'energy');
+let energyPinScale = 1;
+if (energySpecs.length > 0) {
+  const xs: number[] = [];
+  const ys: number[] = [];
+  for (const s of energySpecs) {
+    xs.push(s.pinX);
+    ys.push(s.pinY);
+    for (const seg of s.corridors) {
+      for (const [lon, lat] of seg.points) {
+        const [px, py] = projectLonLat(lon, lat);
+        xs.push(px);
+        ys.push(py);
+      }
+    }
+  }
+  const minX = Math.max(0, Math.min(...xs) - 105);
+  const maxX = Math.min(MAP_VIEWBOX.width, Math.max(...xs) + 135);
+  const minY = Math.max(0, Math.min(...ys) - 45);
+  const maxY = Math.min(MAP_VIEWBOX.height, Math.max(...ys) + 45);
+  let w = maxX - minX;
+  let h = maxY - minY;
+  const aspect = MAP_VIEWBOX.width / MAP_VIEWBOX.height;
+  if (w / h > aspect) h = w / aspect;
+  else w = h * aspect;
+  if (w < MAP_VIEWBOX.width * 0.8) {
+    const cx = (minX + maxX) / 2;
+    const cy = (minY + maxY) / 2;
+    const vx = Math.max(0, Math.min(MAP_VIEWBOX.width - w, cx - w / 2));
+    const vy = Math.max(0, Math.min(MAP_VIEWBOX.height - h, cy - h / 2));
+    const sc = Math.round((w / MAP_VIEWBOX.width) * 1000) / 1000;
+    countryViewBoxes.__energyFit = {
+      viewBox: `${Math.round(vx)} ${Math.round(vy)} ${Math.round(w)} ${Math.round(h)}`,
+      scale: sc,
+    };
+    energyPinScale = Math.max(0.45, Math.min(0.88, sc * 1.05));
+  }
+}
+
+// Run label collision pass independently per domain at its actual rendered zoom scale
+const placedPills = new Map([
+  ...layoutAtlasPills(transportSpecs, 1),
+  ...layoutAtlasPills(energySpecs, energyPinScale),
+]);
 
 const mapItems = resolvedSpecs.map((spec) => {
   const prog = programmeBySlug.get(spec.slug);
@@ -215,16 +315,19 @@ const mapItems = resolvedSpecs.map((spec) => {
   const leader = pinLeaderPath(spec);
   const countryCodes = formatCountryCodes(prog.countries);
   const pill = placedPills.get(spec.slug) ?? { x: 26, y: -11, w: 110, h: 22, compactOnly: false };
+  const domain = getSectorDomain(prog.sector);
 
   return {
     spec,
     prog,
+    domain,
     workCount: progWorks.length,
     countryCodes,
     sectorLabel: SECTOR_LABELS[prog.sector] ?? prog.sector,
     statusLabel: STATUS_LABELS[prog.status] ?? prog.status,
     statusColor: statusColorMap[prog.status] ?? '#1d4ed8',
     budget: prog.budget?.amount ?? '—',
+    capacityLabel: prog.capacity_label ?? null,
     targetOpening: prog.target_opening ?? '—',
     topJourney: topJourney
       ? `${topJourney.route}: ${topJourney.before} → ${topJourney.after}`
@@ -239,7 +342,23 @@ const mapItems = resolvedSpecs.map((spec) => {
   };
 }).filter((item): item is NonNullable<typeof item> => item !== null);
 
-const defaultItem = mapItems[0] ?? null;
+const transportCount = mapItems.filter((i) => i.domain === 'transport').length;
+const energyCount = mapItems.filter((i) => i.domain === 'energy').length;
+const hasBothDomains = transportCount > 0 && energyCount > 0;
+const initialDomain = hasBothDomains ? 'transport' : 'all';
+
+// Country isolation dropdown options sorted by programme count desc
+const countryCounts = new Map<string, number>();
+for (const item of mapItems) {
+  for (const c of item.prog.countries) {
+    countryCounts.set(c, (countryCounts.get(c) ?? 0) + 1);
+  }
+}
+const countryOptions = [...countryCounts.entries()]
+  .sort((a, b) => b[1] - a[1] || (COUNTRY_LABELS[a[0]] ?? a[0]).localeCompare(COUNTRY_LABELS[b[0]] ?? b[0]))
+  .map(([code, count]) => ({ code, label: COUNTRY_LABELS[code] ?? code, count }));
+
+const defaultItem = mapItems.find((i) => initialDomain === 'all' || i.domain === initialDomain) ?? mapItems[0] ?? null;
 const mapAriaLabel = `Illustrated European infrastructure atlas covering ${mapItems.length} tracked megaproject programmes across ${trackedCountryKeys.size} countries`;
 
 const regionCounts = Object.fromEntries(
@@ -272,6 +391,8 @@ const inspectorPayload = Object.fromEntries(
     item.spec.slug,
     {
       slug: item.spec.slug,
+      domain: item.domain,
+      countries: item.prog.countries,
       name: item.prog.name,
       shortName: item.spec.shortName,
       subtitle: item.spec.subtitle,
@@ -280,7 +401,7 @@ const inspectorPayload = Object.fromEntries(
       countryCodes: item.countryCodes,
       statusLabel: item.statusLabel,
       statusColor: item.statusColor,
-      budget: item.budget,
+      budget: item.capacityLabel ? `${item.capacityLabel} · ${item.budget}` : item.budget,
       workCount: item.workCount,
       targetOpening: item.targetOpening,
       topJourney: item.topJourney,
@@ -294,40 +415,96 @@ const inspectorPayload = Object.fromEntries(
 <section class="atlas-section" aria-label="Geographic map of tracked European infrastructure programmes">
   <div class="atlas-toolbar">
     <div class="atlas-title-row">
-      <h2>European Corridor Atlas</h2>
-      <div class="atlas-region-bar" role="tablist" aria-label="Filter map by European region">
-        {ATLAS_REGIONS.map((r) => (
+      <h2>European Infrastructure Atlas</h2>
+
+      {hasBothDomains && (
+        <div class="domain-switcher" role="tablist" aria-label="Switch infrastructure layer">
           <button
             type="button"
-            class={`region-btn ${r.id === 'all' ? 'is-selected' : ''}`}
-            data-region-filter={r.id}
+            class={`domain-btn ${initialDomain === 'transport' ? 'is-selected' : ''}`}
+            data-domain-filter="transport"
             role="tab"
-            aria-selected={r.id === 'all' ? 'true' : 'false'}
+            aria-selected={initialDomain === 'transport' ? 'true' : 'false'}
           >
-            {r.label} <span class="region-count num">{regionCounts[r.id] ?? 0}</span>
+            Transport <span class="region-count num">{transportCount}</span>
           </button>
-        ))}
+          <button
+            type="button"
+            class={`domain-btn ${initialDomain === 'energy' ? 'is-selected' : ''}`}
+            data-domain-filter="energy"
+            role="tab"
+            aria-selected={initialDomain === 'energy' ? 'true' : 'false'}
+          >
+            Energy &amp; Grid <span class="region-count num">{energyCount}</span>
+          </button>
+          <button
+            type="button"
+            class={`domain-btn ${initialDomain === 'all' ? 'is-selected' : ''}`}
+            data-domain-filter="all"
+            role="tab"
+            aria-selected={initialDomain === 'all' ? 'true' : 'false'}
+          >
+            All <span class="region-count num">{mapItems.length}</span>
+          </button>
+        </div>
+      )}
+
+      <div class="atlas-country-isolate">
+        <select id="atlas-country-select" aria-label="Isolate and zoom to country">
+          <option value="all">All Europe ({mapItems.length})</option>
+          {countryOptions.map((c) => (
+            <option value={c.code}>{c.label} ({c.count})</option>
+          ))}
+        </select>
       </div>
     </div>
-    <div class="atlas-legend" aria-label="Map legend">
-      <span class="legend-item">
+
+    <div class="atlas-legend" id="atlas-legend" aria-label="Map legend">
+      <span class="legend-item" data-legend-mode="transport">
         <svg width="18" height="10" viewBox="0 0 20 10" aria-hidden="true">
           <line x1="1" y1="5" x2="19" y2="5" stroke="#1d4ed8" stroke-width="2.6" stroke-linecap="round" />
         </svg>
-        Surface / Corridor
+        Surface / HSL
       </span>
-      <span class="legend-item">
+      <span class="legend-item" data-legend-mode="transport">
         <svg width="18" height="10" viewBox="0 0 20 10" aria-hidden="true">
           <line x1="1" y1="5" x2="19" y2="5" stroke="#4f46e5" stroke-width="2.6" stroke-dasharray="4 3" stroke-linecap="round" />
         </svg>
         Tunnel / Crossing
       </span>
+      <span class="legend-item" data-legend-mode="energy" hidden>
+        <svg width="18" height="10" viewBox="0 0 20 10" aria-hidden="true">
+          <line x1="1" y1="5" x2="19" y2="5" stroke="#d97706" stroke-width="2.6" stroke-linecap="round" />
+        </svg>
+        400 kV Onshore
+      </span>
+      <span class="legend-item" data-legend-mode="energy" hidden>
+        <svg width="18" height="10" viewBox="0 0 20 10" aria-hidden="true">
+          <line x1="1" y1="5" x2="19" y2="5" stroke="#0284c7" stroke-width="2.6" stroke-dasharray="4 3" stroke-linecap="round" />
+        </svg>
+        Subsea HVDC / Interconnector
+      </span>
     </div>
   </div>
 
-  <div class="atlas-card" id="euro-atlas">
+  <div class="atlas-region-bar" id="atlas-region-bar" role="tablist" aria-label="Filter map by European region">
+    {ATLAS_REGIONS.map((r) => (
+      <button
+        type="button"
+        class={`region-btn ${r.id === 'all' ? 'is-selected' : ''}`}
+        data-region-filter={r.id}
+        role="tab"
+        aria-selected={r.id === 'all' ? 'true' : 'false'}
+      >
+        {r.label} <span class="region-count num" data-region-count={r.id}>{regionCounts[r.id] ?? 0}</span>
+      </button>
+    ))}
+  </div>
+
+  <div class="atlas-card" id="euro-atlas" data-domain={initialDomain} data-country="all">
     <div class="atlas-stage">
       <svg
+        id="atlas-svg"
         class="atlas-svg"
         viewBox={`0 0 ${MAP_VIEWBOX.width} ${MAP_VIEWBOX.height}`}
         role="img"
@@ -430,11 +607,13 @@ const inspectorPayload = Object.fromEntries(
 
         <!-- Layer 1: Geographic Corridors & City Anchors -->
         <g class="atlas-corridors">
-          {mapItems.map(({ spec, prog, leader }) => (
+          {mapItems.map(({ spec, prog, domain, leader }) => (
             <a
               href={`/programmes/${spec.slug}`}
-              class="map-programme-link map-corridor-group"
+              class={`map-programme-link map-corridor-group ${initialDomain !== 'all' && domain !== initialDomain ? 'layer-hidden' : ''}`}
               data-programme={spec.slug}
+              data-domain={domain}
+              data-countries={prog.countries.join(',')}
               data-region={spec.regionGroup}
               aria-label={`${prog.name} — ${spec.subtitle}`}
             >
@@ -462,6 +641,7 @@ const inspectorPayload = Object.fromEntries(
                       stroke-linecap="round"
                       stroke-linejoin="round"
                       opacity="0.92"
+                      vector-effect="non-scaling-stroke"
                     />
                     <path
                       d={d}
@@ -502,17 +682,20 @@ const inspectorPayload = Object.fromEntries(
 
         <!-- Layer 2: Compact Circular Illustrated Emblems + Smart Collapsible Pill Labels -->
         <g class="atlas-pins">
-          {mapItems.map(({ spec, prog, workCount, pill, vignetteMarkup }) => (
+          {mapItems.map(({ spec, prog, domain, workCount, pill, vignetteMarkup }) => (
             <a
               href={`/programmes/${spec.slug}`}
-              class="map-programme-link map-pin"
+              class={`map-programme-link map-pin ${initialDomain !== 'all' && domain !== initialDomain ? 'layer-hidden' : ''}`}
               data-programme={spec.slug}
+              data-domain={domain}
+              data-countries={prog.countries.join(',')}
               data-region={spec.regionGroup}
               aria-label={`${prog.name}: ${spec.subtitle} (${workCount} tracked works)`}
             >
               <title>{prog.name} — Click to open programme</title>
 
               <g transform={`translate(${spec.pinX}, ${spec.pinY})`} class="pin-inner">
+                <g class="pin-scaler">
                 <!-- Generous invisible touch/click target -->
                 <circle cx="0" cy="0" r="24" fill="transparent" />
 
@@ -550,6 +733,7 @@ const inspectorPayload = Object.fromEntries(
                   <text x={pill.x + 18.5} y={pill.y + 14.5} class="pill-text">
                     {spec.shortName}
                   </text>
+                </g>
                 </g>
               </g>
             </a>
@@ -619,22 +803,27 @@ const inspectorPayload = Object.fromEntries(
           )}
         </div>
         <div class="inspector-pills" role="list" aria-label="Tracked programmes">
-          {mapItems.map(({ spec, prog, workCount }) => {
-            const shortBudget = prog.budget?.amount
-              ? prog.budget.amount.split(/[;(]/)[0]!.trim()
-              : `${workCount} works`;
+          {mapItems.map(({ spec, prog, domain, workCount, capacityLabel }) => {
+            const shortMeta =
+              capacityLabel ??
+              (prog.budget?.amount
+                ? prog.budget.amount.split(/[;(]/)[0]!.trim()
+                : `${workCount} works`);
             return (
               <a
                 href={`/programmes/${spec.slug}`}
                 class="atlas-pill"
+                hidden={initialDomain !== 'all' && domain !== initialDomain}
                 data-programme={spec.slug}
+                data-domain={domain}
+                data-countries={prog.countries.join(',')}
                 data-region={spec.regionGroup}
                 data-dir-search={`${spec.shortName} ${prog.name} ${spec.subtitle}`.toLowerCase()}
                 style={`--pill-accent: ${spec.accent};`}
               >
                 <span class="pill-dot" aria-hidden="true"></span>
                 <span class="pill-label">{spec.shortName}</span>
-                <span class="pill-meta num">{shortBudget}</span>
+                <span class="pill-meta num">{shortMeta}</span>
               </a>
             );
           })}
@@ -644,9 +833,14 @@ const inspectorPayload = Object.fromEntries(
   </div>
 </section>
 
-<script define:vars={{ inspectorPayload }}>
+<script define:vars={{ inspectorPayload, countryViewBoxes, initialDomain }}>
   const atlas = document.getElementById('euro-atlas');
+  const atlasSvg = document.getElementById('atlas-svg');
   const regionBtns = document.querySelectorAll('[data-region-filter]');
+  const domainBtns = document.querySelectorAll('[data-domain-filter]');
+  const countrySelect = document.getElementById('atlas-country-select');
+  const regionBar = document.getElementById('atlas-region-bar');
+  const legendItems = document.querySelectorAll('[data-legend-mode]');
 
   if (atlas) {
     const activePanel = document.getElementById('inspector-active');
@@ -663,54 +857,172 @@ const inspectorPayload = Object.fromEntries(
     const isCoarsePointer = () => window.matchMedia('(hover: none) and (pointer: coarse)').matches;
     const isDesktopSplit = () => window.matchMedia('(min-width: 1040px)').matches;
     const slugs = Object.keys(inspectorPayload);
-    const defaultSlug = slugs[0] || null;
+    let activeDomain = initialDomain || 'all';
+    let activeCountry = 'all';
+    let activeRegion = 'all';
     let activeSlug = null;
     let pinnedSlug = null;
-    let activeRegion = 'all';
     let clearTimer = null;
 
-    // On mobile/tablet stacked layout, hide the active inspector until user taps an emblem
     if (!isDesktopSplit() && activePanel) {
       activePanel.hidden = true;
+    }
+
+    function matchesDomain(el) {
+      return activeDomain === 'all' || el.getAttribute('data-domain') === activeDomain;
+    }
+
+    function matchesCountry(el) {
+      if (activeCountry === 'all') return true;
+      return (el.getAttribute('data-countries') || '').split(',').includes(activeCountry);
+    }
+
+    function matchesRegion(el) {
+      if (activeCountry !== 'all') return true;
+      return activeRegion === 'all' || el.getAttribute('data-region') === activeRegion;
+    }
+
+    function updateViewBoxAndScale() {
+      if (!atlasSvg) return;
+      let target = countryViewBoxes.all;
+      if (activeCountry !== 'all' && countryViewBoxes[activeCountry]) {
+        target = countryViewBoxes[activeCountry];
+      } else if (activeDomain === 'energy' && countryViewBoxes.__energyFit) {
+        target = countryViewBoxes.__energyFit;
+      }
+      atlasSvg.setAttribute('viewBox', target.viewBox);
+      const pinScale = target.scale < 0.95 ? Math.max(0.42, Math.min(0.88, target.scale * 1.02)) : 1;
+      atlasSvg.style.setProperty('--map-zoom-scale', String(pinScale.toFixed(3)));
+      atlasSvg.querySelectorAll('.pin-scaler').forEach((g) => {
+        if (pinScale < 0.99) g.setAttribute('transform', `scale(${pinScale.toFixed(3)})`);
+        else g.removeAttribute('transform');
+      });
+    }
+
+    function updateLegend() {
+      legendItems.forEach((item) => {
+        const mode = item.getAttribute('data-legend-mode');
+        if (activeDomain === 'all') {
+          item.hidden = false;
+        } else {
+          item.hidden = mode !== activeDomain;
+        }
+      });
+    }
+
+    function updateRegionCounts() {
+      const counts = { all: 0, uk: 0, west: 0, 'alps-italy': 0, iberia: 0, north: 0 };
+      atlas.querySelectorAll('.atlas-pill').forEach((el) => {
+        if (!matchesDomain(el)) return;
+        counts.all++;
+        const r = el.getAttribute('data-region') || '';
+        if (r in counts) counts[r]++;
+      });
+      document.querySelectorAll('[data-region-count]').forEach((span) => {
+        const key = span.getAttribute('data-region-count') || 'all';
+        span.textContent = String(counts[key] ?? 0);
+      });
+      if (regionBar) {
+        regionBar.hidden = activeCountry !== 'all';
+      }
+    }
+
+    function getFirstVisibleSlug() {
+      for (const s of slugs) {
+        const item = inspectorPayload[s];
+        if (!item) continue;
+        const okDomain = activeDomain === 'all' || item.domain === activeDomain;
+        const okCountry = activeCountry === 'all' || (item.countries || []).includes(activeCountry);
+        if (okDomain && okCountry) return s;
+      }
+      return slugs[0] || null;
     }
 
     function filterDirectory() {
       const q = (dirSearch ? dirSearch.value : '').trim().toLowerCase();
       atlas.querySelectorAll('.atlas-pill').forEach((el) => {
-        const matchRegion = activeRegion === 'all' || el.getAttribute('data-region') === activeRegion;
-        const matchQ = !q || (el.getAttribute('data-dir-search') || '').includes(q);
-        el.hidden = !(matchRegion && matchQ);
+        const ok =
+          matchesDomain(el) &&
+          matchesCountry(el) &&
+          matchesRegion(el) &&
+          (!q || (el.getAttribute('data-dir-search') || '').includes(q));
+        el.hidden = !ok;
       });
     }
 
-    function applyRegion(region) {
-      activeRegion = region;
-      atlas.dataset.region = region;
-      regionBtns.forEach((btn) => {
-        const sel = btn.getAttribute('data-region-filter') === region;
+    function applyMapFilters(syncTable = false) {
+      atlas.dataset.domain = activeDomain;
+      atlas.dataset.country = activeCountry;
+      atlas.dataset.region = activeRegion;
+
+      domainBtns.forEach((btn) => {
+        const sel = btn.getAttribute('data-domain-filter') === activeDomain;
         btn.classList.toggle('is-selected', sel);
         btn.setAttribute('aria-selected', sel ? 'true' : 'false');
       });
 
-      atlas.querySelectorAll('[data-region]').forEach((el) => {
-        if (el.classList.contains('atlas-pill')) return;
-        const match = region === 'all' || el.getAttribute('data-region') === region;
-        el.classList.toggle('region-dimmed', !match);
+      regionBtns.forEach((btn) => {
+        const sel = btn.getAttribute('data-region-filter') === activeRegion;
+        btn.classList.toggle('is-selected', sel);
+        btn.setAttribute('aria-selected', sel ? 'true' : 'false');
       });
+
+      if (countrySelect && countrySelect.value !== activeCountry) {
+        countrySelect.value = activeCountry;
+      }
+
+      atlas.querySelectorAll('.map-programme-link').forEach((el) => {
+        const visibleInLayer = matchesDomain(el) && matchesCountry(el);
+        el.classList.toggle('layer-hidden', !visibleInLayer);
+        el.classList.toggle('region-dimmed', visibleInLayer && !matchesRegion(el));
+      });
+
+      updateLegend();
+      updateRegionCounts();
+      updateViewBoxAndScale();
       filterDirectory();
+
+      if (isDesktopSplit()) {
+        renderInspector(getFirstVisibleSlug());
+      } else if (pinnedSlug) {
+        pinnedSlug = null;
+        renderInspector(null);
+      }
+
+      if (syncTable) {
+        window.dispatchEvent(
+          new CustomEvent('atlas-filter-change', {
+            detail: { domain: activeDomain, country: activeCountry },
+          })
+        );
+      }
     }
+
+    domainBtns.forEach((btn) => {
+      btn.addEventListener('click', () => {
+        activeDomain = btn.getAttribute('data-domain-filter') || 'all';
+        activeRegion = 'all';
+        applyMapFilters(true);
+      });
+    });
+
+    countrySelect?.addEventListener('change', () => {
+      activeCountry = countrySelect.value || 'all';
+      activeRegion = 'all';
+      applyMapFilters(true);
+    });
 
     regionBtns.forEach((btn) => {
       btn.addEventListener('click', () => {
-        const r = btn.getAttribute('data-region-filter') || 'all';
-        applyRegion(r);
+        activeRegion = btn.getAttribute('data-region-filter') || 'all';
+        applyMapFilters(false);
       });
     });
 
     dirSearch?.addEventListener('input', filterDirectory);
 
     function renderInspector(slug) {
-      const displaySlug = slug || (isDesktopSplit() ? defaultSlug : null);
+      const displaySlug = slug || (isDesktopSplit() ? getFirstVisibleSlug() : null);
       if (!displaySlug || !inspectorPayload[displaySlug]) {
         if (activePanel) activePanel.hidden = true;
         return;
@@ -732,7 +1044,7 @@ const inspectorPayload = Object.fromEntries(
       if (inspJourney) {
         inspJourney.textContent = d.topJourney
           ? `Key impact — ${d.topJourney}`
-          : `Target opening: ${d.targetOpening}`;
+          : `Target delivery: ${d.targetOpening}`;
       }
       if (inspWorks) {
         inspWorks.innerHTML = '';
@@ -818,6 +1130,18 @@ const inspectorPayload = Object.fromEntries(
       });
       row.addEventListener('mouseleave', scheduleClear);
     });
+
+    // Restore URL ?domain= or ?country= into the Atlas on initial load
+    const urlParams = new URLSearchParams(window.location.search);
+    const urlDomain = urlParams.get('domain');
+    const urlCountry = urlParams.get('country');
+    if (urlDomain === 'transport' || urlDomain === 'energy' || urlDomain === 'all') {
+      activeDomain = urlDomain;
+    }
+    if (urlCountry && countrySelect && Array.from(countrySelect.options).some((o) => o.value === urlCountry)) {
+      activeCountry = urlCountry;
+    }
+    applyMapFilters(false);
   }
 </script>
 
@@ -852,6 +1176,51 @@ const inspectorPayload = Object.fromEntries(
     white-space: nowrap;
   }
 
+  .domain-switcher {
+    display: inline-flex;
+    border: 1px solid var(--border-strong);
+    border-radius: 8px;
+    overflow: hidden;
+    background: var(--surface);
+  }
+
+  .domain-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.3rem;
+    border: none;
+    background: transparent;
+    padding: 0.28rem 0.68rem;
+    font-size: 0.78rem;
+    font-weight: 600;
+    color: var(--text-muted);
+    cursor: pointer;
+    white-space: nowrap;
+    transition: background 0.14s ease, color 0.14s ease;
+  }
+
+  .domain-btn:hover {
+    color: var(--text);
+    background: #f3f4f6;
+  }
+
+  .domain-btn.is-selected {
+    background: #1e3a8a;
+    color: #ffffff;
+  }
+
+  .atlas-country-isolate select {
+    background: var(--surface);
+    border: 1px solid var(--border-strong);
+    border-radius: 8px;
+    padding: 0.26rem 0.6rem;
+    font-size: 0.78rem;
+    font-weight: 600;
+    color: var(--text);
+    max-width: 100%;
+    cursor: pointer;
+  }
+
   .atlas-legend {
     display: flex;
     flex-wrap: wrap;
@@ -868,12 +1237,18 @@ const inspectorPayload = Object.fromEntries(
     white-space: nowrap;
   }
 
+  .legend-item[hidden],
+  .atlas-region-bar[hidden] {
+    display: none;
+  }
+
   /* Region filter bar */
   .atlas-region-bar {
     display: flex;
     flex-wrap: wrap;
     gap: 0.34rem;
     min-width: 0;
+    margin-bottom: 0.55rem;
   }
 
   .region-btn {
@@ -962,13 +1337,17 @@ const inspectorPayload = Object.fromEntries(
   }
 
   .city-label {
-    font-size: 8.8px;
+    font-size: calc(8.8px * var(--map-zoom-scale, 1));
     font-weight: 600;
     fill: #334155;
     paint-order: stroke;
     stroke: rgba(255, 255, 255, 0.94);
-    stroke-width: 2.8px;
+    stroke-width: calc(2.8px * var(--map-zoom-scale, 1));
     stroke-linejoin: round;
+  }
+
+  .corridor-stroke {
+    vector-effect: non-scaling-stroke;
   }
 
   .pill-text {
@@ -996,6 +1375,10 @@ const inspectorPayload = Object.fromEntries(
 
   .map-programme-link:focus {
     outline: none;
+  }
+
+  .map-programme-link.layer-hidden {
+    display: none;
   }
 
   .map-programme-link.region-dimmed {

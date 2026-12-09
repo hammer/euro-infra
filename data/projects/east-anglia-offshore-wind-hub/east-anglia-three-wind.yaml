@@ -1,0 +1,40 @@
+name: East Anglia Three Offshore Wind Farm (1.4 GW)
+slug: east-anglia-three-wind
+programme: east-anglia-offshore-wind-hub
+country: uk
+type: offshore-wind
+status: under-construction
+location: Southern North Sea (~69 km off Suffolk coast; grid at Bramford), UK
+contractor: ScottishPower Renewables (Siemens Gamesa 14.7 MW turbines, Siemens Energy / Aker HVDC, Seaway7)
+date: '2026-03-01'
+target_window: 2026–2028
+flagship: true
+rank: 1
+sources:
+- label: ScottishPower Renewables — East Anglia Three
+  url: https://www.scottishpowerrenewables.com/pages/east_anglia_three.aspx
+specs:
+  capacity_mw: 1400
+  cost: ~£4.0B
+  key_metrics:
+  - label: Turbines
+    value: 95 × Siemens Gamesa SG 14-236 DD (14.7 MW) turbines
+  - label: Transmission
+    value: 147 km subsea + 37 km onshore HVDC cable to Bramford substation
+milestones:
+- date: 2025–2026
+  label: Offshore monopile foundation installation & HVDC converter station buildout
+  status: in-progress
+- date: 2027–2028
+  label: Turbine commissioning & full 1.4 GW operation
+  status: upcoming
+description: <p><strong>East Anglia Three</strong> (1.4 GW) is Iberdrola's largest UK offshore wind build,
+  installing 95 Siemens Gamesa 14.7 MW turbines and an HVDC export link into Suffolk's Bramford 400 kV
+  node.</p>
+tags:
+- flagship
+- offshore-wind
+- hvdc
+- uk
+related:
+- east-anglia-two-wind

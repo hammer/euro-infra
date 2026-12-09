@@ -1,0 +1,87 @@
+name: North of Scotland 400 kV & Island HVDC Backbone (SSEN Pathway to 2030)
+slug: uk-north-scotland-400kv-backbone
+url: https://www.ssen-transmission.co.uk/projects/2030-projects/
+country: uk
+region: uk-ireland
+sector: grid
+status: under-construction
+sponsor: Ofgem (ASTI Framework)
+operator: SSEN Transmission (Scottish Hydro Electric Transmission)
+announced: 2022-12
+construction_start: 2025-01
+target_opening: 2030–2032
+capacity_mw: 3800
+capacity_label: 3.8 GW Subsea HVDC + 400 kV Ring
+budget:
+  amount: £10B+ (SSEN Pathway to 2030 ASTI portfolio)
+  currency: GBP
+  price_base: Nominal / ASTI capital investment envelope
+  date: 2026-05
+  note: 'Covers SSEN Transmission''s ASTI portfolio: Spittal–Peterhead 2 GW HVDC, Western Isles 1.8 GW
+    HVDC, Beauly–Peterhead 400 kV, Spittal–Loch Buidhe–Beauly 400 kV, and Kintore–Tealing 400 kV.'
+map:
+  lon: -4.2
+  lat: 58.35
+  short_name: N. Scotland Grid
+  subtitle: SSEN 400 kV & Island HVDC
+  accent: '#0e7490'
+  label_side: left
+  illustration: grid-400kv
+  corridors:
+  - points:
+    - - -6.38
+      - 58.21
+    - - -4.46
+      - 57.48
+    tunnel: true
+  - points:
+    - - -3.42
+      - 58.48
+    - - -2.1
+      - 58.15
+    - - -1.78
+      - 57.51
+    tunnel: true
+  - points:
+    - - -3.42
+      - 58.48
+    - - -4.33
+      - 57.93
+    - - -4.46
+      - 57.48
+    - - -2.98
+      - 57.52
+    - - -1.78
+      - 57.51
+    tunnel: false
+  - points:
+    - - -2.35
+      - 57.23
+    - - -2.95
+      - 56.55
+    tunnel: false
+description: <p>The <strong>North of Scotland 400 kV &amp; Island HVDC Backbone</strong> (SSEN Transmission's
+  <strong>Pathway to 2030</strong> ASTI programme) is the largest grid expansion in the Scottish Highlands
+  since the post-war hydro era. Designed to unlock massive ScotWind, Caithness, and Outer Hebrides renewable
+  generation and funnel power into Peterhead's EGL2/EGL3 subsea superhighways, it upgrades the Highland
+  spine from 275 kV to <strong>400 kV</strong> while adding two subsea HVDC links.</p><p>Core ASTI components
+  include the <strong>2 GW Spittal&ndash;Peterhead subsea HVDC link</strong>, the <strong>1.8 GW Western
+  Isles (Arnish&ndash;Beauly) HVDC link</strong>, and new 400 kV overhead corridors across <strong>Beauly&ndash;Peterhead</strong>,
+  <strong>Spittal&ndash;Loch Buidhe&ndash;Beauly</strong>, and <strong>Kintore&ndash;Tealing</strong>
+  &mdash; all backed by Ofgem Early Construction Funding by May 2026.</p>
+news:
+- title: Ofgem Completes ASTI Early Construction Funding Approvals Across SSEN North of Scotland Portfolio
+  url: https://www.ofgem.gov.uk/press-release/great-britain-gains-edge-race-secure-sought-after-components-ofgem-greenlight-early-construction-funding-key-energy-projects
+  source: Ofgem
+  date: '2026-05-15'
+- title: SSEN Transmission Pathway to 2030 Programme Portal
+  url: https://www.ssen-transmission.co.uk/projects/2030-projects/
+  source: SSEN Transmission
+  date: '2026-03-01'
+tags:
+- grid
+- asti
+- hvdc
+- 400kv
+- scotland
+- uk

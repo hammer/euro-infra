@@ -1,0 +1,32 @@
+name: Gate Burton Energy Park (500–531 MW + BESS — EDF)
+slug: gate-burton-energy-park
+programme: east-midlands-giga-solar-cluster
+country: uk
+type: solar
+status: planned
+location: West Lindsey (Lincolnshire), UK
+contractor: EDF Power Solutions (acquired from Low Carbon Jul 2025)
+date: '2026-03-01'
+target_window: 2026–2028
+flagship: false
+rank: 5
+sources:
+- label: EDF Power Solutions UK
+  url: https://www.edf-powersolutions.uk/
+specs:
+  capacity_mw: 531
+  storage_mwh: 500
+milestones:
+- date: 2026-03
+  label: Development Consent Order (DCO) granted / key post-consent milestone
+  status: completed
+- date: 2026–2028
+  label: Construction mobilization, 400 kV substation tie-in & commissioning
+  status: upcoming
+description: '<p><strong>Gate Burton Energy Park (500–531 MW + BESS — EDF)</strong>: Granted DCO in July
+  2024 and acquired by EDF Power Solutions in July 2025; advancing pre-construction discharge into Cottam
+  400 kV substation.</p>'
+tags:
+- solar
+- nsip
+- uk

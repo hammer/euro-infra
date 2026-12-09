@@ -1,0 +1,36 @@
+name: Rosefield Solar Farm (500 MW Solar + BESS)
+slug: rosefield-solar-farm
+programme: east-south-midlands-solar-nsips
+country: uk
+type: solar
+status: planned
+location: Near Little Horwood & East Claydon (Buckinghamshire), UK
+contractor: Rosefield Solar Farm Ltd
+date: '2026-07-01'
+target_window: 2029–2031
+flagship: true
+rank: 2
+sources:
+- label: Rosefield Solar Farm Official Portal
+  url: https://rosefieldsolarfarm.co.uk/
+specs:
+  capacity_mw: 500
+milestones:
+- date: 2025-10
+  label: DCO application accepted for examination by Planning Inspectorate
+  status: completed
+- date: '2026'
+  label: Planning Inspectorate Examination completed; awaiting Secretary of State decision
+  status: in-progress
+- date: 2029–2031
+  label: Target construction & grid connection at East Claydon 400 kV substation
+  status: upcoming
+description: <p><strong>Rosefield Solar Farm</strong> (~500 MW + BESS) in Buckinghamshire connects into
+  National Grid's East Claydon 400 kV substation and progressed through DCO Examination during 2026.</p>
+tags:
+- solar
+- nsip
+- uk
+related:
+- sunnica-energy-farm
+- botley-west-solar-refused

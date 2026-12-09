@@ -1,0 +1,35 @@
+name: Hornsea 4 Offshore Wind (2.4–2.6 GW — Paused / Reconfiguring)
+slug: hornsea-4-reconfiguration
+programme: hornsea-offshore-wind-zone
+country: uk
+type: offshore-wind
+status: deferred
+location: North Sea (~69 km off East Riding of Yorkshire), UK
+contractor: Ørsted
+date: '2025-05-07'
+target_window: Deferred / Reconfiguring (post-2030)
+rank: 2
+sources:
+- label: Hornsea Wind Farm Status & History (Wikipedia)
+  url: https://en.wikipedia.org/wiki/Hornsea_Wind_Farm
+specs:
+  capacity_mw: 2400
+  key_metrics:
+  - label: Status Note
+    value: AR6 CfD discontinued May 2025 due to supply-chain inflation; DCO & seabed rights retained
+milestones:
+- date: 2024-09
+  label: Awarded 2.4 GW AR6 CfD contract
+  status: completed
+- date: '2025-05-07'
+  label: Ørsted halts AR6 project spend and enters value-engineering reconfiguration
+  status: deferred
+description: <p><strong>Hornsea 4</strong> (consented up to 2.6 GW; 2.4 GW AR6 bid) was paused by Ørsted
+  in May 2025 after supply-chain cost escalation and financing rates undermined project returns. Ørsted
+  retains the DCO, grid agreement, and seabed lease while evaluating a reconfigured future re-bid.</p>
+tags:
+- offshore-wind
+- deferred
+- uk
+related:
+- hornsea-3-offshore-wind

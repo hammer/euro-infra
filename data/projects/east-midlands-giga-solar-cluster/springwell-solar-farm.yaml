@@ -1,0 +1,30 @@
+name: Springwell Solar Farm (800 MW — EDF / Luminous)
+slug: springwell-solar-farm
+programme: east-midlands-giga-solar-cluster
+country: uk
+type: solar
+status: planned
+location: Between Lincoln & Sleaford (Lincolnshire), UK
+contractor: EDF Power Solutions & Luminous Energy
+date: '2026-11-18'
+target_window: 2027–2029
+flagship: true
+rank: 2
+sources:
+- label: Springwell Solar Farm Official Site
+  url: https://www.springwellsolarfarm.co.uk/
+specs:
+  capacity_mw: 800
+milestones:
+- date: 2026-11
+  label: Development Consent Order (DCO) granted / key post-consent milestone
+  status: completed
+- date: 2027–2029
+  label: Construction mobilization, 400 kV substation tie-in & commissioning
+  status: upcoming
+description: '<p><strong>Springwell Solar Farm (800 MW — EDF / Luminous)</strong>: Granted DCO on 8 April
+  2026 (High Court judicial review permission refused Nov 2026); connects into new Navenby 400 kV substation.</p>'
+tags:
+- solar
+- nsip
+- uk

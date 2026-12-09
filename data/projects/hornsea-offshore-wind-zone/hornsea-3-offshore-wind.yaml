@@ -1,0 +1,45 @@
+name: Hornsea 3 Offshore Wind Farm (2.9 GW)
+slug: hornsea-3-offshore-wind
+programme: hornsea-offshore-wind-zone
+country: uk
+type: offshore-wind
+status: under-construction
+location: North Sea (~160 km off Yorkshire / 120 km off Norfolk), UK
+contractor: Ørsted (Siemens Gamesa turbines, Hitachi Energy HVDC, NKT & Hellenic Cables)
+date: '2026-10-15'
+target_window: Late 2027
+flagship: true
+rank: 1
+sources:
+- label: Hornsea 3 Official Project Portal
+  url: https://hornseaproject3.co.uk/
+- label: Hornsea Wind Farm (Wikipedia)
+  url: https://en.wikipedia.org/wiki/Hornsea_Wind_Farm
+specs:
+  capacity_mw: 2900
+  cost: £8.0B–£8.5B (incl. £3.5B OFTO)
+  key_metrics:
+  - label: Turbines
+    value: ~197 × Siemens Gamesa SG 14-236 DD turbines
+  - label: Grid Connection
+    value: HVDC export to Norwich Main 400 kV substation
+milestones:
+- date: 2023-12
+  label: Ørsted Final Investment Decision (FID)
+  status: completed
+- date: 2024–2027
+  label: Onshore converter station in Norfolk, monopiles, and offshore installation
+  status: in-progress
+- date: 2027-12
+  label: Target commercial operation
+  status: upcoming
+description: <p><strong>Hornsea 3</strong> is a 2.9 GW single-phase offshore wind megaproject under active
+  construction by Ørsted, generating enough clean electricity for over 3.3 million UK homes once commissioned
+  in late 2027.</p>
+tags:
+- flagship
+- offshore-wind
+- hvdc
+- uk
+related:
+- hornsea-4-reconfiguration

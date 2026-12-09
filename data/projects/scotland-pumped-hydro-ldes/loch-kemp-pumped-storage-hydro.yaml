@@ -1,0 +1,40 @@
+name: Loch Kemp Pumped Storage Hydro (660 MW — Statera Energy)
+slug: loch-kemp-pumped-storage-hydro
+programme: scotland-pumped-hydro-ldes
+country: uk
+type: pumped-hydro
+status: planned
+location: Loch Ness & Loch Kemp (Inverness-shire, Highlands), Scotland, UK
+contractor: Statera Energy
+date: '2026-12-01'
+target_window: 2031–2034
+rank: 3
+sources:
+- label: Loch Kemp Storage Official Portal (Statera Energy)
+  url: https://lochkempstorage.co.uk/
+- label: Statera Energy
+  url: https://stateraenergy.co.uk/
+specs:
+  capacity_mw: 660
+  storage_mwh: 9000
+  key_metrics:
+  - label: Regulatory Approval
+    value: Approved in Ofgem LDES Cap & Floor Window 1 Final Determinations (Dec 2026)
+milestones:
+- date: 2026-12
+  label: Cleared in Ofgem LDES Cap & Floor Final Determinations
+  status: completed
+- date: 2027–2034
+  label: FID, hydro civils above Loch Ness, and commissioning
+  status: upcoming
+description: <p><strong>Loch Kemp Storage</strong> (660 MW, Statera Energy) pairs Loch Kemp as an upper
+  reservoir with Loch Ness below, forming the third Highland pumped hydro flagship backed by Ofgem's December
+  2026 LDES Cap &amp; Floor determinations.</p>
+tags:
+- pumped-hydro
+- ldes
+- scotland
+- uk
+related:
+- coire-glas-pumped-storage-hydro
+- earba-pumped-storage-hydro

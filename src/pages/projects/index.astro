@@ -9,6 +9,7 @@ import {
   TYPE_LABELS,
   TYPE_GROUPS,
   STATUS_LABELS,
+  formatCapacity,
   formatCountries,
 } from '../../utils';
 
@@ -104,6 +105,7 @@ const statuses = [...new Set(projects.map((p) => p.status))].sort();
               <a href={`/projects/${w.primaryProgramme}/${w.slug}`} class="work-link">{w.name}</a>
               <div class="muted work-sub">
                 <a href={`/programmes/${w.primaryProgramme}`}>{prog?.name ?? w.primaryProgramme}</a>
+                {w.specs?.capacity_mw || w.specs?.storage_mwh ? ` · ${formatCapacity(w.specs.capacity_mw, w.specs.storage_mwh)}` : ''}
                 {w.specs?.length_km ? ` · ${w.specs.length_km} km` : ''}
                 {w.specs?.cost ? ` · ${w.specs.cost}` : ''}
               </div>

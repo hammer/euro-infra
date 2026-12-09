@@ -9,7 +9,9 @@ import {
   COUNTRY_LABELS,
   SECTOR_LABELS,
   STATUS_LABELS,
+  formatCapacity,
   formatCountries,
+  getSectorDomain,
   parseBudgetBillions,
 } from '../utils';
 
@@ -94,6 +96,11 @@ const progNameMap = new Map(programmes.map((p) => [p.slug, p.name]));
     <summary><span id="prog-filter-summary">Filters &amp; Search</span></summary>
     <div class="filter-bar">
       <input type="search" id="prog-search" placeholder="Filter programmes by name, country, operator, tag…" />
+      <select id="prog-domain" aria-label="Filter by domain">
+        <option value="">All domains</option>
+        <option value="transport">Transport</option>
+        <option value="energy">Energy &amp; Grid</option>
+      </select>
       {progCountries.length > 1 && (
         <select id="prog-country" aria-label="Filter by country">
           <option value="">All countries</option>
@@ -124,7 +131,7 @@ const progNameMap = new Map(programmes.map((p) => [p.slug, p.name]));
         <th class="col-hide-sm sortable col-prog-sector" data-sort="sector">Sector</th>
         <th class="col-hide-sm sortable col-prog-status" data-sort="status">Status</th>
         <th class="sortable col-prog-budget" data-sort="budget">Budget</th>
-        <th class="col-hide-md sortable col-prog-len" data-sort="length">Corridor</th>
+        <th class="col-hide-md sortable col-prog-len" data-sort="length">Scale</th>
         <th class="col-hide-sm sortable col-prog-works" data-sort="works">Works</th>
         <th class="col-hide-md col-prog-open">Target Opening</th>
       </tr>
@@ -133,9 +140,14 @@ const progNameMap = new Map(programmes.map((p) => [p.slug, p.name]));
       {programmes.map((p) => {
         const count = projects.filter((pr) => pr.programmeSlugs.includes(p.slug)).length;
         const countryText = formatCountries(p.countries);
+        const domain = getSectorDomain(p.sector);
+        const scaleText =
+          p.capacity_label ??
+          (p.capacity_mw ? formatCapacity(p.capacity_mw, p.storage_mwh) : p.length_km ? `${p.length_km} km` : '—');
         return (
           <tr
             data-slug={p.slug}
+            data-domain={domain}
             data-name={p.name.toLowerCase()}
             data-country={countryText.toLowerCase()}
             data-countries={p.countries.join(',')}
@@ -143,9 +155,9 @@ const progNameMap = new Map(programmes.map((p) => [p.slug, p.name]));
             data-sector={p.sector}
             data-status={p.status}
             data-budget={parseBudgetBillions(p.budget?.amount)}
-            data-length={p.length_km ?? 0}
+            data-length={p.capacity_mw ?? p.length_km ?? 0}
             data-works={count}
-            data-search={`${p.name} ${countryText} ${p.countries.join(' ')} ${p.sector} ${p.operator ?? ''} ${p.sponsor ?? ''} ${p.target_opening ?? ''} ${(p.tags ?? []).join(' ')}`.toLowerCase()}
+            data-search={`${p.name} ${countryText} ${p.countries.join(' ')} ${p.sector} ${domain} ${p.capacity_label ?? ''} ${p.operator ?? ''} ${p.sponsor ?? ''} ${p.target_opening ?? ''} ${(p.tags ?? []).join(' ')}`.toLowerCase()}
           >
             <td>
               <a href={`/programmes/${p.slug}`} class="row-title">{p.name}</a>
@@ -153,7 +165,7 @@ const progNameMap = new Map(programmes.map((p) => [p.slug, p.name]));
               <div class="mobile-meta">
                 <StatusBadge status={p.status} />
                 <span>{countryText}</span>
-                <span>{count} works</span>
+                <span>{scaleText !== '—' ? scaleText : `${count} works`}</span>
               </div>
             </td>
             <td class="col-hide-sm"><CountryBadges countries={p.countries} compact showCrossBorder /></td>
@@ -163,7 +175,7 @@ const progNameMap = new Map(programmes.map((p) => [p.slug, p.name]));
               <strong>{p.budget?.amount ?? '—'}</strong>
               {p.budget?.price_base && <div class="muted" style="font-size:0.74rem;">{p.budget.price_base}</div>}
             </td>
-            <td class="col-hide-md num">{p.length_km ? `${p.length_km} km` : '—'}</td>
+            <td class="col-hide-md num">{scaleText}</td>
             <td class="col-hide-sm num">{count}</td>
             <td class="col-hide-md">{p.target_opening ?? '—'}</td>
           </tr>
@@ -224,7 +236,11 @@ const progNameMap = new Map(programmes.map((p) => [p.slug, p.name]));
             <td><StatusBadge status={w.status} /></td>
             <td class="col-hide-sm">{w.target_window ?? '—'}</td>
             <td class="col-hide-md num">
-              {w.specs?.length_km ? `${w.specs.length_km} km` : w.specs?.cost ?? (w.specs?.platforms ? `${w.specs.platforms} platforms` : '—')}
+              {w.specs?.capacity_mw || w.specs?.storage_mwh
+                ? formatCapacity(w.specs.capacity_mw, w.specs.storage_mwh)
+                : w.specs?.length_km
+                  ? `${w.specs.length_km} km`
+                  : w.specs?.cost ?? (w.specs?.platforms ? `${w.specs.platforms} platforms` : '—')}
             </td>
           </tr>
         );
@@ -404,6 +420,7 @@ const progNameMap = new Map(programmes.map((p) => [p.slug, p.name]));
     tableId: 'programmes-table',
     searchInputId: 'prog-search',
     filters: [
+      { elementId: 'prog-domain', param: 'domain', dataAttr: 'domain', mode: 'exact' },
       { elementId: 'prog-country', param: 'country', dataAttr: 'countries', mode: 'country' },
       { elementId: 'prog-sector', param: 'sector', dataAttr: 'sector', mode: 'exact' },
       { elementId: 'prog-status', param: 'status', dataAttr: 'status', mode: 'exact' },
@@ -413,5 +430,20 @@ const progNameMap = new Map(programmes.map((p) => [p.slug, p.name]));
     resetBtnId: 'prog-reset',
     disclosureId: 'prog-filter-disclosure',
     disclosureLabelId: 'prog-filter-summary',
+  });
+
+  // Sync Atlas domain / country isolation clicks with Tracked Programmes table
+  window.addEventListener('atlas-filter-change', (e) => {
+    const detail = (e as CustomEvent<{ domain: string; country: string }>).detail;
+    const domainSel = document.getElementById('prog-domain') as HTMLSelectElement | null;
+    const countrySel = document.getElementById('prog-country') as HTMLSelectElement | null;
+    if (domainSel) {
+      domainSel.value = detail.domain === 'all' ? '' : detail.domain;
+      domainSel.dispatchEvent(new Event('change'));
+    }
+    if (countrySel) {
+      countrySel.value = detail.country === 'all' ? '' : detail.country;
+      countrySel.dispatchEvent(new Event('change'));
+    }
   });
 </script>

@@ -1,0 +1,42 @@
+name: Bicker Fen 1 & 2 Battery Storage (1.2 GW / 2.4 GWh — Fidra Energy)
+slug: bicker-fen-bess-fidra
+programme: uk-gigawatt-bess-england
+country: uk
+type: battery-storage
+status: planned
+location: Bicker Fen (near Boston, Lincolnshire), United Kingdom
+contractor: Fidra Energy (EIG)
+date: '2026-06-01'
+target_window: 2028–2030
+flagship: true
+rank: 3
+sources:
+- label: Fidra Energy — Our Projects
+  url: https://fidraenergy.com/our-projects/
+- label: Fidra Energy Home
+  url: https://fidraenergy.com/
+specs:
+  capacity_mw: 1200
+  storage_mwh: 2400
+  key_metrics:
+  - label: Grid Node
+    value: Direct 400 kV connection at Bicker Fen (Viking Link & North Sea wind landing zone)
+milestones:
+- date: '2026'
+  label: Planning consent milestones & grid connection progression following Thorpe Marsh model
+  status: in-progress
+- date: 2028–2030
+  label: Target phased construction and 1.2 GW / 2.4 GWh commissioning
+  status: upcoming
+description: <p><strong>Bicker Fen 1 &amp; 2</strong> (1.2 GW / 2.4 GWh) is Fidra Energy's second gigawatt-scale
+  UK battery super-site, positioned right beside Lincolnshire's strategic 400 kV Bicker Fen substation
+  (where the Viking Link interconnector and major North Sea wind / solar feeds converge).</p>
+tags:
+- flagship
+- battery-storage
+- bess
+- lincolnshire
+- uk
+related:
+- thorpe-marsh-bess-fidra
+- trafford-bess-carlton-power

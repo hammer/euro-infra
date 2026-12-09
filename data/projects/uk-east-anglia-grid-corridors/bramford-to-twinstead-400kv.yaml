@@ -1,0 +1,38 @@
+name: Bramford to Twinstead 400 kV Reinforcement
+slug: bramford-to-twinstead-400kv
+programme: uk-east-anglia-grid-corridors
+country: uk
+type: substation-ohl
+status: under-construction
+location: Bramford (Suffolk) to Twinstead Tee (Essex), United Kingdom
+contractor: National Grid Electricity Transmission & Balfour Beatty
+date: '2026-05-15'
+target_window: '2028'
+rank: 3
+sources:
+- label: Ofgem ASTI Portfolio Release
+  url: https://www.ofgem.gov.uk/press-release/great-britain-gains-edge-race-secure-sought-after-components-ofgem-greenlight-early-construction-funding-key-energy-projects
+specs:
+  length_km: 29
+  cost: ~£400M+
+  key_metrics:
+  - label: Undergrounding
+    value: 11 km undergrounded across Dedham Vale & Stour Valley AONB
+milestones:
+- date: 2024-09
+  label: Development Consent Order (DCO) granted by DESNZ
+  status: completed
+- date: 2025–2028
+  label: Construction of 29 km 400 kV reinforcement and grid supply point
+  status: in-progress
+description: <p><strong>Bramford to Twinstead</strong> is a consented 29 km 400 kV reinforcement across
+  Suffolk and Essex — including 11 km of underground cabling through sensitive valleys — strengthening
+  East Anglia's onshore export capacity ahead of Norwich–Tilbury and Sea Link.</p>
+tags:
+- 400kv
+- asti
+- east-anglia
+- uk
+related:
+- norwich-to-tilbury-400kv
+- sea-link-suffolk-kent-hvdc

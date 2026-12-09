@@ -1,0 +1,50 @@
+name: Thorpe Marsh Battery Storage (1.45 GW / 3.1 GWh — Fidra Energy)
+slug: thorpe-marsh-bess-fidra
+programme: uk-gigawatt-bess-england
+country: uk
+type: battery-storage
+status: under-construction
+location: Thorpe Marsh (near Doncaster, South Yorkshire), United Kingdom
+contractor: Fidra Energy (EIG platform; Sungrow BESS supply, National Wealth Fund co-investor)
+date: '2025-09-18'
+target_window: Q3 2027
+flagship: true
+rank: 1
+sources:
+- label: Fidra Energy — Projects Portal
+  url: https://fidraenergy.com/our-projects/
+- label: EIG Partners
+  url: https://eigpartners.com/
+- label: UK National Wealth Fund
+  url: https://www.nationalwealthfund.org.uk/
+specs:
+  capacity_mw: 1450
+  storage_mwh: 3100
+  cost: ~£1.0B (financial close Sep 2025)
+  key_metrics:
+  - label: Duration
+    value: ~2.1-hour duration (3.1 GWh usable discharge into Thorpe Marsh 400 kV substation)
+  - label: Significance
+    value: Largest standalone battery storage facility under construction in Europe
+milestones:
+- date: 2025-01
+  label: Planning consent secured on former Thorpe Marsh coal station land
+  status: completed
+- date: 2025-09
+  label: ~£1B financial close backed by EIG, UK National Wealth Fund & international lenders
+  status: completed
+- date: 2027-09
+  label: Scheduled commercial operation (Q3 2027)
+  status: in-progress
+description: <p><strong>Thorpe Marsh</strong> (1.45 GW / 3.1 GWh, Fidra Energy / EIG) is Europe's largest
+  standalone grid battery in active construction, backed by ~£1B in financing including the UK National
+  Wealth Fund and connected directly into South Yorkshire's 400 kV transmission hub for Q3 2027 operation.</p>
+tags:
+- flagship
+- battery-storage
+- bess
+- yorkshire
+- uk
+related:
+- trafford-bess-carlton-power
+- bicker-fen-bess-fidra

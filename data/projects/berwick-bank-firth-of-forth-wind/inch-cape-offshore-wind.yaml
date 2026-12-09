@@ -1,0 +1,39 @@
+name: Inch Cape Offshore Wind Farm (1.08 GW)
+slug: inch-cape-offshore-wind
+programme: berwick-bank-firth-of-forth-wind
+country: uk
+type: offshore-wind
+status: under-construction
+location: North Sea (~15 km off Angus coast; grid connection at Cockenzie), Scotland, UK
+contractor: ESB & Red Rock Renewables JV (Vestas 15 MW turbines, Siemens Energy substation)
+date: '2026-05-01'
+target_window: 2026–2027
+flagship: true
+rank: 2
+sources:
+- label: Inch Cape Offshore Wind Official Website
+  url: https://www.inchcapewind.com/
+specs:
+  capacity_mw: 1080
+  key_metrics:
+  - label: Turbines
+    value: 72 × Vestas V236-15.0 MW turbines
+  - label: Grid Connection
+    value: 85 km export cables to former Cockenzie coal power station site
+milestones:
+- date: 2024–2025
+  label: Financial close, onshore substation at Cockenzie, and offshore platform fabrication
+  status: completed
+- date: 2025–2027
+  label: Offshore foundation, export cable, and 15 MW turbine installation
+  status: in-progress
+description: <p><strong>Inch Cape</strong> (1.08 GW) is one of Scotland's largest offshore wind farms
+  currently under offshore construction, deploying 72 Vestas 15 MW turbines connected to the former Cockenzie
+  coal power station grid hub in East Lothian.</p>
+tags:
+- flagship
+- offshore-wind
+- scotland
+- uk
+related:
+- berwick-bank-offshore-wind

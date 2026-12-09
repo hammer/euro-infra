@@ -1,0 +1,47 @@
+name: Trafford Low Carbon Energy Park BESS (1.04–2.0 GW / 2.1–4.0 GWh — Carlton Power)
+slug: trafford-bess-carlton-power
+programme: uk-gigawatt-bess-england
+country: uk
+type: battery-storage
+status: planned
+location: Carrington, Trafford (Greater Manchester), United Kingdom
+contractor: Carlton Power (with Statera Energy on transacted 680 MW tranche & Highview Power LAES)
+date: '2026-02-01'
+target_window: 2027–2029
+flagship: true
+rank: 2
+sources:
+- label: Carlton Power Official Website
+  url: https://www.carltonpower.co.uk/
+- label: Statera Energy
+  url: https://stateraenergy.co.uk/
+specs:
+  capacity_mw: 2000
+  storage_mwh: 4000
+  cost: £750M+ (1.04 GW flagship phase; multi-phase ~2 GW hub)
+  key_metrics:
+  - label: Permitted Capacity
+    value: 1,040 MW / 2,080 MWh flagship consent within ~2 GW total consented site BESS
+  - label: Co-Located Hub
+    value: Former Carrington coal site — paired with 200 MW Trafford Green Hydrogen & Highview LAES
+milestones:
+- date: 2023-07
+  label: Trafford Council approves 1,040 MW / 2,080 MWh flagship BESS; cumulative site BESS reaches ~2
+    GW
+  status: completed
+- date: 2025–2029
+  label: Phased grid connection, Statera 680 MW tranche buildout, and multi-GW energisation
+  status: in-progress
+description: <p>Developed by <strong>Carlton Power</strong> on the former Carrington coal-fired power
+  station site in Greater Manchester, the <strong>Trafford Low Carbon Energy Park</strong> holds ~2 GW
+  of consented battery storage capacity (anchored by its 1,040 MW / 2,080 MWh flagship scheme) alongside
+  green hydrogen and liquid-air storage to stabilise North West England's grid.</p>
+tags:
+- flagship
+- battery-storage
+- bess
+- manchester
+- uk
+related:
+- thorpe-marsh-bess-fidra
+- bicker-fen-bess-fidra

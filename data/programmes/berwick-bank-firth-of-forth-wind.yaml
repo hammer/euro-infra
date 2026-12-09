@@ -1,0 +1,64 @@
+name: Berwick Bank & Firth of Forth Offshore Wind
+slug: berwick-bank-firth-of-forth-wind
+url: https://www.berwickbank.com/
+country: uk
+region: uk-ireland
+sector: energy
+status: under-construction
+sponsor: UK DESNZ (CfD AR4 / AR6 / AR7)
+operator: SSE Renewables (Berwick Bank) & Inch Cape Offshore Ltd (ESB / Red Rock Renewables)
+announced: 2014-01
+construction_start: 2024-06
+target_opening: 2026–2027 (Inch Cape); Early 2030s (Berwick Bank 4.1 GW)
+capacity_mw: 5180
+capacity_label: 5.2 GW Offshore Wind
+budget:
+  amount: £12B+ (combined; Berwick Bank £8B+ & Inch Cape ~£3.5B)
+  currency: GBP
+  price_base: Nominal multi-project capex estimates
+  date: 2026-01
+  note: Inch Cape (1.08 GW) reached full offshore construction for 2026–2027 delivery; Berwick Bank Phase
+    B (1.38 GW of 4.1 GW total) won an AR7 CfD at £89.49/MWh (2024 prices) in Jan 2026.
+map:
+  lon: -1.1
+  lat: 56.32
+  short_name: Berwick Bank & Forth
+  subtitle: 4.1 GW Berwick Bank + 1.08 GW Inch Cape
+  accent: '#0f766e'
+  label_side: right
+  illustration: offshore-wind
+  corridors:
+  - points:
+    - - -1.1
+      - 56.32
+    - - -2.41
+      - 55.97
+    tunnel: true
+  - points:
+    - - -2.18
+      - 56.49
+    - - -2.97
+      - 55.97
+    tunnel: true
+description: '<p>Building on the already-operational 1.075 GW Seagreen Phase 1 array off Angus, the outer
+  <strong>Firth of Forth</strong> hosts Britain''s largest Scottish offshore wind buildout: SSE Renewables''
+  <strong>Berwick Bank (up to 4.1 GW)</strong> and ESB/Red Rock''s <strong>Inch Cape (1.08 GW)</strong>.</p><p><strong>Inch
+  Cape</strong> is actively installing foundations and export cables into Cockenzie for <strong>2026&ndash;2027</strong>
+  delivery, while <strong>Berwick Bank Phase B (1,380 MW)</strong> won a landmark CfD in January 2026''s
+  AR7 auction at £89.49/MWh (2024 prices), kicking off delivery of what will become one of the world''s
+  single largest offshore wind complexes feeding into Torness and EGL1/EGL4.</p>'
+news:
+- title: Inch Cape (1.08 GW) Advances Offshore Foundation & Export Cable Installation into Cockenzie
+  url: https://www.inchcapewind.com/
+  source: Inch Cape Offshore Wind
+  date: '2026-05-01'
+- title: Berwick Bank Phase B (1.38 GW) Secures Scottish Regional AR7 CfD Contract at £89.49/MWh
+  url: https://www.berwickbank.com/
+  source: SSE Renewables (Berwick Bank)
+  date: '2026-01-14'
+tags:
+- energy
+- offshore-wind
+- scotland
+- ar7
+- uk

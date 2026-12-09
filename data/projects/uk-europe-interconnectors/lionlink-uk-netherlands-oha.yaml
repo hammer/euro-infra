@@ -1,0 +1,47 @@
+name: LionLink (1.8 GW UK–Netherlands Offshore Hybrid Interconnector)
+slug: lionlink-uk-netherlands-oha
+programme: uk-europe-interconnectors
+countries:
+- uk
+- netherlands
+type: interconnector
+status: planned
+location: Suffolk (UK) to Dutch North Sea Wind Hub & Maasvlakte (Netherlands)
+contractor: National Grid Ventures & TenneT
+date: '2026-04-01'
+target_window: By 2032
+flagship: true
+rank: 3
+sources:
+- label: LionLink Overview (Wikipedia)
+  url: https://en.wikipedia.org/wiki/LionLink
+- label: National Grid Ventures — LionLink
+  url: https://www.nationalgrid.com/national-grid-ventures/interconnectors-connecting-cleaner-future/lionlink
+specs:
+  capacity_mw: 1800
+  key_metrics:
+  - label: Architecture
+    value: 1.8 GW Offshore Hybrid Asset linking UK & Netherlands via Dutch offshore wind farms
+milestones:
+- date: 2024-11
+  label: Approved by Ofgem as flagship UK Offshore Hybrid Asset pilot
+  status: completed
+- date: '2026'
+  label: Ofgem incentive & delivery framework milestones; Suffolk landfall siting
+  status: in-progress
+- date: '2032'
+  label: Target 1.8 GW commercial operation
+  status: upcoming
+description: <p><strong>LionLink</strong> (National Grid Ventures &amp; TenneT) will be Europe's largest
+  multi-purpose interconnector at <strong>1.8 GW</strong>, connecting Suffolk and the Netherlands while
+  simultaneously tying into Dutch North Sea offshore wind farms to cut subsea cable duplication and coastal
+  landing impacts.</p>
+tags:
+- flagship
+- interconnector
+- oha
+- uk
+- netherlands
+related:
+- nautilus-uk-belgium-oha
+- neuconnect-uk-germany-interconnector

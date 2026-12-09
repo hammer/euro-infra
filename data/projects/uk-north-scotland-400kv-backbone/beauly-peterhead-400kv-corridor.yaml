@@ -1,0 +1,40 @@
+name: Beauly–Blackhillock–Peterhead & Kintore–Tealing 400 kV Spine
+slug: beauly-peterhead-400kv-corridor
+programme: uk-north-scotland-400kv-backbone
+country: uk
+type: substation-ohl
+status: under-construction
+location: Highlands, Moray, Aberdeenshire & Angus, Scotland, United Kingdom
+contractor: SSEN Transmission with Balfour Beatty & Murphy
+date: '2026-05-15'
+target_window: '2030'
+rank: 3
+sources:
+- label: SSEN Transmission — Pathway to 2030 Projects
+  url: https://www.ssen-transmission.co.uk/projects/2030-projects/
+- label: Ofgem ASTI Release
+  url: https://www.ofgem.gov.uk/press-release/great-britain-gains-edge-race-secure-sought-after-components-ofgem-greenlight-early-construction-funding-key-energy-projects
+specs:
+  length_km: 280
+  key_metrics:
+  - label: Substation Hubs
+    value: New/expanded 400 kV hubs at Fanellan (Beauly), Blackhillock, New Deer, Peterhead, Kintore &
+      Tealing
+milestones:
+- date: 2025–2026
+  label: Section 37 consent applications, early substation site works, and ECF procurement
+  status: in-progress
+- date: '2030'
+  label: 400 kV east-coast Scottish ring energisation
+  status: upcoming
+description: <p>Upgrading the east-coast Scottish onshore spine across <strong>Beauly&ndash;Peterhead</strong>,
+  <strong>Spittal&ndash;Loch Buidhe&ndash;Beauly</strong>, and <strong>Kintore&ndash;Tealing</strong>
+  to double-circuit 400 kV creates the onshore collector ring feeding Scotland's subsea HVDC superhighways.</p>
+tags:
+- 400kv
+- asti
+- scotland
+- uk
+related:
+- spittal-peterhead-hvdc-link
+- western-isles-hvdc-link

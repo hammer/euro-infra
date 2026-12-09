@@ -1,0 +1,49 @@
+name: Eastern Green Link 1 (EGL1 — Torness to Hawthorn Pit 2 GW HVDC)
+slug: eastern-green-link-1-torness-hawthorn-pit
+programme: uk-scotland-england-hvdc
+country: uk
+type: hvdc-link
+status: under-construction
+location: Torness (East Lothian) to Hawthorn Pit (County Durham), United Kingdom
+contractor: SP Energy Networks & National Grid Electricity Transmission JV (Prysmian / GE Vernova & MYTILINEOS)
+date: '2026-05-15'
+target_window: '2029'
+flagship: true
+rank: 2
+sources:
+- label: Ofgem ASTI Funding & Supply Chain Update
+  url: https://www.ofgem.gov.uk/press-release/great-britain-gains-edge-race-secure-sought-after-components-ofgem-greenlight-early-construction-funding-key-energy-projects
+- label: Eastern Green Link 2 — ASTI Programme Context
+  url: https://www.easterngreenlink2.co.uk/
+specs:
+  length_km: 196
+  capacity_mw: 2000
+  cost: ~£2.5B (Ofgem ASTI allowance)
+  key_metrics:
+  - label: Voltage & Tech
+    value: 525 kV HVDC subsea & onshore link
+  - label: Route
+    value: ~176 km subsea + ~20 km onshore underground cables
+milestones:
+- date: 2024–2025
+  label: Full Ofgem ASTI funding approval and cable/converter contracts signed
+  status: completed
+- date: 2025–2028
+  label: Converter station construction at Torness & Hawthorn Pit and subsea lay
+  status: in-progress
+- date: '2029'
+  label: Target 2 GW energisation
+  status: upcoming
+description: <p><strong>Eastern Green Link 1 (EGL1)</strong> is a 2 GW, 196 km HVDC subsea electricity
+  superhighway connecting <strong>Torness</strong> in East Lothian to <strong>Hawthorn Pit</strong> in
+  County Durham. Jointly delivered by SP Energy Networks and National Grid Electricity Transmission under
+  Ofgem's ASTI framework, EGL1 directly unlocks Firth of Forth and southern Scottish wind output for northern
+  England.</p>
+tags:
+- hvdc
+- asti
+- subsea
+- uk
+related:
+- eastern-green-link-2-peterhead-drax
+- eastern-green-link-3-and-4

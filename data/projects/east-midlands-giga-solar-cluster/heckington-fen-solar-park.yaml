@@ -1,0 +1,31 @@
+name: Heckington Fen Solar Park (500 MW + BESS)
+slug: heckington-fen-solar-park
+programme: east-midlands-giga-solar-cluster
+country: uk
+type: solar
+status: planned
+location: East Heckington (North Kesteven, Lincolnshire), UK
+contractor: Ecotricity
+date: '2025-12-01'
+target_window: 2027–2029
+flagship: false
+rank: 6
+sources:
+- label: Heckington Fen Solar Park Official Site
+  url: https://heckingtonfensolar.co.uk/
+specs:
+  capacity_mw: 500
+  storage_mwh: 400
+milestones:
+- date: 2025-12
+  label: Development Consent Order (DCO) granted / key post-consent milestone
+  status: completed
+- date: 2027–2029
+  label: Construction mobilization, 400 kV substation tie-in & commissioning
+  status: upcoming
+description: '<p><strong>Heckington Fen Solar Park (500 MW + BESS)</strong>: Consented 500 MW solar +
+  storage NSIP connecting directly into the strategic 400 kV Bicker Fen substation in Lincolnshire.</p>'
+tags:
+- solar
+- nsip
+- uk

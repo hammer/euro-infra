@@ -127,6 +127,9 @@ export const ProgrammeSchema = z
     construction_start: z.string().regex(/^\d{4}(-\d{2})?$/, 'Must be YYYY or YYYY-MM').optional(),
     target_opening: z.string().optional(), // e.g. "2033–2036"
     length_km: z.number().optional(),
+    capacity_mw: z.number().optional(),
+    storage_mwh: z.number().optional(),
+    capacity_label: z.string().optional(), // e.g. "8.0 GW HVDC", "1.45 GW / 3.1 GWh"
     budget: BudgetSchema.optional(),
     funding: z.array(FundingSourceSchema).optional(),
     country_segments: z.array(CountrySegmentSchema).optional(),
@@ -160,6 +163,13 @@ export const ProjectTypeEnum = z.enum([
   'rail-systems',
   'rolling-stock',
   'power',
+  'offshore-wind',
+  'solar',
+  'battery-storage',
+  'pumped-hydro',
+  'hvdc-link',
+  'substation-ohl',
+  'interconnector',
   'other',
 ]);
 
@@ -187,6 +197,8 @@ export const KeyMetricSchema = z.object({
 
 export const ProjectSpecsSchema = z.object({
   length_km: z.number().optional(),
+  capacity_mw: z.number().optional(),
+  storage_mwh: z.number().optional(),
   cost: z.string().optional(),
   platforms: z.number().optional(),
   area_ha: z.number().optional(),

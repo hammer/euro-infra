@@ -1,0 +1,46 @@
+name: Sea Link (Suffolk–Kent 2 GW Subsea HVDC)
+slug: sea-link-suffolk-kent-hvdc
+programme: uk-east-anglia-grid-corridors
+country: uk
+type: hvdc-link
+status: planned
+location: Saxmundham (Suffolk) to Minster (Kent), United Kingdom
+contractor: National Grid Electricity Transmission (NGET)
+date: '2026-11-30'
+target_window: 2030–2031
+flagship: true
+rank: 1
+sources:
+- label: Ofgem ASTI Programme & Early Construction Funding Update
+  url: https://www.ofgem.gov.uk/press-release/great-britain-gains-edge-race-secure-sought-after-components-ofgem-greenlight-early-construction-funding-key-energy-projects
+specs:
+  length_km: 145
+  capacity_mw: 2000
+  cost: £2.895B (Ofgem PA Nov 2026, 2023/24 prices)
+  key_metrics:
+  - label: Subsea Route
+    value: ~122 km subsea cable across outer Thames Estuary + ~23 km onshore
+  - label: Converter Stations
+    value: Friston/Saxmundham (Suffolk) & Minster (Kent)
+milestones:
+- date: 2026-05
+  label: Ofgem Early Construction Funding granted to lock down HVDC cables and converters
+  status: completed
+- date: '2026-11-30'
+  label: Ofgem Final Project Assessment Decision grants £2,894.8M allowance (2023/24 prices)
+  status: completed
+- date: 2030–2031
+  label: Target 2 GW subsea energisation
+  status: upcoming
+description: <p><strong>Sea Link</strong> is a 2 GW subsea HVDC reinforcement connecting Suffolk (Saxmundham/Friston)
+  to Kent (Minster) beneath the outer Thames Estuary. Approved by Ofgem at £2.895B in November 2026, it
+  bypasses heavily loaded onshore circuits around London to move East Anglian offshore wind south.</p>
+tags:
+- flagship
+- hvdc
+- asti
+- east-anglia
+- uk
+related:
+- norwich-to-tilbury-400kv
+- bramford-to-twinstead-400kv

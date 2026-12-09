@@ -1,0 +1,40 @@
+name: Sofia 1.4 GW Offshore Array & 220 km Teesside HVDC Link
+slug: sofia-1400mw-array-and-hvdc
+programme: sofia-offshore-wind-farm
+country: uk
+type: offshore-wind
+status: under-construction
+location: Dogger Bank (~195 km off North East England) to Lackenby (Teesside), UK
+contractor: Siemens Gamesa (100 × 14 MW), GE Vernova / Sembcorp (HVDC), Prysmian (220 km cable), Van Oord
+date: '2026-04-15'
+target_window: 2026–2027
+flagship: true
+rank: 1
+sources:
+- label: Sofia Offshore Wind Farm Official Portal
+  url: https://sofiawindfarm.com/
+- label: Sofia Offshore Wind Farm (Wikipedia)
+  url: https://en.wikipedia.org/wiki/Sofia_Offshore_Wind_Farm
+specs:
+  length_km: 220
+  capacity_mw: 1400
+  cost: £3.0B+
+  key_metrics:
+  - label: Turbines
+    value: 100 × 14 MW Siemens Gamesa SG 14-222 DD (252 m tip height)
+  - label: HVDC System
+    value: 220 km ±320 kV subsea HVDC cable to Lackenby, Teesside
+milestones:
+- date: 2024–2025
+  label: Offshore HVDC converter platform installed; monopiles & 220 km export cable laid
+  status: completed
+- date: 2026–2027
+  label: Turbine erection, first power, and full 1.4 GW commercial operation
+  status: in-progress
+description: <p>RWE's flagship 1.4 GW <strong>Sofia</strong> array deploys 100 giant 14 MW turbines across
+  a 593 km² Dogger Bank site, exporting clean power 220 km to Teesside via dedicated HVDC infrastructure.</p>
+tags:
+- flagship
+- offshore-wind
+- hvdc
+- uk

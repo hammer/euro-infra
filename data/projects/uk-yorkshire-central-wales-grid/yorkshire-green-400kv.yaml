@@ -1,0 +1,38 @@
+name: Yorkshire GREEN (400 kV Grid Reinforcement)
+slug: yorkshire-green-400kv
+programme: uk-yorkshire-central-wales-grid
+country: uk
+type: substation-ohl
+status: under-construction
+location: North & West Yorkshire (Osbaldwick, Overton, Monk Fryston), United Kingdom
+contractor: National Grid Electricity Transmission with Murphy & Balfour Beatty
+date: '2026-05-15'
+target_window: 2027–2028
+flagship: true
+rank: 1
+sources:
+- label: Ofgem ASTI Portfolio Press Release
+  url: https://www.ofgem.gov.uk/press-release/great-britain-gains-edge-race-secure-sought-after-components-ofgem-greenlight-early-construction-funding-key-energy-projects
+specs:
+  key_metrics:
+  - label: Core Assets
+    value: New Overton 400/275 kV substation, Monk Fryston expansion, two new cable sealing end compounds
+milestones:
+- date: 2024-03
+  label: Development Consent Order (DCO) granted; construction mobilized
+  status: completed
+- date: 2025–2028
+  label: Substation civils, overhead line reconductoring, and energisation
+  status: in-progress
+description: <p><strong>Yorkshire GREEN</strong> is one of the first ASTI projects into full civil construction,
+  building the new Overton substation and reinforcing Yorkshire's 400 kV network to absorb incoming Dogger
+  Bank, Hornsea, and Eastern Green Link 2 power flows.</p>
+tags:
+- flagship
+- 400kv
+- asti
+- yorkshire
+- uk
+related:
+- denny-wishaw-tealing-kincardine-upgrades
+- north-mid-wales-humber-asti

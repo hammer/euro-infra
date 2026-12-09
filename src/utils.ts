@@ -123,12 +123,30 @@ export const SECTOR_LABELS: Record<string, string> = {
   rail: 'High-Speed Rail',
   transit: 'Urban Transit',
   'bridge-tunnel': 'Bridge & Tunnel',
-  energy: 'Energy',
-  grid: 'Power Grid',
+  energy: 'Clean Generation & Storage',
+  grid: 'Power Grid & HVDC',
   water: 'Water & Flood',
   'port-airport': 'Port & Airport',
   digital: 'Digital Infra',
 };
+
+export type InfraDomain = 'transport' | 'energy';
+
+export function getSectorDomain(sector: string): InfraDomain {
+  if (sector === 'energy' || sector === 'grid') return 'energy';
+  return 'transport';
+}
+
+export function formatCapacity(mw?: number, mwh?: number): string {
+  const parts: string[] = [];
+  if (mw && mw > 0) {
+    parts.push(mw >= 1000 ? `${(mw / 1000).toFixed(mw % 1000 === 0 ? 1 : 2).replace(/\.00$/, '.0').replace(/(\.\d)0$/, '$1')} GW` : `${Math.round(mw)} MW`);
+  }
+  if (mwh && mwh > 0) {
+    parts.push(mwh >= 1000 ? `${(mwh / 1000).toFixed(mwh % 1000 === 0 ? 1 : 2).replace(/\.00$/, '.0').replace(/(\.\d)0$/, '$1')} GWh` : `${Math.round(mwh)} MWh`);
+  }
+  return parts.join(' / ');
+}
 
 export const TYPE_LABELS: Record<string, string> = {
   station: 'Station',
@@ -144,13 +162,21 @@ export const TYPE_LABELS: Record<string, string> = {
   'rail-systems': 'Rail Systems',
   'rolling-stock': 'Rolling Stock',
   power: 'Power & Grid',
+  'offshore-wind': 'Offshore Wind',
+  solar: 'Utility Solar',
+  'battery-storage': 'Battery Storage (BESS)',
+  'pumped-hydro': 'Pumped Hydro (LDES)',
+  'hvdc-link': 'HVDC Transmission',
+  'substation-ohl': '400 kV Line / Substation',
+  interconnector: 'Interconnector',
   other: 'Other',
 };
 
 export const TYPE_GROUPS: Array<{ label: string; types: string[] }> = [
-  { label: 'Major Structures', types: ['tunnel', 'green-tunnel', 'viaduct', 'bridge'] },
-  { label: 'Stations, Nodes & Corridors', types: ['station', 'junction', 'mainline', 'earthworks', 'freight-terminal'] },
-  { label: 'Systems, Fleet & Power', types: ['rail-systems', 'power', 'depot', 'rolling-stock', 'other'] },
+  { label: 'Clean Generation & Storage', types: ['offshore-wind', 'solar', 'battery-storage', 'pumped-hydro'] },
+  { label: 'Transmission & Interconnectors', types: ['hvdc-link', 'interconnector', 'substation-ohl', 'power'] },
+  { label: 'Major Civil Structures', types: ['tunnel', 'green-tunnel', 'viaduct', 'bridge'] },
+  { label: 'Rail Stations, Corridors & Systems', types: ['station', 'junction', 'mainline', 'earthworks', 'freight-terminal', 'rail-systems', 'depot', 'rolling-stock', 'other'] },
 ];
 
 export const STATUS_LABELS: Record<string, string> = {

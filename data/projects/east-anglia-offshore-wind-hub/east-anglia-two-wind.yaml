@@ -1,0 +1,35 @@
+name: East Anglia Two Offshore Wind Farm (~960 MW)
+slug: east-anglia-two-wind
+programme: east-anglia-offshore-wind-hub
+country: uk
+type: offshore-wind
+status: planned
+location: Southern North Sea (~33 km off Suffolk coast; landfall near Thorpeness), UK
+contractor: ScottishPower Renewables (Iberdrola)
+date: '2025-10-01'
+target_window: 2029–2030
+rank: 2
+sources:
+- label: ScottishPower Renewables — East Anglia Two
+  url: https://www.scottishpowerrenewables.com/pages/east_anglia_two.aspx
+specs:
+  capacity_mw: 960
+  cost: ~£3.5B
+  key_metrics:
+  - label: CfD Contract
+    value: Awarded 963 MW AR6 CfD contract (Sep 2024)
+milestones:
+- date: 2024-09
+  label: Secured 963 MW AR6 CfD contract
+  status: completed
+- date: 2026–2030
+  label: Onshore substation civils at Friston, offshore installation & commissioning
+  status: upcoming
+description: <p><strong>East Anglia Two</strong> (~960 MW) follows immediately behind East Anglia Three
+  in ScottishPower Renewables' Suffolk hub, tying into the new Friston substation alongside Sea Link.</p>
+tags:
+- offshore-wind
+- east-anglia
+- uk
+related:
+- east-anglia-three-wind

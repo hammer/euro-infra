@@ -1,0 +1,60 @@
+name: East Midlands & Lincolnshire Giga-Solar Cluster (6 Consented NSIPs)
+slug: east-midlands-giga-solar-cluster
+url: https://www.springwellsolarfarm.co.uk/
+country: uk
+region: uk-ireland
+sector: energy
+status: under-construction
+sponsor: UK DESNZ (Development Consent Orders — NSIPs)
+operator: Elements Green, EDF Power Solutions / Luminous, Recurrent Energy / Tribus, Island Green Power
+  & Ecotricity
+announced: 2022-01
+construction_start: 2025-06
+target_opening: 2026–2030
+capacity_mw: 4000
+storage_mwh: 3500
+capacity_label: ~4.0 GW Solar + >2 GW BESS
+budget:
+  amount: £4.0B–£5.0B (combined 6 consented NSIPs)
+  currency: GBP
+  price_base: Nominal private solar + co-located BESS capex
+  date: 2026-11
+  note: 'Clusters Britain''s six largest consented solar NSIPs anchored on retired Trent Valley & Lincolnshire
+    400 kV coal substations: Great North Road (800 MW, Oct 2026), Springwell (800 MW, Apr 2026), Tillbridge
+    (800 MW, Oct 2025), Cottam (600 MW), Gate Burton (500–531 MW), and Heckington Fen (500 MW).'
+map:
+  lon: -0.6
+  lat: 53.24
+  short_name: E. Midlands Solar
+  subtitle: ~4 GW Consented Solar NSIPs
+  accent: '#d97706'
+  label_side: left
+  illustration: solar
+  corridors: []
+description: <p>Reusing retired 400 kV coal-power substations along the Trent Valley and Lincolnshire
+  (Cottam, West Burton, Staythorpe, Navenby, and Bicker Fen), the <strong>East Midlands &amp; Lincolnshire
+  Giga-Solar Cluster</strong> is Europe's densest concentration of Nationally Significant Infrastructure
+  Project (NSIP) solar-plus-storage developments.</p><p>All six flagship schemes &mdash; <strong>Great
+  North Road</strong> (800 MW + 440 MW BESS, DCO Oct 2026), <strong>Springwell</strong> (800 MW, DCO Apr
+  2026; High Court challenge dismissed Nov 2026), <strong>Tillbridge</strong> (800 MW + 500 MW BESS, DCO
+  Oct 2025), <strong>Cottam</strong> (600 MW + 600 MW BESS), <strong>Gate Burton</strong> (500&ndash;531
+  MW, acquired by EDF Power Solutions), and <strong>Heckington Fen</strong> (500 MW) &mdash; have secured
+  Development Consent Orders from DESNZ, delivering ~4.0 GW of solar PV plus over 2 GW of co-located battery
+  storage before 2030.</p>
+news:
+- title: High Court Refuses Legal Challenge Against 800 MW Springwell Solar Farm DCO in Lincolnshire
+  url: https://www.springwellsolarfarm.co.uk/
+  source: Springwell Solar Farm (EDF / Luminous)
+  date: '2026-11-18'
+- title: 800 MW Great North Road Solar & Biodiversity Park Granted Development Consent Order
+  url: https://www.gnrsolarpark.co.uk/
+  source: Elements Green
+  date: '2026-10-27'
+tags:
+- energy
+- solar
+- bess
+- nsip
+- lincolnshire
+- nottinghamshire
+- uk

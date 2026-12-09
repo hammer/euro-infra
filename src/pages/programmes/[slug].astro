@@ -7,6 +7,7 @@ import { getProgrammes, getProjectsForProgramme } from '../../data/loader';
 import {
   COUNTRY_LABELS,
   SECTOR_LABELS,
+  formatCapacity,
   formatCountries,
   formatDate,
   normalizeCountries,
@@ -67,13 +68,22 @@ const hasJourneyTimes = Boolean(programme.journey_times && programme.journey_tim
         <span class="fact-sub">{programme.budget.price_base ?? ''} ({formatDate(programme.budget.date)})</span>
       </div>
     )}
-    {programme.length_km && (
+    {(programme.capacity_label || programme.capacity_mw || programme.length_km) && (
       <div class="fact card">
-        <span class="fact-k">Corridor Length</span>
-        <strong class="fact-v num">{programme.length_km} km</strong>
+        <span class="fact-k">{programme.capacity_label || programme.capacity_mw ? 'Power / Storage Scale' : 'Corridor Length'}</span>
+        <strong class="fact-v num">
+          {programme.capacity_label ??
+            (programme.capacity_mw ? formatCapacity(programme.capacity_mw, programme.storage_mwh) : `${programme.length_km} km`)}
+        </strong>
         <span class="fact-sub">
-          ~{Math.round(programme.length_km * 0.621371)} miles
-          {programme.isMultiCountry ? ` · ${programme.countries.length} countries` : ''}
+          {programme.capacity_label || programme.capacity_mw
+            ? [
+                programme.length_km ? `${programme.length_km} km route` : null,
+                programme.isMultiCountry ? `${programme.countries.length} countries` : null,
+              ]
+                .filter(Boolean)
+                .join(' · ') || 'Grid-scale clean infrastructure'
+            : `~${Math.round((programme.length_km ?? 0) * 0.621371)} miles${programme.isMultiCountry ? ` · ${programme.countries.length} countries` : ''}`}
         </span>
       </div>
     )}

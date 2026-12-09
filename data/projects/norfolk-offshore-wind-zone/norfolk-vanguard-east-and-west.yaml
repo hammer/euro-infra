@@ -1,0 +1,39 @@
+name: Norfolk Vanguard East & West (3.1 GW — AR7 CfD)
+slug: norfolk-vanguard-east-and-west
+programme: norfolk-offshore-wind-zone
+country: uk
+type: offshore-wind
+status: planned
+location: North Sea (~47 km off Norfolk coast; grid connection at Necton), UK
+contractor: RWE & KKR (50/50 JV)
+date: '2026-01-14'
+target_window: 2029–2031
+flagship: true
+rank: 1
+sources:
+- label: Norfolk Vanguard Official Portal
+  url: https://www.norfolkvanguard.com/
+specs:
+  capacity_mw: 3100
+  key_metrics:
+  - label: CfD Award
+    value: 3.1 GW won in AR7 (Jan 2026) at £91.20/MWh (2024 prices)
+  - label: Equity Structure
+    value: 50% RWE / 50% KKR partnership
+milestones:
+- date: '2026-01-14'
+  label: 3.1 GW AR7 CfD award and 50% KKR equity partnership announced
+  status: completed
+- date: 2026–2031
+  label: FID, HVDC onshore/offshore buildout to Necton substation & commissioning
+  status: upcoming
+description: <p><strong>Norfolk Vanguard East and West</strong> (3.1 GW combined) form the flagship tranche
+  of RWE's revived Norfolk Zone, fully contracted under Britain's January 2026 AR7 auction and backed
+  by KKR.</p>
+tags:
+- flagship
+- offshore-wind
+- ar7
+- uk
+related:
+- norfolk-boreas-offshore-wind

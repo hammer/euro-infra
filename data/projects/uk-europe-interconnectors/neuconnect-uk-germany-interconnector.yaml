@@ -1,0 +1,51 @@
+name: NeuConnect (1.4 GW UK–Germany Subsea Interconnector)
+slug: neuconnect-uk-germany-interconnector
+programme: uk-europe-interconnectors
+countries:
+- uk
+- germany
+type: interconnector
+status: under-construction
+location: Isle of Grain (Kent, UK) to Wilhelmshaven (Lower Saxony, Germany)
+contractor: Prysmian (725 km 525 kV HVDC cables) & Siemens Energy (converter stations)
+date: '2026-06-01'
+target_window: '2028'
+flagship: true
+rank: 1
+sources:
+- label: NeuConnect Official Project Website
+  url: https://neuconnect-interconnector.com/
+- label: NeuConnect Overview (Wikipedia)
+  url: https://en.wikipedia.org/wiki/NeuConnect
+specs:
+  length_km: 725
+  capacity_mw: 1400
+  cost: £2.4B (€2.8B)
+  key_metrics:
+  - label: Backers
+    value: Meridiam, Allianz Capital Partners, Kansai Electric Power & TEPCO
+  - label: Significance
+    value: First-ever direct electricity link between UK and Germany
+milestones:
+- date: 2022-07
+  label: £2.4B (€2.8B) financial close achieved
+  status: completed
+- date: 2023–2026
+  label: Converter stations under construction in Kent & Wilhelmshaven; subsea cable lay underway
+  status: in-progress
+- date: '2028'
+  label: Commercial operation (1.4 GW bidirectional flow)
+  status: upcoming
+description: <p><strong>NeuConnect</strong> is a privately financed £2.4 billion, 725 km subsea HVDC interconnector
+  linking Kent's Isle of Grain to Wilhelmshaven in northern Germany — the first direct power bridge between
+  Europe's two largest North Sea wind markets, scheduled to enter service in <strong>2028</strong>.</p>
+tags:
+- flagship
+- interconnector
+- hvdc
+- uk
+- germany
+related:
+- nautilus-uk-belgium-oha
+- lionlink-uk-netherlands-oha
+- tarchon-and-maresconnect-interconnectors

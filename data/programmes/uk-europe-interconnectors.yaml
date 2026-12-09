@@ -1,0 +1,107 @@
+name: UK–Europe North Sea & Irish Sea Interconnectors
+slug: uk-europe-interconnectors
+url: https://neuconnect-interconnector.com/
+wikipedia: https://en.wikipedia.org/wiki/NeuConnect
+countries:
+- uk
+- germany
+- netherlands
+- belgium
+- ireland
+region: western-europe
+sector: grid
+status: under-construction
+sponsor: Ofgem (Cap & Floor / Offshore Hybrid Asset Pilot) & European TSOs (Elia, TenneT, EirGrid)
+operator: NeuConnect, National Grid Ventures, Elia, TenneT, Tarchon Energy & MaresConnect
+announced: 2020-01
+construction_start: 2023-07
+target_opening: 2028 (NeuConnect); 2028–2032 (MaresConnect, Nautilus, LionLink & Tarchon)
+capacity_mw: 6750
+capacity_label: 6.75 GW (5 HVDC Links)
+budget:
+  amount: £11B–£13B+ (combined; £2.4B NeuConnect)
+  currency: GBP
+  price_base: Nominal / Cap & Floor investment estimates
+  date: 2026-06
+  note: NeuConnect reached £2.4B (€2.8B) financial close in 2022; Nautilus (UK–BE) and LionLink (UK–NL)
+    are Ofgem Offshore Hybrid Asset pilots; Tarchon (UK–DE) and MaresConnect (UK–IE) approved under Cap
+    & Floor Window 3.
+map:
+  lon: 3.5
+  lat: 51.35
+  short_name: UK Interconnectors
+  subtitle: NeuConnect · LionLink · Nautilus
+  accent: '#4338ca'
+  label_side: right
+  illustration: interconnector
+  corridors:
+  - points:
+    - - 0.72
+      - 51.45
+    - - 3.6
+      - 52.7
+    - - 6.4
+      - 53.75
+    - - 8.11
+      - 53.52
+    tunnel: true
+  - points:
+    - - 1.56
+      - 52.21
+    - - 3.1
+      - 52.1
+    - - 4.1
+      - 51.96
+    tunnel: true
+  - points:
+    - - 0.72
+      - 51.45
+    - - 2.42
+      - 51.48
+    - - 3.2
+      - 51.33
+    tunnel: true
+  - points:
+    - - 1.55
+      - 52.45
+    - - 4.4
+      - 53.15
+    - - 7.25
+      - 53.25
+    tunnel: true
+  - points:
+    - - -3.45
+      - 53.26
+    - - -6.15
+      - 53.35
+    tunnel: true
+description: '<p>Five major subsea HVDC interconnectors totaling <strong>6.75 GW</strong> are linking
+  Great Britain more tightly into Continental Europe''s and Ireland''s grids ahead of 2032. Leading the
+  wave is <strong>NeuConnect</strong> (1.4 GW, £2.4B), the first-ever direct electricity link between
+  the UK and Germany, actively under construction for <strong>2028</strong>.</p><p>Behind it sit Britain''s
+  first two <strong>Offshore Hybrid Assets (OHAs)</strong> combining interconnection with offshore wind
+  hubs: <strong>LionLink</strong> (1.8 GW, UK&ndash;Netherlands, National Grid Ventures &amp; TenneT)
+  and <strong>Nautilus</strong> (1.4 GW, UK&ndash;Belgium via Belgium''s artificial <strong>Princess Elisabeth
+  Island</strong>, NGV &amp; Elia). Ofgem''s Cap &amp; Floor Window 3 also approved <strong>Tarchon</strong>
+  (1.4 GW, UK&ndash;Germany) and <strong>MaresConnect</strong> (750 MW, North Wales&ndash;Ireland), while
+  rejecting the rival 1.4 GW Cronos link to Belgium.</p>'
+news:
+- title: NeuConnect Advances Isle of Grain & Wilhelmshaven Converter Stations and 725 km Subsea Cable
+    Works
+  url: https://neuconnect-interconnector.com/
+  source: NeuConnect
+  date: '2026-06-01'
+- title: Nautilus Interconnector & Princess Elisabeth Island Offshore Hybrid Asset Overview
+  url: https://en.wikipedia.org/wiki/Princess_Elisabeth_Island
+  source: National Grid Ventures / Elia
+  date: '2025-11-01'
+tags:
+- grid
+- interconnector
+- hvdc
+- north-sea
+- uk
+- germany
+- netherlands
+- belgium
+- ireland

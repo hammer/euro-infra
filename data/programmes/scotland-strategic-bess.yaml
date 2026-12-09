@@ -1,0 +1,51 @@
+name: Scottish Strategic Wind-Constraint BESS (Coalburn, Eccles & Devilla)
+slug: scotland-strategic-bess
+url: https://www.cip.com/
+country: uk
+region: uk-ireland
+sector: energy
+status: partial-operation
+sponsor: Private Infrastructure Capital (Copenhagen Infrastructure Partners / AIP / Alcemi)
+operator: Copenhagen Infrastructure Partners (CIP), AIP Management & Alcemi
+announced: 2022-06
+construction_start: 2024-01
+target_opening: Q3 2026 (Coalburn 1 operational); 2027–2029 (Coalburn 2, Eccles & Devilla)
+capacity_mw: 2000
+storage_mwh: 4000
+capacity_label: ~2.0 GW / 4.0 GWh BESS
+budget:
+  amount: £1.5B+ (Coalburn 1 & 2, Eccles & Devilla portfolio)
+  currency: GBP
+  price_base: Nominal private infrastructure investment
+  date: 2026-09
+  note: Coalburn 1 (500 MW / 1,000 MWh) entered commercial operation in Q3 2026; Coalburn 2 (500 MW /
+    1,000 MWh), Eccles (500 MW), and Devilla (500 MW) follow across key Scottish transmission boundary
+    substations.
+map:
+  lon: -3.88
+  lat: 55.62
+  short_name: Scotland GW BESS
+  subtitle: Coalburn · Eccles · Devilla (~2 GW)
+  accent: '#059669'
+  label_side: left
+  illustration: battery-storage
+  corridors: []
+description: <p>Positioned directly north of the congested Scotland&ndash;England B6 transmission boundary,
+  Scotland's strategic <strong>500 MW-class battery complexes</strong> soak up surplus Scottish wind that
+  would otherwise be curtailed while Eastern Green Links 1&ndash;4 are built.</p><p>Led by <strong>Copenhagen
+  Infrastructure Partners (CIP)</strong>, <strong>AIP Management</strong>, and <strong>Alcemi</strong>,
+  the 500 MW / 1 GWh <strong>Coalburn 1</strong> battery in South Lanarkshire reached commercial operation
+  in <strong>Q3 2026</strong>, anchoring a ~2 GW / 4 GWh Scottish transmission-node portfolio alongside
+  <strong>Coalburn 2</strong> (500 MW), <strong>Eccles</strong> (500 MW, Scottish Borders), and <strong>Devilla</strong>
+  (500 MW, Fife).</p>
+news:
+- title: 500 MW / 1 GWh Coalburn 1 Battery in South Lanarkshire Enters Commercial Operation
+  url: https://www.cip.com/
+  source: Copenhagen Infrastructure Partners
+  date: '2026-09-15'
+tags:
+- energy
+- battery-storage
+- bess
+- scotland
+- uk

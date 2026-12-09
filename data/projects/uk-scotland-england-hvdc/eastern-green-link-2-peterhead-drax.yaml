@@ -1,0 +1,52 @@
+name: Eastern Green Link 2 (EGL2 — Peterhead to Drax 2 GW HVDC)
+slug: eastern-green-link-2-peterhead-drax
+programme: uk-scotland-england-hvdc
+country: uk
+type: hvdc-link
+status: under-construction
+location: Peterhead (Aberdeenshire) to Drax (North Yorkshire), United Kingdom
+contractor: Prysmian (cables), Hitachi Energy (HVDC converters), BAM Nuttall (civils)
+date: '2026-10-01'
+target_window: 2029–2030
+flagship: true
+rank: 1
+sources:
+- label: Eastern Green Link 2 Official Portal
+  url: https://www.easterngreenlink2.co.uk/
+- label: Ofgem ASTI Early Construction Funding Release
+  url: https://www.ofgem.gov.uk/press-release/great-britain-gains-edge-race-secure-sought-after-components-ofgem-greenlight-early-construction-funding-key-energy-projects
+specs:
+  length_km: 436
+  capacity_mw: 2000
+  cost: £4.3B (Ofgem ASTI allowance)
+  key_metrics:
+  - label: Voltage & Tech
+    value: 525 kV bipolar HVDC subsea & underground cable
+  - label: Subsea / Onshore Split
+    value: ~436 km subsea North Sea cable + ~70 km onshore undergrounding to Drax
+  - label: Homes Powered
+    value: ~2 million UK homes equivalent
+milestones:
+- date: 2024-08
+  label: Ofgem final funding approval (~£4.3B) and start of main construction
+  status: completed
+- date: 2025–2026
+  label: Converter station civils at Peterhead & Drax and 525 kV cable manufacturing underway
+  status: in-progress
+- date: 2029–2030
+  label: Energisation and full 2 GW commercial operation
+  status: upcoming
+description: <p><strong>Eastern Green Link 2 (EGL2)</strong> is the single largest electricity transmission
+  investment in British history, jointly delivered by <strong>SSEN Transmission</strong> and <strong>National
+  Grid Electricity Transmission</strong>. Running 436 km under the North Sea from Peterhead in Aberdeenshire
+  to landfall at Fraisthorpe on the East Yorkshire coast and underground to Drax, the 2 GW, 525 kV HVDC
+  superhighway relieves Scotland's most severe renewable curtailment boundary.</p>
+tags:
+- flagship
+- hvdc
+- asti
+- subsea
+- uk
+related:
+- eastern-green-link-1-torness-hawthorn-pit
+- eastern-green-link-3-and-4

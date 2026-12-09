@@ -1,5 +1,6 @@
 import { MAP_VIEWBOX, projectLonLat } from './europeBaseMap';
 import type { LoadedProgramme } from './loader';
+import { getSectorDomain, type InfraDomain } from '../utils';
 
 export interface CorridorSegment {
   points: Array<[number, number]>; // [lon, lat] pairs
@@ -41,6 +42,13 @@ export type IllustrationKey =
   | 'fehmarnbelt-tunnel'
   | 'nordic-rail-tunnels'
   | 'rail-baltica'
+  | 'offshore-wind'
+  | 'solar'
+  | 'battery-storage'
+  | 'pumped-hydro'
+  | 'hvdc-subsea'
+  | 'grid-400kv'
+  | 'interconnector'
   | `sector:${string}`;
 
 export interface ProgrammeMapSpec {
@@ -49,6 +57,8 @@ export interface ProgrammeMapSpec {
   subtitle: string;
   regionGroup: AtlasRegion;
   sector?: string;
+  domain?: InfraDomain;
+  countries?: string[];
   accent: string;
   accentSoft: string;
   illustration: IllustrationKey;
@@ -543,7 +553,12 @@ export function resolveMapSpecs(programmes: LoadedProgramme[]): ProgrammeMapSpec
   for (const spec of PROGRAMME_MAP_SPECS) {
     const prog = programmes.find((p) => p.slug === spec.slug);
     if (prog) {
-      resolved.push({ ...spec, sector: prog.sector });
+      resolved.push({
+        ...spec,
+        sector: prog.sector,
+        domain: getSectorDomain(prog.sector),
+        countries: prog.countries,
+      });
     }
   }
 
@@ -555,9 +570,11 @@ export function resolveMapSpecs(programmes: LoadedProgramme[]): ProgrammeMapSpec
     resolved.push({
       slug: prog.slug,
       shortName: cleanName,
-      subtitle: prog.map.subtitle ?? prog.target_opening ?? prog.sector,
+      subtitle: prog.map.subtitle ?? prog.capacity_label ?? prog.target_opening ?? prog.sector,
       regionGroup: inferAtlasRegion(prog),
       sector: prog.sector,
+      domain: getSectorDomain(prog.sector),
+      countries: prog.countries,
       accent: prog.map.accent ?? palette.accent,
       accentSoft: palette.soft,
       illustration: (prog.map.illustration as IllustrationKey) ?? (`sector:${prog.sector}` as IllustrationKey),
@@ -573,6 +590,64 @@ export function resolveMapSpecs(programmes: LoadedProgramme[]): ProgrammeMapSpec
   return resolved;
 }
 
+/**
+ * Aspect-ratio-preserving SVG viewBox framing for single-country isolation zoom.
+ * Keeps the exact 1040:680 ratio so the map frame height stays stable during zoom.
+ */
+const COUNTRY_GEO_BOUNDS: Record<string, [number, number, number, number]> = {
+  // [minLon, maxLon, minLat, maxLat]
+  uk: [-9.0, 7.2, 49.6, 60.8],
+  france: [-5.5, 9.2, 41.2, 51.4],
+  germany: [4.5, 16.2, 46.8, 55.6],
+  spain: [-10.0, 5.0, 35.8, 44.4],
+  portugal: [-10.2, -3.5, 36.5, 42.6],
+  italy: [5.8, 19.2, 36.4, 47.4],
+  austria: [8.8, 17.8, 45.8, 49.6],
+  switzerland: [5.4, 11.2, 45.4, 48.2],
+  denmark: [6.8, 16.0, 53.8, 58.2],
+  sweden: [9.5, 24.5, 55.0, 64.0],
+  norway: [3.8, 19.0, 57.5, 64.0],
+  belgium: [-0.8, 7.8, 49.2, 53.4],
+  netherlands: [-0.5, 8.2, 50.2, 54.4],
+  ireland: [-11.0, -2.0, 51.0, 56.0],
+  estonia: [19.5, 29.0, 55.5, 60.5],
+  latvia: [19.5, 29.0, 55.0, 59.5],
+  lithuania: [19.5, 28.0, 53.5, 58.0],
+};
+
+export interface CountryViewBox {
+  viewBox: string;
+  scale: number; // width / 1040 (< 1 when zoomed in)
+}
+
+export function getCountryViewBoxMap(): Record<string, CountryViewBox> {
+  const aspect = MAP_VIEWBOX.width / MAP_VIEWBOX.height;
+  const out: Record<string, CountryViewBox> = {
+    all: { viewBox: `0 0 ${MAP_VIEWBOX.width} ${MAP_VIEWBOX.height}`, scale: 1 },
+  };
+
+  for (const [code, [minLon, maxLon, minLat, maxLat]] of Object.entries(COUNTRY_GEO_BOUNDS)) {
+    const [x1, y2] = projectLonLat(minLon, minLat);
+    const [x2, y1] = projectLonLat(maxLon, maxLat);
+    let w = Math.max(240, x2 - x1);
+    let h = Math.max(160, y2 - y1);
+    if (w / h > aspect) {
+      h = w / aspect;
+    } else {
+      w = h * aspect;
+    }
+    const cx = (x1 + x2) / 2;
+    const cy = (y1 + y2) / 2;
+    const vx = Math.max(0, Math.min(MAP_VIEWBOX.width - w, cx - w / 2));
+    const vy = Math.max(0, Math.min(MAP_VIEWBOX.height - h, cy - h / 2));
+    out[code] = {
+      viewBox: `${Math.round(vx)} ${Math.round(vy)} ${Math.round(w)} ${Math.round(h)}`,
+      scale: Math.round((w / MAP_VIEWBOX.width) * 1000) / 1000,
+    };
+  }
+  return out;
+}
+
 export interface PlacedPill {
   x: number;
   y: number;
@@ -586,18 +661,19 @@ export interface PlacedPill {
  * Keeps preferred `labelSide` when free; tries alternate sides if colliding or out-of-bounds;
  * marks `compactOnly: true` (shown on hover/focus) when dense regions saturate at 40–100+ programmes.
  */
-export function layoutAtlasPills(specs: ProgrammeMapSpec[]): Map<string, PlacedPill> {
+export function layoutAtlasPills(specs: ProgrammeMapSpec[], pinScale = 1): Map<string, PlacedPill> {
   const placedBoxes: Array<{ x1: number; y1: number; x2: number; y2: number }> = [];
   const result = new Map<string, PlacedPill>();
-  const pad = 4;
+  const pad = 3 * pinScale;
 
-  // Reserve circular emblem footprints so pills never cover another programme's emblem
+  // Reserve circular emblem footprints scaled to the active map zoom
+  const emblemR = 23 * pinScale;
   const emblems = specs.map((s) => ({
     slug: s.slug,
-    x1: s.pinX - 24,
-    y1: s.pinY - 24,
-    x2: s.pinX + 24,
-    y2: s.pinY + 24,
+    x1: s.pinX - emblemR,
+    y1: s.pinY - emblemR,
+    x2: s.pinX + emblemR,
+    y2: s.pinY + emblemR,
   }));
 
   function overlaps(a: { x1: number; y1: number; x2: number; y2: number }, b: { x1: number; y1: number; x2: number; y2: number }) {
@@ -624,10 +700,10 @@ export function layoutAtlasPills(specs: ProgrammeMapSpec[]): Map<string, PlacedP
       x,
       y,
       abs: {
-        x1: spec.pinX + x,
-        y1: spec.pinY + y,
-        x2: spec.pinX + x + pillW,
-        y2: spec.pinY + y + pillH,
+        x1: spec.pinX + x * pinScale,
+        y1: spec.pinY + y * pinScale,
+        x2: spec.pinX + (x + pillW) * pinScale,
+        y2: spec.pinY + (y + pillH) * pinScale,
       },
     };
   }

@@ -1,0 +1,56 @@
+name: Norfolk Offshore Wind Zone (Vanguard East, West & Boreas)
+slug: norfolk-offshore-wind-zone
+url: https://www.norfolkvanguard.com/
+country: uk
+region: uk-ireland
+sector: energy
+status: planned
+sponsor: UK DESNZ (CfD AR7 — Jan 2026)
+operator: RWE & KKR (50/50 JV on Norfolk Vanguard)
+announced: 2016-01
+construction_start: 2026-06
+target_opening: 2029–2032
+capacity_mw: 4500
+capacity_label: ~4.5 GW (3.1 GW AR7 Contracted)
+budget:
+  amount: £10B+ (Norfolk Vanguard East & West ~3.1 GW + Boreas)
+  currency: GBP
+  price_base: Nominal multi-project development capex
+  date: 2026-01
+  note: RWE acquired Vattenfall's Norfolk zone in 2024, won 3.1 GW of AR7 CfDs for Norfolk Vanguard East
+    & West in Jan 2026 (£91.20/MWh, 2024 prices), and brought KKR in as 50% equity partner.
+map:
+  lon: 2.95
+  lat: 52.88
+  short_name: Norfolk Wind Zone
+  subtitle: 3.1 GW Vanguard AR7 + Boreas
+  accent: '#0891b2'
+  label_side: right
+  illustration: offshore-wind
+  corridors:
+  - points:
+    - - 2.95
+      - 52.88
+    - - 1.55
+      - 52.82
+    - - 0.85
+      - 52.66
+    tunnel: true
+description: <p>Rescued and restructured by <strong>RWE</strong> following Vattenfall's 2023 inflation
+  pause, the <strong>Norfolk Offshore Wind Zone</strong> (47&ndash;72 km off the Norfolk coast) comprises
+  <strong>Norfolk Vanguard East</strong>, <strong>Norfolk Vanguard West</strong>, and <strong>Norfolk
+  Boreas</strong> (~4.5 GW combined). In January 2026, RWE won <strong>3.1 GW of fixed-bottom AR7 CfD
+  contracts</strong> for Vanguard East &amp; West and announced a 50% equity partnership with <strong>KKR</strong>
+  to fund full-scale construction toward 2029&ndash;2032 delivery.</p>
+news:
+- title: RWE & KKR Partner on 3.1 GW Norfolk Vanguard East & West Following Historic UK AR7 CfD Win
+  url: https://www.norfolkvanguard.com/
+  source: RWE / Norfolk Vanguard
+  date: '2026-01-14'
+tags:
+- energy
+- offshore-wind
+- rwe
+- ar7
+- east-anglia
+- uk

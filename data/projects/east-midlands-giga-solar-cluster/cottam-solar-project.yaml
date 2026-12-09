@@ -1,0 +1,31 @@
+name: Cottam Solar Project (600 MW + 600 MW BESS)
+slug: cottam-solar-project
+programme: east-midlands-giga-solar-cluster
+country: uk
+type: solar
+status: planned
+location: West Lindsey / Bassetlaw (Lincolnshire–Nottinghamshire border), UK
+contractor: Island Green Power
+date: '2026-04-01'
+target_window: 2026–2028
+flagship: false
+rank: 4
+sources:
+- label: Cottam Solar Project Official Site
+  url: https://www.cottamsolar.co.uk/
+specs:
+  capacity_mw: 600
+  storage_mwh: 1200
+milestones:
+- date: 2026-04
+  label: Development Consent Order (DCO) granted / key post-consent milestone
+  status: completed
+- date: 2026–2028
+  label: Construction mobilization, 400 kV substation tie-in & commissioning
+  status: upcoming
+description: '<p><strong>Cottam Solar Project (600 MW + 600 MW BESS)</strong>: Granted DCO in September
+  2024; reuses former Cottam coal power station 400 kV grid connection for 600 MW solar + 600 MW BESS.</p>'
+tags:
+- solar
+- nsip
+- uk

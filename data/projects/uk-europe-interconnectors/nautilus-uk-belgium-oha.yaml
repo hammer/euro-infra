@@ -1,0 +1,47 @@
+name: Nautilus Interconnector (1.4 GW UK–Belgium / Princess Elisabeth Island)
+slug: nautilus-uk-belgium-oha
+programme: uk-europe-interconnectors
+countries:
+- uk
+- belgium
+type: interconnector
+status: planned
+location: Isle of Grain (Kent, UK) to Princess Elisabeth Island & Zeebrugge (Belgium)
+contractor: National Grid Ventures & Elia Transmission Belgium
+date: '2025-11-01'
+target_window: By 2032
+flagship: true
+rank: 2
+sources:
+- label: National Grid Ventures — Nautilus Interconnector
+  url: https://www.nationalgrid.com/national-grid-ventures/interconnectors-connecting-cleaner-future/nautilus-interconnector
+- label: Princess Elisabeth Island (Wikipedia)
+  url: https://en.wikipedia.org/wiki/Princess_Elisabeth_Island
+specs:
+  capacity_mw: 1400
+  key_metrics:
+  - label: Architecture
+    value: Offshore Hybrid Asset (OHA) connecting into Belgium's artificial Princess Elisabeth Energy
+      Island
+  - label: Regulatory Status
+    value: Ofgem OHA pilot approval in principle (late 2024)
+milestones:
+- date: 2024-11
+  label: Ofgem regulatory approval in principle as Offshore Hybrid Asset pilot
+  status: completed
+- date: 2027–2032
+  label: Final investment decision, Princess Elisabeth Island HVDC integration & commissioning
+  status: upcoming
+description: <p><strong>Nautilus</strong> is a 1.4 GW multi-purpose HVDC link developed by <strong>National
+  Grid Ventures</strong> and Belgian TSO <strong>Elia</strong>, connecting the Isle of Grain to Belgium
+  via the world's first artificial energy island (<strong>Princess Elisabeth Island</strong>) to pool
+  offshore wind and cross-border electricity trading by 2032.</p>
+tags:
+- flagship
+- interconnector
+- oha
+- uk
+- belgium
+related:
+- lionlink-uk-netherlands-oha
+- neuconnect-uk-germany-interconnector

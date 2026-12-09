@@ -1,0 +1,53 @@
+name: East of England & South Midlands Solar NSIPs (Sunnica, Rosefield & Botley West)
+slug: east-south-midlands-solar-nsips
+url: https://sunnica.co.uk/
+country: uk
+region: uk-ireland
+sector: energy
+status: planned
+sponsor: UK DESNZ (NSIP Development Consent Regime)
+operator: Sunnica (Tribus / PS Renewables), Rosefield Solar Farm Ltd & Photovolt Development Partners
+announced: 2021-01
+target_opening: 2027–2029 (Sunnica 500 MW); 2029–2031 (Rosefield 500 MW); Botley West Refused Nov 2026
+capacity_mw: 1000
+capacity_label: 1.0 GW Active (+840 MW Refused)
+budget:
+  amount: £1.1B+ (active Sunnica & Rosefield)
+  currency: GBP
+  price_base: Nominal private solar + BESS capex
+  date: 2026-11
+  note: 'Tracks major southern/eastern English solar NSIPs: Sunnica (500 MW, DCO Jul 2024), Rosefield
+    (500 MW, DCO examination 2026), and Botley West (840 MW — refused DCO on 10 Nov 2026, tracked as cancelled
+    for planning accountability).'
+map:
+  lon: -1.02
+  lat: 51.92
+  short_name: E. & S. England Solar
+  subtitle: Sunnica · Rosefield (Botley Refused)
+  accent: '#b45309'
+  label_side: left
+  illustration: solar
+  corridors: []
+description: '<p>Southern and eastern England''s utility solar NSIP wave combines rapid consent approvals
+  with landmark planning boundaries. <strong>Sunnica Energy Farm (500 MW + BESS)</strong> on the Cambridgeshire&ndash;Suffolk
+  border secured its DCO in July 2024 (with a Burwell substation cable access update approved May 2026),
+  while <strong>Rosefield Solar Farm (500 MW + BESS)</strong> in Buckinghamshire completed Planning Inspectorate
+  Examination in 2026 ahead of a Secretary of State decision.</p><p>Crucially, on <strong>10 November
+  2026</strong>, DESNZ <strong>refused consent for the 840 MW Botley West Solar Project</strong> in Oxfordshire
+  &mdash; Britain''s first-ever rejection of a solar NSIP, citing substantial harm to the Blenheim Palace
+  World Heritage setting, Green Belt impacts, and Oxford Airport aviation safety. Botley West is retained
+  here with <code>status: cancelled</code> as a planning accountability record.</p>'
+news:
+- title: UK Government Refuses Consent for 840 MW Botley West Solar Project — First-Ever Solar NSIP Refusal
+  url: https://botleywest.co.uk/Home-Botley-West.html
+  source: Botley West / DESNZ
+  date: '2026-11-10'
+- title: Sunnica Energy Farm Secures Burwell Substation Non-Material DCO Change Ahead of Construction
+  url: https://sunnica.co.uk/
+  source: Sunnica Energy Farm
+  date: '2026-05-15'
+tags:
+- energy
+- solar
+- nsip
+- uk

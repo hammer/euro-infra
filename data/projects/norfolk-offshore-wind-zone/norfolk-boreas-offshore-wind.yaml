@@ -1,0 +1,33 @@
+name: Norfolk Boreas Offshore Wind (~1.4 GW)
+slug: norfolk-boreas-offshore-wind
+programme: norfolk-offshore-wind-zone
+country: uk
+type: offshore-wind
+status: planned
+location: North Sea (~72 km off Norfolk coast), UK
+contractor: RWE
+date: '2026-01-14'
+target_window: 2031–2033
+rank: 2
+sources:
+- label: Norfolk Offshore Wind Zone Portal
+  url: https://www.norfolkvanguard.com/
+specs:
+  capacity_mw: 1400
+  key_metrics:
+  - label: Status
+    value: Consented DCO; sequenced behind Vanguard East & West on shared onshore corridor
+milestones:
+- date: 2024-03
+  label: RWE completes acquisition of Norfolk zone including Boreas from Vattenfall
+  status: completed
+- date: 2031–2033
+  label: Target follow-on CfD and offshore buildout
+  status: upcoming
+description: <p><strong>Norfolk Boreas</strong> (~1.4 GW) is the third consented array in RWE's Norfolk
+  cluster, leveraging pre-built cable ducts and onshore grid corridors shared with Norfolk Vanguard.</p>
+tags:
+- offshore-wind
+- uk
+related:
+- norfolk-vanguard-east-and-west

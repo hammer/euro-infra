@@ -1,0 +1,41 @@
+name: Norwich to Tilbury 400 kV Reinforcement (East Anglia GREEN)
+slug: norwich-to-tilbury-400kv
+programme: uk-east-anglia-grid-corridors
+country: uk
+type: substation-ohl
+status: planned
+location: Norwich (Norfolk) via Bramford (Suffolk) to Tilbury (Essex), United Kingdom
+contractor: National Grid Electricity Transmission (NGET)
+date: '2026-05-15'
+target_window: 2030–2031
+flagship: true
+rank: 2
+sources:
+- label: Ofgem ASTI Programme Release
+  url: https://www.ofgem.gov.uk/press-release/great-britain-gains-edge-race-secure-sought-after-components-ofgem-greenlight-early-construction-funding-key-energy-projects
+specs:
+  length_km: 184
+  cost: ~£1.2B (2025/26 price base)
+  key_metrics:
+  - label: Corridor Scope
+    value: ~184 km new 400 kV OHL & underground cable sections through Dedham Vale AONB
+  - label: New Substation
+    value: East Anglia Connection Node (Tendring, Essex)
+milestones:
+- date: 2025–2026
+  label: DCO application & Planning Inspectorate Examination with Bulphan/Little Bromley refinements
+  status: in-progress
+- date: 2027–2030
+  label: Construction of 400 kV line, Dedham Vale undergrounding, and East Anglia Connection Node
+  status: upcoming
+description: <p><strong>Norwich to Tilbury</strong> is a 184 km, ~£1.2 billion onshore 400 kV backbone
+  upgrading East Anglia's existing 1960s grid to carry surging offshore wind generation and interconnectors
+  down toward Greater London and the Thames Estuary.</p>
+tags:
+- 400kv
+- asti
+- east-anglia
+- uk
+related:
+- sea-link-suffolk-kent-hvdc
+- bramford-to-twinstead-400kv

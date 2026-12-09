@@ -1,0 +1,38 @@
+name: Sunnica Energy Farm (500 MW Solar + BESS)
+slug: sunnica-energy-farm
+programme: east-south-midlands-solar-nsips
+country: uk
+type: solar
+status: planned
+location: Cambridgeshire & West Suffolk border (grid at Burwell 400 kV), UK
+contractor: Tribus Clean Energy & PS Renewables JV
+date: '2026-05-15'
+target_window: 2027–2029
+flagship: true
+rank: 1
+sources:
+- label: Sunnica Energy Farm Official Site
+  url: https://sunnica.co.uk/
+specs:
+  capacity_mw: 500
+milestones:
+- date: 2024-07
+  label: Development Consent Order (DCO) granted by DESNZ
+  status: completed
+- date: 2026-05
+  label: Non-material change approved for Burwell substation cable access
+  status: completed
+- date: 2027–2029
+  label: Construction & commissioning into Burwell 400 kV substation
+  status: upcoming
+description: <p><strong>Sunnica Energy Farm</strong> (500 MW solar PV plus co-located battery storage)
+  was one of the first three mega-solar DCOs approved by DESNZ in July 2024 and is advancing pre-construction
+  works toward Burwell substation.</p>
+tags:
+- flagship
+- solar
+- nsip
+- uk
+related:
+- rosefield-solar-farm
+- botley-west-solar-refused

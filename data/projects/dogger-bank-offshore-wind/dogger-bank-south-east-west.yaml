@@ -1,0 +1,37 @@
+name: Dogger Bank South East & West (3.0 GW — AR7 CfD)
+slug: dogger-bank-south-east-west
+programme: dogger-bank-offshore-wind
+country: uk
+type: offshore-wind
+status: planned
+location: Dogger Bank, North Sea (>100 km off East Yorkshire), UK
+contractor: RWE (51%) & Masdar (49%)
+date: '2026-01-14'
+target_window: 2030–2032
+flagship: true
+rank: 2
+sources:
+- label: Dogger Bank South Official Website
+  url: https://doggerbanksouth.co.uk/
+specs:
+  capacity_mw: 3000
+  key_metrics:
+  - label: CfD Award
+    value: 3.0 GW (2 × 1.5 GW) won in AR7 (Jan 2026) at £91.20/MWh (2024 prices)
+milestones:
+- date: '2026-01-14'
+  label: Secured 3.0 GW fixed-bottom offshore wind CfDs in UK AR7 auction
+  status: completed
+- date: 2027–2032
+  label: Final DCO consent, FID, offshore construction & commissioning
+  status: upcoming
+description: <p>Developed jointly by <strong>RWE</strong> and <strong>Masdar</strong>, <strong>Dogger
+  Bank South East &amp; West</strong> (2 × 1.5 GW) was one of the headline winners of Britain's record
+  January 2026 AR7 offshore wind auction, anchoring early-2030s North Sea generation.</p>
+tags:
+- flagship
+- offshore-wind
+- ar7
+- uk
+related:
+- dogger-bank-a-b-c

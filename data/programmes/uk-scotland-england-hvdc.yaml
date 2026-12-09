@@ -1,0 +1,113 @@
+name: Scotland–England Subsea HVDC Superhighways (EGL 1–4)
+slug: uk-scotland-england-hvdc
+url: https://www.easterngreenlink2.co.uk/
+country: uk
+region: uk-ireland
+sector: grid
+status: under-construction
+sponsor: Ofgem (Accelerated Strategic Transmission Investment — ASTI)
+operator: National Grid Electricity Transmission (NGET), SSEN Transmission & SP Energy Networks
+announced: 2022-12
+construction_start: 2024-09
+target_opening: 2029–2030 (EGL 1 & 2); by Aug 2034 (EGL 3 & 4)
+capacity_mw: 8000
+capacity_label: 8.0 GW HVDC (4 × 2 GW)
+budget:
+  amount: £12B+ (portfolio; £4.3B EGL2 alone)
+  currency: GBP
+  price_base: Ofgem ASTI regulatory allowances (2023/24–2025 prices)
+  date: 2026-05
+  note: EGL2 approved at ~£4.3B (UK's largest single electricity transmission project); EGL1 fully approved;
+    EGL3 & EGL4 backed by Ofgem Early Construction Funding (ECF) and redesign approvals.
+map:
+  lon: -0.55
+  lat: 55.1
+  short_name: EGL 1–4 HVDC
+  subtitle: 8 GW Scotland–England Subsea
+  accent: '#1d4ed8'
+  label_side: right
+  illustration: hvdc-subsea
+  corridors:
+  - points:
+    - - -2.41
+      - 55.97
+    - - -1.2
+      - 55.55
+    - - -1.36
+      - 54.81
+    tunnel: true
+  - points:
+    - - -1.78
+      - 57.51
+    - - -0.45
+      - 56.1
+    - - -0.1
+      - 54.1
+    - - -0.99
+      - 53.74
+    tunnel: true
+  - points:
+    - - -1.78
+      - 57.51
+    - - 0.4
+      - 55.4
+    - - 0.35
+      - 53.1
+    - - 0.22
+      - 52.75
+    tunnel: true
+  - points:
+    - - -2.75
+      - 56.2
+    - - 0.1
+      - 54.9
+    - - 0.85
+      - 52.95
+    tunnel: true
+description: <p>The <strong>Scotland&ndash;England Subsea HVDC Superhighways (Eastern Green Links 1&ndash;4)</strong>
+  form the maritime spine of Ofgem's <strong>Accelerated Strategic Transmission Investment (ASTI)</strong>
+  programme, adding <strong>8.0 GW of 525 kV high-voltage direct current (HVDC)</strong> north&ndash;south
+  transfer capacity down the North Sea coast. By bypassing congested onshore transmission boundaries across
+  southern Scotland and northern England, the four 2 GW links are engineered to carry massive ScotWind
+  and onshore Scottish wind output directly into Yorkshire, the Midlands, and East Anglia, cutting billions
+  of pounds in annual wind curtailment and constraint payments.</p><p><strong>Eastern Green Link 2 (EGL2)</strong>
+  &mdash; a £4.3 billion, 436 km joint venture between <strong>SSEN Transmission</strong> and <strong>National
+  Grid Electricity Transmission</strong> from Peterhead to Drax &mdash; is actively under construction
+  (targeting 2029&ndash;2030), alongside <strong>EGL1</strong> (Torness to Hawthorn Pit, SP Energy Networks
+  &amp; NGET). Follow-on links <strong>EGL3</strong> and <strong>EGL4</strong> received Ofgem Early Construction
+  Funding and redesigned routing approvals with an updated target delivery window of <strong>August 2034</strong>.</p>
+contractors:
+- name: Prysmian & Hitachi Energy (EGL2 Cable & Converter Consortium)
+  role: 525 kV HVDC subsea/land cable & converter stations (EGL2)
+  members:
+  - Prysmian
+  - Hitachi Energy
+  url: https://www.easterngreenlink2.co.uk/
+- name: BAM Nuttall (EGL2 Civil Works)
+  role: Converter station civils at Peterhead & Drax
+  members:
+  - BAM Nuttall
+  url: https://www.easterngreenlink2.co.uk/
+- name: Galliford Try & Supply Chain Partners (EGL4)
+  role: Early contractor involvement & converter station civil works
+  members:
+  - Galliford Try
+  url: https://www.ofgem.gov.uk/press-release/great-britain-gains-edge-race-secure-sought-after-components-ofgem-greenlight-early-construction-funding-key-energy-projects
+news:
+- title: Eastern Green Link 2 Marks Two Years of Active Construction Across Peterhead, North Sea & Drax
+  url: https://www.easterngreenlink2.co.uk/
+  source: Eastern Green Link 2 (SSEN / NGET)
+  date: '2026-10-01'
+- title: Ofgem Greenlights Final Tranches of ASTI Early Construction Funding Including EGL3 & EGL4 Supply
+    Chain Lock-In
+  url: https://www.ofgem.gov.uk/press-release/great-britain-gains-edge-race-secure-sought-after-components-ofgem-greenlight-early-construction-funding-key-energy-projects
+  source: Ofgem
+  date: '2026-05-15'
+tags:
+- grid
+- hvdc
+- asti
+- subsea
+- uk
+- scotland
+- england

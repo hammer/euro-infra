@@ -1,0 +1,44 @@
+name: Spittal to Peterhead 2 GW Subsea HVDC Link
+slug: spittal-peterhead-hvdc-link
+programme: uk-north-scotland-400kv-backbone
+country: uk
+type: hvdc-link
+status: planned
+location: Spittal (Caithness) to Peterhead (Aberdeenshire), Scotland, United Kingdom
+contractor: SSEN Transmission (NKT / Hitachi Energy supply chain)
+date: '2026-05-15'
+target_window: '2030'
+flagship: true
+rank: 1
+sources:
+- label: SSEN Transmission — Spittal to Peterhead Subsea Cable Link
+  url: https://www.ssen-transmission.co.uk/projects/project-map/spittal--peterhead-subsea-cable-link/
+- label: Ofgem ASTI ECF Press Release
+  url: https://www.ofgem.gov.uk/press-release/great-britain-gains-edge-race-secure-sought-after-components-ofgem-greenlight-early-construction-funding-key-energy-projects
+specs:
+  length_km: 203
+  capacity_mw: 2000
+  key_metrics:
+  - label: Subsea Crossing
+    value: ~164 km Moray Firth subsea HVDC + onshore landfalls
+  - label: Strategic Role
+    value: Feeds Caithness & Orkney wind directly into Peterhead EGL2/EGL3 hub
+milestones:
+- date: 2026-05
+  label: Ofgem Early Construction Funding approved for subsea cable & converter procurement
+  status: completed
+- date: 2027–2030
+  label: Converter station buildout at Banniskirk/Spittal & Peterhead and Moray Firth lay
+  status: upcoming
+description: <p>The <strong>Spittal to Peterhead 2 GW HVDC Link</strong> bypasses onshore Highland pinch
+  points via a ~164 km subsea Moray Firth crossing, transferring Caithness, Pentland, and northern ScotWind
+  generation directly into Peterhead's national HVDC hub.</p>
+tags:
+- flagship
+- hvdc
+- asti
+- scotland
+- uk
+related:
+- western-isles-hvdc-link
+- beauly-peterhead-400kv-corridor
