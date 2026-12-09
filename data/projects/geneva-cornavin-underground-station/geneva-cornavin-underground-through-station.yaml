@@ -1,0 +1,42 @@
+name: Geneva Cornavin Deep Underground Through-Station & Tunnels
+slug: geneva-cornavin-underground-through-station
+programme: geneva-cornavin-underground-station
+country: switzerland
+type: station
+status: planned
+location: Gare de Cornavin, Geneva, Switzerland
+contractor: SBB CFF FFS (Swiss Federal Railways)
+date: '2026-04-01'
+target_window: '2038'
+flagship: true
+rank: 1
+sources:
+- label: Geneva Cornavin Station Overview (Wikipedia)
+  url: https://en.wikipedia.org/wiki/Geneva_Cornavin_railway_station
+specs:
+  length_km: 4
+  cost: ~CHF 2.0B (~€2.1B)
+  key_metrics:
+  - label: Daily Ridership
+    value: 115,000+ daily passengers; relieves Switzerland's tightest western rail bottleneck
+  - label: Configuration
+    value: Deep subterranean through-station beneath Cornavin + dual single/double-track approach tunnels
+milestones:
+- date: 2024–2026
+  label: Collaborative federal–cantonal design agreements and planning approval preparations finalized
+  status: completed
+- date: 2027–2037
+  label: Deep cavern excavation beneath live Cornavin station, approach tunnels & railway fit-out
+  status: upcoming
+- date: '2038'
+  label: Target commissioning of Geneva Cornavin underground station
+  status: upcoming
+description: <p>SBB's ~CHF 2 billion <strong>Geneva Cornavin underground through-station</strong> adds
+  subterranean through-tracks directly beneath Switzerland's western rail gateway, expanding capacity
+  for both Lausanne&ndash;Geneva intercity trains and cross-border Léman Express/TGV services.</p>
+tags:
+- flagship
+- station
+- tunnel
+- switzerland
+- geneva

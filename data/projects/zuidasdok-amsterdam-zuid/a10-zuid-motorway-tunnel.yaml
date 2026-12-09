@@ -1,0 +1,47 @@
+name: A10 Zuid Underground Motorway Tunnel (Zuidasdok)
+slug: a10-zuid-motorway-tunnel
+programme: zuidasdok-amsterdam-zuid
+country: netherlands
+type: tunnel
+status: planned
+location: A10 South Corridor flanking Amsterdam Zuid Station, Netherlands
+contractor: Van Hattum en Blankevoort (VolkerWessels) for Rijkswaterstaat
+date: '2026-10-15'
+target_window: 2027–2035
+flagship: true
+rank: 2
+sources:
+- label: Zuidasdok Official Portal
+  url: https://zuidas.nl/en/zuidasdok/
+- label: Zuidasdok (NL Wikipedia)
+  url: https://nl.wikipedia.org/wiki/Zuidasdok
+specs:
+  length_km: 1.2
+  key_metrics:
+  - label: Engineering Purpose
+    value: Buries A10 South motorway in ~1.2 km twin underground tunnels so Amsterdam Zuid platforms &
+      urban plaza can expand overground
+  - label: Oct 2026 Funding
+    value: €400M Dutch Cabinet MIRT injection secures southern tunnel tube; northern tube funding under
+      central–regional talks
+milestones:
+- date: 2024-11
+  label: Main A10 Zuid tunnel construction contract finalized with Van Hattum en Blankevoort
+  status: completed
+- date: 2026-10
+  label: Dutch government allocates additional €400M securing southern A10 tunnel execution
+  status: completed
+- date: 2027–2035
+  label: Staged excavation, immersed/cut-and-cover tunnel boxes, and motorway migration underground
+  status: upcoming
+description: <p>Burying the heavily congested <strong>A10 South motorway</strong> into twin ~1.2 km underground
+  tunnels directly unlocks surface space to widen Amsterdam Zuid's railway platforms from 4 to 6 tracks
+  and reconnect the northern and southern halves of the Zuidas district with a pedestrian station plaza.</p>
+tags:
+- tunnel
+- netherlands
+- amsterdam
+- zuidasdok
+related:
+- amsterdam-zuid-station-and-passages
+- de-nieuwe-meer-and-amstel-interchanges

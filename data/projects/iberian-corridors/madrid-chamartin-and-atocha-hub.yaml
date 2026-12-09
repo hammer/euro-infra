@@ -1,0 +1,51 @@
+name: Madrid Chamartín–Clara Campoamor & Atocha Through-Station Hub
+slug: madrid-chamartin-and-atocha-hub
+programme: iberian-corridors
+country: spain
+type: station
+status: under-construction
+location: Madrid (Chamartín & Puerta de Atocha–Almudena Grandes), Spain
+contractor: Adif Alta Velocidad (Vías, Azvi, Sanjose & consortium partners)
+date: '2026-03-01'
+target_window: 2025–2030 (phased concourse, tracks & Atocha through-station)
+flagship: true
+rank: 5
+sources:
+- label: Madrid Chamartín Railway Station (Wikipedia)
+  url: https://en.wikipedia.org/wiki/Madrid_Chamart%C3%ADn_railway_station
+- label: Madrid Atocha Railway Station (Wikipedia)
+  url: https://en.wikipedia.org/wiki/Madrid_Atocha_railway_station
+specs:
+  platforms: 25
+  cost: €1.1B+ (€550M+ Chamartín overhaul + €338M cross-city tunnel + €734M southern quadrupling)
+  key_metrics:
+  - label: Chamartín Expansion
+    value: Main concourse quadrupled from 4,000 m² to 18,000 m²; 12 standard-gauge HSR tracks (25 total)
+  - label: Unified Capital Hub
+    value: '''One station with two terminals'' linked via cross-city standard-gauge tunnel & new Atocha
+      underground through-platforms'
+milestones:
+- date: 2022–2025
+  label: Standard-gauge Chamartín–Atocha tunnel opens; Chamartín expanded 18,000 m² concourse and new
+    HSR tracks enter phased service
+  status: completed
+- date: 2026–2030
+  label: Atocha underground through-station (Pasante), €47M Chamartín HSR yard, southern quadrupling toward
+    Torrejón de Velasco & Madrid Nuevo Norte integration
+  status: in-progress
+description: <p>Spain's <strong>€1.1 billion+ Madrid High-Speed Hub transformation</strong> unifies <strong>Madrid
+  Chamartín&ndash;Clara Campoamor</strong> and <strong>Puerta de Atocha&ndash;Almudena Grandes</strong>
+  into a single cross-city high-speed rail node. At Chamartín, Adif Alta Velocidad's €550M+ overhaul expanded
+  the main concourse from 4,000 m² to <strong>18,000 m²</strong> and doubled standard-gauge high-speed
+  capacity to 12 tracks (within 25 total tracks), while companion works construct the new <strong>Atocha
+  underground through-station</strong> and quadruple southern approach tracks so north&ndash;south AVE
+  trains glide straight beneath Madrid.</p>
+tags:
+- flagship
+- station
+- hsr
+- spain
+- madrid
+related:
+- corredor-mediterraneo-valencia-barcelona
+- madrid-extremadura-lisbon-hsl

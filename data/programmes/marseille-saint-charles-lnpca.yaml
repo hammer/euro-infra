@@ -1,0 +1,65 @@
+name: Marseille Saint-Charles Underground Hub & LNPCA
+slug: marseille-saint-charles-lnpca
+url: https://www.lignenouvelle-provencecotedazur.fr/
+wikipedia: https://en.wikipedia.org/wiki/LGV_Provence-Alpes-C%C3%B4te_d%27Azur
+country: france
+region: western-europe
+sector: rail
+status: under-construction
+sponsor: French State, Région Sud (Provence-Alpes-Côte d'Azur), Métropole Aix-Marseille-Provence & Société
+  de la LNPCA
+operator: SNCF Réseau & SNCF Gares & Connexions
+announced: 2013-06
+construction_start: 2024-06
+target_opening: 2030 (Phase 1 surface & SERM); 2035 (Phase 2 Marseille underground through-station)
+length_km: 18
+budget:
+  amount: €3.6B–€5.2B (Phase 1 ~€1.2B + Phase 2 Marseille underground hub)
+  currency: EUR
+  price_base: 2020–2025 official LNPCA phased financing envelope
+  date: 2026-06
+  note: Phases 1 and 2 of Ligne Nouvelle Provence Côte d'Azur (LNPCA) are declared of public utility (DUP);
+    Phase 1 (~€1.2B) preparatory works at Marseille Saint-Charles (Plateau des Abeilles) are actively
+    underway ahead of the Phase 2 8 km tunnel and underground through-station.
+map:
+  lon: 5.38
+  lat: 43.3
+  short_name: Marseille LNPCA
+  subtitle: Underground TGV Hub & 8 km Tunnel
+  accent: '#0284c7'
+  label_side: bottom
+  illustration: sector:rail
+  corridors:
+  - points:
+    - - 5.32
+      - 43.35
+    - - 5.38
+      - 43.3
+    - - 5.48
+      - 43.29
+    - - 5.93
+      - 43.12
+    tunnel: true
+description: <p>The <strong>Marseille Saint-Charles Underground Hub &amp; Ligne Nouvelle Provence Côte
+  d'Azur (LNPCA)</strong> is France's largest railway station and urban rail-node transformation outside
+  Paris. Because historic Marseille Saint-Charles sits atop a hilltop as a congested <strong>dead-end
+  terminus</strong>, every TGV running between Paris/Lyon and Toulon/Nice must reverse direction, creating
+  severe bottlenecks for both long-distance high-speed trains and regional commuter lines.</p><p>Phases
+  1 and 2 of LNPCA solve this by constructing an <strong>8 km underground rail tunnel</strong> and a <strong>deep
+  subterranean 4-track through-station</strong> directly beneath Saint-Charles (paired with the architectural
+  <em>Les Halles Saint-Charles</em> redevelopment). Phase 1 early works — including clearing the <em>Plateau
+  des Abeilles</em> rail staging zone and intensive 2026 switch/track modernisations — are already underway,
+  targeting full underground through-station commissioning around <strong>2035</strong>.</p>
+news:
+- title: LNPCA Phase 1 Works Advance at Marseille Saint-Charles With Plateau des Abeilles Clearing & Track
+    Modernisation
+  url: https://www.lignenouvelle-provencecotedazur.fr/
+  source: SNCF Réseau / LNPCA
+  date: '2026-06-01'
+tags:
+- rail
+- station
+- tunnel
+- france
+- marseille
+- lnpca

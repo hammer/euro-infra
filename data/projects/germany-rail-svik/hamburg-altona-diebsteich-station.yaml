@@ -1,0 +1,49 @@
+name: Hamburg-Altona Station Relocation to Diebsteich
+slug: hamburg-altona-diebsteich-station
+programme: germany-rail-svik
+country: germany
+type: station
+status: under-construction
+location: Hamburg-Altona / Diebsteich (Hamburg), Germany
+contractor: DB InfraGO AG & Leonhard Weiss
+date: '2026-04-01'
+target_window: Feb 2025 (S-Bahn) · Late 2029 (Full Long-Distance Station)
+rank: 10
+sources:
+- label: DB Bahnhof Altona / Diebsteich Official Portal
+  url: https://www.bahnhof-altona.de/
+- label: Hamburg-Altona Station (Wikipedia)
+  url: https://en.wikipedia.org/wiki/Hamburg-Altona_station
+specs:
+  platforms: 8
+  cost: €550M–€600M
+  key_metrics:
+  - label: Operational Shift
+    value: Replaces dead-end Hamburg-Altona terminus with an 8-track through-station at Diebsteich, unlocking
+      Mitte Altona urban district
+  - label: Schedule Update
+    value: New S-Bahn platform opened Feb 2025; full ICE/regional commissioning revised to late 2029
+milestones:
+- date: 2025-02
+  label: Rebuilt Diebsteich S-Bahn platform enters passenger operation
+  status: completed
+- date: 2025–2029
+  label: Construction of 6 long-distance/regional tracks, twin reception towers & track approaches
+  status: in-progress
+- date: 2029-12
+  label: Revised target full commissioning of long-distance & regional operations at Hamburg-Altona (Diebsteich)
+  status: upcoming
+description: <p>Relocating <strong>Hamburg-Altona</strong> 1.5 km north to <strong>Diebsteich</strong>
+  replaces a cramped 19th-century dead-end ICE terminus with a modern <strong>8-track through-station</strong>
+  (6 long-distance/regional + 2 S-Bahn tracks), boosting North German rail throughput toward Denmark's
+  Fehmarnbelt corridor while freeing prime inner-city railway yards for the <em>Mitte Altona</em> housing
+  quarter. After opening the rebuilt S-Bahn platform in February 2025, DB targets full long-distance commissioning
+  at the <strong>end of 2029</strong>.</p>
+tags:
+- station
+- germany
+- hamburg
+- rail
+related:
+- stuttgart-21
+- hamburg-berlin-and-corridor-renovations

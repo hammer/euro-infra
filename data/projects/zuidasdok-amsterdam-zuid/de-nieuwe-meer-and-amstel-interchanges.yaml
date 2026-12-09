@@ -1,0 +1,40 @@
+name: De Nieuwe Meer & Amstel Junction Reconstructions
+slug: de-nieuwe-meer-and-amstel-interchanges
+programme: zuidasdok-amsterdam-zuid
+country: netherlands
+type: junction
+status: under-construction
+location: Knooppunt De Nieuwe Meer (West) & Knooppunt Amstel (East), Amsterdam, Netherlands
+contractor: TriAX Consortium (De Nieuwe Meer) & Amstel Consortium for Rijkswaterstaat
+date: '2026-06-01'
+target_window: 2025–2031
+rank: 3
+sources:
+- label: Zuidasdok Official Portal
+  url: https://zuidas.nl/en/zuidasdok/
+- label: Zuidasdok (NL Wikipedia)
+  url: https://nl.wikipedia.org/wiki/Zuidasdok
+specs:
+  key_metrics:
+  - label: De Nieuwe Meer
+    value: Widening A10/A4 interchange with new Schinkel bridges & fly-overs (2025–2031)
+  - label: Amstel Junction
+    value: Eastern A10/A2/rail throat reconfiguration (execution starting 2028)
+milestones:
+- date: 2025–2026
+  label: Active bridge and fly-over foundation construction at De Nieuwe Meer; Amstel consortium awarded
+  status: in-progress
+- date: 2028–2031
+  label: Northern parallel structure at De Nieuwe Meer (2028) and full interchange completion (2031)
+  status: upcoming
+description: <p>Rebuilding the flanking <strong>De Nieuwe Meer</strong> and <strong>Amstel</strong> junctions
+  separates through-motorway traffic from local Zuidas lanes (expanding from 4 to 6 lanes per direction)
+  to allow staged construction of the central A10 Zuid tunnel beneath Amsterdam Zuid.</p>
+tags:
+- junction
+- netherlands
+- amsterdam
+- zuidasdok
+related:
+- amsterdam-zuid-station-and-passages
+- a10-zuid-motorway-tunnel

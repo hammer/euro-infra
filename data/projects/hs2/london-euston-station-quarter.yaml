@@ -1,0 +1,60 @@
+name: London Euston Station Quarter (HS2 Terminus & Network Rail Overhaul)
+slug: london-euston-station-quarter
+programme: hs2
+country: uk
+type: station
+status: deferred
+location: London Borough of Camden (Central London), United Kingdom
+contractor: Euston Delivery Company (EDC) / Mace Dragados JV (retained enabling works) / Lendlease
+date: '2026-05-19'
+target_window: May 2040 – Dec 2043 (Full Scheme)
+flagship: true
+rank: 4
+sources:
+- label: HS2 — London Euston Station Official Page
+  url: https://www.hs2.org.uk/construction/stations/london-euston/
+- label: DfT HS2 Six-Monthly Report to Parliament (May 2026)
+  url: https://www.gov.uk/government/speeches/hs2-6-monthly-report-to-parliament-may-2026
+specs:
+  platforms: 6
+  cost: ~£4.8B–£6.5B (subject to EDC private-finance DBFM restructuring)
+  key_metrics:
+  - label: Delivery Model
+    value: Euston Delivery Company (EDC) coordinating HS2 Ltd, Network Rail, TfL, Camden & private DBFM
+      finance
+  - label: Scope
+    value: Redesigned 6-platform HS2 terminus integrated with upgraded Network Rail WCML concourse & London
+      Underground
+milestones:
+- date: 2023-03
+  label: UK Government pauses main HS2 Euston station construction to redesign a lower-cost 6-platform
+    scheme
+  status: completed
+- date: 2026-01
+  label: Euston Delivery Company (EDC) launches market engagement for privately financed DBFM terminal
+    model while TBMs bore toward Euston cavern
+  status: in-progress
+- date: 2040–2043
+  label: Target full-scheme passenger opening into London Euston terminus (following 2036–2039 Old Oak
+    Common start)
+  status: upcoming
+description: <p><strong>London Euston Station</strong> is HS2's Central London terminus and one of Europe's
+  most debated urban rail-station rebuilds. After the UK Government paused the original 10/11-platform
+  design in 2023 following cost escalation, the Department for Transport established the <strong>Euston
+  Delivery Company (EDC)</strong> to align HS2 Ltd, Network Rail, Transport for London, Camden Council,
+  and over-site developer Lendlease around a leaner <strong>6-platform HS2 station</strong> integrated
+  with a modernised West Coast Main Line concourse.</p><p>While <a href='/projects/hs2/euston-tunnels-and-approaches'>TBMs
+  Madeleine and Karen</a> actively bore the 7.2 km twin approach tunnels eastward from Old Oak Common
+  (passing halfway in November 2026), the station superstructure itself is being procured via a privately
+  financed <strong>DBFM</strong> model targeted to enter service in the <strong>May 2040&ndash;December
+  2043</strong> full-scheme window.</p>
+tags:
+- flagship
+- station
+- hs2
+- london
+- uk
+related:
+- euston-tunnels-and-approaches
+- old-oak-common-station
+- birmingham-curzon-street-station

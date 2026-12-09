@@ -1,0 +1,101 @@
+name: Zuidasdok (Amsterdam Zuid Station & A10 Tunnel)
+slug: zuidasdok-amsterdam-zuid
+url: https://zuidas.nl/en/zuidasdok/
+wikipedia: https://nl.wikipedia.org/wiki/Zuidasdok
+country: netherlands
+region: western-europe
+sector: transit
+status: under-construction
+sponsor: Dutch Ministry of Infrastructure and Water Management (IenW), Municipality of Amsterdam, Province
+  of North Holland & Vervoerregio Amsterdam
+operator: ProRail, Rijkswaterstaat & Municipality of Amsterdam (Zuidasdok Programme Office)
+announced: 2012-03
+construction_start: 2019-01
+target_opening: Nov 2026 (Brittenpassage open); 2031 (Minervapassage & De Nieuwe Meer); 2035–2036 (A10
+  tunnel & full station)
+length_km: 6
+budget:
+  amount: ~€5.4B (projected total; €1.15B–€1.3B funding gap under MIRT review)
+  currency: EUR
+  price_base: Nominal / 2026 Dutch MIRT cost estimate
+  date: 2026-10
+  note: In October 2026 the Dutch Cabinet injected an additional €400M to secure the southern A10 Zuid
+    tunnel and southern Amstel junction; central and regional authorities continue talks on funding the
+    northern tunnel section within the ~€5.4B total envelope.
+map:
+  lon: 4.87
+  lat: 52.34
+  short_name: Zuidasdok (NL)
+  subtitle: Amsterdam Zuid Hub & A10 Tunnel
+  accent: '#ea580c'
+  label_side: top
+  illustration: sector:transit
+  corridors:
+  - points:
+    - - 4.82
+      - 52.33
+    - - 4.87
+      - 52.34
+    - - 4.92
+      - 52.33
+    tunnel: true
+description: '<p><strong>Zuidasdok</strong> is one of the Netherlands'' largest and most complex multimodal
+  station and urban-infrastructure megaprojects, transforming <strong>Amsterdam Zuid</strong> into the
+  country''s fifth-largest railway and international high-speed hub while burying the congested <strong>A10
+  South motorway</strong> in twin underground tunnels directly beside the platforms. Jointly delivered
+  by <strong>ProRail</strong>, <strong>Rijkswaterstaat</strong>, and the <strong>Municipality of Amsterdam</strong>,
+  the overhaul expands Amsterdam Zuid from a cramped commuter stop into a major national and international
+  interchange (relieving Amsterdam Centraal for Schiphol, Eurostar, ICE, and Intercity Direct services)
+  with <strong>six heavy-rail tracks, four metro tracks</strong>, new bus and tram terminals, and huge
+  underground bicycle garages.</p><p>On <strong>1 November 2026</strong>, Zuidasdok crossed its biggest
+  public milestone to date: the brand-new, 15-metre-wide <strong>Brittenpassage</strong> opened beneath
+  the tracks (built by the <strong>Nieuw-Zuid</strong> consortium of Boskalis, Mobilis, and Van Gelder,
+  complete with daylight atria, retail, and 2,000 indoor bike spaces), allowing the original <strong>Minervapassage</strong>
+  to close simultaneously for a multi-year widening from 12 m to <strong>40 m</strong> (reopening ~2031).
+  With total projected costs reaching <strong>~€5.4 billion</strong>, the Dutch Cabinet injected an additional
+  <strong>€400 million</strong> in October 2026 to lock in the southern A10 tunnel (starting major tunnel
+  works in 2027, contracted to Van Hattum en Blankevoort), while overall station and Vivaldipassage completion
+  extends to <strong>2035&ndash;2036</strong>.</p>'
+contractors:
+- name: Nieuw-Zuid Consortium (Station & Passages)
+  role: Amsterdam Zuid station expansion, Brittenpassage & Minervapassage reconstruction
+  members:
+  - Boskalis
+  - Mobilis (TBI)
+  - Van Gelder
+  url: https://zuidas.nl/en/zuidasdok/
+- name: Van Hattum en Blankevoort (VolkerWessels)
+  role: A10 Zuid underground motorway tunnel civil works
+  members:
+  - Van Hattum en Blankevoort
+  url: https://zuidas.nl/en/zuidasdok/
+- name: TriAX & Amstel Consortia
+  role: De Nieuwe Meer & Amstel motorway/rail junction reconstructions
+  members:
+  - Besix
+  - Dura Vermeer
+  - Heijmans
+  url: https://zuidas.nl/en/zuidasdok/
+news:
+- title: Brand-New Brittenpassage Opens at Amsterdam Zuid Station as Original Minervapassage Closes for
+    Widening to 40 m
+  url: https://zuidas.nl/en/zuidasdok/
+  source: Zuidasdok (ProRail / Amsterdam)
+  date: '2026-11-01'
+- title: Dutch Cabinet Allocates Additional €400M to Secure Southern A10 Zuid Tunnel Amid ~€5.4B Programme
+    Cost Review
+  url: https://zuidas.nl/en/zuidasdok/
+  source: Zuidasdok / Dutch MIRT
+  date: '2026-10-15'
+- title: New Railway & Metro Platforms Positioned Above Brittenpassage Ahead of 2026 Opening
+  url: https://zuidas.nl/en/zuidasdok/
+  source: Zuidasdok
+  date: '2025-03-15'
+tags:
+- station
+- transit
+- tunnel
+- netherlands
+- amsterdam
+- zuidasdok
+- rail

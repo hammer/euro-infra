@@ -1,0 +1,59 @@
+name: Firenze Belfiore Underground HSR Station & Passante AV
+slug: firenze-belfiore-station-and-passante
+programme: italy-pnrr-hsl
+country: italy
+type: station
+status: under-construction
+location: Florence (Tuscany — Milan–Rome High-Speed Spine), Italy
+contractor: Consorzio Florentia (Pizzarotti & Saipem) for RFI (FS Italiane); Foster + Partners / Ove Arup
+  design
+date: '2026-05-01'
+target_window: 2028–2029
+flagship: true
+rank: 5
+sources:
+- label: FS Italiane — Official Press Releases
+  url: https://www.fsitaliane.it/en/media/press-releases.html
+- label: Rete Ferroviaria Italiana (RFI)
+  url: https://www.rfi.it/en.html
+- label: Stazione di Firenze Belfiore (IT Wikipedia)
+  url: https://it.wikipedia.org/wiki/Stazione_di_Firenze_Belfiore
+specs:
+  length_km: 8.3
+  platforms: 4
+  cost: ~€2.73B (Passante AV twin tunnels + Belfiore station)
+  key_metrics:
+  - label: Architecture
+    value: Norman Foster + Partners / Arup dramatic multi-level glass-vaulted underground station (25
+      m deep)
+  - label: Tunnelling
+    value: ~7–8.3 km twin-bore tunnels excavated beneath Florence (TBM Iris) bypassing dead-end Santa
+      Maria Novella
+milestones:
+- date: 2023-05
+  label: TBM Iris launches on deep Passante AV tunnel drive beneath Florence after decade-long hiatus
+  status: completed
+- date: 2024–2026
+  label: Twin-bore tunnelling and structural excavation of Foster-designed Belfiore station box underway
+  status: in-progress
+- date: 2028–2029
+  label: Target activation of Florence high-speed underground bypass and Belfiore HSR hub
+  status: upcoming
+description: <p>The <strong>€2.73 billion Firenze Belfiore Underground HSR Station &amp; Passante AV</strong>
+  removes Italy's single biggest bottleneck on the Milan&ndash;Bologna&ndash;Rome high-speed spine. Today,
+  every Frecciarossa and Italo train must enter the congested 1930s dead-end terminus at <em>Firenze Santa
+  Maria Novella</em> and reverse direction.</p><p>Designed by <strong>Foster + Partners and Arup</strong>
+  and built by Consorzio Florentia for RFI, Belfiore places high-speed trains 25 metres underground inside
+  a sunlit glass-roofed canyon connected to roughly <strong>7&ndash;8.3 km of twin-bore tunnels</strong>,
+  cutting Rome&ndash;Milan journey times while freeing surface tracks at Santa Maria Novella for Tuscan
+  regional rail by <strong>2028&ndash;2029</strong>.</p>
+tags:
+- flagship
+- station
+- tunnel
+- hsr
+- italy
+- florence
+related:
+- terzo-valico-dei-giovi-genoa-milan
+- milan-venice-brescia-verona-padua

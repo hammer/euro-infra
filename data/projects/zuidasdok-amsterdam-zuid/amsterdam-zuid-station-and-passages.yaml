@@ -1,0 +1,63 @@
+name: Amsterdam Zuid Station Expansion (Brittenpassage & Minervapassage)
+slug: amsterdam-zuid-station-and-passages
+programme: zuidasdok-amsterdam-zuid
+country: netherlands
+type: station
+status: under-construction
+location: Zuidas Business District, Amsterdam, Netherlands
+contractor: Nieuw-Zuid Consortium (Boskalis, Mobilis, Van Gelder) for ProRail & Municipality of Amsterdam
+date: '2026-11-01'
+target_window: Nov 2026 (Brittenpassage) · 2031 (Minervapassage) · 2036 (Full Hub)
+flagship: true
+rank: 1
+sources:
+- label: Zuidasdok Official English Portal
+  url: https://zuidas.nl/en/zuidasdok/
+- label: Amsterdam Zuid Station (Wikipedia)
+  url: https://en.wikipedia.org/wiki/Amsterdam_Zuid_station
+- label: Zuidasdok Overview (NL Wikipedia)
+  url: https://nl.wikipedia.org/wiki/Zuidasdok
+specs:
+  platforms: 10
+  key_metrics:
+  - label: Track Layout
+    value: Expanded to 6 heavy-rail tracks (incl. international HSR) + 4 metro tracks (Lines 50, 51, 52)
+  - label: Brittenpassage
+    value: 15 m wide new western passenger hall + 2,000-space bike garage — opened Nov 1, 2026
+  - label: Minervapassage
+    value: Closed Nov 1, 2026 for widening from 12 m to 40 m & raised ceiling height (~2031 reopening)
+  - label: Passenger Demand
+    value: Forecast to grow to ~250,000 daily passengers as Amsterdam's primary Schiphol/HSR interchange
+milestones:
+- date: 2025-03
+  label: Rebuilt railway platforms and shifted Metro Lines 50/51/52 placed above new Brittenpassage roof
+    deck
+  status: completed
+- date: '2026-11-01'
+  label: 15 m wide Brittenpassage officially opens to passengers; original Minervapassage closes for multi-year
+    rebuild
+  status: completed
+- date: 2026–2031
+  label: Heavy structural widening of Minervapassage from 12 m to 40 m beneath active rail & metro tracks
+  status: in-progress
+- date: 2034–2036
+  label: Arnold Schönberglaan tram terminal (2034), Vivaldipassage, and full 6-track station handover
+    (2036)
+  status: upcoming
+description: <p>The <strong>Amsterdam Zuid Public Transport Terminal (OVT)</strong> overhaul is the functional
+  heart of Zuidasdok. Built under live railway and metro operations by the <strong>Nieuw-Zuid</strong>
+  consortium, it converts Amsterdam Zuid into an international high-speed and regional rail hub capable
+  of handling ~250,000 daily travellers while relieving Amsterdam Centraal.</p><p>Following the landmark
+  opening of the <strong>Brittenpassage</strong> on <strong>1 November 2026</strong>, crews immediately
+  closed the original <strong>Minervapassage</strong> to more than triple its width from 12 metres to
+  <strong>40 metres</strong> and increase headroom beneath the metro viaducts ahead of a targeted <strong>2030&ndash;2031</strong>
+  reopening.</p>
+tags:
+- flagship
+- station
+- netherlands
+- amsterdam
+- zuidasdok
+related:
+- a10-zuid-motorway-tunnel
+- de-nieuwe-meer-and-amstel-interchanges

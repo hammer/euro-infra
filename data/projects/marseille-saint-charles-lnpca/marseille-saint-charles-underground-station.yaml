@@ -1,0 +1,47 @@
+name: Marseille Saint-Charles Underground Through-Station & 8 km Tunnel
+slug: marseille-saint-charles-underground-station
+programme: marseille-saint-charles-lnpca
+country: france
+type: station
+status: under-construction
+location: Marseille Saint-Charles (Bouches-du-Rhône), France
+contractor: SNCF Réseau & SNCF Gares & Connexions (Société de la LNPCA)
+date: '2026-06-01'
+target_window: 2030 (Phase 1) · 2035 (Underground Hub)
+flagship: true
+rank: 1
+sources:
+- label: Ligne Nouvelle Provence Côte d'Azur Official Portal
+  url: https://www.lignenouvelle-provencecotedazur.fr/
+- label: Marseille-Saint-Charles Station (Wikipedia)
+  url: https://en.wikipedia.org/wiki/Marseille-Saint-Charles_station
+- label: LGV Provence-Alpes-Côte d'Azur (Wikipedia)
+  url: https://en.wikipedia.org/wiki/LGV_Provence-Alpes-C%C3%B4te_d%27Azur
+specs:
+  length_km: 8
+  platforms: 4
+  cost: €3.6B–€5.2B (Phases 1 & 2 LNPCA envelope)
+  key_metrics:
+  - label: Through-Running
+    value: Eliminates TGV reversal at dead-end Saint-Charles terminus via 8 km cross-city tunnel
+  - label: Urban Overhaul
+    value: Les Halles Saint-Charles concourse expansion + Aix–Marseille SERM regional express integration
+milestones:
+- date: 2022-10
+  label: Declaration of Public Utility (DUP) granted for LNPCA Phases 1 & 2
+  status: completed
+- date: 2025–2026
+  label: Phase 1 early civil works on Plateau des Abeilles and track/switch modernisations underway
+  status: in-progress
+- date: '2035'
+  label: Target commissioning of 8 km tunnel and subterranean Saint-Charles through-station
+  status: upcoming
+description: <p>Building a four-track <strong>underground through-station</strong> and <strong>8 km cross-city
+  rail tunnel</strong> beneath Marseille Saint-Charles ends the dead-end reversal penalty for Paris&ndash;Nice
+  TGVs and unlocks metro-frequency commuter trains across Provence's SERM network.</p>
+tags:
+- flagship
+- station
+- tunnel
+- france
+- marseille

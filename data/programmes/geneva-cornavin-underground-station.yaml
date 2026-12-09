@@ -1,0 +1,60 @@
+name: Geneva Cornavin Underground Station Expansion (SBB)
+slug: geneva-cornavin-underground-station
+url: https://en.wikipedia.org/wiki/Geneva_Cornavin_railway_station
+wikipedia: https://en.wikipedia.org/wiki/Geneva_Cornavin_railway_station
+country: switzerland
+region: central-europe
+sector: rail
+status: planned
+sponsor: Swiss Federal Office of Transport (FOT / BAV), Canton of Geneva & City of Geneva
+operator: Swiss Federal Railways (SBB CFF FFS)
+announced: 2018-06
+construction_start: 2027-01
+target_opening: '2038'
+length_km: 4
+budget:
+  amount: ~CHF 2.0B (~€2.1B)
+  currency: CHF
+  price_base: Swiss Rail Infrastructure Fund (BIF / STEP 2035) estimate
+  date: 2026-04
+  note: Financed jointly by the Swiss Confederation (FOT/BIF), Canton of Geneva, and City of Geneva to
+    build a subterranean through-station beneath Cornavin and its twin approach tunnels.
+map:
+  lon: 6.14
+  lat: 46.21
+  short_name: Geneva Cornavin
+  subtitle: CHF 2B Underground SBB Hub
+  accent: '#dc2626'
+  label_side: left
+  illustration: sector:rail
+  corridors:
+  - points:
+    - - 6.08
+      - 46.23
+    - - 6.14
+      - 46.21
+    - - 6.18
+      - 46.24
+    tunnel: true
+description: <p><strong>Geneva Cornavin</strong> is Switzerland's busiest station in Romandie (over 115,000
+  daily passengers) and the linchpin connecting the Lake Geneva mainline, cross-border <strong>Léman Express
+  (CEVA)</strong> commuter lines into France, and Geneva Airport. Because the surface station sits wedged
+  inside dense urban blocks with zero room to widen, <strong>SBB CFF FFS</strong>, the Swiss Confederation,
+  and the Canton of Geneva are advancing a <strong>~CHF 2.0 billion underground station expansion</strong>.</p><p>The
+  project excavates a new deep subterranean through-station (with underground tracks and long access tunnels
+  toward Geneva Airport and Lausanne) directly beneath the existing Cornavin concourse, targeting full
+  commissioning around <strong>2038</strong> to unlock quarter-hourly Lausanne&ndash;Geneva intercity
+  frequencies and higher-capacity cross-border services.</p>
+news:
+- title: SBB, Swiss Confederation & Canton of Geneva Advance ~CHF 2B Geneva Cornavin Underground Station
+    Design Toward 2038 Commissioning
+  url: https://en.wikipedia.org/wiki/Geneva_Cornavin_railway_station
+  source: SBB / FOT
+  date: '2026-04-01'
+tags:
+- rail
+- station
+- tunnel
+- switzerland
+- geneva
+- sbb
