@@ -3,145 +3,233 @@ import Layout from '../../components/Layout.astro';
 import StatusBadge from '../../components/StatusBadge.astro';
 import TypeBadge from '../../components/TypeBadge.astro';
 import { getProgrammes, getProjects } from '../../data/loader';
-import { COUNTRY_LABELS, TYPE_LABELS, STATUS_LABELS, formatCountries } from '../../utils';
+import {
+  COUNTRY_LABELS,
+  SECTOR_LABELS,
+  TYPE_LABELS,
+  TYPE_GROUPS,
+  STATUS_LABELS,
+  formatCountries,
+} from '../../utils';
 
 const programmes = getProgrammes();
 const projects = getProjects();
 const countries = [...new Set(projects.flatMap((p) => p.countries))].sort((a, b) =>
   (COUNTRY_LABELS[a] ?? a).localeCompare(COUNTRY_LABELS[b] ?? b)
 );
-const types = [...new Set(projects.map((p) => p.type))].sort();
-const statuses = [...new Set(projects.map((p) => p.status))].sort();
 const progMap = new Map(programmes.map((p) => [p.slug, p]));
+const sectors = [...new Set(projects.map((w) => progMap.get(w.primaryProgramme)?.sector ?? 'rail'))].sort();
+const presentTypes = new Set(projects.map((p) => p.type));
+const statuses = [...new Set(projects.map((p) => p.status))].sort();
 ---
 
-<Layout title="All Works & Civil Projects">
+<Layout title="All Works & Civil Projects" wide>
   <div class="page-head">
-    <h1>Tracked Works &amp; Civil Packages</h1>
-    <p class="muted">Individual tunnels, viaducts, bridges, stations, mainline packages, depots, earthworks, and rail systems across all tracked European programmes.</p>
+    <h1>Tracked Works &amp; Infrastructure Packages</h1>
+    <p class="muted">Individual tunnels, viaducts, bridges, stations, corridors, depots, power, and core systems across all tracked European programmes.</p>
   </div>
 
-  <div class="filter-bar">
-    <input type="search" id="p-search" placeholder="Search works, countries, contractors, locations…" />
-    <select id="p-prog" aria-label="Programme">
-      <option value="">All programmes</option>
-      {programmes.map((p) => <option value={p.slug}>{p.name}</option>)}
-    </select>
-    {countries.length > 1 && (
-      <select id="p-country" aria-label="Country">
-        <option value="">All countries</option>
-        {countries.map((c) => <option value={c}>{COUNTRY_LABELS[c] ?? c}</option>)}
-        <option value="__cross-border">Cross-Border</option>
+  <details class="filter-disclosure" id="works-filter-disclosure" open>
+    <summary><span id="works-filter-summary">Filters &amp; Search</span></summary>
+    <div class="filter-bar">
+      <input type="search" id="p-search" placeholder="Search works, countries, contractors, locations…" />
+      <select id="p-prog" aria-label="Programme">
+        <option value="">All programmes</option>
+        {programmes.map((p) => <option value={p.slug}>{p.name}</option>)}
       </select>
-    )}
-    <select id="p-type" aria-label="Type">
-      <option value="">All types</option>
-      {types.map((t) => <option value={t}>{TYPE_LABELS[t] ?? t}</option>)}
-    </select>
-    <select id="p-status" aria-label="Status">
-      <option value="">All statuses</option>
-      {statuses.map((s) => <option value={s}>{STATUS_LABELS[s] ?? s}</option>)}
-    </select>
-    <span id="p-count" class="filter-count">{projects.length} works</span>
-  </div>
+      {sectors.length > 1 && (
+        <select id="p-sector" aria-label="Sector">
+          <option value="">All sectors</option>
+          {sectors.map((s) => <option value={s}>{SECTOR_LABELS[s] ?? s}</option>)}
+        </select>
+      )}
+      {countries.length > 1 && (
+        <select id="p-country" aria-label="Country">
+          <option value="">All countries</option>
+          {countries.map((c) => <option value={c}>{COUNTRY_LABELS[c] ?? c}</option>)}
+          <option value="__cross-border">Cross-Border</option>
+        </select>
+      )}
+      <select id="p-type" aria-label="Type">
+        <option value="">All types</option>
+        {TYPE_GROUPS.map((grp) => {
+          const items = grp.types.filter((t) => presentTypes.has(t));
+          if (items.length === 0) return null;
+          return (
+            <optgroup label={grp.label}>
+              {items.map((t) => <option value={t}>{TYPE_LABELS[t] ?? t}</option>)}
+            </optgroup>
+          );
+        })}
+      </select>
+      <select id="p-status" aria-label="Status">
+        <option value="">All statuses</option>
+        {statuses.map((s) => <option value={s}>{STATUS_LABELS[s] ?? s}</option>)}
+      </select>
+      <button type="button" id="p-reset" class="filter-reset-btn" hidden>Reset</button>
+      <span id="p-count" class="filter-count">{projects.length} works</span>
+    </div>
+  </details>
 
-  <table class="data-table" id="all-works-table">
+  <table class="data-table works-index-table" id="all-works-table">
     <thead>
       <tr>
-        <th class="col-hide-sm">#</th>
-        <th>Work / Structure</th>
-        <th>Type</th>
-        <th class="col-hide-md">Location</th>
-        <th>Status</th>
-        <th class="col-hide-sm">Target Window</th>
-        <th class="col-hide-md">Contractor</th>
+        <th class="sortable col-w-name" data-sort="name">Work / Structure</th>
+        <th class="col-hide-sm sortable col-w-type" data-sort="type">Type</th>
+        <th class="col-hide-md sortable col-w-loc" data-sort="location">Location</th>
+        <th class="sortable col-w-status" data-sort="status">Status</th>
+        <th class="col-hide-sm sortable col-w-win" data-sort="window">Target Window</th>
+        <th class="col-hide-md col-w-contractor">Contractor</th>
       </tr>
     </thead>
     <tbody>
       {projects.map((w) => {
         const countryText = formatCountries(w.countries);
+        const prog = progMap.get(w.primaryProgramme);
+        const sector = prog?.sector ?? 'rail';
         return (
           <tr
+            data-name={w.name.toLowerCase()}
             data-prog={w.programmeSlugs.join(',')}
+            data-sector={sector}
             data-countries={w.countries.join(',')}
             data-multi={w.isMultiCountry ? '1' : '0'}
+            data-location={`${w.location} ${countryText}`.toLowerCase()}
             data-type={w.type}
             data-status={w.status}
-            data-search={`${w.name} ${countryText} ${w.countries.join(' ')} ${w.location} ${w.contractor ?? ''} ${w.target_window ?? ''} ${(w.specs?.tbms ?? []).join(' ')} ${(w.tags ?? []).join(' ')}`.toLowerCase()}
+            data-window={(w.target_window ?? 'zzzz').toLowerCase()}
+            data-search={`${w.name} ${prog?.name ?? ''} ${countryText} ${w.countries.join(' ')} ${w.location} ${w.contractor ?? ''} ${w.target_window ?? ''} ${(w.specs?.tbms ?? []).join(' ')} ${(w.tags ?? []).join(' ')}`.toLowerCase()}
           >
-            <td class="col-hide-sm num muted">{w.rank ?? '·'}</td>
             <td>
-              <a href={`/projects/${w.primaryProgramme}/${w.slug}`} style="font-weight:600;color:var(--text);">{w.name}</a>
-              <div class="muted" style="font-size:0.78rem;">
-                <a href={`/programmes/${w.primaryProgramme}`}>{progMap.get(w.primaryProgramme)?.name ?? w.primaryProgramme}</a>
+              <a href={`/projects/${w.primaryProgramme}/${w.slug}`} class="work-link">{w.name}</a>
+              <div class="muted work-sub">
+                <a href={`/programmes/${w.primaryProgramme}`}>{prog?.name ?? w.primaryProgramme}</a>
                 {w.specs?.length_km ? ` · ${w.specs.length_km} km` : ''}
                 {w.specs?.cost ? ` · ${w.specs.cost}` : ''}
               </div>
+              <div class="mobile-meta">
+                <TypeBadge type={w.type} />
+                <span>{countryText}</span>
+                {w.target_window && <span>{w.target_window}</span>}
+              </div>
             </td>
-            <td><TypeBadge type={w.type} /></td>
+            <td class="col-hide-sm"><TypeBadge type={w.type} /></td>
             <td class="col-hide-md">
               <div>{w.location}</div>
               <div class="muted" style="font-size:0.74rem;">{countryText}</div>
             </td>
             <td><StatusBadge status={w.status} /></td>
-            <td class="col-hide-sm" style="white-space:nowrap;">{w.target_window ?? '—'}</td>
-            <td class="col-hide-md" style="font-size:0.84rem;overflow-wrap:anywhere;">{w.contractor ?? '—'}</td>
+            <td class="col-hide-sm win-cell">{w.target_window ?? '—'}</td>
+            <td class="col-hide-md contractor-cell">{w.contractor ?? '—'}</td>
           </tr>
         );
       })}
     </tbody>
   </table>
+
+  <div class="table-pager" id="works-pager" hidden>
+    <span class="muted" id="works-pager-info"></span>
+    <div class="table-pager-actions">
+      <button type="button" class="btn-secondary" id="works-show-more">Show more</button>
+      <button type="button" class="btn-secondary" id="works-show-all">Show all</button>
+    </div>
+  </div>
 </Layout>
 
 <style>
   .page-head {
-    margin-bottom: 1.25rem;
+    margin-bottom: 1rem;
   }
   .page-head h1 {
-    font-size: 1.55rem;
+    font-size: 1.5rem;
     letter-spacing: -0.02em;
+    line-height: 1.2;
+  }
+  .page-head p {
+    margin-top: 0.25rem;
+    font-size: 0.9rem;
+    max-width: 72ch;
+  }
+  .works-index-table {
+    table-layout: auto;
+  }
+  .works-index-table .col-w-name {
+    width: 31%;
+    min-width: 210px;
+  }
+  .works-index-table .col-w-type {
+    width: 11%;
+  }
+  .works-index-table .col-w-loc {
+    width: 19%;
+    min-width: 150px;
+  }
+  .works-index-table .col-w-status {
+    width: 13%;
+  }
+  .works-index-table .col-w-win {
+    width: 14%;
+  }
+  .works-index-table .col-w-contractor {
+    width: 12%;
+  }
+  .work-link {
+    font-weight: 600;
+    color: var(--text);
+  }
+  .work-link:hover {
+    color: var(--accent);
+  }
+  .work-sub {
+    font-size: 0.78rem;
+    margin-top: 0.12rem;
+    line-height: 1.4;
+  }
+  .win-cell {
+    font-size: 0.85rem;
+    max-width: 220px;
+  }
+  .contractor-cell {
+    font-size: 0.82rem;
+    overflow-wrap: anywhere;
+    max-width: 210px;
+  }
+  @media (max-width: 600px) {
+    .page-head h1 {
+      font-size: 1.28rem;
+    }
+    .page-head p {
+      font-size: 0.84rem;
+    }
+    .works-index-table .col-w-name {
+      min-width: 0;
+      width: auto;
+    }
   }
 </style>
 
 <script>
-  const s = document.getElementById('p-search') as HTMLInputElement | null;
-  const pr = document.getElementById('p-prog') as HTMLSelectElement | null;
-  const co = document.getElementById('p-country') as HTMLSelectElement | null;
-  const ty = document.getElementById('p-type') as HTMLSelectElement | null;
-  const st = document.getElementById('p-status') as HTMLSelectElement | null;
-  const cnt = document.getElementById('p-count');
-  const tbody = document.querySelector('#all-works-table tbody');
+  import { initTableControls } from '../../scripts/tableControls';
 
-  function run() {
-    if (!tbody) return;
-    const q = (s?.value ?? '').trim().toLowerCase();
-    const prog = pr?.value ?? '';
-    const country = co?.value ?? '';
-    const type = ty?.value ?? '';
-    const status = st?.value ?? '';
-    const rows = Array.from(tbody.querySelectorAll('tr'));
-    let n = 0;
-    for (const r of rows) {
-      const matchCountry =
-        !country ||
-        (country === '__cross-border'
-          ? r.dataset.multi === '1'
-          : (r.dataset.countries ?? '').split(',').includes(country));
-      const ok =
-        (!q || (r.dataset.search ?? '').includes(q)) &&
-        (!prog || (r.dataset.prog ?? '').split(',').includes(prog)) &&
-        matchCountry &&
-        (!type || r.dataset.type === type) &&
-        (!status || r.dataset.status === status);
-      r.hidden = !ok;
-      if (ok) n++;
-    }
-    if (cnt) cnt.textContent = `${n} of ${rows.length} works`;
-  }
-
-  s?.addEventListener('input', run);
-  pr?.addEventListener('change', run);
-  co?.addEventListener('change', run);
-  ty?.addEventListener('change', run);
-  st?.addEventListener('change', run);
+  initTableControls({
+    tableId: 'all-works-table',
+    searchInputId: 'p-search',
+    filters: [
+      { elementId: 'p-prog', param: 'prog', dataAttr: 'prog', mode: 'csv' },
+      { elementId: 'p-sector', param: 'sector', dataAttr: 'sector', mode: 'exact' },
+      { elementId: 'p-country', param: 'country', dataAttr: 'countries', mode: 'country' },
+      { elementId: 'p-type', param: 'type', dataAttr: 'type', mode: 'exact' },
+      { elementId: 'p-status', param: 'status', dataAttr: 'status', mode: 'exact' },
+    ],
+    countId: 'p-count',
+    noun: 'works',
+    resetBtnId: 'p-reset',
+    disclosureId: 'works-filter-disclosure',
+    disclosureLabelId: 'works-filter-summary',
+    pageSize: 50,
+    pagerId: 'works-pager',
+    pagerInfoId: 'works-pager-info',
+    showMoreBtnId: 'works-show-more',
+    showAllBtnId: 'works-show-all',
+  });
 </script>

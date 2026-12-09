@@ -12,11 +12,19 @@ const allCountries = [...new Set(programmes.flatMap((p) => p.countries))].sort((
   (COUNTRY_LABELS[a] ?? a).localeCompare(COUNTRY_LABELS[b] ?? b)
 );
 
+function shortProgLabel(name: string): string {
+  const clean = name.replace(/\s*\([^)]*\)\s*/g, ' ').trim();
+  return clean.length > 34 ? `${clean.slice(0, 32).trim()}…` : clean;
+}
+
 interface TimelineItem {
   date: string;
+  monthKey: string;
+  monthLabel: string;
   kind: 'work' | 'news';
   programme: string;
   programmeName: string;
+  programmeShort: string;
   countries: string[];
   title: string;
   href: string;
@@ -26,14 +34,29 @@ interface TimelineItem {
   meta?: string;
 }
 
+function getMonthGroup(dateStr: string): { key: string; label: string } {
+  const m = dateStr.match(/^(\d{4})-(\d{2})/);
+  if (!m) return { key: 'other', label: 'Earlier' };
+  const months = [
+    'January', 'February', 'March', 'April', 'May', 'June',
+    'July', 'August', 'September', 'October', 'November', 'December',
+  ];
+  return { key: `${m[1]}-${m[2]}`, label: `${months[Number(m[2]) - 1]} ${m[1]}` };
+}
+
 const items: TimelineItem[] = [];
 
 for (const w of projects) {
+  const mg = getMonthGroup(w.date);
+  const fullName = progNames.get(w.primaryProgramme) ?? w.primaryProgramme;
   items.push({
     date: w.date,
+    monthKey: mg.key,
+    monthLabel: mg.label,
     kind: 'work',
     programme: w.primaryProgramme,
-    programmeName: progNames.get(w.primaryProgramme) ?? w.primaryProgramme,
+    programmeName: fullName,
+    programmeShort: shortProgLabel(fullName),
     countries: w.countries,
     title: w.name,
     href: `/projects/${w.primaryProgramme}/${w.slug}`,
@@ -45,11 +68,15 @@ for (const w of projects) {
 
 for (const p of programmes) {
   for (const n of p.news ?? []) {
+    const mg = getMonthGroup(n.date);
     items.push({
       date: n.date,
+      monthKey: mg.key,
+      monthLabel: mg.label,
       kind: 'news',
       programme: p.slug,
       programmeName: p.name,
+      programmeShort: shortProgLabel(p.name),
       countries: p.countries,
       title: n.title,
       href: n.url,
@@ -60,84 +87,151 @@ for (const p of programmes) {
 }
 
 items.sort((a, b) => b.date.localeCompare(a.date));
+
+// Group into chronological month sections
+const monthGroups: Array<{ key: string; label: string; items: TimelineItem[] }> = [];
+for (const item of items) {
+  const last = monthGroups[monthGroups.length - 1];
+  if (last && last.key === item.monthKey) {
+    last.items.push(item);
+  } else {
+    monthGroups.push({ key: item.monthKey, label: item.monthLabel, items: [item] });
+  }
+}
 ---
 
-<Layout title="Timeline">
-  <div style="margin-bottom:1.25rem;">
-    <h1 style="font-size:1.55rem;letter-spacing:-0.02em;">Infrastructure Timeline</h1>
-    <p class="muted">Interleaved civil milestones, project updates, and programme news across Europe.</p>
+<Layout title="Timeline" wide>
+  <div class="tl-head">
+    <h1>Infrastructure Timeline</h1>
+    <p class="muted">Interleaved civil milestones, project updates, and programme news across Europe, grouped by month.</p>
   </div>
 
-  <div class="filter-bar">
-    <select id="tl-kind" aria-label="Filter kind">
-      <option value="">All entries</option>
-      <option value="work">Works &amp; Structures</option>
-      <option value="news">Programme News</option>
-    </select>
-    <select id="tl-prog" aria-label="Filter programme">
-      <option value="">All programmes</option>
-      {programmes.map((p) => <option value={p.slug}>{p.name}</option>)}
-    </select>
-    {allCountries.length > 1 && (
-      <select id="tl-country" aria-label="Filter country">
-        <option value="">All countries</option>
-        {allCountries.map((c) => <option value={c}>{COUNTRY_LABELS[c] ?? c}</option>)}
+  <details class="filter-disclosure" id="tl-filter-disclosure" open>
+    <summary><span id="tl-filter-summary">Filters</span></summary>
+    <div class="filter-bar">
+      <select id="tl-kind" aria-label="Filter kind">
+        <option value="">All entries</option>
+        <option value="work">Works &amp; Structures</option>
+        <option value="news">Programme News</option>
       </select>
-    )}
-    <span id="tl-count" class="filter-count">{items.length} entries</span>
-  </div>
+      <select id="tl-prog" aria-label="Filter programme">
+        <option value="">All programmes</option>
+        {programmes.map((p) => <option value={p.slug}>{p.name}</option>)}
+      </select>
+      {allCountries.length > 1 && (
+        <select id="tl-country" aria-label="Filter country">
+          <option value="">All countries</option>
+          {allCountries.map((c) => <option value={c}>{COUNTRY_LABELS[c] ?? c}</option>)}
+        </select>
+      )}
+      <button type="button" id="tl-reset" class="filter-reset-btn" hidden>Reset</button>
+      <span id="tl-count" class="filter-count">{items.length} entries</span>
+    </div>
+  </details>
 
-  <ul class="tl-list card" id="tl-list">
-    {items.map((item) => (
-      <li data-kind={item.kind} data-prog={item.programme} data-countries={item.countries.join(',')}>
-        <span class="tl-date num">{formatDate(item.date)}</span>
-        <div class="tl-body">
-          <div class="tl-badges">
-            <a href={`/programmes/${item.programme}`} class="tag">{item.programmeName}</a>
-            {item.kind === 'news' ? (
-              <span class="badge" style="color:#0e7490;background:#ecfeff;">News</span>
-            ) : (
-              <>
-                {item.type && <TypeBadge type={item.type} />}
-                {item.status && <StatusBadge status={item.status} />}
-              </>
-            )}
-          </div>
-          <a
-            href={item.href}
-            target={item.external ? '_blank' : undefined}
-            rel={item.external ? 'noopener' : undefined}
-            class="tl-title"
-          >
-            {item.title}{item.external ? ' ↗' : ''}
-          </a>
-          {item.meta && <div class="muted" style="font-size:0.8rem;">{item.meta}</div>}
+  <div id="tl-groups" class="tl-groups">
+    {monthGroups.map((group) => (
+      <section class="tl-month" data-month={group.key}>
+        <div class="tl-month-head">
+          <h2>{group.label}</h2>
+          <span class="tl-month-count muted num">{group.items.length}</span>
         </div>
-      </li>
+        <ul class="tl-list card">
+          {group.items.map((item) => (
+            <li data-kind={item.kind} data-prog={item.programme} data-countries={item.countries.join(',')}>
+              <span class="tl-date num">{formatDate(item.date)}</span>
+              <div class="tl-body">
+                <div class="tl-badges">
+                  <a href={`/programmes/${item.programme}`} class="tag" title={item.programmeName}>
+                    {item.programmeShort}
+                  </a>
+                  {item.kind === 'news' ? (
+                    <span class="badge" style="color:#0e7490;background:#ecfeff;">News</span>
+                  ) : (
+                    <>
+                      {item.type && <TypeBadge type={item.type} />}
+                      {item.status && <StatusBadge status={item.status} />}
+                    </>
+                  )}
+                </div>
+                <a
+                  href={item.href}
+                  target={item.external ? '_blank' : undefined}
+                  rel={item.external ? 'noopener' : undefined}
+                  class="tl-title"
+                >
+                  {item.title}{item.external ? ' ↗' : ''}
+                </a>
+                {item.meta && <div class="muted tl-meta">{item.meta}</div>}
+              </div>
+            </li>
+          ))}
+        </ul>
+      </section>
     ))}
-  </ul>
+  </div>
 </Layout>
 
 <style>
+  .tl-head {
+    margin-bottom: 1rem;
+  }
+  .tl-head h1 {
+    font-size: 1.5rem;
+    letter-spacing: -0.02em;
+  }
+  .tl-head p {
+    font-size: 0.9rem;
+    margin-top: 0.2rem;
+  }
+  .tl-groups {
+    display: flex;
+    flex-direction: column;
+    gap: 1.15rem;
+  }
+  .tl-month {
+    content-visibility: auto;
+    contain-intrinsic-size: 1px 420px;
+  }
+  .tl-month[hidden] {
+    display: none;
+  }
+  .tl-month-head {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    margin-bottom: 0.45rem;
+    padding: 0 0.2rem;
+  }
+  .tl-month-head h2 {
+    font-size: 0.92rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: var(--text-muted);
+  }
+  .tl-month-count {
+    font-size: 0.78rem;
+  }
   .tl-list {
     list-style: none;
-    padding: 0.4rem 1.15rem;
+    padding: 0.25rem 1.05rem;
   }
   .tl-list li {
     display: flex;
-    gap: 1rem;
-    padding: 0.85rem 0;
+    gap: 0.9rem;
+    padding: 0.68rem 0;
     border-bottom: 1px solid var(--border);
   }
   .tl-list li:last-child {
     border-bottom: none;
   }
   .tl-date {
-    width: 102px;
+    width: 96px;
     flex-shrink: 0;
-    font-size: 0.82rem;
+    font-size: 0.8rem;
     color: var(--text-muted);
-    padding-top: 0.15rem;
+    padding-top: 0.14rem;
   }
   .tl-body {
     flex: 1;
@@ -146,22 +240,39 @@ items.sort((a, b) => b.date.localeCompare(a.date));
   .tl-badges {
     display: flex;
     flex-wrap: wrap;
-    gap: 0.35rem;
-    margin-bottom: 0.25rem;
+    gap: 0.3rem;
+    margin-bottom: 0.2rem;
   }
   .tl-title {
     font-weight: 600;
     color: var(--text);
     display: block;
-    overflow-wrap: anywhere;
+    overflow-wrap: break-word;
+    line-height: 1.38;
   }
   .tl-title:hover {
     color: var(--accent);
   }
+  .tl-meta {
+    font-size: 0.79rem;
+    margin-top: 0.12rem;
+    overflow-wrap: break-word;
+  }
   @media (max-width: 600px) {
+    .tl-head h1 {
+      font-size: 1.28rem;
+    }
+    .tl-list {
+      padding: 0.2rem 0.75rem;
+    }
     .tl-list li {
       flex-direction: column;
-      gap: 0.25rem;
+      gap: 0.2rem;
+    }
+    .tl-date {
+      width: auto;
+      font-size: 0.75rem;
+      font-weight: 600;
     }
   }
 </style>
@@ -170,28 +281,77 @@ items.sort((a, b) => b.date.localeCompare(a.date));
   const k = document.getElementById('tl-kind') as HTMLSelectElement | null;
   const p = document.getElementById('tl-prog') as HTMLSelectElement | null;
   const co = document.getElementById('tl-country') as HTMLSelectElement | null;
-  const c = document.getElementById('tl-count');
-  const list = document.getElementById('tl-list');
+  const resetBtn = document.getElementById('tl-reset');
+  const countEl = document.getElementById('tl-count');
+  const disclosure = document.getElementById('tl-filter-disclosure') as HTMLDetailsElement | null;
+  const summaryEl = document.getElementById('tl-filter-summary');
+  const groups = Array.from(document.querySelectorAll<HTMLElement>('.tl-month'));
 
-  function apply() {
-    if (!list) return;
+  function apply(syncUrl = true) {
     const kv = k?.value ?? '';
     const pv = p?.value ?? '';
     const cov = co?.value ?? '';
-    const rows = Array.from(list.querySelectorAll('li'));
-    let n = 0;
-    for (const r of rows) {
-      const show =
-        (!kv || r.dataset.kind === kv) &&
-        (!pv || r.dataset.prog === pv) &&
-        (!cov || (r.dataset.countries ?? '').split(',').includes(cov));
-      r.hidden = !show;
-      if (show) n++;
+    const active = [kv, pv, cov].filter(Boolean).length;
+
+    let total = 0;
+    let visible = 0;
+
+    for (const sec of groups) {
+      const rows = Array.from(sec.querySelectorAll<HTMLLIElement>('li'));
+      let secVisible = 0;
+      for (const r of rows) {
+        total++;
+        const show =
+          (!kv || r.dataset.kind === kv) &&
+          (!pv || r.dataset.prog === pv) &&
+          (!cov || (r.dataset.countries ?? '').split(',').includes(cov));
+        r.hidden = !show;
+        if (show) {
+          visible++;
+          secVisible++;
+        }
+      }
+      sec.hidden = secVisible === 0;
+      const badge = sec.querySelector('.tl-month-count');
+      if (badge) badge.textContent = String(secVisible);
     }
-    if (c) c.textContent = `${n} of ${rows.length} entries`;
+
+    if (countEl) {
+      countEl.textContent = visible === total ? `${total} entries` : `${visible} of ${total} entries`;
+    }
+    if (resetBtn) resetBtn.hidden = active === 0;
+    if (summaryEl) summaryEl.textContent = active > 0 ? `Filters (${active} active)` : 'Filters';
+
+    if (syncUrl) {
+      const params = new URLSearchParams(window.location.search);
+      if (kv) params.set('kind', kv); else params.delete('kind');
+      if (pv) params.set('prog', pv); else params.delete('prog');
+      if (cov) params.set('country', cov); else params.delete('country');
+      const qs = params.toString();
+      window.history.replaceState(null, '', qs ? `${window.location.pathname}?${qs}` : window.location.pathname);
+    }
   }
 
-  k?.addEventListener('change', apply);
-  p?.addEventListener('change', apply);
-  co?.addEventListener('change', apply);
+  // Restore URL filters
+  const params = new URLSearchParams(window.location.search);
+  let hadUrl = false;
+  if (params.get('kind') && k) { k.value = params.get('kind')!; hadUrl = true; }
+  if (params.get('prog') && p) { p.value = params.get('prog')!; hadUrl = true; }
+  if (params.get('country') && co) { co.value = params.get('country')!; hadUrl = true; }
+
+  if (disclosure && window.innerWidth <= 600 && !hadUrl) {
+    disclosure.open = false;
+  }
+
+  k?.addEventListener('change', () => apply(true));
+  p?.addEventListener('change', () => apply(true));
+  co?.addEventListener('change', () => apply(true));
+  resetBtn?.addEventListener('click', () => {
+    if (k) k.value = '';
+    if (p) p.value = '';
+    if (co) co.value = '';
+    apply(true);
+  });
+
+  apply(false);
 </script>

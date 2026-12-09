@@ -143,9 +143,15 @@ export const TYPE_LABELS: Record<string, string> = {
   earthworks: 'Earthworks',
   'rail-systems': 'Rail Systems',
   'rolling-stock': 'Rolling Stock',
-  power: 'Power',
+  power: 'Power & Grid',
   other: 'Other',
 };
+
+export const TYPE_GROUPS: Array<{ label: string; types: string[] }> = [
+  { label: 'Major Structures', types: ['tunnel', 'green-tunnel', 'viaduct', 'bridge'] },
+  { label: 'Stations, Nodes & Corridors', types: ['station', 'junction', 'mainline', 'earthworks', 'freight-terminal'] },
+  { label: 'Systems, Fleet & Power', types: ['rail-systems', 'power', 'depot', 'rolling-stock', 'other'] },
+];
 
 export const STATUS_LABELS: Record<string, string> = {
   planned: 'Planned',

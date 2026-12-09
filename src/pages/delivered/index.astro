@@ -6,7 +6,6 @@ import { COUNTRY_LABELS, SECTOR_LABELS, formatCountries } from '../../utils';
 
 const delivered = getDeliveredProjects();
 
-// Headline scorecard calculations
 function median(nums: number[]): number {
   const s = [...nums].sort((a, b) => a - b);
   const mid = Math.floor(s.length / 2);
@@ -23,6 +22,7 @@ const metOrBeatCount = delivered.filter(
 const countries = [...new Set(delivered.flatMap((d) => d.countries))].sort((a, b) =>
   (COUNTRY_LABELS[a] ?? a).localeCompare(COUNTRY_LABELS[b] ?? b)
 );
+const sectors = [...new Set(delivered.map((d) => d.sector))].sort();
 
 const VERDICT_META: Record<string, { label: string; color: string; bg: string }> = {
   exceeded: { label: 'Beat Forecast', color: '#047857', bg: '#ecfdf5' },
@@ -52,66 +52,240 @@ function overrunTone(pct: number): string {
   return 'delta-bad';
 }
 
-// Scatter chart geometry (viewBox 920 x 350)
-const CHART = { w: 920, h: 350, padL: 64, padR: 34, padT: 28, padB: 48 };
+function shortLabel(name: string): string {
+  const clean = name
+    .replace(/\s*\([^)]*\)\s*/g, ' ')
+    .replace(/\s+High-Speed Line/i, '')
+    .replace(/\s+High-Speed Rail/i, '')
+    .replace(/\s+Extensions?/i, ' Ext.')
+    .trim();
+  return clean.length > 22 ? `${clean.slice(0, 20).trim()}…` : clean;
+}
+
+// Dynamic Scatter Chart Builder (works cleanly for both Full Scale and Disciplined-Zone Zoom)
+const CHART = { w: 960, h: 330, padL: 62, padR: 32, padT: 24, padB: 46 };
 const plotW = CHART.w - CHART.padL - CHART.padR;
 const plotH = CHART.h - CHART.padT - CHART.padB;
 
-// X domain: -4 to +18 years; Y domain: -5% to +135%
-const xMin = -4;
-const xMax = 18;
-const yMin = -8;
-const yMax = 135;
+interface ChartLayout {
+  xMin: number;
+  xMax: number;
+  yMin: number;
+  yMax: number;
+  xTicks: number[];
+  yTicks: number[];
+  xPos: (v: number) => number;
+  yPos: (v: number) => number;
+  points: Array<{
+    d: (typeof delivered)[number];
+    cx: number;
+    cy: number;
+    r: number;
+    meta: { label: string; color: string; bg: string };
+    shortName: string;
+    labelX: number;
+    labelY: number;
+    anchor: 'start' | 'end' | 'middle';
+    hideStaticLabel: boolean;
+    inFrame: boolean;
+  }>;
+  outOfFrameCount: number;
+}
 
-const xPos = (yrs: number) => CHART.padL + ((yrs - xMin) / (xMax - xMin)) * plotW;
-const yPos = (pct: number) => CHART.padT + plotH - ((pct - yMin) / (yMax - yMin)) * plotH;
+function buildScatterLayout(
+  xMin: number,
+  xMax: number,
+  yMin: number,
+  yMax: number,
+  xStep: number,
+  yStep: number
+): ChartLayout {
+  const xPos = (yrs: number) => CHART.padL + ((yrs - xMin) / (xMax - xMin)) * plotW;
+  const yPos = (pct: number) => CHART.padT + plotH - ((pct - yMin) / (yMax - yMin)) * plotH;
 
-// Hand-tuned clean label offsets [dx, dy, anchor] so none of the 11 labels overlap!
-const LABEL_OFFSETS: Record<string, [number, number, 'start' | 'end' | 'middle']> = {
-  'elizabeth-line-crossrail': [22, 4, 'start'],
-  'gotthard-base-tunnel': [-18, -8, 'end'],
-  'vde-8-berlin-munich': [-18, 4, 'end'],
-  'madrid-galicia-hsl': [18, 4, 'start'],
-  'lgv-sud-europe-atlantique': [16, 13, 'start'],
-  'koralm-railway': [-16, 4, 'end'],
-  'paris-rer-e-eole': [15, 4, 'start'],
-  'pajares-base-tunnel': [-15, 4, 'end'],
-  'paris-metro-line-14-extensions': [0, 22, 'middle'],
-  'follo-line-blix-tunnel': [-14, 4, 'end'],
-  'copenhagen-m3-cityringen': [13, 2, 'start'],
-};
+  const xTicks: number[] = [];
+  for (let t = Math.ceil(xMin / xStep) * xStep; t <= xMax + 0.001; t += xStep) {
+    xTicks.push(Math.round(t * 10) / 10);
+  }
+  const yTicks: number[] = [];
+  for (let t = Math.ceil(yMin / yStep) * yStep; t <= yMax + 0.001; t += yStep) {
+    yTicks.push(Math.round(t));
+  }
 
-const SHORT_NAMES: Record<string, string> = {
-  'elizabeth-line-crossrail': 'Elizabeth line',
-  'gotthard-base-tunnel': 'Gotthard Base Tunnel',
-  'vde-8-berlin-munich': 'VDE 8 Berlin–Munich',
-  'madrid-galicia-hsl': 'Madrid–Galicia',
-  'lgv-sud-europe-atlantique': 'LGV Tours–Bordeaux',
-  'koralm-railway': 'Koralm Railway',
-  'paris-rer-e-eole': 'Paris RER E (EOLE)',
-  'pajares-base-tunnel': 'Pajares Base Tunnel',
-  'paris-metro-line-14-extensions': 'Paris Line 14 Ext.',
-  'follo-line-blix-tunnel': 'Follo Line (Oslo)',
-  'copenhagen-m3-cityringen': 'Copenhagen M3',
-};
+  // Deterministic collision avoidance for static SVG labels (ordered largest capex first)
+  const sorted = [...delivered].sort((a, b) => b.cost.final_eur_bn - a.cost.final_eur_bn);
+  const placedBoxes: Array<{ x1: number; y1: number; x2: number; y2: number }> = [];
+  const labelBySlug = new Map<
+    string,
+    { labelX: number; labelY: number; anchor: 'start' | 'end' | 'middle'; hideStaticLabel: boolean }
+  >();
 
-const xTicks = [-3, 0, 3, 6, 9, 12, 15, 18];
-const yTicks = [0, 25, 50, 75, 100, 125];
+  // Reserve zone title area in top-left of disciplined box
+  const zoneX1 = xPos(xMin) + 4;
+  const zoneY1 = yPos(Math.min(25, yMax)) + 2;
+  placedBoxes.push({ x1: zoneX1, y1: zoneY1, x2: zoneX1 + 150, y2: zoneY1 + 15 });
+
+  // Reserve bubble discs so labels don't sit on top of other bubbles
+  const bubbleBoxes = sorted
+    .filter(
+      (d) =>
+        d.schedule.delay_years >= xMin &&
+        d.schedule.delay_years <= xMax &&
+        d.cost.overrun_pct >= yMin &&
+        d.cost.overrun_pct <= yMax
+    )
+    .map((d) => {
+      const cx = xPos(d.schedule.delay_years);
+      const cy = yPos(d.cost.overrun_pct);
+      const r = Math.max(7.5, Math.min(19, 4.5 + Math.sqrt(d.cost.final_eur_bn) * 3.0));
+      return { slug: d.slug, x1: cx - r - 2, y1: cy - r - 2, x2: cx + r + 2, y2: cy + r + 2 };
+    });
+
+  const overlaps = (
+    a: { x1: number; y1: number; x2: number; y2: number },
+    b: { x1: number; y1: number; x2: number; y2: number }
+  ) => !(a.x2 + 3 <= b.x1 || a.x1 - 3 >= b.x2 || a.y2 + 2 <= b.y1 || a.y1 - 2 >= b.y2);
+
+  for (const d of sorted) {
+    const inFrame =
+      d.schedule.delay_years >= xMin &&
+      d.schedule.delay_years <= xMax &&
+      d.cost.overrun_pct >= yMin &&
+      d.cost.overrun_pct <= yMax;
+    if (!inFrame) continue;
+
+    const cx = xPos(d.schedule.delay_years);
+    const cy = yPos(d.cost.overrun_pct);
+    const r = Math.max(7.5, Math.min(19, 4.5 + Math.sqrt(d.cost.final_eur_bn) * 3.0));
+    const text = shortLabel(d.name);
+    const tw = Math.round(text.length * 6.1 + 6);
+    const th = 12;
+
+    const candidates: Array<{ dx: number; dy: number; anchor: 'start' | 'end' | 'middle' }> = [
+      { dx: r + 6, dy: 4, anchor: 'start' },
+      { dx: -(r + 6), dy: 4, anchor: 'end' },
+      { dx: r + 5, dy: -r * 0.5, anchor: 'start' },
+      { dx: -(r + 5), dy: -r * 0.5, anchor: 'end' },
+      { dx: 0, dy: -(r + 6), anchor: 'middle' },
+      { dx: 0, dy: r + 13, anchor: 'middle' },
+      { dx: r + 6, dy: r + 6, anchor: 'start' },
+      { dx: -(r + 6), dy: r + 6, anchor: 'end' },
+    ];
+
+    let placed: { labelX: number; labelY: number; anchor: 'start' | 'end' | 'middle'; hideStaticLabel: boolean } | null =
+      null;
+
+    for (const c of candidates) {
+      const lx = cx + c.dx;
+      const ly = cy + c.dy;
+      const x1 = c.anchor === 'start' ? lx : c.anchor === 'end' ? lx - tw : lx - tw / 2;
+      const x2 = x1 + tw;
+      const y1 = ly - th + 2;
+      const y2 = ly + 2;
+      const box = { x1, y1, x2, y2 };
+
+      const inPlot =
+        x1 >= CHART.padL + 2 &&
+        x2 <= CHART.w - CHART.padR - 2 &&
+        y1 >= CHART.padT + 2 &&
+        y2 <= CHART.h - CHART.padB - 2;
+      if (!inPlot) continue;
+
+      const hitsLabel = placedBoxes.some((b) => overlaps(box, b));
+      const hitsBubble = bubbleBoxes.some((b) => b.slug !== d.slug && overlaps(box, b));
+      if (!hitsLabel && !hitsBubble) {
+        placedBoxes.push(box);
+        placed = { labelX: lx, labelY: ly, anchor: c.anchor, hideStaticLabel: false };
+        break;
+      }
+    }
+
+    if (!placed) {
+      placed = { labelX: cx + r + 6, labelY: cy + 4, anchor: 'start', hideStaticLabel: true };
+    }
+    labelBySlug.set(d.slug, placed);
+  }
+
+  let outOfFrameCount = 0;
+  const points = delivered.map((d) => {
+    const inFrame =
+      d.schedule.delay_years >= xMin &&
+      d.schedule.delay_years <= xMax &&
+      d.cost.overrun_pct >= yMin &&
+      d.cost.overrun_pct <= yMax;
+    if (!inFrame) outOfFrameCount++;
+    const cx = xPos(d.schedule.delay_years);
+    const cy = yPos(d.cost.overrun_pct);
+    const r = Math.max(7.5, Math.min(19, 4.5 + Math.sqrt(d.cost.final_eur_bn) * 3.0));
+    const meta = VERDICT_META[d.utility.verdict]!;
+    const placed = labelBySlug.get(d.slug) ?? {
+      labelX: cx + r + 6,
+      labelY: cy + 4,
+      anchor: 'start' as const,
+      hideStaticLabel: true,
+    };
+    return {
+      d,
+      cx,
+      cy,
+      r,
+      meta,
+      shortName: shortLabel(d.name),
+      ...placed,
+      inFrame,
+    };
+  });
+
+  return { xMin, xMax, yMin, yMax, xTicks, yTicks, xPos, yPos, points, outOfFrameCount };
+}
+
+// Full-scale domain derived dynamically from dataset
+const rawMinDelay = Math.min(...delivered.map((d) => d.schedule.delay_years), -3);
+const rawMaxDelay = Math.max(...delivered.map((d) => d.schedule.delay_years), 15);
+const rawMinOverrun = Math.min(...delivered.map((d) => d.cost.overrun_pct), 0);
+const rawMaxOverrun = Math.max(...delivered.map((d) => d.cost.overrun_pct), 100);
+
+const fullXMin = Math.floor(rawMinDelay - 1);
+const fullXMax = Math.ceil((rawMaxDelay + 1) / 3) * 3;
+const fullYMin = Math.min(-8, Math.floor((rawMinOverrun - 8) / 10) * 10);
+const fullYMax = Math.ceil((rawMaxOverrun + 12) / 25) * 25;
+
+const fullLayout = buildScatterLayout(fullXMin, fullXMax, fullYMin, fullYMax, 3, 25);
+const zoomLayout = buildScatterLayout(-4, 5, -8, 65, 1, 15);
+
+const tooltipPayload = Object.fromEntries(
+  delivered.map((d) => {
+    const meta = VERDICT_META[d.utility.verdict]!;
+    return [
+      d.slug,
+      {
+        name: d.name,
+        href: `/delivered/${d.slug}`,
+        countries: formatCountries(d.countries),
+        schedule: `${d.schedule.planned_opening} → ${d.schedule.actual_opening} (${fmtDelay(d.schedule.delay_years)})`,
+        cost: `${d.cost.initial} → ${d.cost.final} (${d.cost.overrun_pct === 0 ? 'On budget' : `+${d.cost.overrun_pct}%`})`,
+        utility: `${d.utility.actual} · ${meta.label}`,
+        color: meta.color,
+      },
+    ];
+  })
+);
 ---
 
 <Layout
   title="Delivered Megaprojects (2016–2026) — Planned vs. Actual"
-  description="Track record of Europe's largest delivered rail and transit megaprojects (2016–2026): comparing intended vs. actual delivery dates, capital costs, and real-world ridership."
+  description="Track record of Europe's largest delivered infrastructure megaprojects (2016–2026): comparing intended vs. actual delivery dates, capital costs, and real-world demand."
+  wide
 >
   <section class="hero">
     <h1>Delivered Megaprojects (2016&ndash;2026)</h1>
     <p class="hero-sub">
-      Accountability benchmark of Europe's largest completed rail and transit megaprojects &mdash;
+      Accountability benchmark of Europe's largest completed infrastructure megaprojects &mdash;
       comparing <strong>planned vs. actual</strong> delivery dates, budgets (with explicit baseline
-      notes), and real-world ridership once open.
+      notes), and real-world utilization once open.
     </p>
 
-    <div class="stat-strip">
+    <div class="stat-grid">
       <div class="stat">
         <span class="stat-val num">{delivered.length}</span>
         <span class="stat-lbl">Delivered Benchmarks</span>
@@ -135,147 +309,156 @@ const yTicks = [0, 25, 50, 75, 100, 125];
     </div>
   </section>
 
-  <!-- Visual Diagnostic Chart: Schedule Slip vs Cost Overrun vs Ridership Verdict -->
+  <!-- Visual Diagnostic Chart: Schedule Slip vs Cost Overrun vs Demand Verdict -->
   <section class="chart-card" aria-label="Planned vs actual schedule delay and cost overrun scatter chart">
     <div class="chart-top">
       <div>
         <h2>Schedule Slip vs. Cost Overrun (Sized by Capital Cost)</h2>
-        <p class="muted" style="font-size:0.83rem; margin-top:0.15rem;">
-          Click any project bubble to open its full post-mortem dossier, baseline notes, and peer comparison.
+        <p class="muted" style="font-size:0.82rem; margin-top:0.12rem;">
+          Hover or tap any bubble for details; click to open its full post-mortem dossier.
         </p>
       </div>
-      <div class="chart-legend">
-        {Object.entries(VERDICT_META).map(([, meta]) => (
-          <span class="legend-chip">
-            <span class="legend-dot" style={`background:${meta.color};`}></span>
-            {meta.label}
-          </span>
-        ))}
+      <div class="chart-controls">
+        <div class="chart-legend">
+          {Object.entries(VERDICT_META).map(([, meta]) => (
+            <span class="legend-chip">
+              <span class="legend-dot" style={`background:${meta.color};`}></span>
+              {meta.label}
+            </span>
+          ))}
+        </div>
+        <div class="zoom-toggle" role="group" aria-label="Chart zoom scale">
+          <button type="button" class="zoom-btn is-selected" data-chart-mode="full">Full scale</button>
+          <button type="button" class="zoom-btn" data-chart-mode="zoom">
+            Zoom disciplined zone (&le;+5y, &le;+65%)
+          </button>
+        </div>
       </div>
     </div>
 
     <div class="chart-wrap">
-      <svg
-        class="scatter-svg"
-        viewBox={`0 0 ${CHART.w} ${CHART.h}`}
-        role="img"
-        aria-label="Scatter chart plotting schedule delay in years against cost overrun percentage for 11 delivered European rail megaprojects"
-      >
-        <!-- Shaded disciplined delivery zone (<= 1 yr delay, <= 25% overrun) -->
-        <rect
-          x={xPos(xMin)}
-          y={yPos(25)}
-          width={xPos(1) - xPos(xMin)}
-          height={yPos(yMin) - yPos(25)}
-          fill="#ecfdf5"
-          opacity="0.7"
-        />
-        <text x={xPos(xMin) + 8} y={yPos(25) + 14} class="zone-label">
-          ON-TIME / DISCIPLINED ZONE
-        </text>
-
-        <!-- Horizontal gridlines & Y ticks -->
-        {yTicks.map((t) => {
-          const y = yPos(t);
-          const isZero = t === 0;
-          return (
-            <g>
-              <line
-                x1={CHART.padL}
-                y1={y}
-                x2={CHART.w - CHART.padR}
-                y2={y}
-                stroke={isZero ? '#94a3b8' : '#e5e7eb'}
-                stroke-width={isZero ? '1.2' : '0.9'}
-                stroke-dasharray={isZero ? '4 3' : undefined}
-              />
-              <text x={CHART.padL - 10} y={y + 3.5} text-anchor="end" class="axis-tick">
-                {t === 0 ? '0%' : `+${t}%`}
-              </text>
-            </g>
-          );
-        })}
-
-        <!-- Vertical gridlines & X ticks -->
-        {xTicks.map((t) => {
-          const x = xPos(t);
-          const isZero = t === 0;
-          return (
-            <g>
-              <line
-                x1={x}
-                y1={CHART.padT}
-                x2={x}
-                y2={CHART.h - CHART.padB}
-                stroke={isZero ? '#94a3b8' : '#e5e7eb'}
-                stroke-width={isZero ? '1.2' : '0.9'}
-                stroke-dasharray={isZero ? '4 3' : undefined}
-              />
-              <text x={x} y={CHART.h - CHART.padB + 17} text-anchor="middle" class="axis-tick">
-                {t === 0 ? 'On time' : t > 0 ? `+${t}y` : `${t}y`}
-              </text>
-            </g>
-          );
-        })}
-
-        <!-- Axis titles -->
-        <text
-          x={CHART.padL + plotW / 2}
-          y={CHART.h - 8}
-          text-anchor="middle"
-          class="axis-title"
+      {[
+        { mode: 'full', layout: fullLayout },
+        { mode: 'zoom', layout: zoomLayout },
+      ].map(({ mode, layout }) => (
+        <svg
+          class={`scatter-svg scatter-svg--${mode} ${mode === 'zoom' ? 'is-hidden' : ''}`}
+          data-scatter-view={mode}
+          viewBox={`0 0 ${CHART.w} ${CHART.h}`}
+          role="img"
+          aria-label={`Scatter chart plotting schedule delay in years against cost overrun percentage for ${delivered.length} delivered European infrastructure megaprojects`}
         >
-          Schedule Delta vs. Planned Opening (Years)
-        </text>
-        <text
-          x="16"
-          y={CHART.padT + plotH / 2}
-          text-anchor="middle"
-          transform={`rotate(-90 16 ${CHART.padT + plotH / 2})`}
-          class="axis-title"
-        >
-          Cost Overrun (%)
-        </text>
+          <!-- Shaded disciplined delivery zone (<= 1 yr delay, <= 25% overrun) -->
+          <rect
+            x={layout.xPos(layout.xMin)}
+            y={layout.yPos(25)}
+            width={Math.max(0, layout.xPos(1) - layout.xPos(layout.xMin))}
+            height={Math.max(0, layout.yPos(layout.yMin) - layout.yPos(25))}
+            fill="#ecfdf5"
+            opacity="0.72"
+          />
+          <text x={layout.xPos(layout.xMin) + 8} y={layout.yPos(25) + 14} class="zone-label">
+            ON-TIME / DISCIPLINED ZONE
+          </text>
 
-        <!-- Project Bubbles -->
-        {delivered.map((d) => {
-          const cx = xPos(d.schedule.delay_years);
-          const cy = yPos(d.cost.overrun_pct);
-          const r = Math.max(7.5, Math.min(20, 4.5 + Math.sqrt(d.cost.final_eur_bn) * 3.1));
-          const meta = VERDICT_META[d.utility.verdict]!;
-          const [dx, dy, anchor] = LABEL_OFFSETS[d.slug] ?? [14, 4, 'start'];
-          const shortName = SHORT_NAMES[d.slug] ?? d.name;
-          return (
+          <!-- Horizontal gridlines & Y ticks -->
+          {layout.yTicks.map((t) => {
+            const y = layout.yPos(t);
+            const isZero = t === 0;
+            return (
+              <g>
+                <line
+                  x1={CHART.padL}
+                  y1={y}
+                  x2={CHART.w - CHART.padR}
+                  y2={y}
+                  stroke={isZero ? '#94a3b8' : '#e5e7eb'}
+                  stroke-width={isZero ? '1.2' : '0.9'}
+                  stroke-dasharray={isZero ? '4 3' : undefined}
+                />
+                <text x={CHART.padL - 10} y={y + 3.5} text-anchor="end" class="axis-tick">
+                  {t === 0 ? '0%' : `+${t}%`}
+                </text>
+              </g>
+            );
+          })}
+
+          <!-- Vertical gridlines & X ticks -->
+          {layout.xTicks.map((t) => {
+            const x = layout.xPos(t);
+            const isZero = t === 0;
+            return (
+              <g>
+                <line
+                  x1={x}
+                  y1={CHART.padT}
+                  x2={x}
+                  y2={CHART.h - CHART.padB}
+                  stroke={isZero ? '#94a3b8' : '#e5e7eb'}
+                  stroke-width={isZero ? '1.2' : '0.9'}
+                  stroke-dasharray={isZero ? '4 3' : undefined}
+                />
+                <text x={x} y={CHART.h - CHART.padB + 16} text-anchor="middle" class="axis-tick">
+                  {t === 0 ? 'On time' : t > 0 ? `+${t}y` : `${t}y`}
+                </text>
+              </g>
+            );
+          })}
+
+          <text x={CHART.padL + plotW / 2} y={CHART.h - 7} text-anchor="middle" class="axis-title">
+            Schedule Delta vs. Planned Opening (Years)
+          </text>
+          <text
+            x="16"
+            y={CHART.padT + plotH / 2}
+            text-anchor="middle"
+            transform={`rotate(-90 16 ${CHART.padT + plotH / 2})`}
+            class="axis-title"
+          >
+            Cost Overrun (%)
+          </text>
+
+          {layout.outOfFrameCount > 0 && (
+            <text x={CHART.w - CHART.padR - 4} y={CHART.padT + 13} text-anchor="end" class="outlier-note">
+              {layout.outOfFrameCount} outlier{layout.outOfFrameCount === 1 ? '' : 's'} outside zoomed range (switch to Full scale)
+            </text>
+          )}
+
+          {layout.points.filter((pt) => pt.inFrame).map((pt) => (
             <a
-              href={`/delivered/${d.slug}`}
+              href={`/delivered/${pt.d.slug}`}
               class="scatter-node"
-              data-delivered={d.slug}
-              aria-label={`${d.name}: ${fmtDelay(d.schedule.delay_years)}, ${d.cost.overrun_pct >= 0 ? `+${d.cost.overrun_pct}%` : `${d.cost.overrun_pct}%`} cost, ${meta.label}`}
+              data-delivered={pt.d.slug}
+              aria-label={`${pt.d.name}: ${fmtDelay(pt.d.schedule.delay_years)}, ${pt.d.cost.overrun_pct >= 0 ? `+${pt.d.cost.overrun_pct}%` : `${pt.d.cost.overrun_pct}%`} cost, ${pt.meta.label}`}
             >
-              <title>{d.name} ({d.cost.final} · {fmtDelay(d.schedule.delay_years)} · +{d.cost.overrun_pct}%)</title>
+              <title>{pt.d.name} ({pt.d.cost.final} · {fmtDelay(pt.d.schedule.delay_years)} · +{pt.d.cost.overrun_pct}%)</title>
               <circle
-                cx={cx}
-                cy={cy}
-                r={r}
-                fill={meta.color}
+                cx={pt.cx}
+                cy={pt.cy}
+                r={pt.r}
+                fill={pt.meta.color}
                 fill-opacity="0.22"
-                stroke={meta.color}
+                stroke={pt.meta.color}
                 stroke-width="2.2"
                 class="node-circle"
               />
-              <circle cx={cx} cy={cy} r="3" fill={meta.color} />
+              <circle cx={pt.cx} cy={pt.cy} r="3" fill={pt.meta.color} />
               <text
-                x={cx + dx}
-                y={cy + dy}
-                text-anchor={anchor}
-                class="node-label"
+                x={pt.labelX}
+                y={pt.labelY}
+                text-anchor={pt.anchor}
+                class={`node-label ${pt.hideStaticLabel ? 'node-label--hover-only' : ''}`}
               >
-                {shortName}
+                {pt.shortName}
               </text>
             </a>
-          );
-        })}
-      </svg>
+          ))}
+        </svg>
+      ))}
+    </div>
+
+    <div class="chart-readout" id="chart-readout" aria-live="polite">
+      <span class="muted">Hover or tap any bubble above to compare planned vs. actual schedule, capex, and utilization.</span>
     </div>
   </section>
 
@@ -285,28 +468,38 @@ const yTicks = [0, 25, 50, 75, 100, 125];
     <span class="muted" style="font-size:0.84rem;">Click any column header to sort · click a project for audit notes &amp; lessons</span>
   </div>
 
-  <div class="filter-bar">
-    <input type="search" id="del-search" placeholder="Filter by project, country, operator, takeaway…" />
-    <select id="del-country" aria-label="Filter by country">
-      <option value="">All countries</option>
-      {countries.map((c) => <option value={c}>{COUNTRY_LABELS[c] ?? c}</option>)}
-    </select>
-    <select id="del-verdict" aria-label="Filter by demand verdict">
-      <option value="">All demand outcomes</option>
-      {Object.entries(VERDICT_META).map(([k, v]) => <option value={k}>{v.label}</option>)}
-    </select>
-    <span id="del-count" class="filter-count">{delivered.length} of {delivered.length} delivered projects</span>
-  </div>
+  <details class="filter-disclosure" id="del-filter-disclosure" open>
+    <summary><span id="del-filter-summary">Filters &amp; Search</span></summary>
+    <div class="filter-bar">
+      <input type="search" id="del-search" placeholder="Filter by project, country, operator, takeaway…" />
+      <select id="del-country" aria-label="Filter by country">
+        <option value="">All countries</option>
+        {countries.map((c) => <option value={c}>{COUNTRY_LABELS[c] ?? c}</option>)}
+      </select>
+      {sectors.length > 1 && (
+        <select id="del-sector" aria-label="Filter by sector">
+          <option value="">All sectors</option>
+          {sectors.map((s) => <option value={s}>{SECTOR_LABELS[s] ?? s}</option>)}
+        </select>
+      )}
+      <select id="del-verdict" aria-label="Filter by demand verdict">
+        <option value="">All demand outcomes</option>
+        {Object.entries(VERDICT_META).map(([k, v]) => <option value={k}>{v.label}</option>)}
+      </select>
+      <button type="button" id="del-reset" class="filter-reset-btn" hidden>Reset</button>
+      <span id="del-count" class="filter-count">{delivered.length} delivered projects</span>
+    </div>
+  </details>
 
-  <table class="data-table" id="delivered-table">
+  <table class="data-table delivered-table" id="delivered-table">
     <thead>
       <tr>
-        <th class="sortable" data-sort="name">Project</th>
-        <th class="col-hide-sm sortable" data-sort="country">Country</th>
-        <th class="sortable" data-sort="delay">Planned &rarr; Actual Date</th>
-        <th class="sortable" data-sort="overrun">Initial &rarr; Final Cost</th>
-        <th class="col-hide-sm sortable" data-sort="verdict">Utility / Ridership</th>
-        <th class="col-hide-md">Verdict</th>
+        <th class="sortable col-d-name" data-sort="name">Project</th>
+        <th class="col-hide-sm sortable col-d-country" data-sort="country">Country</th>
+        <th class="col-hide-sm sortable col-d-date" data-sort="delay">Planned &rarr; Actual Date</th>
+        <th class="sortable col-d-cost" data-sort="overrun">Initial &rarr; Final Cost</th>
+        <th class="col-hide-sm sortable col-d-util" data-sort="verdict">Utility / Outcome</th>
+        <th class="col-hide-md col-d-verdict">Verdict</th>
       </tr>
     </thead>
     <tbody>
@@ -319,6 +512,7 @@ const yTicks = [0, 25, 50, 75, 100, 125];
             data-name={d.name.toLowerCase()}
             data-country={countryText.toLowerCase()}
             data-countries={d.countries.join(',')}
+            data-sector={d.sector}
             data-delay={d.schedule.delay_years}
             data-overrun={d.cost.overrun_pct}
             data-cost={d.cost.final_eur_bn}
@@ -331,9 +525,14 @@ const yTicks = [0, 25, 50, 75, 100, 125];
                 {SECTOR_LABELS[d.sector] ?? d.sector}
                 {d.length_km ? ` · ${d.length_km} km` : ''}
               </div>
+              <div class="mobile-meta">
+                <span>{countryText}</span>
+                <span>{d.schedule.planned_opening} &rarr; {d.schedule.actual_opening} ({fmtDelay(d.schedule.delay_years)})</span>
+                <span style={`color:${vMeta.color};font-weight:600;`}>{vMeta.label}</span>
+              </div>
             </td>
             <td class="col-hide-sm"><CountryBadges countries={d.countries} compact /></td>
-            <td class="num">
+            <td class="col-hide-sm num">
               <div class="pair-line">
                 <span class="muted">{d.schedule.planned_opening}</span>
                 <span class="arrow">&rarr;</span>
@@ -367,7 +566,7 @@ const yTicks = [0, 25, 50, 75, 100, 125];
                 {vMeta.label}
               </span>
             </td>
-            <td class="col-hide-md" style="font-size:0.83rem; color:#374151; max-width:280px;">
+            <td class="col-hide-md" style="font-size:0.83rem; color:#374151;">
               {d.verdict_summary}
             </td>
           </tr>
@@ -386,92 +585,127 @@ const yTicks = [0, 25, 50, 75, 100, 125];
 
 <style>
   .hero {
-    margin-bottom: 1.5rem;
+    margin-bottom: 1.15rem;
   }
   .hero h1 {
-    font-size: 1.7rem;
+    font-size: 1.65rem;
     letter-spacing: -0.02em;
-    line-height: 1.2;
+    line-height: 1.18;
   }
   .hero-sub {
     color: var(--text-muted);
-    margin-top: 0.4rem;
+    margin-top: 0.3rem;
     max-width: 74ch;
-    font-size: 0.95rem;
+    font-size: 0.93rem;
   }
-  .stat-strip {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 0.7rem;
-    margin-top: 1rem;
+  .stat-grid {
+    display: grid;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: 0.65rem;
+    margin-top: 0.85rem;
+  }
+  @media (max-width: 960px) {
+    .stat-grid {
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+  }
+  @media (max-width: 600px) {
+    .stat-grid {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 0.45rem;
+    }
   }
   .stat {
     background: var(--surface);
     border: 1px solid var(--border);
     border-radius: 8px;
-    padding: 0.55rem 0.85rem;
+    padding: 0.55rem 0.8rem;
     display: flex;
-    align-items: baseline;
-    gap: 0.42rem;
+    flex-direction: column;
+    gap: 0.08rem;
   }
   .stat-val {
-    font-size: 1.15rem;
+    font-size: 1.18rem;
     font-weight: 700;
+    line-height: 1.2;
   }
   .stat-lbl {
-    font-size: 0.79rem;
+    font-size: 0.76rem;
     color: var(--text-muted);
   }
   .chart-card {
     background: var(--surface);
     border: 1px solid var(--border);
     border-radius: 12px;
-    padding: 1.1rem 1.2rem 0.9rem;
-    margin-bottom: 1.75rem;
+    padding: 0.95rem 1.15rem 0.85rem;
+    margin-bottom: 1.4rem;
   }
   .chart-top {
     display: flex;
     flex-wrap: wrap;
     align-items: flex-start;
     justify-content: space-between;
-    gap: 0.75rem;
-    margin-bottom: 0.75rem;
+    gap: 0.6rem 1rem;
+    margin-bottom: 0.65rem;
   }
   .chart-top h2 {
-    font-size: 1.05rem;
+    font-size: 1.02rem;
     font-weight: 700;
+  }
+  .chart-controls {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.5rem 0.9rem;
   }
   .chart-legend {
     display: flex;
     flex-wrap: wrap;
-    gap: 0.65rem;
-    font-size: 0.78rem;
+    gap: 0.6rem;
+    font-size: 0.76rem;
     color: var(--text-muted);
   }
   .legend-chip {
     display: inline-flex;
     align-items: center;
-    gap: 0.35rem;
+    gap: 0.3rem;
     white-space: nowrap;
   }
   .legend-dot {
-    width: 9px;
-    height: 9px;
+    width: 8px;
+    height: 8px;
     border-radius: 50%;
+  }
+  .zoom-toggle {
+    display: inline-flex;
+    border: 1px solid var(--border-strong);
+    border-radius: 7px;
+    overflow: hidden;
+    background: var(--bg);
+  }
+  .zoom-btn {
+    border: none;
+    background: transparent;
+    padding: 0.28rem 0.6rem;
+    font-size: 0.76rem;
+    font-weight: 600;
+    color: var(--text-muted);
+    cursor: pointer;
+  }
+  .zoom-btn.is-selected {
+    background: #1e3a8a;
+    color: #ffffff;
   }
   .chart-wrap {
     width: 100%;
-    overflow-x: auto;
-    -webkit-overflow-scrolling: touch;
-    scrollbar-width: none;
-  }
-  .chart-wrap::-webkit-scrollbar {
-    display: none;
   }
   .scatter-svg {
     display: block;
     width: 100%;
     height: auto;
+  }
+  .scatter-svg.is-hidden {
+    display: none;
   }
   .zone-label {
     font-size: 8.5px;
@@ -479,6 +713,11 @@ const yTicks = [0, 25, 50, 75, 100, 125];
     letter-spacing: 0.08em;
     fill: #047857;
     opacity: 0.8;
+  }
+  .outlier-note {
+    font-size: 9.5px;
+    font-weight: 600;
+    fill: #64748b;
   }
   .axis-tick {
     font-size: 10.5px;
@@ -492,6 +731,11 @@ const yTicks = [0, 25, 50, 75, 100, 125];
   .scatter-node {
     cursor: pointer;
     text-decoration: none;
+    transition: opacity 0.15s ease;
+  }
+  .scatter-node.is-dimmed {
+    opacity: 0.14;
+    pointer-events: none;
   }
   .node-circle {
     transition: fill-opacity 0.15s ease, stroke-width 0.15s ease;
@@ -502,13 +746,39 @@ const yTicks = [0, 25, 50, 75, 100, 125];
     stroke-width: 3.2;
   }
   .node-label {
-    font-size: 10.5px;
+    font-size: 10.2px;
     font-weight: 600;
     fill: #1f2937;
     paint-order: stroke;
-    stroke: rgba(255, 255, 255, 0.92);
+    stroke: rgba(255, 255, 255, 0.94);
     stroke-width: 3px;
     stroke-linejoin: round;
+  }
+  .node-label--hover-only {
+    display: none;
+  }
+  .scatter-node:hover .node-label--hover-only,
+  .scatter-node.is-active .node-label--hover-only,
+  .scatter-node:focus-visible .node-label--hover-only {
+    display: inline;
+  }
+  .chart-readout {
+    margin-top: 0.55rem;
+    padding: 0.52rem 0.75rem;
+    background: #f8fafc;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    font-size: 0.81rem;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: 0.35rem 0.9rem;
+  }
+  .delivered-table .col-d-name {
+    width: 22%;
+  }
+  .delivered-table .col-d-verdict {
+    width: 24%;
   }
   .row-title {
     font-weight: 600;
@@ -530,7 +800,7 @@ const yTicks = [0, 25, 50, 75, 100, 125];
   }
   .delta-pill {
     display: inline-block;
-    margin-top: 0.25rem;
+    margin-top: 0.22rem;
     padding: 0.08rem 0.45rem;
     border-radius: 999px;
     font-size: 0.72rem;
@@ -554,7 +824,7 @@ const yTicks = [0, 25, 50, 75, 100, 125];
   }
   .verdict-pill {
     display: inline-block;
-    margin-top: 0.28rem;
+    margin-top: 0.25rem;
     padding: 0.08rem 0.46rem;
     border-radius: 999px;
     font-size: 0.72rem;
@@ -574,79 +844,126 @@ const yTicks = [0, 25, 50, 75, 100, 125];
     border-radius: 8px;
     padding: 0.85rem 1rem;
   }
+  @media (max-width: 600px) {
+    .hero h1 {
+      font-size: 1.35rem;
+    }
+    .node-label {
+      display: none;
+    }
+    .scatter-node.is-active .node-label {
+      display: inline;
+    }
+    .chart-card {
+      padding: 0.75rem;
+    }
+    .zoom-toggle {
+      width: 100%;
+    }
+    .zoom-btn {
+      flex: 1;
+      text-align: center;
+    }
+  }
 </style>
 
-<script>
-  const searchEl = document.getElementById('del-search') as HTMLInputElement | null;
-  const countryEl = document.getElementById('del-country') as HTMLSelectElement | null;
-  const verdictEl = document.getElementById('del-verdict') as HTMLSelectElement | null;
-  const countEl = document.getElementById('del-count');
-  const tbody = document.querySelector('#delivered-table tbody');
+<script define:vars={{ tooltipPayload }}>
+  // Scatter chart mode toggle + interactive tooltip readout + touch 2-tap
+  const zoomBtns = document.querySelectorAll('[data-chart-mode]');
+  const scatterViews = document.querySelectorAll('[data-scatter-view]');
+  const readout = document.getElementById('chart-readout');
+  const isCoarse = () => window.matchMedia('(hover: none) and (pointer: coarse)').matches;
+  let tappedSlug = null;
 
-  function applyFilter() {
-    if (!tbody) return;
-    const q = (searchEl?.value ?? '').trim().toLowerCase();
-    const c = countryEl?.value ?? '';
-    const v = verdictEl?.value ?? '';
-    const rows = Array.from(tbody.querySelectorAll('tr'));
-    let visible = 0;
-    for (const row of rows) {
-      const matchQ = !q || (row.dataset.search ?? '').includes(q);
-      const matchC = !c || (row.dataset.countries ?? '').split(',').includes(c);
-      const matchV = !v || row.dataset.verdict === v;
-      const show = matchQ && matchC && matchV;
-      row.hidden = !show;
-      if (show) visible++;
-    }
-    if (countEl) countEl.textContent = `${visible} of ${rows.length} delivered projects`;
-  }
-
-  searchEl?.addEventListener('input', applyFilter);
-  countryEl?.addEventListener('change', applyFilter);
-  verdictEl?.addEventListener('change', applyFilter);
-
-  // Table sorting
-  const table = document.getElementById('delivered-table');
-  if (table && tbody) {
-    let currentKey = '';
-    let asc = true;
-    table.querySelectorAll<HTMLTableCellElement>('th.sortable').forEach((th) => {
-      th.addEventListener('click', () => {
-        const key = th.dataset.sort!;
-        if (currentKey === key) asc = !asc;
-        else {
-          currentKey = key;
-          asc = true;
-        }
-        const rows = Array.from(tbody.querySelectorAll('tr'));
-        rows.sort((a, b) => {
-          const av = a.dataset[key] ?? '';
-          const bv = b.dataset[key] ?? '';
-          const an = Number(av);
-          const bn = Number(bv);
-          if (!Number.isNaN(an) && !Number.isNaN(bn) && av !== '' && bv !== '') {
-            return asc ? an - bn : bn - an;
-          }
-          return asc ? av.localeCompare(bv) : bv.localeCompare(av);
-        });
-        rows.forEach((r) => tbody.appendChild(r));
+  zoomBtns.forEach((btn) => {
+    btn.addEventListener('click', () => {
+      const mode = btn.getAttribute('data-chart-mode') || 'full';
+      zoomBtns.forEach((b) => b.classList.toggle('is-selected', b.getAttribute('data-chart-mode') === mode));
+      scatterViews.forEach((svg) => {
+        svg.classList.toggle('is-hidden', svg.getAttribute('data-scatter-view') !== mode);
       });
     });
+  });
+
+  function renderReadout(slug) {
+    if (!readout) return;
+    const item = slug ? tooltipPayload[slug] : null;
+    if (!item) {
+      readout.innerHTML =
+        '<span class="muted">Hover or tap any bubble above to compare planned vs. actual schedule, capex, and utilization.</span>';
+      return;
+    }
+    readout.innerHTML = `
+      <strong><a href="${item.href}">${item.name}</a></strong>
+      <span class="muted">${item.countries}</span>
+      <span><strong>Date:</strong> ${item.schedule}</span>
+      <span><strong>Cost:</strong> ${item.cost}</span>
+      <span style="color:${item.color};font-weight:600;">${item.utility}</span>
+      <a href="${item.href}" style="margin-left:auto;font-weight:600;white-space:nowrap;">Open dossier →</a>
+    `;
   }
 
-  // Bidirectional highlight between scatter chart bubbles and table rows
-  function highlightDelivered(slug: string | null) {
+  function highlightDelivered(slug) {
     document.querySelectorAll('.scatter-node').forEach((n) => {
       n.classList.toggle('is-active', n.getAttribute('data-delivered') === slug);
     });
     document.querySelectorAll('#delivered-table tbody tr').forEach((r) => {
       r.classList.toggle('chart-row-highlight', r.getAttribute('data-delivered') === slug);
     });
+    renderReadout(slug);
   }
 
-  document.querySelectorAll('.scatter-node, #delivered-table tbody tr').forEach((el) => {
+  document.querySelectorAll('.scatter-node').forEach((el) => {
     const slug = el.getAttribute('data-delivered');
-    el.addEventListener('mouseenter', () => highlightDelivered(slug));
-    el.addEventListener('mouseleave', () => highlightDelivered(null));
+    el.addEventListener('mouseenter', () => {
+      if (!isCoarse()) highlightDelivered(slug);
+    });
+    el.addEventListener('focus', () => highlightDelivered(slug));
+    el.addEventListener('mouseleave', () => {
+      if (!isCoarse()) highlightDelivered(null);
+    });
+    el.addEventListener('click', (e) => {
+      if (isCoarse() && tappedSlug !== slug) {
+        e.preventDefault();
+        tappedSlug = slug;
+        highlightDelivered(slug);
+      }
+    });
+  });
+
+  document.querySelectorAll('#delivered-table tbody tr').forEach((row) => {
+    const slug = row.getAttribute('data-delivered');
+    row.addEventListener('mouseenter', () => {
+      if (!isCoarse()) highlightDelivered(slug);
+    });
+    row.addEventListener('mouseleave', () => {
+      if (!isCoarse()) highlightDelivered(null);
+    });
+  });
+</script>
+
+<script>
+  import { initTableControls } from '../../scripts/tableControls';
+
+  initTableControls({
+    tableId: 'delivered-table',
+    searchInputId: 'del-search',
+    filters: [
+      { elementId: 'del-country', param: 'country', dataAttr: 'countries', mode: 'csv' },
+      { elementId: 'del-sector', param: 'sector', dataAttr: 'sector', mode: 'exact' },
+      { elementId: 'del-verdict', param: 'verdict', dataAttr: 'verdict', mode: 'exact' },
+    ],
+    countId: 'del-count',
+    noun: 'delivered projects',
+    resetBtnId: 'del-reset',
+    disclosureId: 'del-filter-disclosure',
+    disclosureLabelId: 'del-filter-summary',
+    onUpdate: (matched) => {
+      const visibleSlugs = new Set(matched.map((r) => r.dataset.delivered));
+      document.querySelectorAll('.scatter-node').forEach((node) => {
+        const slug = node.getAttribute('data-delivered') ?? '';
+        node.classList.toggle('is-dimmed', !visibleSlugs.has(slug));
+      });
+    },
   });
 </script>

@@ -92,6 +92,24 @@ export const SectorEnum = z.enum([
   'digital',
 ]);
 
+export const ProgrammeMapPinSchema = z.object({
+  lon: z.number().min(-25).max(45),
+  lat: z.number().min(32).max(72),
+  short_name: z.string().optional(),
+  subtitle: z.string().optional(),
+  accent: z.string().optional(),
+  label_side: z.enum(['left', 'right', 'top', 'bottom']).optional(),
+  illustration: z.string().optional(),
+  corridors: z
+    .array(
+      z.object({
+        points: z.array(z.tuple([z.number(), z.number()])).min(2),
+        tunnel: z.boolean().optional(),
+      })
+    )
+    .optional(),
+});
+
 export const ProgrammeSchema = z
   .object({
     name: z.string(),
@@ -113,6 +131,7 @@ export const ProgrammeSchema = z
     funding: z.array(FundingSourceSchema).optional(),
     country_segments: z.array(CountrySegmentSchema).optional(),
     journey_times: z.array(JourneyTimeSchema).optional(),
+    map: ProgrammeMapPinSchema.optional(),
     description: z.string().optional(),
     contractors: z.array(ContractorSchema).optional(),
     people: z.array(PersonSchema).optional(),

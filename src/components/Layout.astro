@@ -5,10 +5,16 @@ import SearchDropdown from './SearchDropdown.astro';
 interface Props {
   title: string;
   description?: string;
+  wide?: boolean;
 }
 
-const { title, description = 'Open tracker of major European infrastructure programmes, civil works, budgets, and delivery milestones.' } = Astro.props;
+const {
+  title,
+  description = 'Open tracker of major European infrastructure programmes, civil works, budgets, and delivery milestones.',
+  wide = false,
+} = Astro.props;
 const path = Astro.url.pathname;
+const containerClass = wide ? 'container container--wide' : 'container';
 ---
 
 <!doctype html>
@@ -21,7 +27,7 @@ const path = Astro.url.pathname;
   </head>
   <body>
     <header class="nav">
-      <div class="container nav-inner">
+      <div class={`${containerClass} nav-inner`}>
         <a href="/" class="nav-brand">
           <span class="brand-mark" aria-hidden="true">EU</span>
           <span>Euro Infra Index</span>
@@ -54,12 +60,12 @@ const path = Astro.url.pathname;
 
     <SearchDropdown />
 
-    <main class="container main-content">
+    <main class={`${containerClass} main-content`}>
       <slot />
     </main>
 
     <footer class="footer">
-      <div class="container footer-inner">
+      <div class={`${containerClass} footer-inner`}>
         <span><strong>Euro Infra Index</strong> &mdash; Open tracker of European infrastructure megaprojects.</span>
         <span class="muted">YAML-backed &middot; Zod-validated &middot; <a href="https://github.com/hammer/euro-infra">GitHub</a></span>
       </div>
@@ -186,7 +192,7 @@ const path = Astro.url.pathname;
     border-radius: 6px;
   }
   .main-content {
-    padding-top: 1.75rem;
+    padding-top: 1.3rem;
     padding-bottom: 3.5rem;
     min-height: calc(100vh - 120px);
   }

@@ -4,11 +4,10 @@ import StatusBadge from '../components/StatusBadge.astro';
 import TypeBadge from '../components/TypeBadge.astro';
 import CountryBadges from '../components/CountryBadges.astro';
 import EuropeInfraMap from '../components/EuropeInfraMap.astro';
-import { getProgrammes, getProjects } from '../data/loader';
+import { getProgrammes, getProjects, getDeliveredProjects } from '../data/loader';
 import {
   COUNTRY_LABELS,
   SECTOR_LABELS,
-  TYPE_LABELS,
   STATUS_LABELS,
   formatCountries,
   parseBudgetBillions,
@@ -16,26 +15,55 @@ import {
 
 const programmes = getProgrammes();
 const projects = getProjects();
+const delivered = getDeliveredProjects();
 
 const countrySet = new Set(programmes.flatMap((p) => p.countries));
-const workCountries = [...new Set(projects.flatMap((p) => p.countries))].sort((a, b) =>
+const progCountries = [...countrySet].sort((a, b) =>
   (COUNTRY_LABELS[a] ?? a).localeCompare(COUNTRY_LABELS[b] ?? b)
 );
-const active2027 = projects.filter((p) => (p.target_window ?? '').includes('2027') || (p.target_window ?? '').includes('2028') || (p.target_window ?? '').includes('2029') || (p.target_window ?? '').includes('2030'));
-const types = [...new Set(projects.map((p) => p.type))].sort();
-const statuses = [...new Set(projects.map((p) => p.status))].sort();
+const progSectors = [...new Set(programmes.map((p) => p.sector))].sort();
+const progStatuses = [...new Set(programmes.map((p) => p.status))].sort();
+
+const active2027 = projects.filter((p) =>
+  ['2027', '2028', '2029', '2030'].some((yr) => (p.target_window ?? '').includes(yr))
+);
+
+// Curated top-10 near-term delivery highlights for the homepage (full 108+ index lives on /projects)
+function earliestYear(win?: string): number {
+  if (!win) return 9999;
+  const m = win.match(/\b(20\d{2})\b/);
+  return m ? Number(m[1]) : 9999;
+}
+
+const featuredWorks = [...projects]
+  .filter((w) => w.status !== 'deferred' && w.status !== 'cancelled' && w.status !== 'operational')
+  .sort((a, b) => {
+    const ya = earliestYear(a.target_window);
+    const yb = earliestYear(b.target_window);
+    const aNear = ya >= 2026 && ya <= 2029 ? 0 : 1;
+    const bNear = yb >= 2026 && yb <= 2029 ? 0 : 1;
+    if (aNear !== bNear) return aNear - bNear;
+    const af = a.flagship ? 0 : 1;
+    const bf = b.flagship ? 0 : 1;
+    if (af !== bf) return af - bf;
+    if (ya !== yb) return ya - yb;
+    return (a.rank ?? 999) - (b.rank ?? 999);
+  })
+  .slice(0, 10);
 
 const progNameMap = new Map(programmes.map((p) => [p.slug, p.name]));
 ---
 
-<Layout title="European Infrastructure Tracker">
+<Layout title="European Infrastructure Tracker" wide>
   <section class="hero">
-    <h1>Euro Infra Index</h1>
-    <p class="hero-sub">
-      Open, structured tracker of European infrastructure megaprojects &mdash; major civil structures,
-      budgets, contractor joint ventures, and delivery milestones across Europe.
-    </p>
-    <div class="stat-strip">
+    <div class="hero-copy">
+      <h1>Euro Infra Index</h1>
+      <p class="hero-sub">
+        Open, structured tracker of European infrastructure megaprojects &mdash; major civil works,
+        official budgets, contractor joint ventures, and delivery milestones.
+      </p>
+    </div>
+    <div class="stat-strip" aria-label="Index summary">
       <div class="stat">
         <span class="stat-val num">{programmes.length}</span>
         <span class="stat-lbl">Programme{programmes.length === 1 ? '' : 's'}</span>
@@ -62,17 +90,43 @@ const progNameMap = new Map(programmes.map((p) => [p.slug, p.name]));
     <span class="muted" style="font-size:0.84rem;">Click a programme for corridor overview, contractors, leadership, and news</span>
   </div>
 
-  <table class="data-table" id="programmes-table">
+  <details class="filter-disclosure" id="prog-filter-disclosure" open>
+    <summary><span id="prog-filter-summary">Filters &amp; Search</span></summary>
+    <div class="filter-bar">
+      <input type="search" id="prog-search" placeholder="Filter programmes by name, country, operator, tag…" />
+      {progCountries.length > 1 && (
+        <select id="prog-country" aria-label="Filter by country">
+          <option value="">All countries</option>
+          {progCountries.map((c) => <option value={c}>{COUNTRY_LABELS[c] ?? c}</option>)}
+          <option value="__cross-border">Cross-Border</option>
+        </select>
+      )}
+      {progSectors.length > 1 && (
+        <select id="prog-sector" aria-label="Filter by sector">
+          <option value="">All sectors</option>
+          {progSectors.map((s) => <option value={s}>{SECTOR_LABELS[s] ?? s}</option>)}
+        </select>
+      )}
+      <select id="prog-status" aria-label="Filter by status">
+        <option value="">All statuses</option>
+        {progStatuses.map((s) => <option value={s}>{STATUS_LABELS[s] ?? s}</option>)}
+      </select>
+      <button type="button" id="prog-reset" class="filter-reset-btn" hidden>Reset</button>
+      <span id="prog-count" class="filter-count">{programmes.length} programmes</span>
+    </div>
+  </details>
+
+  <table class="data-table prog-table" id="programmes-table">
     <thead>
       <tr>
-        <th class="sortable" data-sort="name">Programme</th>
-        <th class="sortable" data-sort="country">Country</th>
-        <th class="col-hide-sm sortable" data-sort="sector">Sector</th>
-        <th class="sortable" data-sort="status">Status</th>
-        <th class="sortable" data-sort="budget">Budget</th>
-        <th class="col-hide-md sortable" data-sort="length">Corridor</th>
-        <th class="col-hide-sm sortable" data-sort="works">Works</th>
-        <th class="col-hide-md">Target Opening</th>
+        <th class="sortable col-prog-name" data-sort="name">Programme</th>
+        <th class="col-hide-sm sortable col-prog-country" data-sort="country">Country</th>
+        <th class="col-hide-sm sortable col-prog-sector" data-sort="sector">Sector</th>
+        <th class="col-hide-sm sortable col-prog-status" data-sort="status">Status</th>
+        <th class="sortable col-prog-budget" data-sort="budget">Budget</th>
+        <th class="col-hide-md sortable col-prog-len" data-sort="length">Corridor</th>
+        <th class="col-hide-sm sortable col-prog-works" data-sort="works">Works</th>
+        <th class="col-hide-md col-prog-open">Target Opening</th>
       </tr>
     </thead>
     <tbody>
@@ -84,19 +138,27 @@ const progNameMap = new Map(programmes.map((p) => [p.slug, p.name]));
             data-slug={p.slug}
             data-name={p.name.toLowerCase()}
             data-country={countryText.toLowerCase()}
+            data-countries={p.countries.join(',')}
+            data-multi={p.isMultiCountry ? '1' : '0'}
             data-sector={p.sector}
             data-status={p.status}
             data-budget={parseBudgetBillions(p.budget?.amount)}
             data-length={p.length_km ?? 0}
             data-works={count}
+            data-search={`${p.name} ${countryText} ${p.countries.join(' ')} ${p.sector} ${p.operator ?? ''} ${p.sponsor ?? ''} ${p.target_opening ?? ''} ${(p.tags ?? []).join(' ')}`.toLowerCase()}
           >
             <td>
               <a href={`/programmes/${p.slug}`} class="row-title">{p.name}</a>
               {p.operator && <div class="muted" style="font-size:0.78rem;">{p.operator}</div>}
+              <div class="mobile-meta">
+                <StatusBadge status={p.status} />
+                <span>{countryText}</span>
+                <span>{count} works</span>
+              </div>
             </td>
-            <td><CountryBadges countries={p.countries} compact showCrossBorder /></td>
+            <td class="col-hide-sm"><CountryBadges countries={p.countries} compact showCrossBorder /></td>
             <td class="col-hide-sm">{SECTOR_LABELS[p.sector] ?? p.sector}</td>
-            <td><StatusBadge status={p.status} /></td>
+            <td class="col-hide-sm"><StatusBadge status={p.status} /></td>
             <td class="num">
               <strong>{p.budget?.amount ?? '—'}</strong>
               {p.budget?.price_base && <div class="muted" style="font-size:0.74rem;">{p.budget.price_base}</div>}
@@ -113,76 +175,54 @@ const progNameMap = new Map(programmes.map((p) => [p.slug, p.name]));
   <div class="delivered-callout">
     <div>
       <strong>How do European megaprojects actually perform once built?</strong>
-      <span class="muted">Compare planned vs. actual opening dates, cost overruns, and ridership across 11 completed rail &amp; transit projects (2016&ndash;2026).</span>
+      <span class="muted">Compare planned vs. actual opening dates, cost overruns, and real-world demand across {delivered.length} completed benchmarks (2016&ndash;2026).</span>
     </div>
     <a href="/delivered" class="delivered-callout-link">View Delivered Track Record &rarr;</a>
   </div>
 
   <div class="section-header">
-    <h2>Major Civil Engineering Works &amp; Packages</h2>
-    <a href="/projects" style="font-size:0.86rem;">Full works index &rarr;</a>
+    <div>
+      <h2>Near-Term Delivery Highlights (2026&ndash;2029)</h2>
+      <span class="muted" style="font-size:0.84rem;">Top {featuredWorks.length} flagship works approaching handover &mdash; browse the full searchable index for all {projects.length} works</span>
+    </div>
+    <a href="/projects" class="cta-link">Browse all {projects.length} works &rarr;</a>
   </div>
 
-  <div class="filter-bar">
-    <input type="search" id="works-search" placeholder="Filter works by name, country, location, contractor…" />
-    {workCountries.length > 1 && (
-      <select id="works-country" aria-label="Filter by country">
-        <option value="">All countries</option>
-        {workCountries.map((c) => <option value={c}>{COUNTRY_LABELS[c] ?? c}</option>)}
-      </select>
-    )}
-    <select id="works-type" aria-label="Filter by type">
-      <option value="">All types</option>
-      {types.map((t) => <option value={t}>{TYPE_LABELS[t] ?? t}</option>)}
-    </select>
-    <select id="works-status" aria-label="Filter by status">
-      <option value="">All statuses</option>
-      {statuses.map((s) => <option value={s}>{STATUS_LABELS[s] ?? s}</option>)}
-    </select>
-    <span id="works-count" class="filter-count">{projects.length} of {projects.length} works</span>
-  </div>
-
-  <table class="data-table" id="works-table">
+  <table class="data-table highlights-table" id="highlights-table">
     <thead>
       <tr>
-        <th class="col-hide-sm sortable" data-sort="rank">#</th>
-        <th class="sortable" data-sort="name">Work / Structure</th>
-        <th class="sortable" data-sort="type">Type</th>
-        <th class="col-hide-md sortable" data-sort="location">Location</th>
-        <th class="sortable" data-sort="status">Status</th>
-        <th class="col-hide-sm">Window</th>
-        <th class="col-hide-md sortable" data-sort="length">Scale</th>
+        <th class="col-hl-work">Work / Structure</th>
+        <th class="col-hide-sm col-hl-type">Type</th>
+        <th class="col-hide-md col-hl-loc">Location</th>
+        <th class="col-hl-status">Status</th>
+        <th class="col-hide-sm col-hl-win">Target Window</th>
+        <th class="col-hide-md col-hl-scale">Scale</th>
       </tr>
     </thead>
     <tbody>
-      {projects.map((w) => {
+      {featuredWorks.map((w) => {
         const countryText = formatCountries(w.countries);
         return (
-          <tr
-            data-rank={w.rank ?? 999}
-            data-name={w.name.toLowerCase()}
-            data-countries={w.countries.join(',')}
-            data-type={w.type}
-            data-location={`${countryText} ${w.location}`.toLowerCase()}
-            data-status={w.status}
-            data-length={w.specs?.length_km ?? 0}
-            data-search={`${w.name} ${countryText} ${w.countries.join(' ')} ${w.location} ${w.contractor ?? ''} ${w.target_window ?? ''} ${(w.tags ?? []).join(' ')}`.toLowerCase()}
-          >
-            <td class="col-hide-sm num muted">{w.rank ?? '·'}</td>
+          <tr>
             <td>
               <a href={`/projects/${w.primaryProgramme}/${w.slug}`} class="row-title">{w.name}</a>
-              <div class="muted" style="font-size:0.78rem;">
+              <div class="muted wrap-anywhere" style="font-size:0.78rem;">
                 {progNameMap.get(w.primaryProgramme) ?? w.primaryProgramme}
                 {w.contractor && ` · ${w.contractor}`}
               </div>
+              <div class="mobile-meta">
+                <TypeBadge type={w.type} />
+                <span>{countryText}</span>
+                {w.target_window && <span>{w.target_window}</span>}
+              </div>
             </td>
-            <td><TypeBadge type={w.type} /></td>
+            <td class="col-hide-sm"><TypeBadge type={w.type} /></td>
             <td class="col-hide-md">
               <div>{w.location}</div>
               <div class="muted" style="font-size:0.74rem;">{countryText}</div>
             </td>
             <td><StatusBadge status={w.status} /></td>
-            <td class="col-hide-sm" style="white-space:nowrap;">{w.target_window ?? '—'}</td>
+            <td class="col-hide-sm">{w.target_window ?? '—'}</td>
             <td class="col-hide-md num">
               {w.specs?.length_km ? `${w.specs.length_km} km` : w.specs?.cost ?? (w.specs?.platforms ? `${w.specs.platforms} platforms` : '—')}
             </td>
@@ -191,45 +231,60 @@ const progNameMap = new Map(programmes.map((p) => [p.slug, p.name]));
       })}
     </tbody>
   </table>
+
+  <div class="highlights-footer">
+    <a href="/projects" class="btn-primary-link">Explore full works &amp; civil packages index ({projects.length} works) &rarr;</a>
+    <a href="/timeline" class="btn-secondary-link">View chronological timeline &rarr;</a>
+  </div>
 </Layout>
 
 <style>
   .hero {
-    margin-bottom: 1.5rem;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 0.75rem 1.5rem;
+    margin-bottom: 1.05rem;
+  }
+  .hero-copy {
+    flex: 1 1 380px;
+    min-width: 0;
   }
   .hero h1 {
-    font-size: 1.75rem;
+    font-size: 1.65rem;
     letter-spacing: -0.02em;
-    line-height: 1.2;
+    line-height: 1.15;
   }
   .hero-sub {
     color: var(--text-muted);
-    margin-top: 0.4rem;
-    max-width: 72ch;
-    font-size: 0.96rem;
+    margin-top: 0.3rem;
+    max-width: 66ch;
+    font-size: 0.92rem;
+    line-height: 1.45;
   }
   .stat-strip {
     display: flex;
     flex-wrap: wrap;
-    gap: 0.75rem;
-    margin-top: 1rem;
+    gap: 0.55rem;
   }
   .stat {
     background: var(--surface);
     border: 1px solid var(--border);
     border-radius: 8px;
-    padding: 0.55rem 0.9rem;
+    padding: 0.42rem 0.78rem;
     display: flex;
     align-items: baseline;
-    gap: 0.45rem;
+    gap: 0.38rem;
   }
   .stat-val {
-    font-size: 1.2rem;
+    font-size: 1.12rem;
     font-weight: 700;
   }
   .stat-lbl {
-    font-size: 0.8rem;
+    font-size: 0.77rem;
     color: var(--text-muted);
+    white-space: nowrap;
   }
   .row-title {
     font-weight: 600;
@@ -237,6 +292,21 @@ const progNameMap = new Map(programmes.map((p) => [p.slug, p.name]));
   }
   .row-title:hover {
     color: var(--accent);
+  }
+  .prog-table .col-prog-name {
+    width: 28%;
+  }
+  .prog-table .col-prog-open {
+    width: 15%;
+  }
+  .highlights-table .col-hl-work {
+    width: 34%;
+  }
+  .highlights-table .col-hl-loc {
+    width: 21%;
+  }
+  .highlights-table .col-hl-win {
+    width: 18%;
   }
   :global(#programmes-table tbody tr.map-row-highlight) {
     background: #eff6ff;
@@ -261,78 +331,87 @@ const progNameMap = new Map(programmes.map((p) => [p.slug, p.name]));
     flex-direction: column;
     gap: 0.15rem;
   }
-  .delivered-callout-link {
+  .delivered-callout-link,
+  .cta-link {
     font-weight: 600;
     white-space: nowrap;
+    font-size: 0.86rem;
+  }
+  .highlights-footer {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.65rem;
+    margin-top: 0.9rem;
+  }
+  .btn-primary-link {
+    display: inline-flex;
+    align-items: center;
+    padding: 0.52rem 0.95rem;
+    border-radius: 8px;
+    background: var(--accent);
+    color: #ffffff;
+    font-size: 0.86rem;
+    font-weight: 600;
+  }
+  .btn-primary-link:hover {
+    background: var(--accent-hover);
+    text-decoration: none;
+  }
+  .btn-secondary-link {
+    display: inline-flex;
+    align-items: center;
+    padding: 0.52rem 0.9rem;
+    border-radius: 8px;
+    background: var(--surface);
+    border: 1px solid var(--border-strong);
+    color: var(--text);
+    font-size: 0.86rem;
+    font-weight: 500;
+  }
+  .btn-secondary-link:hover {
+    border-color: var(--accent);
+    color: var(--accent);
+    text-decoration: none;
+  }
+  @media (max-width: 600px) {
+    .hero {
+      gap: 0.65rem;
+      margin-bottom: 0.85rem;
+    }
+    .hero h1 {
+      font-size: 1.4rem;
+    }
+    .hero-sub {
+      font-size: 0.86rem;
+    }
+    .stat-strip {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      width: 100%;
+      gap: 0.45rem;
+    }
+    .stat {
+      padding: 0.42rem 0.65rem;
+      justify-content: flex-start;
+    }
   }
 </style>
 
 <script>
-  // Filter works table
-  const searchEl = document.getElementById('works-search') as HTMLInputElement | null;
-  const countryEl = document.getElementById('works-country') as HTMLSelectElement | null;
-  const typeEl = document.getElementById('works-type') as HTMLSelectElement | null;
-  const statusEl = document.getElementById('works-status') as HTMLSelectElement | null;
-  const countEl = document.getElementById('works-count');
-  const worksBody = document.querySelector('#works-table tbody');
+  import { initTableControls } from '../scripts/tableControls';
 
-  function applyFilter() {
-    if (!worksBody) return;
-    const q = (searchEl?.value ?? '').trim().toLowerCase();
-    const c = countryEl?.value ?? '';
-    const t = typeEl?.value ?? '';
-    const s = statusEl?.value ?? '';
-    const rows = Array.from(worksBody.querySelectorAll('tr'));
-    let visible = 0;
-    for (const row of rows) {
-      const matchQ = !q || (row.dataset.search ?? '').includes(q);
-      const matchC = !c || (row.dataset.countries ?? '').split(',').includes(c);
-      const matchT = !t || row.dataset.type === t;
-      const matchS = !s || row.dataset.status === s;
-      const show = matchQ && matchC && matchT && matchS;
-      row.hidden = !show;
-      if (show) visible++;
-    }
-    if (countEl) countEl.textContent = `${visible} of ${rows.length} works`;
-  }
-
-  searchEl?.addEventListener('input', applyFilter);
-  countryEl?.addEventListener('change', applyFilter);
-  typeEl?.addEventListener('change', applyFilter);
-  statusEl?.addEventListener('change', applyFilter);
-
-  // Generic table sorting
-  function wireSort(tableId: string) {
-    const table = document.getElementById(tableId);
-    if (!table) return;
-    const tbody = table.querySelector('tbody');
-    if (!tbody) return;
-    let currentKey = '';
-    let asc = true;
-    table.querySelectorAll<HTMLTableCellElement>('th.sortable').forEach((th) => {
-      th.addEventListener('click', () => {
-        const key = th.dataset.sort!;
-        if (currentKey === key) asc = !asc;
-        else {
-          currentKey = key;
-          asc = true;
-        }
-        const rows = Array.from(tbody.querySelectorAll('tr'));
-        rows.sort((a, b) => {
-          const av = a.dataset[key] ?? '';
-          const bv = b.dataset[key] ?? '';
-          const an = Number(av);
-          const bn = Number(bv);
-          if (!Number.isNaN(an) && !Number.isNaN(bn) && av !== '' && bv !== '') {
-            return asc ? an - bn : bn - an;
-          }
-          return asc ? av.localeCompare(bv) : bv.localeCompare(av);
-        });
-        rows.forEach((r) => tbody.appendChild(r));
-      });
-    });
-  }
-
-  wireSort('programmes-table');
-  wireSort('works-table');
+  initTableControls({
+    tableId: 'programmes-table',
+    searchInputId: 'prog-search',
+    filters: [
+      { elementId: 'prog-country', param: 'country', dataAttr: 'countries', mode: 'country' },
+      { elementId: 'prog-sector', param: 'sector', dataAttr: 'sector', mode: 'exact' },
+      { elementId: 'prog-status', param: 'status', dataAttr: 'status', mode: 'exact' },
+    ],
+    countId: 'prog-count',
+    noun: 'programmes',
+    resetBtnId: 'prog-reset',
+    disclosureId: 'prog-filter-disclosure',
+    disclosureLabelId: 'prog-filter-summary',
+  });
 </script>

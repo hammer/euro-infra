@@ -5,7 +5,7 @@
       <input
         id="global-search-input"
         type="search"
-        placeholder="Search programmes, tunnels, viaducts, stations, people…"
+        placeholder="Search programmes, works, delivered benchmarks, people…"
         autocomplete="off"
       />
       <kbd class="kbd-only">Esc</kbd>
@@ -26,10 +26,10 @@
   }
   .search-dialog {
     position: fixed;
-    top: 12vh;
+    top: 10vh;
     left: 50%;
     transform: translateX(-50%);
-    width: min(560px, calc(100vw - 2rem));
+    width: min(600px, calc(100vw - 2rem));
     background: var(--surface);
     border: 1px solid var(--border);
     border-radius: 12px;
@@ -63,32 +63,49 @@
     list-style: none;
     padding: 0.35rem;
     margin: 0;
-    max-height: 60vh;
+    max-height: 64vh;
     overflow-y: auto;
   }
-  .search-results :global(li a) {
+  .search-results :global(.sr-group-head) {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    padding: 0.42rem 0.65rem 0.2rem;
+    font-size: 0.7rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: var(--text-muted);
+  }
+  .search-results :global(.sr-group-head a) {
+    font-size: 0.72rem;
+    text-transform: none;
+    letter-spacing: 0;
+    font-weight: 600;
+  }
+  .search-results :global(li a.sr-item) {
     display: flex;
     justify-content: space-between;
     align-items: baseline;
     gap: 0.75rem;
-    padding: 0.55rem 0.65rem;
+    padding: 0.5rem 0.65rem;
     border-radius: 7px;
     color: var(--text);
     text-decoration: none;
   }
-  .search-results :global(li a:hover),
-  .search-results :global(li a.active) {
+  .search-results :global(li a.sr-item:hover),
+  .search-results :global(li a.sr-item.active) {
     background: #f3f4f6;
   }
   .search-results :global(.sr-kind) {
-    font-size: 0.72rem;
+    font-size: 0.7rem;
     color: var(--text-muted);
     text-transform: uppercase;
     flex-shrink: 0;
   }
   .search-results :global(.sr-sub) {
     display: block;
-    font-size: 0.78rem;
+    font-size: 0.77rem;
     color: var(--text-muted);
   }
   .search-results :global(.sr-empty) {
@@ -100,15 +117,35 @@
 </style>
 
 <script>
-  interface SearchItem {
+  interface RawSearchItem {
+    group?: 'programme' | 'delivered' | 'work' | 'person';
     kind: string;
     name: string;
     sub: string;
     href: string;
-    haystack: string;
+    extra?: string;
+    haystack?: string;
   }
 
-  let cache: SearchItem[] | null = null;
+  interface IndexedItem extends RawSearchItem {
+    groupKey: 'programme' | 'delivered' | 'work' | 'person';
+    nameLc: string;
+    hay: string;
+  }
+
+  const GROUP_ORDER: Array<{
+    key: 'programme' | 'delivered' | 'work' | 'person';
+    label: string;
+    cap: number;
+    allHref?: string;
+  }> = [
+    { key: 'programme', label: 'Programmes', cap: 5, allHref: '/' },
+    { key: 'delivered', label: 'Delivered Benchmarks', cap: 4, allHref: '/delivered' },
+    { key: 'work', label: 'Tracked Works', cap: 6, allHref: '/projects' },
+    { key: 'person', label: 'Leadership & People', cap: 3 },
+  ];
+
+  let cache: IndexedItem[] | null = null;
   let activeIdx = 0;
 
   const modal = document.getElementById('search-modal');
@@ -116,43 +153,101 @@
   const input = document.getElementById('global-search-input') as HTMLInputElement | null;
   const list = document.getElementById('global-search-results');
 
-  async function ensureData(): Promise<SearchItem[]> {
+  async function ensureData(): Promise<IndexedItem[]> {
     if (cache) return cache;
     const res = await fetch('/search-data.json');
-    cache = (await res.json()) as SearchItem[];
+    const raw = (await res.json()) as RawSearchItem[];
+    cache = raw.map((r) => {
+      const groupKey =
+        r.group ??
+        (r.kind === 'Programme'
+          ? 'programme'
+          : r.kind === 'Delivered'
+            ? 'delivered'
+            : r.kind === 'Person'
+              ? 'person'
+              : 'work');
+      const nameLc = r.name.toLowerCase();
+      const hay = r.haystack ?? `${nameLc} ${r.sub.toLowerCase()} ${r.extra ?? ''}`;
+      return { ...r, groupKey, nameLc, hay };
+    });
     return cache;
   }
 
-  function render(items: SearchItem[]) {
+  function scoreItem(item: IndexedItem, q: string, tokens: string[]): number {
+    if (!q) return 1;
+    let s = 0;
+    if (item.nameLc === q) s += 100;
+    else if (item.nameLc.startsWith(q)) s += 60;
+    else if (item.nameLc.includes(q)) s += 35;
+    for (const t of tokens) {
+      if (item.nameLc.includes(t)) s += 12;
+    }
+    if (item.groupKey === 'programme') s += 8;
+    else if (item.groupKey === 'delivered') s += 4;
+    return s;
+  }
+
+  function render(items: IndexedItem[], query: string) {
     if (!list) return;
     list.innerHTML = '';
     activeIdx = 0;
     if (items.length === 0) {
       const li = document.createElement('li');
       li.className = 'sr-empty';
-      li.textContent = 'No matching programmes, works, or people.';
+      li.textContent = 'No matching programmes, works, delivered benchmarks, or people.';
       list.appendChild(li);
       return;
     }
-    items.slice(0, 14).forEach((item, idx) => {
-      const li = document.createElement('li');
-      const a = document.createElement('a');
-      a.href = item.href;
-      if (idx === 0) a.classList.add('active');
-      const left = document.createElement('div');
-      const strong = document.createElement('strong');
-      strong.textContent = item.name;
-      const sub = document.createElement('span');
-      sub.className = 'sr-sub';
-      sub.textContent = item.sub;
-      left.append(strong, sub);
-      const kind = document.createElement('span');
-      kind.className = 'sr-kind';
-      kind.textContent = item.kind;
-      a.append(left, kind);
-      li.appendChild(a);
-      list.appendChild(li);
-    });
+
+    const q = query.trim().toLowerCase();
+    const tokens = q ? q.split(/\s+/) : [];
+    let renderedCount = 0;
+
+    for (const grp of GROUP_ORDER) {
+      const groupHits = items
+        .filter((it) => it.groupKey === grp.key)
+        .sort((a, b) => scoreItem(b, q, tokens) - scoreItem(a, q, tokens));
+      if (groupHits.length === 0) continue;
+
+      const headLi = document.createElement('li');
+      headLi.className = 'sr-group-head';
+      const titleSpan = document.createElement('span');
+      titleSpan.textContent = `${grp.label} (${groupHits.length})`;
+      headLi.appendChild(titleSpan);
+
+      if (grp.allHref && groupHits.length > grp.cap && q) {
+        const moreLink = document.createElement('a');
+        moreLink.href = grp.key === 'work' ? `/projects?q=${encodeURIComponent(query.trim())}` : grp.allHref;
+        moreLink.textContent = `View all ${groupHits.length} →`;
+        headLi.appendChild(moreLink);
+      }
+      list.appendChild(headLi);
+
+      for (const item of groupHits.slice(0, grp.cap)) {
+        const li = document.createElement('li');
+        const a = document.createElement('a');
+        a.href = item.href;
+        a.className = 'sr-item';
+        if (renderedCount === 0) a.classList.add('active');
+        renderedCount++;
+
+        const left = document.createElement('div');
+        const strong = document.createElement('strong');
+        strong.textContent = item.name;
+        const sub = document.createElement('span');
+        sub.className = 'sr-sub';
+        sub.textContent = item.sub;
+        left.append(strong, sub);
+
+        const kind = document.createElement('span');
+        kind.className = 'sr-kind';
+        kind.textContent = item.kind;
+        a.append(left, kind);
+        li.appendChild(a);
+        list.appendChild(li);
+      }
+    }
   }
 
   async function openSearch() {
@@ -160,7 +255,7 @@
     modal.hidden = false;
     input.value = '';
     const data = await ensureData();
-    render(data);
+    render(data, '');
     input.focus();
   }
 
@@ -175,16 +270,16 @@
     const q = input.value.trim().toLowerCase();
     const data = await ensureData();
     if (!q) {
-      render(data);
+      render(data, '');
       return;
     }
     const tokens = q.split(/\s+/);
-    render(data.filter((d) => tokens.every((t) => d.haystack.includes(t))));
+    render(data.filter((d) => tokens.every((t) => d.hay.includes(t))), input.value);
   });
 
   document.addEventListener('keydown', (e) => {
     if (modal && !modal.hidden) {
-      const links = list?.querySelectorAll<HTMLAnchorElement>('li a') ?? [];
+      const links = list?.querySelectorAll<HTMLAnchorElement>('li a.sr-item') ?? [];
       if (e.key === 'Escape') {
         e.preventDefault();
         closeSearch();
@@ -193,11 +288,13 @@
         links[activeIdx]?.classList.remove('active');
         activeIdx = (activeIdx + 1) % links.length;
         links[activeIdx]?.classList.add('active');
+        links[activeIdx]?.scrollIntoView({ block: 'nearest' });
       } else if (e.key === 'ArrowUp' && links.length) {
         e.preventDefault();
         links[activeIdx]?.classList.remove('active');
         activeIdx = (activeIdx - 1 + links.length) % links.length;
         links[activeIdx]?.classList.add('active');
+        links[activeIdx]?.scrollIntoView({ block: 'nearest' });
       } else if (e.key === 'Enter' && links[activeIdx]) {
         e.preventDefault();
         window.location.href = links[activeIdx]!.href;
