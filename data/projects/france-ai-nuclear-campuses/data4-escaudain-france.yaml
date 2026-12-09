@@ -1,0 +1,47 @@
+name: Data4 Escaudain 700 MW Northern France AI Campus
+slug: data4-escaudain-france
+programme: france-ai-nuclear-campuses
+country: france
+type: hyperscale-dc
+status: planned
+location: Escaudain (Parc des Soufflantes, Hauts-de-France), France
+contractor: Data4 Group (Brookfield Infrastructure portfolio)
+date: '2026-07-10'
+target_window: 2027–2033 (700 MW across 4 next-generation data centres)
+flagship: true
+rank: 3
+sources:
+  - label: Data4 Group — European Campuses
+    url: https://www.data4group.com/en/
+  - label: Brookfield Asset Management
+    url: https://www.brookfield.com/
+specs:
+  capacity_mw: 700
+  cost: €5B total campus investment
+  key_metrics:
+    - label: Planned Capacity
+      value: 700 MW grid allocation across 4 next-generation liquid-cooled AI data centres
+    - label: Site Redevelopment
+      value: Former heavy industrial site (Parc des Soufflantes) anchoring Northern France's "AI Valley"
+milestones:
+  - date: '2025-02'
+    label: Brookfield commits €20B French AI infrastructure package anchored by Data4 expansion
+    status: completed
+  - date: '2026-07'
+    label: Data4 advances €5B, 700 MW Escaudain AI campus permitting & RTE grid engineering
+    status: in-progress
+  - date: '2027–2033'
+    label: Phased delivery of 4 hyperscale/AI buildings in Hauts-de-France
+    status: upcoming
+description: >-
+  <p>Backed by Brookfield's €20 billion French AI infrastructure commitment, European operator <strong>Data4</strong> is developing a <strong>€5 billion, 700 MW</strong> mega-campus on the former <em>Parc des Soufflantes</em> industrial brownfield in <strong>Escaudain, Hauts-de-France</strong>.</p>
+  <p>Comprising four high-density liquid-cooled data centres positioned near northern France's nuclear transmission backbone, Escaudain complements Data4's multi-hundred-megawatt Paris-Saclay (Marcoussis/Nozay) hub.</p>
+tags:
+  - flagship
+  - hyperscale-dc
+  - data4
+  - brookfield
+  - france
+related:
+  - campus-ia-fouju-france
+  - google-saint-ghislain-belgium

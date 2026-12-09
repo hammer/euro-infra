@@ -1,0 +1,45 @@
+name: Microsoft Aragón Cloud & AI Campuses (Zaragoza)
+slug: microsoft-aragon-spain
+programme: spain-aragon-castilla-hyperscale
+country: spain
+type: hyperscale-dc
+status: planned
+location: Villamayor de Gállego / Greater Zaragoza (Aragón), Spain
+contractor: Microsoft Corporation
+date: '2026-06-15'
+target_window: 2027–2032 (€5.3B+ approved multi-campus expansion in Aragón)
+flagship: true
+rank: 3
+sources:
+  - label: Microsoft Spain — Cloud & AI Infrastructure
+    url: https://www.microsoft.com/es-es/
+specs:
+  capacity_mw: 300
+  cost: €5.3B+ approved Aragón expansion (building on $2.1B Spain Central Madrid region)
+  key_metrics:
+    - label: Regional Approvals
+      value: Multi-campus Aragón DIGA regional approvals complementing Spain Central (Madrid)
+    - label: Role
+      value: European sovereign AI and Azure cloud growth hub powered by Spanish solar & wind
+milestones:
+  - date: '2024-06'
+    label: Microsoft launches Spain Central (Madrid) and unveils multi-billion-euro Aragón campus plans
+    status: completed
+  - date: '2026-06'
+    label: Regional approvals secured for €5.3B+ multi-campus Aragón buildout
+    status: completed
+  - date: '2027–2032'
+    label: Phased construction and commissioning of Zaragoza hyperscale & AI campuses
+    status: upcoming
+description: >-
+  <p>Building on its operational <em>Spain Central</em> region in Madrid, <strong>Microsoft</strong> has secured regional approvals in <strong>Aragón</strong> for a multi-campus hyperscale and AI data centre expansion valued at over <strong>€5.3 billion</strong> (~300+ MW class) slated for <strong>2027–2032</strong> delivery.</p>
+tags:
+  - flagship
+  - hyperscale-dc
+  - microsoft
+  - spain
+  - aragon
+related:
+  - aws-aragon-spain
+  - blackstone-calatorao-rhodes
+  - meta-talavera-de-la-reina

@@ -1,0 +1,60 @@
+name: CEA TGCC — Alice Recoque Exascale Supercomputer
+slug: alice-recoque-cea-tgcc
+programme: eurohpc-exascale-western-europe
+country: france
+type: supercomputer
+status: under-construction
+location: Bruyères-le-Châtel (Essonne, Île-de-France), France
+contractor: Eviden (Atos Group) with AMD & SiPearl; hosted by CEA & GENCI (Jules Verne Consortium)
+date: '2025-11-18'
+target_window: 2026–2027 (full production 2027)
+flagship: true
+rank: 1
+sources:
+  - label: EuroHPC JU — Contract Signed for Alice Recoque (18 Nov 2025)
+    url: https://www.eurohpc-ju.europa.eu/contract-signed-alice-recoque-europes-new-exascale-supercomputer-2025-11-18_en
+  - label: EuroHPC JU — Our Supercomputers (Alice Recoque Technical Profile)
+    url: https://www.eurohpc-ju.europa.eu/supercomputers/our-supercomputers_en
+  - label: GENCI — France National Supercomputing Portal
+    url: https://www.genci.fr/en
+  - label: CEA — Official Portal
+    url: https://www.cea.fr/english
+specs:
+  capacity_mw: 20
+  cost: €354.8M (50% EuroHPC JU / 50% Jules Verne Consortium)
+  key_metrics:
+    - label: Performance Class
+      value: '>1 ExaFLOP/s sustained (Europe''s second exascale supercomputer)'
+    - label: Architecture & Chips
+      value: Eviden BullSequana XH3500 · AMD EPYC Venice 256c + AMD Instinct MI430X (432 GB HBM4) + SiPearl RHEA2 ARM
+    - label: Interconnect & Cooling
+      value: Bull BXI v3 (400–800 Gb/s) · Warm-water direct liquid cooling (<20 MW envelope)
+    - label: Hosting Consortium
+      value: Jules Verne Consortium — GENCI & CEA (France), SURF (Netherlands), GRNET (Greece)
+milestones:
+  - date: '2023-06'
+    label: Jules Verne Consortium selected by EuroHPC JU to host Europe's second exascale system at CEA TGCC
+    status: completed
+  - date: '2025-11-18'
+    label: €354.8M procurement contract signed between EuroHPC JU and Eviden
+    status: completed
+  - date: '2026'
+    label: TGCC facility integration, cooling preparation, and initial hardware delivery
+    status: in-progress
+  - date: '2027'
+    label: Full exascale commissioning and entry into production for AI Factory France & research users
+    status: upcoming
+description: >-
+  <p><strong>Alice Recoque</strong> is Europe's second exascale supercomputer and France's first, hosted at the CEA's <em>Très Grand Centre de Calcul</em> (TGCC) data centre in Bruyères-le-Châtel south of Paris—the same Essonne compute cluster as Mistral AI's commercial AI data centre.</p>
+  <p>Contracted on 18 November 2025 for <strong>€354.8 million</strong> (co-funded 50% by EuroHPC JU via the Digital Europe Programme and 50% by France, the Netherlands, and Greece under the Jules Verne Consortium led by <a href="/people/philippe-lavocat-genci">Philippe Lavocat</a>'s GENCI), the system is built by Eviden on its next-generation <strong>BullSequana XH3500</strong> warm-water direct-liquid-cooled platform within a sub-20 MW power envelope.</p>
+  <p>Alice Recoque combines a memory-coherent unified partition pairing 256-core AMD EPYC "Venice" CPUs with AMD Instinct MI430X GPUs (432 GB HBM4 each) and a sovereign scalar partition deploying European <strong>SiPearl RHEA2</strong> ARM processors, all federated over Bull BXI v3 networking to serve as the flagship compute engine for AI Factory France and hybrid HPC-quantum workflows.</p>
+tags:
+  - flagship
+  - supercomputer
+  - exascale
+  - eurohpc
+  - ai-factory
+  - france
+related:
+  - jupiter-exascale-fz-juelich
+  - mistral-bruyeres-le-chatel

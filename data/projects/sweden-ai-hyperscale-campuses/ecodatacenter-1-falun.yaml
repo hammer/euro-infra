@@ -1,0 +1,41 @@
+name: EcoDataCenter 1 (Falun — CoreWeave & AI Cloud Campus)
+slug: ecodatacenter-1-falun
+programme: sweden-ai-hyperscale-campuses
+country: sweden
+type: ai-data-center
+status: operational
+location: Falun (Dalarna), Sweden
+contractor: EcoDataCenter (hosting CoreWeave & high-density AI/HPC tenants)
+date: '2026-06-15'
+target_window: Operational (80 MW campus active & expanding)
+rank: 3
+sources:
+  - label: EcoDataCenter — Official Portal
+    url: https://ecodatacenter.tech/
+  - label: CoreWeave — Official Portal
+    url: https://www.coreweave.com/
+specs:
+  capacity_mw: 80
+  key_metrics:
+    - label: Campus Capacity
+      value: 80 MW low-carbon data centre campus
+    - label: Engineering & Heat Reuse
+      value: Cross-laminated timber (CLT) construction · 100% renewable power · Waste heat feeds Falu Energi district heating & pellet plant
+milestones:
+  - date: '2024-06'
+    label: High-density AI GPU clusters deployed for CoreWeave and enterprise AI tenants in Falun
+    status: completed
+  - date: '2026-06'
+    label: Falun campus scales toward 80 MW full buildout alongside sister Borlänge Kvarnsveden development
+    status: in-progress
+description: >-
+  <p><strong>EcoDataCenter 1</strong> in Falun, Dalarna is an <strong>80 MW</strong> low-carbon AI and HPC campus built using cross-laminated timber structures and integrated directly with Falu Energi's municipal district heating and wood-pellet plant.</p>
+  <p>Hosting high-density NVIDIA GPU clusters including neocloud partner <strong>CoreWeave</strong>, Falun provided the operational proof point for EcoDataCenter's mega-scale Borlänge (EcoDataCenter 2) expansion for Mistral AI.</p>
+tags:
+  - ai-data-center
+  - ecodatacenter
+  - coreweave
+  - sweden
+related:
+  - ecodatacenter-2-borlange
+  - coreweave-norway

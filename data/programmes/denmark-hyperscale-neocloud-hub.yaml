@@ -1,0 +1,51 @@
+name: Denmark Hyperscale & Neocloud Compute Hub
+slug: denmark-hyperscale-neocloud-hub
+url: https://www.atnorth.com/
+country: denmark
+region: nordics
+sector: data-centers
+status: partial-operation
+sponsor: Global Hyperscalers & GPU Neoclouds
+operator: CoreWeave / atNorth (DEN01), Meta, Google & Apple
+announced: '2017-01'
+construction_start: '2024-06'
+target_opening: 2025–2028 (CoreWeave DEN01 22.5 MW live 2026; Meta, Google & Apple active/expanding)
+capacity_mw: 280
+capacity_label: '280+ MW · CoreWeave · Meta · Google · Apple'
+budget:
+  amount: €3B+ (Meta Odense, Google Fredericia, Apple Viborg & CoreWeave/atNorth Copenhagen)
+  currency: EUR
+  price_base: Cumulative nominal hyperscale & neocloud capex
+  date: '2026-09'
+  note: Combines CoreWeave's 22.5 MW NVIDIA Blackwell deployment at atNorth DEN01 (Ballerup/Copenhagen) with established >50–100+ MW hyperscale campuses for Meta (Odense), Google (Fredericia), and Apple (Viborg/Foulum).
+map:
+  lon: 10.2
+  lat: 55.9
+  short_name: Denmark Compute Hub
+  subtitle: CoreWeave DEN01 · Meta · Google · Apple
+  accent: '#4338ca'
+  label_side: left
+  illustration: hyperscale-dc
+  corridors:
+    - points:
+        - [9.57, 56.49]
+        - [9.75, 55.57]
+        - [10.40, 55.40]
+        - [12.36, 55.73]
+description: >-
+  <p>Denmark combines dense transatlantic and North Sea subsea fibre landings, abundant wind and solar generation, and mandatory municipal district-heating integration across Jutland, Funen, and Zealand.</p>
+  <p>Alongside established >50–100+ MW European hyperscale campuses operated by <strong>Meta (Odense)</strong>, <strong>Google (Fredericia)</strong>, and <strong>Apple (Viborg/Foulum)</strong>, Denmark's AI neocloud ecosystem jumped forward in 2026 as <strong>CoreWeave</strong> brought the majority of its <strong>22.5 MW NVIDIA Blackwell</strong> deployment online at <strong>atNorth's DEN01</strong> facility in Ballerup (Greater Copenhagen) with district heat recovery—right alongside Denmark's Gefion sovereign AI supercomputer.</p>
+news:
+  - title: CoreWeave Brings 22.5 MW NVIDIA Blackwell AI Deployment Online at atNorth DEN01 in Copenhagen
+    url: https://www.atnorth.com/
+    source: atNorth / CoreWeave
+    date: '2026-07-15'
+tags:
+  - data-centers
+  - hyperscale
+  - ai-compute
+  - denmark
+  - coreweave
+  - meta
+  - google
+  - apple

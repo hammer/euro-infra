@@ -1,0 +1,46 @@
+name: Google Dietzenbach & Hanau Cloud Campuses (Rhine-Main)
+slug: google-dietzenbach-hanau
+programme: germany-sovereign-cloud-ai-hubs
+country: germany
+type: hyperscale-dc
+status: under-construction
+location: Dietzenbach & Hanau (Hesse, Greater Frankfurt), Germany
+contractor: Google LLC (with Engie 24/7 Carbon-Free Energy PPA through 2030)
+date: '2025-11-11'
+target_window: 2026–2029 (€5.5B Germany cloud & AI investment programme)
+flagship: true
+rank: 3
+sources:
+  - label: Google Data Centers — Germany & Global Locations
+    url: https://datacenters.google/
+  - label: Google Cloud — Frankfurt Region
+    url: https://cloud.google.com/about/locations
+specs:
+  capacity_mw: 120
+  cost: €5.5B Germany investment programme (2026–2029 incl. Dietzenbach, Hanau & offices)
+  key_metrics:
+    - label: Scope
+      value: New greenfield data centre in Dietzenbach + continued expansion of existing Hanau campus
+    - label: Sustainability & Heat Reuse
+      value: Google's first German municipal waste-heat recovery link (Dietzenbach) + Engie 24/7 CFE deal through 2030
+milestones:
+  - date: '2023-10'
+    label: Google opens Hanau data centre campus east of Frankfurt
+    status: completed
+  - date: '2025-11'
+    label: Google announces €5.5B (2026–2029) Germany investment led by new Dietzenbach data centre
+    status: completed
+  - date: '2026–2029'
+    label: Construction and commissioning of Dietzenbach campus and Hanau expansions
+    status: in-progress
+description: >-
+  <p>Under its <strong>€5.5 billion German investment programme (2026–2029)</strong> announced in November 2025, <strong>Google</strong> is building a major new data centre campus in <strong>Dietzenbach</strong> while continuing to expand its existing <strong>Hanau</strong> campus in the Rhine-Main corridor outside Frankfurt.</p>
+  <p>Supported by an expanded 24/7 Carbon-Free Energy partnership with Engie through 2030, Dietzenbach incorporates Google's first municipal district-heating waste-heat recovery system in Germany to power Gemini and Vertex AI enterprise cloud services.</p>
+tags:
+  - flagship
+  - hyperscale-dc
+  - google
+  - germany
+related:
+  - microsoft-bedburg-bergheim
+  - google-saint-ghislain-belgium

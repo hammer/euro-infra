@@ -1,0 +1,44 @@
+name: Eni Green Data Center — HPC6 & HPC7 Industrial Supercomputers
+slug: eni-hpc6-ferrera-erbognone
+programme: eurohpc-southern-europe-supercomputers
+country: italy
+type: supercomputer
+status: operational
+location: Ferrera Erbognone (Pavia, Lombardy), Italy
+contractor: Hewlett Packard Enterprise (HPE Cray EX) with AMD; operated by Eni S.p.A.
+date: '2026-06-15'
+target_window: Operational (HPC6 live; co-located with planned 500 MW Eni–Khazna AI campus)
+flagship: true
+rank: 3
+sources:
+  - label: Eni — Official Corporate Portal
+    url: https://www.eni.com/en-IT/home.html
+  - label: Eni — Press Releases Archive
+    url: https://www.eni.com/en-IT/media/press-release.html
+specs:
+  capacity_mw: 12
+  key_metrics:
+    - label: Power & Cooling
+      value: '>10 MW operational load (~12 MW class) · Direct liquid cooling & free-air cooling (Green Data Center)'
+    - label: Significance
+      value: Europe's largest industrial supercomputing data centre (energy transition, fusion & subsurface AI)
+    - label: Expansion Synergy
+      value: Adjacent to Eni & Khazna's planned 500 MW Blue Power AI Data Centre Campus
+milestones:
+  - date: '2024-11'
+    label: Eni HPC6 enters operation at Ferrera Erbognone Green Data Center as world's top industrial supercomputer
+    status: completed
+  - date: '2026-06'
+    label: Green Data Center continues industrial HPC6/HPC7 operations alongside 500 MW Blue Power AI campus development
+    status: completed
+description: >-
+  <p>Located in <strong>Ferrera Erbognone</strong> (Pavia, Lombardy), Eni's <strong>Green Data Center</strong> hosts <strong>HPC6</strong> (and successor industrial compute upgrades), making it Europe's premier industrial supercomputing facility with a multi-megawatt liquid-cooled footprint exceeding 10 MW.</p>
+  <p>Designed for ultra-low PUE free-air and direct liquid cooling, the site supports fusion plasma physics, subsurface modelling, and energy-transition AI simulations—and now serves as the technical anchor for Eni and Khazna Data Centers' planned <strong>500 MW Blue Power AI Data Centre Campus</strong> at the same industrial hub.</p>
+tags:
+  - supercomputer
+  - hpc
+  - italy
+  - eni
+related:
+  - eni-khazna-ferrera-erbognone
+  - leonardo-bologna-technopole

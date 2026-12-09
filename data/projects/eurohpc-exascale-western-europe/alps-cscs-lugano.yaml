@@ -1,0 +1,44 @@
+name: CSCS Lugano — Alps Supercomputer Data Centre
+slug: alps-cscs-lugano
+programme: eurohpc-exascale-western-europe
+country: switzerland
+type: supercomputer
+status: operational
+location: Lugano (Ticino), Switzerland
+contractor: Hewlett Packard Enterprise (HPE Cray EX) with NVIDIA; operated by CSCS (ETH Zurich)
+date: '2026-11-18'
+target_window: Operational (2024–2026; Swiss AI Initiative)
+flagship: true
+rank: 3
+sources:
+  - label: CSCS — Alps Research Infrastructure Portal
+    url: https://www.cscs.ch/computers/alps
+specs:
+  capacity_mw: 25
+  key_metrics:
+    - label: Power Envelope
+      value: 10–11 MW operational load · 25–27 MW total facility design capacity
+    - label: Architecture & Chips
+      value: HPE Cray EX · >10,000 NVIDIA GH200 Grace Hopper Superchips
+    - label: Cooling System
+      value: Direct water-cooling drawing deep cold water from Lake Lugano (2.8 km pipeline)
+    - label: Role
+      value: Swiss National AI Initiative, MeteoSwiss high-resolution weather & ETH Zurich scientific compute
+milestones:
+  - date: '2024-09'
+    label: Alps officially inaugurated at CSCS Lugano as one of the world's largest NVIDIA GH200 supercomputers
+    status: completed
+  - date: '2025-11'
+    label: Full multi-tenant virtual cluster (vCluster) production supporting Swiss AI foundation models
+    status: completed
+description: >-
+  <p>Hosted at the Swiss National Supercomputing Centre (<strong>CSCS</strong>) in Lugano, <strong>Alps</strong> is a flagship HPE Cray EX supercomputer data centre built around more than 10,000 NVIDIA GH200 Grace Hopper Superchips for the Swiss AI Initiative, MeteoSwiss, and European scientific research.</p>
+  <p>The CSCS facility draws cold water via a 2.8 km intake pipeline from 45 metres beneath <strong>Lake Lugano</strong> for high-efficiency direct liquid cooling, operating at 10–11 MW of steady IT load within a 25–27 MW total electrical facility envelope powered by Swiss hydroelectricity.</p>
+tags:
+  - supercomputer
+  - hpc
+  - ai-infrastructure
+  - switzerland
+related:
+  - jupiter-exascale-fz-juelich
+  - leonardo-bologna-technopole

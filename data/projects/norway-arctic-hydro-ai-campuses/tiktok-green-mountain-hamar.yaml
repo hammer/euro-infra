@@ -1,0 +1,43 @@
+name: TikTok / Green Mountain OSL-Hamar Hyperscale Campus
+slug: tiktok-green-mountain-hamar
+programme: norway-arctic-hydro-ai-campuses
+country: norway
+type: hyperscale-dc
+status: under-construction
+location: Løten / Hamar (Innlandet), Norway
+contractor: Green Mountain (dedicated campus for TikTok Project Clover)
+date: '2026-06-15'
+target_window: 2024–2027 (scaling to 150 MW IT load across 5 buildings)
+rank: 4
+sources:
+  - label: Green Mountain — Norwegian Data Centres (OSL-Hamar)
+    url: https://greenmountain.no/
+specs:
+  capacity_mw: 150
+  key_metrics:
+    - label: Total IT Power
+      value: 150 MW across 5 dedicated 30 MW buildings (90 MW initial 3-building phase)
+    - label: Tenant & Programme
+      value: TikTok European data-localization anchor (€12B Project Clover initiative)
+    - label: Power Source
+      value: 100% Norwegian hydroelectricity
+milestones:
+  - date: '2023-03'
+    label: TikTok selects Green Mountain OSL-Hamar for European data-sovereignty campus
+    status: completed
+  - date: '2024-11'
+    label: Initial 90 MW phase (first 3 buildings) enters operation in Innlandet
+    status: completed
+  - date: '2026–2027'
+    label: Expansion phases advancing campus toward full 150 MW IT design capacity
+    status: in-progress
+description: >-
+  <p>Operated by Norwegian colocation developer <strong>Green Mountain</strong> in the Hamar region of Innlandet, the <strong>OSL-Hamar campus</strong> is engineered for <strong>150 MW of IT capacity</strong> powered by 100% renewable hydroelectricity to host TikTok's European user data under its €12 billion <em>Project Clover</em> initiative.</p>
+tags:
+  - hyperscale-dc
+  - tiktok
+  - green-mountain
+  - norway
+related:
+  - tiktok-hyperco-kouvola
+  - google-skien-gromstul

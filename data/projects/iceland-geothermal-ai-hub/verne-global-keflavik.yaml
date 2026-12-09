@@ -1,0 +1,39 @@
+name: Verne Keflavík 140+ MW Geothermal Data Centre Campus
+slug: verne-global-keflavik
+programme: iceland-geothermal-ai-hub
+country: iceland
+type: ai-data-center
+status: operational
+location: Keflavík (Reykjanesbær, Suðurnes), Iceland
+contractor: Verne (backed by Ardian Infrastructure; hosting Nscale & Nebius AI clusters)
+date: '2026-06-15'
+target_window: Operational & Expanding (140+ MW campus active through 2028)
+flagship: true
+rank: 2
+sources:
+  - label: Verne — Keflavík Campus Official Portal
+    url: https://www.verne.co/
+specs:
+  capacity_mw: 140
+  key_metrics:
+    - label: Campus Scale
+      value: 140+ MW renewable geothermal & hydro campus on former Keflavík NATO base
+    - label: AI Cloud Tenants
+      value: Hosts high-density liquid-cooled GPU deployments for Nscale, Nebius & enterprise HPC clients
+milestones:
+  - date: '2024-03'
+    label: Ardian completes acquisition of Verne to accelerate 140+ MW Nordic AI campus expansion
+    status: completed
+  - date: '2026-06'
+    label: High-density Blackwell & Hopper AI halls expanding across Keflavík site
+    status: in-progress
+description: >-
+  <p>Located on a secure former NATO base in <strong>Keflavík</strong>, Ardian-backed <strong>Verne</strong> operates Iceland's flagship <strong>140+ MW</strong> sustainable HPC and AI data centre campus, running entirely on geothermal and hydroelectric power and hosting frontier GPU clusters for neoclouds including <strong>Nscale</strong> and <strong>Nebius</strong>.</p>
+tags:
+  - flagship
+  - ai-data-center
+  - verne
+  - iceland
+related:
+  - nscale-keflavik
+  - atnorth-iceland-ice02-ice03

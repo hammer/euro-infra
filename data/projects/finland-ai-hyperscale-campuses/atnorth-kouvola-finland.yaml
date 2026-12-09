@@ -1,0 +1,46 @@
+name: atNorth Kouvola Mega-Campus (FIN04)
+slug: atnorth-kouvola-finland
+programme: finland-ai-hyperscale-campuses
+country: finland
+type: ai-data-center
+status: under-construction
+location: Kouvola (Kymenlaakso), Finland
+contractor: atNorth (backed by CPP Investments & Equinix)
+date: '2026-06-15'
+target_window: 2027–2032 (initial buildings opening 2027; scaling up to 430 MW)
+flagship: true
+rank: 3
+sources:
+  - label: atNorth — Nordic High-Density AI Data Centres
+    url: https://www.atnorth.com/
+specs:
+  capacity_mw: 430
+  key_metrics:
+    - label: Total Planned Capacity
+      value: Up to 430 MW high-density AI & HPC campus (initial halls opening 2027)
+    - label: Cooling & Efficiency
+      value: Liquid-cooling ready for >100 kW AI racks · Sub-1.2 PUE Nordic free-cooling design
+    - label: Ownership
+      value: atNorth (acquired/backed by CPP Investments & Equinix)
+milestones:
+  - date: '2025-05'
+    label: atNorth secures Kouvola mega-site and grid roadmap scaling toward 430 MW
+    status: completed
+  - date: '2026'
+    label: Phase 1 construction advancing on high-density AI buildings in Kouvola
+    status: in-progress
+  - date: '2027–2032'
+    label: Initial buildings open in 2027 with multi-year expansion toward 430 MW
+    status: upcoming
+description: >-
+  <p>Nordic HPC and AI colocation specialist <strong>atNorth</strong> is building one of Finland's largest single data centre campuses in <strong>Kouvola</strong>, engineered to scale up to <strong>430 MW</strong> of liquid-cooled capacity for neocloud and hyperscale AI tenants.</p>
+  <p>With initial buildings slated to open in <strong>2027</strong>, the Kouvola mega-campus anchors Kymenlaakso's rapid rise alongside TikTok/Hyperco's nearby 150 MW facility and Google's Hamina hub.</p>
+tags:
+  - flagship
+  - ai-data-center
+  - atnorth
+  - finland
+related:
+  - tiktok-hyperco-kouvola
+  - atnorth-iceland-ice02-ice03
+  - coreweave-copenhagen-den01

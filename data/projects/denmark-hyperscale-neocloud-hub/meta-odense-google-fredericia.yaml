@@ -1,0 +1,41 @@
+name: Meta Odense & Google Fredericia Hyperscale Campuses
+slug: meta-odense-google-fredericia
+programme: denmark-hyperscale-neocloud-hub
+country: denmark
+type: hyperscale-dc
+status: operational
+location: Odense (Funen) & Fredericia (East Jutland), Denmark
+contractor: Meta Platforms Inc. & Google LLC
+date: '2026-06-15'
+target_window: Operational & Expanding (>180 MW combined across Odense & Fredericia)
+rank: 2
+sources:
+  - label: Meta Data Centers — Official Portal
+    url: https://datacenters.atmeta.com/
+  - label: Google Data Centers — Global Locations (Fredericia)
+    url: https://datacenters.google/
+specs:
+  capacity_mw: 180
+  key_metrics:
+    - label: Combined Scale
+      value: '>100 MW Meta Odense + >75 MW Google Fredericia hyperscale campuses'
+    - label: District Heat & Renewables
+      value: Meta Odense recovers waste heat for ~11,000 homes via Fjernvarme Fyn · Google Fredericia backed by Danish solar PPAs
+milestones:
+  - date: '2020-11'
+    label: Google Fredericia and Meta Odense enter full hyperscale production in Denmark
+    status: completed
+  - date: '2026-06'
+    label: Ongoing high-density AI infrastructure retrofits and 100% renewable PPA matching
+    status: completed
+description: >-
+  <p><strong>Meta's Odense campus</strong> (Funen) and <strong>Google's Fredericia campus</strong> (East Jutland) form Denmark's dual >180 MW hyperscale backbone, pioneering large-scale municipal district-heat export (Fjernvarme Fyn) and utility-scale solar/wind renewable matching across the Danish grid.</p>
+tags:
+  - hyperscale-dc
+  - meta
+  - google
+  - denmark
+related:
+  - apple-viborg-foulum
+  - meta-lulea-sweden
+  - google-skien-gromstul

@@ -1,0 +1,37 @@
+name: Apple Viborg (Foulum) European Data Centre
+slug: apple-viborg-foulum
+programme: denmark-hyperscale-neocloud-hub
+country: denmark
+type: hyperscale-dc
+status: operational
+location: Foulum near Viborg (Central Jutland), Denmark
+contractor: Apple Inc.
+date: '2026-06-15'
+target_window: Operational (multi-phase campus adjacent to Tjele 400 kV substation)
+rank: 3
+sources:
+  - label: Apple — Environmental Progress & Clean-Energy Data Centres
+    url: https://www.apple.com/environment/
+specs:
+  capacity_mw: 80
+  key_metrics:
+    - label: Grid & Clean Energy
+      value: Direct 400 kV Tjele substation link · 100% renewable power backed by Danish wind & solar farms
+    - label: Role
+      value: Apple's primary European iCloud, App Store & AI services data centre campus
+milestones:
+  - date: '2020-09'
+    label: Apple Viborg enters operation in Central Jutland on 100% renewable power
+    status: completed
+  - date: '2025-12'
+    label: Multi-phase campus expansion supports Apple European cloud and Private Cloud Compute services
+    status: completed
+description: >-
+  <p>Located in <strong>Foulum near Viborg</strong> directly beside Denmark's flagship 400 kV Tjele substation (the landfall of the Viking Link and North Sea HVDC interconnectors), <strong>Apple's Viborg campus</strong> anchors Apple's European online services on 100% renewable wind and solar electricity.</p>
+tags:
+  - hyperscale-dc
+  - apple
+  - denmark
+related:
+  - meta-odense-google-fredericia
+  - coreweave-copenhagen-den01

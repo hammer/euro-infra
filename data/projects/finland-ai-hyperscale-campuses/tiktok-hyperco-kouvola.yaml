@@ -1,0 +1,39 @@
+name: TikTok / Hyperco Kouvola & Lahti Campuses
+slug: tiktok-hyperco-kouvola
+programme: finland-ai-hyperscale-campuses
+country: finland
+type: hyperscale-dc
+status: under-construction
+location: Kouvola (Kymenlaakso) & Lahti (Päijät-Häme), Finland
+contractor: Hyperco & TikTok (Project Clover European Data Localization)
+date: '2026-06-15'
+target_window: 2026–2029 (50 MW initial phase scaling to 150 MW in Kouvola + Lahti sister site)
+rank: 4
+sources:
+  - label: Hyperco — Nordic Data Centre Developer
+    url: https://hyperco.com/
+specs:
+  capacity_mw: 150
+  cost: €1B+ Finnish campus commitment (part of €12B Project Clover)
+  key_metrics:
+    - label: Kouvola Power Scale
+      value: 150 MW total design (50 MW initial phase) plus sister facility in Lahti
+    - label: Tenant & Programme
+      value: TikTok European data sovereignty under Project Clover
+milestones:
+  - date: '2025-05'
+    label: TikTok confirms €1B Finnish data centre investment with Hyperco in Kouvola
+    status: completed
+  - date: '2026–2029'
+    label: Construction of initial 50 MW phase scaling toward 150 MW full campus buildout
+    status: in-progress
+description: >-
+  <p>Developed with Nordic specialist <strong>Hyperco</strong> under TikTok's €12 billion <em>Project Clover</em> European data-localization programme, the <strong>Kouvola campus</strong> is under construction with a 50 MW initial phase designed to scale to <strong>150 MW</strong>, paired with a sister site in Lahti.</p>
+tags:
+  - hyperscale-dc
+  - tiktok
+  - hyperco
+  - finland
+related:
+  - tiktok-green-mountain-hamar
+  - atnorth-kouvola-finland

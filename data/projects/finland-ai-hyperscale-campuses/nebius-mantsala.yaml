@@ -1,0 +1,54 @@
+name: Nebius Mäntsälä AI Data Centre
+slug: nebius-mantsala
+programme: finland-ai-hyperscale-campuses
+country: finland
+type: ai-data-center
+status: operational
+location: Mäntsälä (Uusimaa), Finland
+contractor: Nebius Group (chips owned by Nebius; possibly used by Microsoft)
+date: '2026-09-22'
+target_window: Operational (75 MW live; expanding to 145 MW IT power & 226k H100e by Q4 2027)
+flagship: true
+rank: 1
+sources:
+  - label: Epoch AI — Nebius Mantsala Data Center Profile
+    url: https://epoch.ai/data/ai-data-centers/directory/nebius-mantsala
+  - label: Nebius — AI Cloud Infrastructure Portal
+    url: https://nebius.com/
+specs:
+  capacity_mw: 145
+  cost: $2.8B current -> $5.5B projected Q4 2027 (Epoch AI total capital cost incl. compute)
+  key_metrics:
+    - label: Epoch AI Compute (H100e)
+      value: 49k H100e operational -> 226k H100-equivalents projected Q4 2027
+    - label: IT Power Trajectory
+      value: 75 MW IT power operational -> 145 MW IT power projected Q4 2027
+    - label: Chip Owner & Hardware
+      value: Nebius (owned) · Microsoft (estimated user) · NVIDIA H100, H200 & B300 GPUs
+    - label: Heat Recovery
+      value: Direct heat recovery supplying municipal district heating to Mäntsälä
+milestones:
+  - date: '2024-11'
+    label: Amsterdam-headquartered Nebius launches major Finnish GPU expansion at Mäntsälä flagship facility
+    status: completed
+  - date: '2026-09'
+    label: Epoch AI tracks 75 MW operational IT load (49k H100e, $2.8B) and active expansion toward 145 MW
+    status: in-progress
+  - date: '2027-12'
+    label: Projected Q4 2027 completion of 145 MW IT power, 226k H100e & $5.5B buildout
+    status: upcoming
+description: >-
+  <p><strong>Nebius Mäntsälä</strong> in southern Finland is Europe's flagship vertically integrated neocloud data centre, operated by Amsterdam-headquartered <strong>Nebius Group</strong> with custom free-cooling servers that recover waste heat directly into the town of Mäntsälä's district heating grid.</p>
+  <p>Tracked in <strong>Epoch AI's global AI directory</strong>, the campus hosts an estimated <strong>49k H100-equivalents</strong> on <strong>75 MW of IT power</strong> ($2.8B estimated capital cost) using NVIDIA H100, H200, and B300 chips, and is actively expanding to <strong>145 MW of IT power</strong> and <strong>226k H100-equivalents</strong> ($5.5B estimated total cost) by Q4 2027—backed by multi-billion-dollar hyperscaler AI compute demand.</p>
+tags:
+  - flagship
+  - epoch-ai
+  - ai-data-center
+  - neocloud
+  - nebius
+  - microsoft
+  - finland
+related:
+  - microsoft-finland-espoo-kirkkonummi
+  - vantage-cardiff-nebius-wales
+  - lumi-csc-kajaani

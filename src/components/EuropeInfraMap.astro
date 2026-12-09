@@ -242,6 +242,50 @@ function vignetteSvgInner(key: IllustrationKey): string {
         <rect x="-66" y="4" width="132" height="10" fill="#0f766e" opacity="0.5"/>
         <path d="M-36,4 L-26,-22 L18,-22 M-18,-22 L-18,4 M10,-22 L10,-6" fill="none" stroke="#0f766e" stroke-width="2.6"/>
         <rect x="0" y="-6" width="20" height="8" rx="1" fill="#14b8a6"/>`;
+    case 'ai-campus':
+    case 'sector:data-centers':
+      return `<rect x="-66" y="-38" width="132" height="52" fill="#f5f3ff"/>
+        <rect x="-66" y="4" width="132" height="10" fill="#c4b5fd" opacity="0.48"/>
+        <rect x="-50" y="-18" width="44" height="24" rx="2.5" fill="#4c1d95" stroke="#8b5cf6" stroke-width="1.4"/>
+        <rect x="-43" y="-12" width="6" height="13" rx="1" fill="#a78bfa"/>
+        <rect x="-34" y="-12" width="6" height="13" rx="1" fill="#c4b5fd"/>
+        <rect x="-25" y="-12" width="6" height="13" rx="1" fill="#a78bfa"/>
+        <rect x="-16" y="-12" width="5" height="13" rx="1" fill="#38bdf8"/>
+        <rect x="2" y="-14" width="44" height="20" rx="2.5" fill="#5b21b6" stroke="#8b5cf6" stroke-width="1.4"/>
+        <rect x="8" y="-9" width="8" height="10" rx="1" fill="#c4b5fd"/>
+        <rect x="19" y="-9" width="8" height="10" rx="1" fill="#a78bfa"/>
+        <rect x="30" y="-9" width="10" height="10" rx="1" fill="#38bdf8"/>
+        <path d="M-38,-22 L-38,-28 L-18,-28 L-18,-22 M14,-18 L14,-25 L34,-25 L34,-18" fill="none" stroke="#6d28d9" stroke-width="1.8" stroke-linecap="round"/>`;
+    case 'hyperscale-dc':
+      return `<rect x="-66" y="-38" width="132" height="52" fill="#eef2ff"/>
+        <rect x="-66" y="5" width="132" height="9" fill="#a5b4fc" opacity="0.45"/>
+        <rect x="-54" y="-14" width="108" height="20" rx="2" fill="#312e81" stroke="#6366f1" stroke-width="1.4"/>
+        <rect x="-46" y="-8" width="14" height="8" rx="1" fill="#818cf8"/>
+        <rect x="-26" y="-8" width="14" height="8" rx="1" fill="#a5b4fc"/>
+        <rect x="-6" y="-8" width="14" height="8" rx="1" fill="#818cf8"/>
+        <rect x="14" y="-8" width="14" height="8" rx="1" fill="#a5b4fc"/>
+        <rect x="34" y="-8" width="12" height="8" rx="1" fill="#38bdf8"/>
+        <rect x="-44" y="-21" width="18" height="7" rx="1.2" fill="#cbd5e1" stroke="#475569" stroke-width="1"/>
+        <rect x="-18" y="-21" width="18" height="7" rx="1.2" fill="#cbd5e1" stroke="#475569" stroke-width="1"/>
+        <rect x="8" y="-21" width="18" height="7" rx="1.2" fill="#cbd5e1" stroke="#475569" stroke-width="1"/>
+        <rect x="32" y="-21" width="14" height="7" rx="1.2" fill="#cbd5e1" stroke="#475569" stroke-width="1"/>`;
+    case 'supercomputer':
+    case 'sector:supercomputing':
+      return `<rect x="-66" y="-38" width="132" height="52" fill="#fdf2f8"/>
+        <rect x="-66" y="5" width="132" height="9" fill="#f9a8d4" opacity="0.42"/>
+        <rect x="-46" y="-22" width="18" height="28" rx="2" fill="#831843" stroke="#db2777" stroke-width="1.4"/>
+        <rect x="-22" y="-25" width="20" height="31" rx="2" fill="#9d174d" stroke="#ec4899" stroke-width="1.4"/>
+        <rect x="4" y="-25" width="20" height="31" rx="2" fill="#9d174d" stroke="#ec4899" stroke-width="1.4"/>
+        <rect x="30" y="-22" width="18" height="28" rx="2" fill="#831843" stroke="#db2777" stroke-width="1.4"/>
+        <line x1="-41" y1="-15" x2="-33" y2="-15" stroke="#38bdf8" stroke-width="2" stroke-linecap="round"/>
+        <line x1="-16" y1="-17" x2="-8" y2="-17" stroke="#38bdf8" stroke-width="2" stroke-linecap="round"/>
+        <line x1="10" y1="-17" x2="18" y2="-17" stroke="#38bdf8" stroke-width="2" stroke-linecap="round"/>
+        <line x1="35" y1="-15" x2="43" y2="-15" stroke="#38bdf8" stroke-width="2" stroke-linecap="round"/>
+        <line x1="-41" y1="-8" x2="-33" y2="-8" stroke="#fbcfe8" stroke-width="1.6"/>
+        <line x1="-16" y1="-9" x2="-8" y2="-9" stroke="#fbcfe8" stroke-width="1.6"/>
+        <line x1="10" y1="-9" x2="18" y2="-9" stroke="#fbcfe8" stroke-width="1.6"/>
+        <line x1="35" y1="-8" x2="43" y2="-8" stroke="#fbcfe8" stroke-width="1.6"/>
+        <path d="M-36,0 L38,0" stroke="#06b6d4" stroke-width="2.2" stroke-dasharray="4 3"/>`;
     case 'sector:digital':
       return `<rect x="-66" y="-38" width="132" height="52" fill="#ede9fe"/>
         <circle cx="-26" cy="-8" r="6" fill="#7c3aed"/>
@@ -269,6 +313,7 @@ const resolvedSpecs = resolveMapSpecs(programmes);
 const countryViewBoxes = getCountryViewBoxMap();
 const transportSpecs = resolvedSpecs.filter((s) => (s.domain ?? 'transport') === 'transport');
 const energySpecs = resolvedSpecs.filter((s) => s.domain === 'energy');
+const dataCenterSpecs = resolvedSpecs.filter((s) => s.domain === 'data-centers');
 let energyPinScale = 1;
 if (energySpecs.length > 0) {
   const xs: number[] = [];
@@ -311,6 +356,7 @@ if (energySpecs.length > 0) {
 const placedPills = new Map([
   ...layoutAtlasPills(transportSpecs, 1),
   ...layoutAtlasPills(energySpecs, energyPinScale),
+  ...layoutAtlasPills(dataCenterSpecs, 1),
 ]);
 
 const mapItems = resolvedSpecs.map((spec) => {
@@ -352,8 +398,10 @@ const mapItems = resolvedSpecs.map((spec) => {
 
 const transportCount = mapItems.filter((i) => i.domain === 'transport').length;
 const energyCount = mapItems.filter((i) => i.domain === 'energy').length;
-const hasBothDomains = transportCount > 0 && energyCount > 0;
-const initialDomain = hasBothDomains ? 'transport' : 'all';
+const dataCenterCount = mapItems.filter((i) => i.domain === 'data-centers').length;
+const hasMultipleDomains = [transportCount, energyCount, dataCenterCount].filter((c) => c > 0).length > 1;
+const initialDomain = hasMultipleDomains ? 'transport' : 'all';
+const hasIceland = trackedCountryKeys.has('iceland');
 
 // Country isolation dropdown options sorted by programme count desc
 const countryCounts = new Map<string, number>();
@@ -425,7 +473,7 @@ const inspectorPayload = Object.fromEntries(
     <div class="atlas-title-row">
       <h2>European Infrastructure Atlas</h2>
 
-      {hasBothDomains && (
+      {hasMultipleDomains && (
         <div class="domain-switcher" role="tablist" aria-label="Switch infrastructure layer">
           <button
             type="button"
@@ -445,6 +493,17 @@ const inspectorPayload = Object.fromEntries(
           >
             Energy &amp; Grid <span class="region-count num">{energyCount}</span>
           </button>
+          {dataCenterCount > 0 && (
+            <button
+              type="button"
+              class={`domain-btn ${initialDomain === 'data-centers' ? 'is-selected' : ''}`}
+              data-domain-filter="data-centers"
+              role="tab"
+              aria-selected={initialDomain === 'data-centers' ? 'true' : 'false'}
+            >
+              Data Centers <span class="region-count num">{dataCenterCount}</span>
+            </button>
+          )}
           <button
             type="button"
             class={`domain-btn ${initialDomain === 'all' ? 'is-selected' : ''}`}
@@ -491,6 +550,18 @@ const inspectorPayload = Object.fromEntries(
           <line x1="1" y1="5" x2="19" y2="5" stroke="#0284c7" stroke-width="2.6" stroke-dasharray="4 3" stroke-linecap="round" />
         </svg>
         Subsea HVDC / Interconnector
+      </span>
+      <span class="legend-item" data-legend-mode="data-centers" hidden>
+        <svg width="12" height="12" viewBox="0 0 12 12" aria-hidden="true">
+          <circle cx="6" cy="6" r="4.5" fill="#ede9fe" stroke="#6d28d9" stroke-width="2" />
+        </svg>
+        Hyperscale &amp; AI Campus
+      </span>
+      <span class="legend-item" data-legend-mode="data-centers" hidden>
+        <svg width="12" height="12" viewBox="0 0 12 12" aria-hidden="true">
+          <circle cx="6" cy="6" r="4.5" fill="#fce7f3" stroke="#be185d" stroke-width="2" />
+        </svg>
+        EuroHPC / Supercomputer
       </span>
     </div>
   </div>
@@ -612,6 +683,32 @@ const inspectorPayload = Object.fromEntries(
           <path d="M0,-10 L2.6,0 L-2.6,0 Z" fill="#1e3a8a" />
           <text x="0" y="-17" text-anchor="middle" font-size="8" font-weight="700" fill="#475569">N</text>
         </g>
+
+        {hasIceland && (
+          <g class="iceland-inset" id="iceland-inset" style={initialDomain === 'transport' || initialDomain === 'energy' ? 'display:none;' : undefined} aria-hidden="true">
+            <rect
+              x="18"
+              y="18"
+              width="156"
+              height="96"
+              rx="8"
+              fill="rgba(232, 240, 249, 0.78)"
+              stroke="#94a3b8"
+              stroke-width="1"
+              stroke-dasharray="3.5 2.5"
+            />
+            <text x="27" y="32" class="inset-label">ICELAND INSET</text>
+            <path
+              d="M52,55 L58,44 L70,47 L66,54 L76,51 L86,47 L99,51 L110,47 L125,50 L137,58 L135,70 L127,78 L113,84 L96,87 L76,86 L62,84 L55,80 L61,76 L54,70 L61,65 L52,61 Z"
+              fill="#ffffff"
+              stroke="#cbd5e1"
+              stroke-width="1"
+              stroke-linejoin="round"
+              filter="url(#land-shadow)"
+              data-country="iceland"
+            />
+          </g>
+        )}
 
         <!-- Layer 1: Geographic Corridors & City Anchors -->
         <g class="atlas-corridors">
@@ -849,6 +946,7 @@ const inspectorPayload = Object.fromEntries(
   const countrySelect = document.getElementById('atlas-country-select');
   const regionBar = document.getElementById('atlas-region-bar');
   const legendItems = document.querySelectorAll('[data-legend-mode]');
+  const icelandInset = document.getElementById('iceland-inset');
 
   if (atlas) {
     const activePanel = document.getElementById('inspector-active');
@@ -919,7 +1017,7 @@ const inspectorPayload = Object.fromEntries(
     }
 
     function updateRegionCounts() {
-      const counts = { all: 0, uk: 0, west: 0, 'alps-italy': 0, iberia: 0, north: 0 };
+      const counts = { all: 0, uk: 0, west: 0, 'alps-italy': 0, iberia: 0, north: 0, southeast: 0 };
       atlas.querySelectorAll('.atlas-pill').forEach((el) => {
         if (!matchesDomain(el)) return;
         counts.all++;
@@ -989,6 +1087,12 @@ const inspectorPayload = Object.fromEntries(
       updateRegionCounts();
       updateViewBoxAndScale();
       filterDirectory();
+      if (icelandInset) {
+        const showIceland =
+          activeCountry === 'iceland' ||
+          (activeCountry === 'all' && (activeDomain === 'data-centers' || activeDomain === 'all'));
+        icelandInset.style.display = showIceland ? '' : 'none';
+      }
 
       if (isDesktopSplit()) {
         renderInspector(getFirstVisibleSlug());
@@ -1143,7 +1247,7 @@ const inspectorPayload = Object.fromEntries(
     const urlParams = new URLSearchParams(window.location.search);
     const urlDomain = urlParams.get('domain');
     const urlCountry = urlParams.get('country');
-    if (urlDomain === 'transport' || urlDomain === 'energy' || urlDomain === 'all') {
+    if (urlDomain === 'transport' || urlDomain === 'energy' || urlDomain === 'data-centers' || urlDomain === 'all') {
       activeDomain = urlDomain;
     }
     if (urlCountry && countrySelect && Array.from(countrySelect.options).some((o) => o.value === urlCountry)) {
@@ -1186,6 +1290,8 @@ const inspectorPayload = Object.fromEntries(
 
   .domain-switcher {
     display: inline-flex;
+    flex-wrap: wrap;
+    max-width: 100%;
     border: 1px solid var(--border-strong);
     border-radius: 8px;
     overflow: hidden;
@@ -1335,6 +1441,13 @@ const inspectorPayload = Object.fromEntries(
     font-weight: 600;
     letter-spacing: 0.16em;
     fill: rgba(30, 58, 138, 0.27);
+  }
+
+  .inset-label {
+    font-size: 7.5px;
+    font-weight: 700;
+    letter-spacing: 0.14em;
+    fill: rgba(30, 58, 138, 0.52);
   }
 
   .mountain-label {

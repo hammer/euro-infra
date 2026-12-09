@@ -1,0 +1,53 @@
+name: Blackstone / QTS Cambois (Blyth) 720 MW Hyperscale Campus
+slug: qts-blyth-cambois
+programme: uk-northern-scotland-ai-campuses
+country: uk
+type: hyperscale-dc
+status: under-construction
+location: Cambois (near Blyth, Northumberland), United Kingdom
+contractor: QTS Data Centers (Blackstone Infrastructure)
+date: '2026-06-15'
+target_window: 2028–2033 (phased multi-building rollout)
+flagship: true
+rank: 1
+sources:
+  - label: UK National Wealth Fund / Northern Clean Grid Context
+    url: https://www.nationalwealthfund.org.uk/
+  - label: Eastern Green Link / Blyth Grid Corridor Reference
+    url: https://www.teesworks.co.uk/
+specs:
+  capacity_mw: 720
+  cost: £10B total campus buildout
+  key_metrics:
+    - label: Total Planned IT Capacity
+      value: 720 MW across 10 multi-storey hyperscale & AI data centre buildings
+    - label: Site Heritage
+      value: Former Blyth coal power station & coal-yard site adjacent to 400 kV substation & North Sea wind landfalls
+    - label: Significance
+      value: One of the largest single hyperscale data centre campuses approved in Europe
+milestones:
+  - date: '2024-04'
+    label: Blackstone acquires Cambois brownfield site formerly slated for Britishvolt gigafactory
+    status: completed
+  - date: '2025-11'
+    label: Northumberland County Council finalizes planning approval and Phase 1 reserved matters for £10B campus
+    status: completed
+  - date: '2026'
+    label: Site enabling works, substation integration, and Phase 1 civil construction underway
+    status: in-progress
+  - date: '2028–2033'
+    label: Phased delivery of 10 data centre buildings scaling toward 720 MW total load
+    status: upcoming
+description: >-
+  <p>Developed by Blackstone-owned <strong>QTS Data Centers</strong> on the former Cambois coal-yard site near Blyth, Northumberland, this <strong>£10 billion, 720 MW</strong> multi-building campus is one of Europe's largest consented hyperscale and AI data centre projects.</p>
+  <p>Strategically positioned directly beside high-capacity 400 kV transmission infrastructure and the North Sea Link / Dogger Bank clean power landfalls in North East England, Phase 1 enabling works are advancing following late-2025 planning clearance for phased handover from 2028 through 2033.</p>
+tags:
+  - flagship
+  - hyperscale-dc
+  - qts
+  - blackstone
+  - uk
+related:
+  - aws-teesside-redcar
+  - equinix-dc01uk-south-mimms
+  - blackstone-calatorao-rhodes

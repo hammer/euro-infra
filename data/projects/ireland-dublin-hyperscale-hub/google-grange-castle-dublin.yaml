@@ -1,0 +1,47 @@
+name: Google Grange Castle Data Centre Campus & Expansion
+slug: google-grange-castle-dublin
+programme: ireland-dublin-hyperscale-hub
+country: ireland
+type: hyperscale-dc
+status: under-construction
+location: Grange Castle Business Park (Clondalkin, Dublin), Ireland
+contractor: Google LLC
+date: '2026-09-15'
+target_window: 2027–2030 (approved expansion under Irish CRU/LEAP conditions)
+flagship: true
+rank: 1
+sources:
+  - label: Google Data Centers — Global Locations
+    url: https://datacenters.google/
+  - label: Google Cloud — European Regions
+    url: https://cloud.google.com/about/locations
+specs:
+  capacity_mw: 100
+  key_metrics:
+    - label: Regulatory Framework
+      value: Approved under strict Irish CRU / LEAP renewable additionality & environmental conditions
+    - label: Hub Role
+      value: Anchor European cloud campus at Grange Castle, West Dublin
+milestones:
+  - date: '2025-08'
+    label: Grange Castle expansion advances through Irish planning & CRU grid compliance review
+    status: completed
+  - date: '2026-09'
+    label: Phased site buildout and renewable power-matching integration underway
+    status: in-progress
+  - date: '2027–2030'
+    label: Incremental commissioning aligned with Dublin 220 kV / Poolbeg substation upgrades
+    status: upcoming
+description: >-
+  <p><strong>Google's Grange Castle campus</strong> in Clondalkin, West Dublin is one of Europe's longest-standing hyperscale clusters, undergoing a major phased expansion approved under strict Irish environmental, onsite-flexibility, and renewable-additionality conditions.</p>
+  <p>Phased delivery through <strong>2027–2030</strong> is timed alongside Dublin grid reinforcements—including the ESB Poolbeg substation programme—to sustain Google's core Western European cloud and AI capacity in Ireland.</p>
+tags:
+  - flagship
+  - hyperscale-dc
+  - google
+  - ireland
+  - dublin
+related:
+  - microsoft-dublin-huntstown
+  - vantage-dublin-profile-park
+  - google-waltham-cross

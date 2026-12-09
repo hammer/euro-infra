@@ -1,0 +1,54 @@
+name: Belgium & Netherlands Hyperscale Data Centre Corridor
+slug: benelux-hyperscale-corridor
+url: https://datacenters.google/
+countries:
+  - belgium
+  - netherlands
+region: western-europe
+sector: data-centers
+status: partial-operation
+sponsor: Global Hyperscalers (Google & Microsoft)
+operator: Google LLC & Microsoft Corporation
+announced: '2016-01'
+construction_start: '2024-04'
+target_opening: 2026–2028 (Google €5B Belgium expansion through 2027; Winschoten & Agriport expansions)
+capacity_mw: 800
+capacity_label: '800+ MW · Saint-Ghislain · Agriport · Groningen'
+budget:
+  amount: €8B+ (€5B+ Google Belgium expansion + Google Groningen/Winschoten & Microsoft Middenmeer)
+  currency: EUR
+  price_base: Nominal disclosed multi-year investment
+  date: '2026-10'
+  note: Captures Google's €5B two-year Belgian AI/cloud expansion centered on Saint-Ghislain and Farciennes alongside the >450 MW Dutch regional hyperscale cluster in Middenmeer (Agriport), Eemshaven, and Winschoten.
+map:
+  lon: 4.6
+  lat: 52.1
+  short_name: Benelux Cloud
+  subtitle: Saint-Ghislain €5B · Agriport · Groningen
+  accent: '#4338ca'
+  label_side: top
+  illustration: hyperscale-dc
+  corridors:
+    - points:
+        - [3.82, 50.45]
+        - [5.01, 52.81]
+        - [6.83, 53.44]
+description: >-
+  <p>The Benelux corridor links Amsterdam's AMS-IX subsea fibre hub with major regional hyperscale campuses in North Holland, Groningen, and Wallonia—expanding outside Amsterdam's municipal moratorium into power-rich coastal and industrial zones.</p>
+  <p>In Belgium, <strong>Google</strong> committed an additional <strong>€5 billion</strong> over two years to scale its flagship <strong>Saint-Ghislain</strong> campus (280–365+ MW supported renewable grid power) and new Farciennes site. In the Netherlands, <strong>Microsoft's Middenmeer (Agriport)</strong> mega-campus (>200 MW, accounting for >1% of Dutch electricity demand) and <strong>Google's Eemshaven, Middenmeer, and new Winschoten</strong> campuses (>250 MW combined) anchor Western Europe's core cloud infrastructure.</p>
+news:
+  - title: Google Commits Additional €5B Over Two Years to Expand Saint-Ghislain & Farciennes AI Campuses in Belgium
+    url: https://datacenters.google/
+    source: Google
+    date: '2026-06-15'
+  - title: Google Advances Third Dutch Hyperscale Site in Winschoten With Off-Site Heat Recovery
+    url: https://datacenters.google/
+    source: Google Data Centers
+    date: '2025-11-10'
+tags:
+  - data-centers
+  - hyperscale
+  - belgium
+  - netherlands
+  - google
+  - microsoft

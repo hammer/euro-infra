@@ -1,0 +1,43 @@
+name: Microsoft Greece (Spata / East Attica) Hyperscale Region
+slug: microsoft-athens-spata-greece
+programme: cee-southeast-europe-cloud-hubs
+country: greece
+type: hyperscale-dc
+status: under-construction
+location: Spata & East Attica (Greater Athens), Greece
+contractor: Microsoft Corporation (GR for GRowth initiative)
+date: '2026-06-15'
+target_window: 2026–2029 (3-campus Southeast Europe & Eastern Mediterranean hub)
+rank: 3
+sources:
+  - label: Microsoft Greece — GR for GRowth Cloud Region
+    url: https://www.microsoft.com/el-gr/
+specs:
+  capacity_mw: 45
+  cost: ~$1B GR for GRowth regional digital investment
+  key_metrics:
+    - label: Campus Scope
+      value: Three hyperscale data centre campuses in Spata / East Attica serving Greece & SE Europe
+    - label: Regional Context
+      value: Complements GRNET's Daedalus supercomputer & Pharos AI Factory in nearby Lavrio
+milestones:
+  - date: '2020-10'
+    label: Microsoft announces GR for GRowth commitment to build Greece's first hyperscale cloud region
+    status: completed
+  - date: '2025-06'
+    label: Construction mobilized on Spata East Attica flagship campus
+    status: completed
+  - date: '2026–2029'
+    label: Phased construction and commissioning of Athens three-site cloud region
+    status: in-progress
+description: >-
+  <p>Under the <em>GR for GRowth</em> programme, <strong>Microsoft</strong> is constructing Greece's first hyperscale cloud region across three sites centered on <strong>Spata in East Attica</strong> (Greater Athens), delivering low-latency cloud and AI capacity for Southeast Europe and the Eastern Mediterranean alongside GRNET's nearby <strong>Daedalus</strong> EuroHPC supercomputer in Lavrio.</p>
+tags:
+  - hyperscale-dc
+  - microsoft
+  - greece
+  - athens
+related:
+  - daedalus-grnet-lavrio
+  - microsoft-warsaw-poland-central
+  - microsoft-vienna-austria-east

@@ -1,0 +1,46 @@
+name: AWS European Sovereign Cloud — Brandenburg Region
+slug: aws-sovereign-cloud-brandenburg
+programme: germany-sovereign-cloud-ai-hubs
+country: germany
+type: hyperscale-dc
+status: under-construction
+location: Brandenburg (Finsterwalde / Massen & Greater Brandenburg), Germany
+contractor: Amazon Web Services (AWS)
+date: '2026-05-20'
+target_window: 2026–2030 (initial sovereign region launch 2026; €7.8B rollout through 2040)
+flagship: true
+rank: 1
+sources:
+  - label: About Amazon Europe — AWS European Sovereign Cloud
+    url: https://www.aboutamazon.eu/
+  - label: Amazon News — AWS Cloud Infrastructure
+    url: https://www.aboutamazon.com/news/aws
+specs:
+  capacity_mw: 150
+  cost: €7.8B long-term planned investment in Germany
+  key_metrics:
+    - label: Sovereign Architecture
+      value: Physically & logically isolated EU cloud partition operated solely by EU-resident personnel
+    - label: Regional Anchor
+      value: First AWS European Sovereign Cloud region in Brandenburg (outside congested Frankfurt)
+milestones:
+  - date: '2024-05'
+    label: AWS announces €7.8B investment to launch AWS European Sovereign Cloud in Brandenburg
+    status: completed
+  - date: '2026-05'
+    label: Independent AWS European Sovereign Cloud enters general availability from Brandenburg
+    status: completed
+  - date: '2027–2030'
+    label: Multi-year availability-zone and AI compute capacity scaling across Brandenburg sites
+    status: in-progress
+description: >-
+  <p>Backed by a <strong>€7.8 billion</strong> long-term commitment, the <strong>AWS European Sovereign Cloud</strong> in <strong>Brandenburg</strong> (anchored in the Finsterwalde/Massen area) establishes an independent, physically and logically isolated cloud partition operated exclusively by EU-resident staff to satisfy strict European public-sector and regulated-industry data residency rules.</p>
+tags:
+  - flagship
+  - hyperscale-dc
+  - sovereign-cloud
+  - aws
+  - germany
+related:
+  - schwarz-digits-lubbenau
+  - aws-aragon-spain

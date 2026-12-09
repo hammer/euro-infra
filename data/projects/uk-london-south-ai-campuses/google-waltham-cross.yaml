@@ -1,0 +1,52 @@
+name: Google Waltham Cross AI Data Centre
+slug: google-waltham-cross
+programme: uk-london-south-ai-campuses
+country: uk
+type: ai-data-center
+status: operational
+location: Cheshunt / Waltham Cross (Hertfordshire), United Kingdom
+contractor: Google LLC (chips owned by Google; utilized by Google DeepMind)
+date: '2026-09-03'
+target_window: Operational (2025–2026; 88 MW IT power live)
+flagship: true
+rank: 1
+sources:
+  - label: Epoch AI — Google Waltham Cross Data Center Profile
+    url: https://epoch.ai/data/ai-data-centers/directory/google-waltham-cross
+  - label: Google Data Centers — Global Locations
+    url: https://datacenters.google/
+specs:
+  capacity_mw: 88
+  cost: $3.3B est. (Epoch AI total capital cost incl. compute)
+  key_metrics:
+    - label: Epoch AI Compute (H100e)
+      value: 124k H100-equivalents (current & projected)
+    - label: Chip Owner & User
+      value: Google (owned) · Google DeepMind (estimated primary user) · Google TPU v6e
+    - label: IT Power
+      value: 88 MW IT power (satellite-verified cooling model)
+    - label: Sustainability & Cooling
+      value: Advanced air-cooling with off-site waste-heat recovery readiness
+milestones:
+  - date: '2024-01'
+    label: Google breaks ground on $1B+ shell & core Waltham Cross data centre in Hertfordshire
+    status: completed
+  - date: '2025-11'
+    label: Initial compute halls energized for UK cloud and Google DeepMind AI workloads
+    status: completed
+  - date: '2026-09'
+    label: Epoch AI verifies operational status at 88 MW IT power, 124k H100e, and $3.3B estimated total capital cost
+    status: completed
+description: >-
+  <p><strong>Google Waltham Cross</strong> (located in Cheshunt, Hertfordshire immediately north of London) is Britain's largest verified operational AI training and inference campus in Epoch AI's global tracker, hosting an estimated <strong>124k H100-equivalents</strong> of compute supported by <strong>88 MW of IT power</strong> at an estimated total capital cost (facility plus silicon) of <strong>$3.3 billion</strong>.</p>
+  <p>Epoch AI estimates the campus deploys <strong>Google TPU v6e</strong> chips owned by Google and used by London-headquartered <strong>Google DeepMind</strong>, utilizing advanced air-cooling architecture engineered for off-site community waste-heat recovery.</p>
+tags:
+  - flagship
+  - epoch-ai
+  - ai-data-center
+  - google
+  - deepmind
+  - uk
+related:
+  - equinix-dc01uk-south-mimms
+  - coreweave-uk-crawley

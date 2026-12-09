@@ -1,0 +1,55 @@
+name: CSC Kajaani — LUMI, LUMI-AI & Roihu Supercomputer Data Centre
+slug: lumi-csc-kajaani
+programme: nordic-uk-supercomputing-hubs
+country: finland
+type: supercomputer
+status: operational
+location: Kajaani (Kainuu), Finland
+contractor: Hewlett Packard Enterprise (HPE Cray EX) with AMD; hosted by CSC – IT Center for Science
+date: '2026-11-18'
+target_window: Operational (LUMI & Roihu live; €387.8M LUMI-AI Factory 2026–2027)
+flagship: true
+rank: 1
+sources:
+  - label: EuroHPC JU — Our Supercomputers (LUMI)
+    url: https://www.eurohpc-ju.europa.eu/supercomputers/our-supercomputers_en
+  - label: LUMI Supercomputer Official Portal
+    url: https://lumi-supercomputer.eu/
+  - label: CSC – IT Center for Science
+    url: https://csc.fi/en/
+specs:
+  capacity_mw: 15
+  cost: ~€200M (LUMI) + €387.8M (LUMI-AI 2026 contract)
+  key_metrics:
+    - label: Performance (Nov 2026 TOP500)
+      value: 386.00 PFLOP/s sustained · 539.13 PFLOP/s peak (#11 TOP500; #47 Green500)
+    - label: LUMI-AI Expansion
+      value: €387.8M EuroHPC AI Factory contract signed 2026 (10× AI compute boost on next-gen AMD Instinct GPUs)
+    - label: Power & District Heat
+      value: ~7.1 MW LUMI load (15+ MW multi-system DC with LUMI-AI & Roihu) · 100% hydro · ~20% of Kajaani heat
+    - label: Storage
+      value: 117 PB total storage (7 PB flash + 80 PB Lustre + 30 PB Ceph) at 2 TB/s I/O
+milestones:
+  - date: '2022-06'
+    label: LUMI inaugurated in converted UPM paper mill data centre in Kajaani on 100% hydropower
+    status: completed
+  - date: '2026-04'
+    label: EuroHPC JU signs €387.8M procurement contract for LUMI-AI Factory supercomputer alongside national Roihu launch
+    status: completed
+  - date: '2026-11'
+    label: LUMI holds #11 on global TOP500 while LUMI-AI installation advances for 2027 production
+    status: in-progress
+description: >-
+  <p>CSC's former UPM paper-mill data centre in <strong>Kajaani, Finland</strong> is one of the world's greenest supercomputing campuses, running on 100% carbon-free hydroelectricity and feeding waste heat directly into Kajaani's municipal district heating grid.</p>
+  <p>Alongside the 386 PFLOP/s <strong>LUMI</strong> EuroHPC pre-exascale flagship (#11 globally on the November 2026 TOP500, ~7.1 MW), the campus launched Finland's national <strong>Roihu</strong> supercomputer in 2026 and secured a <strong>€387.8 million EuroHPC contract for LUMI-AI</strong>—delivering a tenfold increase in sovereign AI training compute on next-generation AMD Instinct GPUs.</p>
+tags:
+  - flagship
+  - supercomputer
+  - eurohpc
+  - ai-factory
+  - finland
+  - kajaani
+related:
+  - arrhenius-naiss-linkoping
+  - nebius-mantsala
+  - google-finland-hamina-north

@@ -1,0 +1,42 @@
+name: Microsoft Skelton Grange Hyperscale Data Centre (Leeds)
+slug: microsoft-skelton-grange-leeds
+programme: uk-northern-scotland-ai-campuses
+country: uk
+type: hyperscale-dc
+status: under-construction
+location: Skelton Grange (Leeds, West Yorkshire), United Kingdom
+contractor: Microsoft Corporation (former Skelton Grange power station brownfield)
+date: '2026-06-15'
+target_window: 2027–2030
+rank: 4
+sources:
+  - label: Microsoft Cloud Global Infrastructure
+    url: https://www.microsoft.com/en-gb/
+specs:
+  capacity_mw: 100
+  key_metrics:
+    - label: Site Heritage
+      value: Former Skelton Grange coal power station brownfield beside 400 kV transmission substation
+    - label: Role
+      value: Northern England Azure cloud & AI hyperscale availability hub
+milestones:
+  - date: '2024-09'
+    label: Microsoft acquires Skelton Grange former power station land in Leeds
+    status: completed
+  - date: '2025-12'
+    label: Planning consents advance for multi-building hyperscale data centre campus
+    status: completed
+  - date: '2027–2030'
+    label: Phased construction and commissioning of Yorkshire Azure & AI halls
+    status: in-progress
+description: >-
+  <p><strong>Microsoft's Skelton Grange campus</strong> repurposes a retired coal power station brownfield in east Leeds with direct access to West Yorkshire's 400 kV transmission corridor.</p>
+  <p>Advancing through site preparation and construction for a <strong>2027–2030</strong> delivery window, the >100 MW-class development diversifies Microsoft's UK hyperscale and AI compute footprint north of the power-constrained Greater London area.</p>
+tags:
+  - hyperscale-dc
+  - microsoft
+  - uk
+  - yorkshire
+related:
+  - qts-blyth-cambois
+  - microsoft-dublin-huntstown

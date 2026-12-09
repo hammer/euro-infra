@@ -1,0 +1,51 @@
+name: CoreWeave Norway (Bulk N01 Campus, Øvrebø)
+slug: coreweave-norway
+programme: norway-arctic-hydro-ai-campuses
+country: norway
+type: ai-data-center
+status: operational
+location: Øvrebø (Vennesla, Agder), Norway
+contractor: CoreWeave & Bulk Infrastructure (N01 Campus)
+date: '2026-08-12'
+target_window: Operational (2025–2026; 42 MW IT power live)
+flagship: true
+rank: 2
+sources:
+  - label: Epoch AI — CoreWeave Norway Data Center Profile
+    url: https://epoch.ai/data/ai-data-centers/directory/coreweave-norway
+  - label: CoreWeave — Official Portal
+    url: https://www.coreweave.com/
+specs:
+  capacity_mw: 42
+  cost: $1.6B est. (Epoch AI total capital cost incl. compute)
+  key_metrics:
+    - label: Epoch AI Compute (H100e)
+      value: 51k H100-equivalents (operational)
+    - label: Chip Owner & User
+      value: CoreWeave (owned) · OpenAI (estimated user) · NVIDIA B200 chips
+    - label: IT Power
+      value: 42 MW IT power (satellite-verified cooling model at Bulk N01 campus)
+    - label: Power Source
+      value: 100% Norwegian renewable hydroelectricity adjacent to 420 kV Ertsmyra/Kristiansand grid hub
+milestones:
+  - date: '2024-11'
+    label: CoreWeave expands European neocloud footprint into Bulk Infrastructure's N01 campus in Agder
+    status: completed
+  - date: '2026-08'
+    label: Epoch AI verifies operational 42 MW IT load, 51k H100e NVIDIA B200 cluster & $1.6B capital cost
+    status: completed
+description: >-
+  <p><strong>CoreWeave Norway</strong>, hosted at Bulk Infrastructure's N01 campus in Øvrebø, Agder (southern Norway), is tracked by Epoch AI as an operational <strong>42 MW IT power</strong> AI data centre hosting an estimated <strong>51k H100-equivalents</strong> of compute ($1.6B estimated capital cost) powered by <strong>NVIDIA B200</strong> GPUs.</p>
+  <p>Owned by CoreWeave and estimated by Epoch AI to serve <strong>OpenAI</strong> workloads, the facility sits directly beside southern Norway's largest hydroelectric transmission corridor with subsea fibre links to Denmark, the UK, and continental Europe.</p>
+tags:
+  - flagship
+  - epoch-ai
+  - ai-data-center
+  - neocloud
+  - coreweave
+  - openai
+  - norway
+related:
+  - microsoft-narvik-norway
+  - coreweave-copenhagen-den01
+  - coreweave-datavita-scotland

@@ -1,0 +1,64 @@
+name: Southern Europe EuroHPC & Industrial Supercomputing Hubs
+slug: eurohpc-southern-europe-supercomputers
+url: https://www.eurohpc-ju.europa.eu/supercomputers/our-supercomputers_en
+countries:
+  - italy
+  - spain
+  - greece
+  - portugal
+region: southern-europe
+sector: supercomputing
+status: partial-operation
+sponsor: EuroHPC Joint Undertaking, National Research Ministries & Eni S.p.A.
+operator: CINECA (Bologna Technopole), BSC-CNS (Barcelona), Eni, GRNET & MACC/FCT
+announced: '2020-10'
+construction_start: '2021-06'
+target_opening: 2023–2027 (Leonardo, MareNostrum 5, HPC6 & Daedalus live; AI Factory upgrades 2026–2027)
+capacity_mw: 65
+capacity_label: '65+ MW · Pre-Exascale & AI Factories'
+budget:
+  amount: €900M+ (Leonardo, MareNostrum 5 + €129M AI upgrade, Daedalus, Deucalion & Eni HPC6)
+  currency: EUR
+  price_base: Nominal procurement & AI Factory expansion
+  date: '2026-11'
+  note: Includes EuroHPC JU 50/50 co-funded pre-exascale and mid-range supercomputers, Italy's IT4LIA and Spain's BSC AI Factory expansions, Greece's Pharos AI Factory, and Eni's industrial supercomputing investment.
+map:
+  lon: 12.2
+  lat: 43.4
+  short_name: South EuroHPC Hubs
+  subtitle: Leonardo · MareNostrum 5 · Daedalus · HPC6
+  accent: '#be185d'
+  label_side: right
+  illustration: supercomputer
+  corridors:
+    - points:
+        - [-8.29, 41.44]
+        - [2.11, 41.39]
+        - [8.86, 45.11]
+        - [11.34, 44.49]
+        - [24.05, 37.71]
+description: >-
+  <p>Southern Europe hosts two of EuroHPC's original three pre-exascale supercomputing flagships alongside one of Europe's largest industrial supercomputing facilities and rapid 2026 AI Factory upgrades across Italy, Spain, Greece, and Portugal.</p>
+  <p>At the <strong>Bologna Technopole</strong> (CINECA), the 249 PFLOP/s <strong>Leonardo</strong> system (#13 TOP500 Nov 2026) sits beside ECMWF's European weather data centre and anchors Italy's <strong>IT4LIA AI Factory</strong> (including the LISA AI partition) within a 20 MW-capable hosting facility. In Barcelona, <strong>MareNostrum 5</strong> (#18 TOP500, 20 MW dedicated facility at BSC-CNS) executed a €129 million AI Factory upgrade in 2026 to expand large language model training capacity.</p>
+  <p>The Mediterranean supercomputing network also encompasses <strong>Eni's Green Data Center</strong> at Ferrera Erbognone (hosting industrial flagship HPC6/HPC7 at >10 MW), Greece's newly operational 85.7 PFLOP/s <strong>Daedalus</strong> system (#34 TOP500) and Pharos AI Factory in Lavrio, and Portugal's <strong>Deucalion</strong> EuroHPC centre in Guimarães.</p>
+news:
+  - title: Leonardo (#13), MareNostrum 5 (#18) and Daedalus (#34) Anchor Southern Europe on November 2026 TOP500
+    url: https://www.eurohpc-ju.europa.eu/supercomputers/our-supercomputers_en
+    source: EuroHPC JU
+    date: '2026-11-18'
+  - title: Barcelona Supercomputing Center Finalises €129M MareNostrum 5 AI Factory Upgrade Contract
+    url: https://www.bsc.es/marenostrum/marenostrum-5
+    source: Barcelona Supercomputing Center
+    date: '2026-03-12'
+  - title: EuroHPC JU Expands European AI Factories Network Across Bologna (IT4LIA), Barcelona and Athens (Pharos)
+    url: https://www.eurohpc-ju.europa.eu/ai-factories_en
+    source: EuroHPC JU
+    date: '2025-12-10'
+tags:
+  - supercomputing
+  - eurohpc
+  - ai-factory
+  - italy
+  - spain
+  - greece
+  - portugal

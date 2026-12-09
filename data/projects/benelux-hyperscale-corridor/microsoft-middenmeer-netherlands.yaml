@@ -1,0 +1,39 @@
+name: Microsoft Middenmeer (Agriport A7) Hyperscale Campus
+slug: microsoft-middenmeer-netherlands
+programme: benelux-hyperscale-corridor
+country: netherlands
+type: hyperscale-dc
+status: operational
+location: Middenmeer (Hollands Kroon, North Holland), Netherlands
+contractor: Microsoft Corporation
+date: '2026-06-15'
+target_window: Operational & Expanding (Azure West Europe anchor campus)
+flagship: true
+rank: 2
+sources:
+  - label: Microsoft Netherlands — Cloud Infrastructure
+    url: https://www.microsoft.com/nl-nl/
+specs:
+  capacity_mw: 220
+  key_metrics:
+    - label: Grid Footprint
+      value: '>200 MW multi-building campus (exceeding 1% of total Dutch national electricity consumption)'
+    - label: Role
+      value: Flagship Azure West Europe availability zone hub at Agriport A7
+milestones:
+  - date: '2015-09'
+    label: Initial Middenmeer campus enters Azure West Europe operation in North Holland
+    status: completed
+  - date: '2026-06'
+    label: Multi-building >200 MW campus operates at high density amid Dutch TenneT netcongestie constraints
+    status: completed
+description: >-
+  <p>Located at <strong>Agriport A7 in Middenmeer</strong> (North Holland), <strong>Microsoft's Middenmeer campus</strong> is one of Europe's largest operational hyperscale clusters—exceeding 200 MW and accounting for over 1% of total Dutch electricity demand—anchoring Azure's flagship <strong>West Europe</strong> cloud region.</p>
+tags:
+  - flagship
+  - hyperscale-dc
+  - microsoft
+  - netherlands
+related:
+  - google-netherlands-groningen
+  - microsoft-bedburg-bergheim

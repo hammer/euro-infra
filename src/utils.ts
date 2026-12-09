@@ -51,6 +51,7 @@ export const COUNTRY_LABELS: Record<string, string> = {
   denmark: 'Denmark',
   sweden: 'Sweden',
   norway: 'Norway',
+  iceland: 'Iceland',
   netherlands: 'Netherlands',
   belgium: 'Belgium',
   ireland: 'Ireland',
@@ -85,6 +86,7 @@ export const COUNTRY_CODES: Record<string, string> = {
   denmark: 'DK',
   sweden: 'SE',
   norway: 'NO',
+  iceland: 'IS',
   netherlands: 'NL',
   belgium: 'BE',
   ireland: 'IE',
@@ -129,15 +131,18 @@ export const SECTOR_LABELS: Record<string, string> = {
   'bridge-tunnel': 'Bridge & Tunnel',
   energy: 'Clean Generation & Storage',
   grid: 'Power Grid & HVDC',
+  'data-centers': 'Hyperscale & AI Data Centers',
+  supercomputing: 'Supercomputing & EuroHPC',
   water: 'Water & Flood',
   'port-airport': 'Port & Airport',
   digital: 'Digital Infra',
 };
 
-export type InfraDomain = 'transport' | 'energy';
+export type InfraDomain = 'transport' | 'energy' | 'data-centers';
 
 export function getSectorDomain(sector: string): InfraDomain {
   if (sector === 'energy' || sector === 'grid') return 'energy';
+  if (sector === 'data-centers' || sector === 'supercomputing' || sector === 'digital') return 'data-centers';
   return 'transport';
 }
 
@@ -173,10 +178,14 @@ export const TYPE_LABELS: Record<string, string> = {
   'hvdc-link': 'HVDC Transmission',
   'substation-ohl': '400 kV Line / Substation',
   interconnector: 'Interconnector',
+  'ai-data-center': 'AI / Neocloud DC',
+  'hyperscale-dc': 'Hyperscale DC',
+  supercomputer: 'Supercomputer / HPC',
   other: 'Other',
 };
 
 export const TYPE_GROUPS: Array<{ label: string; types: string[] }> = [
+  { label: 'Data Centers & Supercomputing', types: ['ai-data-center', 'hyperscale-dc', 'supercomputer'] },
   { label: 'Clean Generation & Storage', types: ['offshore-wind', 'solar', 'battery-storage', 'pumped-hydro'] },
   { label: 'Transmission & Interconnectors', types: ['hvdc-link', 'interconnector', 'substation-ohl', 'power'] },
   { label: 'Major Civil Structures', types: ['tunnel', 'green-tunnel', 'viaduct', 'bridge'] },

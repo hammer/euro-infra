@@ -1,0 +1,41 @@
+name: Bristol — Isambard-AI National AI Supercomputer
+slug: isambard-ai-bristol
+programme: nordic-uk-supercomputing-hubs
+country: uk
+type: supercomputer
+status: operational
+location: Bristol (National Composites Centre, Emersons Green), United Kingdom
+contractor: Hewlett Packard Enterprise (HPE Cray EX) with NVIDIA; operated by University of Bristol (BriCS)
+date: '2026-06-15'
+target_window: Operational (2025–2026; UK AI Research Resource flagship)
+rank: 5
+sources:
+  - label: University of Bristol — Bristol Centre for Supercomputing (BriCS)
+    url: https://www.bristol.ac.uk/research/centres/bristol-supercomputing/
+specs:
+  capacity_mw: 4
+  cost: £225M (UK DSIT / UKRI AI Research Resource)
+  key_metrics:
+    - label: Power Draw
+      value: ~4 MW at full capacity (modular air/direct-liquid-cooled containerised data centre)
+    - label: Architecture & Chips
+      value: HPE Cray EX · 5,448 NVIDIA GH200 Grace Hopper Superchips
+    - label: Role
+      value: Flagship sovereign AI supercomputer of the UK AI Research Resource (AIRR)
+milestones:
+  - date: '2024-05'
+    label: Isambard-AI Phase 1 goes live in modular data centre at National Composites Centre, Bristol
+    status: completed
+  - date: '2025-07'
+    label: Full 5,448-GPU Isambard-AI Phase 2 enters production as UK's fastest AI supercomputer
+    status: completed
+description: >-
+  <p><strong>Isambard-AI</strong>, housed in a rapid-deployment modular data centre at the National Composites Centre in Bristol and operated by the Bristol Centre for Supercomputing (BriCS), is the flagship sovereign AI supercomputer of the UK AI Research Resource (AIRR).</p>
+  <p>Powered by 5,448 NVIDIA GH200 Grace Hopper Superchips drawing up to <strong>4 MW</strong> at full load, Isambard-AI supports national healthcare, climate, clean energy, and frontier open-science AI workloads alongside Edinburgh's £750M national supercomputer build.</p>
+tags:
+  - supercomputer
+  - ai-infrastructure
+  - uk
+related:
+  - edinburgh-national-supercomputer-epcc
+  - vantage-cardiff-nebius-wales

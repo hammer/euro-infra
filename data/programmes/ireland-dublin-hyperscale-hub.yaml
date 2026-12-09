@@ -1,0 +1,45 @@
+name: Ireland (Dublin) Hyperscale Data Centre Cluster
+slug: ireland-dublin-hyperscale-hub
+url: https://datacenters.google/
+country: ireland
+region: uk-ireland
+sector: data-centers
+status: partial-operation
+sponsor: Global Hyperscalers under Ireland CRU / LEAP Energy Mandate
+operator: Google, Microsoft, Vantage Data Centers & Meta
+announced: '2016-01'
+construction_start: '2024-06'
+target_opening: 2026–2030 (phased Huntstown, Grange Castle & Profile Park expansions)
+capacity_mw: 400
+capacity_label: '400+ MW Active & Pipeline · Dublin Metro'
+budget:
+  amount: €3B+ (multi-campus Dublin & Meath expansions)
+  currency: EUR
+  price_base: Estimated phased capex
+  date: '2026-10'
+  note: Covers approved and under-construction Dublin/Meath hyperscale campuses navigating Ireland's Large Energy User Action Plan (LEAP) and CRU onsite-generation / 80% additional renewable mandates.
+map:
+  lon: -6.8
+  lat: 53.3
+  short_name: Dublin Hyperscale Hub
+  subtitle: Google · Microsoft · Vantage · Meta
+  accent: '#4338ca'
+  label_side: left
+  illustration: hyperscale-dc
+  corridors: []
+description: >-
+  <p>Greater Dublin is Europe's second-largest established data centre market, anchoring European cloud availability zones for Google, Microsoft, AWS, and Meta—while serving as Europe's toughest testbed for grid congestion policy.</p>
+  <p>Under Ireland's <strong>Large Energy User Action Plan (LEAP)</strong> and Commission for Regulation of Utilities (CRU) rules requiring new large loads to provide onsite/proximate generation or storage matching maximum import capacity and 80% additional local renewables, permitted projects advancing toward <strong>2026–2030</strong> delivery include <strong>Microsoft's Huntstown Phases A &amp; B</strong>, <strong>Google's Grange Castle expansion</strong>, <strong>Vantage's 52 MW Profile Park (DUB11/DUB12)</strong> campus with onsite multifuel power, and <strong>Meta's Clonee</strong> hyperscale campus in County Meath.</p>
+news:
+  - title: Google Grange Castle and Microsoft Huntstown Advance Phased Dublin Builds Under Ireland LEAP Grid Rules
+    url: https://datacenters.google/
+    source: Google / Irish Energy Infrastructure Reports
+    date: '2026-09-15'
+tags:
+  - data-centers
+  - hyperscale
+  - ireland
+  - dublin
+  - google
+  - microsoft
+  - meta

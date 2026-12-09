@@ -1,0 +1,42 @@
+name: Merlin-Edged Lisbon AI Campus (Vila Franca de Xira)
+slug: merlin-edged-lisbon
+programme: portugal-atlantic-ai-hub
+country: portugal
+type: hyperscale-dc
+status: under-construction
+location: Vila Franca de Xira (Castanheira do Ribatejo, Greater Lisbon), Portugal
+contractor: Merlin Properties & Edged Energy (with EDP 100 MWp solar framework)
+date: '2026-05-10'
+target_window: 2026–2030 (180 MW initial IT capacity; scalable to 300 MW)
+flagship: true
+rank: 2
+sources:
+  - label: Merlin Properties — Iberian Data Centre Portfolio
+    url: https://www.merlinproperties.com/en/
+  - label: Edged Energy — Waterless AI Data Centres
+    url: https://edged.us/
+specs:
+  capacity_mw: 180
+  key_metrics:
+    - label: Critical IT Capacity
+      value: 180 MW initial target across multi-building campus · Long-term roadmap up to 300 MW
+    - label: Cooling & Sustainability
+      value: Waterless closed-loop cooling (zero water consumption) · Backed by up to 100 MWp EDP solar agreement
+milestones:
+  - date: '2025-04'
+    label: Merlin-Edged breaks ground on waterless Lisbon AI campus in Castanheira do Ribatejo
+    status: completed
+  - date: '2026–2030'
+    label: Phased delivery of 180 MW initial critical IT load scaling toward 300 MW
+    status: in-progress
+description: >-
+  <p>Developed by <strong>Merlin Properties and Edged Energy</strong> in Vila Franca de Xira northeast of Lisbon, this carbon-neutral, waterless-cooling campus is engineered for high-density generative AI workloads with <strong>180 MW of initial critical IT capacity</strong> (scalable to 300 MW) backed by up to 100 MWp of local EDP solar power.</p>
+tags:
+  - flagship
+  - hyperscale-dc
+  - merlin
+  - edged
+  - portugal
+related:
+  - start-campus-sines
+  - merlin-edged-bilbao-arasur

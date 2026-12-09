@@ -1,0 +1,38 @@
+name: Meta Clonee Hyperscale Data Centre Campus
+slug: meta-clonee-meath
+programme: ireland-dublin-hyperscale-hub
+country: ireland
+type: hyperscale-dc
+status: operational
+location: Clonee (County Meath, Greater Dublin), Ireland
+contractor: Meta Platforms Inc.
+date: '2026-06-15'
+target_window: Operational (multi-building European AI & social infrastructure hub)
+rank: 4
+sources:
+  - label: Meta Data Centers — Official Portal
+    url: https://datacenters.atmeta.com/
+specs:
+  capacity_mw: 120
+  key_metrics:
+    - label: Role
+      value: Meta's flagship Western European hyperscale campus (>100 MW scale)
+    - label: Sustainability
+      value: 100% renewable energy backed by Irish onshore wind PPAs & indirect evaporative cooling
+milestones:
+  - date: '2018-09'
+    label: Clonee campus enters initial service in County Meath
+    status: completed
+  - date: '2025-12'
+    label: Multi-building campus operates at >100 MW scale with high-density AI infrastructure retrofits
+    status: completed
+description: >-
+  <p><strong>Meta's Clonee campus</strong> in County Meath (northwest Greater Dublin) is one of Meta's three flagship European hyperscale campuses alongside Luleå (Sweden) and Odense (Denmark), operating at over 100 MW backed by Irish wind power purchase agreements.</p>
+tags:
+  - hyperscale-dc
+  - meta
+  - ireland
+related:
+  - meta-lulea-sweden
+  - meta-talavera-de-la-reina
+  - microsoft-dublin-huntstown

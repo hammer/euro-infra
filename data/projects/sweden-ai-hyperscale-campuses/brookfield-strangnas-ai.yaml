@@ -1,0 +1,47 @@
+name: Brookfield Strängnäs 750 MW Sovereign AI Data Centre
+slug: brookfield-strangnas-ai
+programme: sweden-ai-hyperscale-campuses
+country: sweden
+type: ai-data-center
+status: planned
+location: Strängnäs (Södermanland, West of Stockholm), Sweden
+contractor: Brookfield Asset Management
+date: '2026-06-10'
+target_window: 2027–2033 (expanded from 300 MW to 750 MW target capacity)
+flagship: true
+rank: 2
+sources:
+  - label: Brookfield Asset Management — Official Portal
+    url: https://www.brookfield.com/
+specs:
+  capacity_mw: 750
+  cost: ~€9B (SEK 95B long-term AI infrastructure commitment)
+  key_metrics:
+    - label: Target Power Capacity
+      value: 750 MW (upsized from initial 300 MW Strängnäs masterplan)
+    - label: Role
+      value: One of Europe's largest planned sovereign AI factory campuses
+    - label: Location Advantage
+      value: Mälardalen high-voltage grid corridor ~80 km west of Stockholm with fossil-free Swedish grid mix
+milestones:
+  - date: '2025-06'
+    label: Brookfield announces SEK 95B (~€9B) AI infrastructure centre plan in Strängnäs
+    status: completed
+  - date: '2026-06'
+    label: Brookfield upsizes Strängnäs AI campus capacity roadmap from 300 MW to 750 MW
+    status: completed
+  - date: '2027–2033'
+    label: Phased multi-hall buildout and commissioning of sovereign AI capacity
+    status: upcoming
+description: >-
+  <p><strong>Brookfield Asset Management's Strängnäs campus</strong> west of Stockholm is one of Europe's largest single planned AI infrastructure investments—a roughly <strong>€9 billion (SEK 95B)</strong> commitment whose target capacity was expanded in 2026 from an initial 300 MW to <strong>750 MW</strong>.</p>
+  <p>Designed to serve hyperscalers and European sovereign AI workloads with direct liquid cooling and fossil-free Swedish power, the phased campus targets delivery across <strong>2027–2033</strong>.</p>
+tags:
+  - flagship
+  - ai-data-center
+  - brookfield
+  - sweden
+related:
+  - ecodatacenter-2-borlange
+  - campus-ia-fouju-france
+  - qts-blyth-cambois

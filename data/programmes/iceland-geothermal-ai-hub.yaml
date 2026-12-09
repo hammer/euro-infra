@@ -1,0 +1,49 @@
+name: Iceland Geothermal & Hydro AI Compute Hub
+slug: iceland-geothermal-ai-hub
+url: https://epoch.ai/data/ai-data-centers/directory/nscale-keflavik
+country: iceland
+region: nordics
+sector: data-centers
+status: partial-operation
+sponsor: European Neoclouds & Nordic Sustainable Compute Operators
+operator: Nscale, Verne (Ardian) & atNorth
+announced: '2023-05'
+construction_start: '2024-01'
+target_opening: 2025–2028 (Verne 140+ MW & Nscale 10–15 MW live/ramping; atNorth ICE02/ICE03 2026–2028)
+capacity_mw: 190
+capacity_label: '190+ MW · 100% Geothermal & Hydro'
+budget:
+  amount: €1.5B+ ($0.4B Epoch AI Nscale Keflavík + Verne 140+ MW & atNorth 51 MW expansions)
+  currency: EUR
+  price_base: Nominal disclosed & Epoch AI estimated capex
+  date: '2026-10'
+  note: Aggregates Epoch AI's capital estimate for Nscale Keflavík ($0.2B current -> $0.4B Q4 2026) alongside Ardian-backed Verne's 140+ MW former NATO Keflavík campus and atNorth's +35 MW ICE02 & +16 MW ICE03 expansions.
+map:
+  lon: -22.56
+  lat: 63.99
+  short_name: Iceland Geothermal AI
+  subtitle: Nscale · Verne 140 MW · atNorth
+  accent: '#6d28d9'
+  label_side: right
+  illustration: ai-campus
+  corridors: []
+description: >-
+  <p>Powered by <strong>100% renewable geothermal and hydroelectric baseload electricity</strong> with year-round cool North Atlantic ambient temperatures (enabling sub-1.15 PUE free cooling), Iceland has become a premier European AI training outpost unconstrained by continental grid queues.</p>
+  <p>Tracked in <strong>Epoch AI's global AI directory</strong>, <strong>Nscale Keflavík</strong> operates in Reykjanesbær (5 MW current -> <strong>10 MW projected Q4 2026</strong>, 6k -> 12k H100e, $0.2B -> $0.4B est. using NVIDIA B300/Blackwell chips within a 15 MW deployment at Verne's campus). The wider island hub is anchored by Ardian-backed <strong>Verne's 140+ MW Keflavík campus</strong> (hosting Nscale and Nebius clusters) and <strong>atNorth's ICE02 (+35 MW Keflavík) and ICE03 (+16 MW Akureyri)</strong> expansions.</p>
+news:
+  - title: Epoch AI Projects Nscale Keflavík Doubling From 5 MW to 10 MW IT Power & 12k H100e in Q4 2026
+    url: https://epoch.ai/data/ai-data-centers/directory/nscale-keflavik
+    source: Epoch AI
+    date: '2026-09-22'
+  - title: atNorth Expands Icelandic AI Footprint by 35 MW at ICE02 Keflavík and 16 MW at ICE03 Akureyri
+    url: https://www.atnorth.com/
+    source: atNorth
+    date: '2026-05-12'
+tags:
+  - data-centers
+  - epoch-ai
+  - ai-compute
+  - iceland
+  - nscale
+  - verne
+  - atnorth

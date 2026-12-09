@@ -1,0 +1,59 @@
+name: France Sovereign AI & Nuclear-Backed Mega-Campuses
+slug: france-ai-nuclear-campuses
+url: https://epoch.ai/data/ai-data-centers/directory/mistral-bruyeres-le-chatel
+country: france
+region: western-europe
+sector: data-centers
+status: under-construction
+sponsor: French State ("Choose France" / RTE Campus IA), MGX (UAE), Bpifrance & Private Capital
+operator: Mistral AI, MGX / Bpifrance Consortium, Data4, Microsoft & Evroc
+announced: '2024-05'
+construction_start: '2025-02'
+target_opening: 2026–2034 (Mistral Bruyères live; Campus IA Fouju 240 MW late 2027 / 700 MW late 2029)
+capacity_mw: 2000
+capacity_label: '2.0+ GW · Fouju 1.4 GW · Data4 700 MW'
+budget:
+  amount: €40B+ (€30B–€50B Campus IA Fouju + €5B Data4 Escaudain + €4B Microsoft France + $1.2B Mistral)
+  currency: EUR
+  price_base: Nominal announced multi-year frameworks & Epoch AI capex
+  date: '2026-11'
+  note: Captures France's nuclear-baseload AI data centre surge following the Feb 2025 Paris AI Action Summit, including Epoch AI's operational Mistral Bruyères-le-Châtel ($1.2B), Campus IA Fouju (240 MW late 2027 -> 700 MW late 2029 -> 1.4 GW), Data4 Escaudain (700 MW, €5B), Microsoft Mulhouse (€2B+ within €4B France pledge), and Evroc Mougins (96 MW). Fluidstack withdrew from its separate Le Bosquel 1 GW proposal in 2026 to focus on US builds.
+map:
+  lon: 2.0
+  lat: 48.0
+  short_name: France Nuclear AI Hubs
+  subtitle: Mistral · Fouju 1.4 GW · Data4 · Mulhouse
+  accent: '#6d28d9'
+  label_side: left
+  illustration: ai-campus
+  corridors:
+    - points:
+        - [3.34, 50.33]
+        - [2.19, 48.59]
+        - [2.83, 48.54]
+        - [7.49, 47.78]
+description: >-
+  <p>Leveraging Europe's largest fleet of carbon-free nuclear baseload generation and fast-tracked RTE industrial grid connections, France has positioned itself as continental Europe's premier sovereign AI data centre hub.</p>
+  <p>The ecosystem spans <strong>Mistral Bruyères-le-Châtel</strong> (tracked by Epoch AI as operational at <strong>31 MW IT power</strong>, 35k H100e, and $1.2B estimated capex running NVIDIA B300 right beside CEA TGCC's Alice Recoque exascale site), the landmark <strong>Campus IA Fouju</strong> in Seine-et-Marne backed by MGX (UAE), Bpifrance, NVIDIA, and Mistral AI (targeting <strong>240 MW by late 2027</strong>, <strong>700 MW by late 2029</strong>, and up to 1,400 MW / 848 MW IT load long-term), <strong>Data4's €5B, 700 MW Escaudain</strong> brownfield campus in Northern France, <strong>Microsoft's €2B+ Alsace AI campus</strong> in Mulhouse/Petit-Landau, and sovereign European cloud challenger <strong>Evroc's 96 MW Mougins AI factory</strong>.</p>
+news:
+  - title: Epoch AI Tracks Mistral Bruyères-le-Châtel Operational at 31 MW IT Power & 35k H100e With NVIDIA B300
+    url: https://epoch.ai/data/ai-data-centers/directory/mistral-bruyeres-le-chatel
+    source: Epoch AI
+    date: '2026-11-27'
+  - title: Data4 Advances €5B, 700 MW Northern France AI Campus at Parc des Soufflantes in Escaudain
+    url: https://www.data4group.com/en/
+    source: Data4 Group
+    date: '2026-07-10'
+  - title: Evroc Advances 96 MW Sovereign European AI Factory Campus in Mougins, Sophia Antipolis
+    url: https://evroc.com/
+    source: Evroc
+    date: '2026-04-15'
+tags:
+  - data-centers
+  - epoch-ai
+  - ai-compute
+  - france
+  - mistral
+  - data4
+  - microsoft
+  - evroc

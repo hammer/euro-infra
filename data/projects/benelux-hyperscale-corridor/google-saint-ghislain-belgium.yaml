@@ -1,0 +1,44 @@
+name: Google Saint-Ghislain & Farciennes Hyperscale Expansion
+slug: google-saint-ghislain-belgium
+programme: benelux-hyperscale-corridor
+country: belgium
+type: hyperscale-dc
+status: operational
+location: Saint-Ghislain & Farciennes (Wallonia), Belgium
+contractor: Google LLC
+date: '2026-06-15'
+target_window: Operational & Expanding (€5B 2-year Belgian expansion through 2027–2028)
+flagship: true
+rank: 1
+sources:
+  - label: Google Data Centers — Belgium & Global Locations
+    url: https://datacenters.google/
+  - label: Google Cloud — European Regions
+    url: https://cloud.google.com/about/locations
+specs:
+  capacity_mw: 365
+  cost: €5B additional two-year expansion (€5.5B+ regional package)
+  key_metrics:
+    - label: Supported Power Capacity
+      value: 280–365+ MW renewable-backed grid power across Saint-Ghislain & Wallonia expansion
+    - label: Site Footprint
+      value: Europe's pioneering Google campus (opened 2009) plus new Farciennes site in Hainaut
+milestones:
+  - date: '2024-06'
+    label: Google launches new expansion phases in Saint-Ghislain and acquires Farciennes site
+    status: completed
+  - date: '2026-06'
+    label: €5B two-year Belgian AI & cloud expansion advancing across Wallonia
+    status: in-progress
+description: >-
+  <p><strong>Google's Saint-Ghislain campus</strong> in Wallonia is Google's pioneering European data centre complex, operating past <strong>280–365 MW</strong> of renewable-backed grid capacity and undergoing an additional <strong>€5 billion two-year expansion</strong> extending to a new Wallonia site in <strong>Farciennes</strong>.</p>
+  <p>Backed by offshore wind and solar PPAs across Belgium, the expansion anchors Google's Western European AI and Vertex AI cloud footprint while navigating tighter regional environmental and air-cooling permitting reviews.</p>
+tags:
+  - flagship
+  - hyperscale-dc
+  - google
+  - belgium
+related:
+  - google-netherlands-groningen
+  - data4-escaudain-france
+  - google-waltham-cross

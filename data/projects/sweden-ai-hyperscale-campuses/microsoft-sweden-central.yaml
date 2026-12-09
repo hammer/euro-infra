@@ -1,0 +1,44 @@
+name: Microsoft Sweden Central (Gävle, Sandviken & Staffanstorp)
+slug: microsoft-sweden-central
+programme: sweden-ai-hyperscale-campuses
+country: sweden
+type: hyperscale-dc
+status: operational
+location: Gävle, Sandviken (Gävleborg) & Staffanstorp (Skåne), Sweden
+contractor: Microsoft Corporation
+date: '2026-06-15'
+target_window: Operational & Expanding (2024–2028 AI & cloud expansion)
+rank: 4
+sources:
+  - label: Microsoft Sweden Cloud Infrastructure
+    url: https://www.microsoft.com/sv-se/
+specs:
+  capacity_mw: 200
+  cost: SEK 33.7B (~$3.2B AI & cloud expansion commitment announced 2024)
+  key_metrics:
+    - label: Multi-Site Footprint
+      value: 3 hyperscale campuses (Gävle, Sandviken & Staffanstorp) forming Azure Sweden Central
+    - label: AI Buildout
+      value: 20,000+ GPUs & expanded liquid-cooled halls under $3.2B Swedish cloud/AI commitment
+    - label: Sustainability
+      value: 100% carbon-free electricity matching with Vattenfall hydro & wind PPAs
+milestones:
+  - date: '2021-11'
+    label: Azure Sweden Central region opens across Gävle, Sandviken, and Staffanstorp
+    status: completed
+  - date: '2024-06'
+    label: Microsoft commits SEK 33.7B ($3.2B) to expand Swedish AI & cloud data centre capacity
+    status: completed
+  - date: '2026–2028'
+    label: Ongoing construction of expanded high-density AI halls across Gävleborg and Skåne campuses
+    status: in-progress
+description: >-
+  <p><strong>Microsoft's Sweden Central region</strong> spans three purpose-built hyperscale campuses in Gävle, Sandviken, and Staffanstorp, operating at >200 MW combined scale backed by 100% fossil-free Swedish electricity.</p>
+  <p>Backed by a <strong>SEK 33.7 billion ($3.2B)</strong> expansion commitment to add over 20,000 advanced AI accelerators and new data halls through 2028, Sweden Central serves as one of Azure's primary European frontier AI training and inference regions.</p>
+tags:
+  - hyperscale-dc
+  - microsoft
+  - sweden
+related:
+  - microsoft-finland-espoo-kirkkonummi
+  - brookfield-strangnas-ai

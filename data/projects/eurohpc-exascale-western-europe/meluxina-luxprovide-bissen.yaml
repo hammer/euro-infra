@@ -1,0 +1,48 @@
+name: LuxProvide Bissen — MeluXina & MeluXina-AI Data Centre
+slug: meluxina-luxprovide-bissen
+programme: eurohpc-exascale-western-europe
+country: luxembourg
+type: supercomputer
+status: operational
+location: Bissen (Roost), Luxembourg
+contractor: Eviden (Atos BullSequana XH2000) & LuxProvide (hosted in LuxConnect DC2)
+date: '2026-11-18'
+target_window: Operational (MeluXina live; MeluXina-AI Factory expansion 2026–2027)
+rank: 6
+sources:
+  - label: EuroHPC JU — Our Supercomputers (MeluXina)
+    url: https://www.eurohpc-ju.europa.eu/supercomputers/our-supercomputers_en
+  - label: LuxProvide — MeluXina Official Portal
+    url: https://www.luxprovide.lu/
+  - label: EuroHPC JU — AI Factories Network
+    url: https://www.eurohpc-ju.europa.eu/ai-factories_en
+specs:
+  capacity_mw: 4
+  key_metrics:
+    - label: Performance (Nov 2026 TOP500)
+      value: 12.81 PFLOP/s sustained · 18.29 PFLOP/s peak (#190 TOP500; #105 Green500)
+    - label: Architecture
+      value: BullSequana XH2000 · AMD EPYC + NVIDIA A100 + FPGA & Cloud Modules · 20 PB storage
+    - label: Power Source
+      value: 100% renewable biomass co-generation at LuxConnect DC2 green data centre
+milestones:
+  - date: '2021-06'
+    label: MeluXina enters operation at LuxConnect DC2 in Bissen, Luxembourg
+    status: completed
+  - date: '2025-12'
+    label: MeluXina-AI selected under EuroHPC AI Factories programme to add sovereign AI capacity
+    status: completed
+  - date: '2026-11'
+    label: Ranked #190 TOP500 and #105 Green500 while expanding AI Factory services for startups and SMEs
+    status: in-progress
+description: >-
+  <p><strong>MeluXina</strong>, operated by LuxProvide inside the biomass-powered LuxConnect DC2 green data centre in Bissen, is Luxembourg's EuroHPC petascale supercomputer (12.81 PFLOP/s sustained, #190 TOP500 and #105 Green500 in November 2026) tailored for industrial, financial, and enterprise HPC adoption.</p>
+  <p>Under the EuroHPC AI Factories expansion, the Bissen hosting site is adding dedicated next-generation GPU infrastructure (<strong>MeluXina-AI</strong>) linked directly to Luxembourg Internet Exchange and GÉANT high-speed fibre.</p>
+tags:
+  - supercomputer
+  - eurohpc
+  - ai-factory
+  - luxembourg
+related:
+  - alice-recoque-cea-tgcc
+  - jupiter-exascale-fz-juelich

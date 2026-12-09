@@ -1,0 +1,41 @@
+name: Google Netherlands — Eemshaven, Middenmeer & Winschoten Campuses
+slug: google-netherlands-groningen
+programme: benelux-hyperscale-corridor
+country: netherlands
+type: hyperscale-dc
+status: under-construction
+location: Eemshaven, Winschoten (Groningen) & Middenmeer (North Holland), Netherlands
+contractor: Google LLC
+date: '2026-06-15'
+target_window: 2026–2028 (Eemshaven & Middenmeer live; third Dutch site in Winschoten advancing)
+rank: 3
+sources:
+  - label: Google Data Centers — Netherlands Locations
+    url: https://datacenters.google/
+specs:
+  capacity_mw: 250
+  cost: €3.8B+ cumulative Dutch data centre investment (incl. €600M+ Winschoten)
+  key_metrics:
+    - label: Three-Site Network
+      value: Eemshaven (North Sea port), Middenmeer (Agriport) & Winschoten (third Dutch campus)
+    - label: Sustainability
+      value: Advanced air-cooling with off-site heat recovery in Winschoten · Dutch North Sea wind PPAs
+milestones:
+  - date: '2020-12'
+    label: Google Middenmeer opens alongside flagship Eemshaven coastal hyperscale campus
+    status: completed
+  - date: '2025-11'
+    label: Third Dutch campus in Winschoten (Groningen) advances with off-site waste-heat recovery
+    status: in-progress
+  - date: '2026–2028'
+    label: Phased energization of Winschoten AI and cloud halls
+    status: upcoming
+description: >-
+  <p><strong>Google's Dutch hyperscale cluster</strong> spans Eemshaven on the North Sea coast, Middenmeer in North Holland, and its third Dutch site in <strong>Winschoten (Groningen)</strong>—adding >250 MW of combined renewable-backed cloud and AI capacity equipped with air cooling and off-site heat recovery.</p>
+tags:
+  - hyperscale-dc
+  - google
+  - netherlands
+related:
+  - microsoft-middenmeer-netherlands
+  - google-saint-ghislain-belgium

@@ -1,0 +1,42 @@
+name: NAISS Linköping — Arrhenius EuroHPC Supercomputer
+slug: arrhenius-naiss-linkoping
+programme: nordic-uk-supercomputing-hubs
+country: sweden
+type: supercomputer
+status: operational
+location: Linköping (Östergötland), Sweden
+contractor: Hewlett Packard Enterprise (HPE Cray EX) with AMD & NVIDIA; operated by NAISS (Linköping University)
+date: '2026-11-18'
+target_window: Operational (2026 TOP500 debut #45)
+rank: 2
+sources:
+  - label: EuroHPC JU — Our Supercomputers (Arrhenius)
+    url: https://www.eurohpc-ju.europa.eu/supercomputers/our-supercomputers_en
+  - label: NAISS — National Academic Infrastructure for Supercomputing in Sweden
+    url: https://www.naiss.se/
+specs:
+  capacity_mw: 4
+  key_metrics:
+    - label: Performance (Nov 2026 TOP500)
+      value: 66.80 PFLOP/s sustained · 84.02 PFLOP/s peak (#45 TOP500; #24 Green500)
+    - label: Architecture & Chips
+      value: HPE Cray EX direct liquid cooled · 1,528 NVIDIA GH200 Superchips + 424 AMD EPYC Turin 128c CPUs
+    - label: Storage
+      value: 29 PB parallel file system + dedicated sensitive-data and persistent-compute partitions
+milestones:
+  - date: '2026-06'
+    label: Arrhenius enters EuroHPC production at Linköping University and debuts in global Top 50
+    status: completed
+  - date: '2026-11'
+    label: Ranked #45 on TOP500 and #24 on Green500 supporting Swedish & EU AI science workloads
+    status: completed
+description: >-
+  <p><strong>Arrhenius</strong> is Sweden's flagship EuroHPC supercomputer housed at Linköping University and operated by NAISS (National Academic Infrastructure for Supercomputing in Sweden).</p>
+  <p>Based on a primarily direct-liquid-cooled HPE Cray EX architecture integrating 1,528 NVIDIA Grace Hopper (GH200) superchips, 424 AMD EPYC Turin 128-core CPUs, and 29 PB of parallel storage, Arrhenius delivers 66.80 PFLOP/s sustained (#45 TOP500 and #24 Green500 in November 2026) for neural network training, life sciences, personalised medicine, and climate modelling.</p>
+tags:
+  - supercomputer
+  - eurohpc
+  - sweden
+related:
+  - lumi-csc-kajaani
+  - gefion-dcai-copenhagen

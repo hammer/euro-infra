@@ -1,0 +1,50 @@
+name: BSC Barcelona — MareNostrum 5 & BSC AI Factory
+slug: marenostrum-5-bsc-barcelona
+programme: eurohpc-southern-europe-supercomputers
+country: spain
+type: supercomputer
+status: operational
+location: Barcelona (Catalonia), Spain
+contractor: Bull SAS (Eviden XH3000), Lenovo, Fujitsu & Telefónica; hosted by Barcelona Supercomputing Center (BSC)
+date: '2026-11-18'
+target_window: Operational (MareNostrum 5 live; €129M AI Factory upgrade 2026–2027)
+flagship: true
+rank: 2
+sources:
+  - label: EuroHPC JU — Our Supercomputers (MareNostrum 5)
+    url: https://www.eurohpc-ju.europa.eu/supercomputers/our-supercomputers_en
+  - label: Barcelona Supercomputing Center — MareNostrum 5
+    url: https://www.bsc.es/marenostrum/marenostrum-5
+specs:
+  capacity_mw: 20
+  cost: ~€202M (initial system) + €129M AI Factory upgrade (2026)
+  key_metrics:
+    - label: Performance (Nov 2026 TOP500)
+      value: 215.40 PFLOP/s sustained · 314.00 PFLOP/s peak (ACC #18, GPP #68 TOP500; #60 Green500)
+    - label: Facility Power & PUE
+      value: 20 MW total facility power · 17 MW cooling capacity · PUE < 1.08
+    - label: Architecture & Storage
+      value: Intel Sapphire Rapids + NVIDIA Hopper (ACC) & NVIDIA Grace/GB200 (NGT) · 248 PB net + 402 PB tape
+milestones:
+  - date: '2023-12'
+    label: MareNostrum 5 inaugurated in BSC's purpose-built 20 MW data centre beside Torre Girona Chapel
+    status: completed
+  - date: '2026-03'
+    label: €129M BSC AI Factory upgrade contract signed with Fujitsu–Telefónica consortium
+    status: completed
+  - date: '2026-11'
+    label: MareNostrum 5 ACC ranked #18 globally on TOP500 as AI Factory partitions deploy
+    status: in-progress
+description: >-
+  <p><strong>MareNostrum 5</strong> is Spain's flagship EuroHPC pre-exascale supercomputer, housed in a purpose-built <strong>20 MW data centre</strong> (17 MW cooling, PUE below 1.08) next to the iconic Torre Girona Chapel at the Barcelona Supercomputing Center (BSC-CNS).</p>
+  <p>Combining general-purpose Intel Sapphire Rapids, NVIDIA Hopper accelerated, and NVIDIA Grace/GB200 next-generation partitions (215.40 PFLOP/s sustained, #18 globally on the November 2026 TOP500) with 248 PB of net disk/flash storage, the site executed a <strong>€129 million AI Factory upgrade</strong> in 2026 to anchor European LLM training, drug discovery, and Earth digital twin modelling.</p>
+tags:
+  - flagship
+  - supercomputer
+  - eurohpc
+  - ai-factory
+  - spain
+  - barcelona
+related:
+  - leonardo-bologna-technopole
+  - deucalion-macc-guimaraes

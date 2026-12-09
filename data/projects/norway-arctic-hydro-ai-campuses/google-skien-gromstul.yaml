@@ -1,0 +1,45 @@
+name: Google Skien (Gromstul) Hyperscale Data Centre
+slug: google-skien-gromstul
+programme: norway-arctic-hydro-ai-campuses
+country: norway
+type: hyperscale-dc
+status: operational
+location: Gromstul (Skien, Telemark), Norway
+contractor: Google LLC
+date: '2026-05-15'
+target_window: 2026–2028 (240 MW initial allocation commissioning; scalable expansion beyond)
+flagship: true
+rank: 3
+sources:
+  - label: Google Data Centers — Global Locations (Skien)
+    url: https://datacenters.google/
+specs:
+  capacity_mw: 240
+  cost: €600M+ initial phase investment
+  key_metrics:
+    - label: Grid Allocation
+      value: 240 MW initial Statnett power allocation (expandable toward 840 MW long-term site potential)
+    - label: Sustainability
+      value: 100% locally sourced carbon-free hydro energy with district heat-recovery architecture
+milestones:
+  - date: '2024-02'
+    label: Google approves €600M first phase of Skien (Gromstul) data centre in Telemark
+    status: completed
+  - date: '2026-05'
+    label: Initial commissioning commences on 240 MW clean-energy hyperscale & AI-ready campus
+    status: completed
+  - date: '2027–2028'
+    label: Ramp of initial 240 MW halls and waste-heat integration
+    status: in-progress
+description: >-
+  <p><strong>Google's Skien (Gromstul) campus</strong> in Telemark is Google's first Norwegian hyperscale data centre, commencing commissioning in 2026 backed by an initial <strong>240 MW</strong> clean-energy grid allocation and €600M+ first-phase construction investment.</p>
+  <p>Engineered for AI-capable cloud workloads with local heat-recovery provisions and room for multi-phase expansion well beyond the initial 240 MW block, Skien adds a major Nordic anchor alongside Google's Hamina (Finland) and Fredericia (Denmark) sites.</p>
+tags:
+  - flagship
+  - hyperscale-dc
+  - google
+  - norway
+related:
+  - coreweave-norway
+  - google-finland-hamina-north
+  - google-waltham-cross

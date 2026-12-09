@@ -1,0 +1,42 @@
+name: Microsoft Alsace AI Campus (Mulhouse / Petit-Landau)
+slug: microsoft-alsace-mulhouse
+programme: france-ai-nuclear-campuses
+country: france
+type: hyperscale-dc
+status: under-construction
+location: Petit-Landau & Hombourg (near Mulhouse, Grand Est), France
+contractor: Microsoft Corporation
+date: '2026-07-15'
+target_window: 2028–2029 (phased rollout under €4B Choose France investment)
+rank: 4
+sources:
+  - label: Microsoft France — Cloud & AI Infrastructure
+    url: https://www.microsoft.com/fr-fr/
+specs:
+  capacity_mw: 180
+  cost: €2B+ campus capex (anchor of Microsoft's €4B Choose France investment)
+  key_metrics:
+    - label: Scale & Energy
+      value: ~1,500 GWh/year projected electricity demand (~170–200 MW class) along Grand Canal d'Alsace
+    - label: Regional Link
+      value: Border Rhine-corridor site serving France, Switzerland, and southwest Germany
+milestones:
+  - date: '2024-05'
+    label: Microsoft unveils €4B Choose France AI & cloud package anchored by Alsace data centre campus
+    status: completed
+  - date: '2026-07'
+    label: Public inquiries and environmental reviews cleared for Petit-Landau / Hombourg buildout
+    status: completed
+  - date: '2028–2029'
+    label: Phased commissioning of Alsace hyperscale & AI halls
+    status: upcoming
+description: >-
+  <p>Anchoring Microsoft's €4 billion <em>Choose France</em> investment, the <strong>€2 billion+ Alsace AI campus</strong> spans Petit-Landau and Hombourg along the Grand Canal d'Alsace near Mulhouse, tapping Rhine-corridor low-carbon nuclear and hydro electricity.</p>
+  <p>Following public inquiries and environmental approvals completed through 2026, construction is advancing toward a phased <strong>2028–2029</strong> launch serving eastern France, Switzerland, and southwest Germany.</p>
+tags:
+  - hyperscale-dc
+  - microsoft
+  - france
+related:
+  - campus-ia-fouju-france
+  - microsoft-bedburg-bergheim

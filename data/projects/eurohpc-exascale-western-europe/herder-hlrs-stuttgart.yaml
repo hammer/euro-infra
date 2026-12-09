@@ -1,0 +1,42 @@
+name: HLRS Stuttgart — Herder Supercomputer
+slug: herder-hlrs-stuttgart
+programme: eurohpc-exascale-western-europe
+country: germany
+type: supercomputer
+status: under-construction
+location: Stuttgart (Baden-Württemberg), Germany
+contractor: Hewlett Packard Enterprise (HPE Cray GX5000) with AMD; hosted by HLRS (University of Stuttgart)
+date: '2025-11-17'
+target_window: Late 2027
+rank: 5
+sources:
+  - label: HLRS — High-Performance Computing Center Stuttgart
+    url: https://www.hlrs.de/
+specs:
+  capacity_mw: 10
+  key_metrics:
+    - label: Architecture & Chips
+      value: HPE Cray Supercomputing GX5000 · AMD EPYC "Venice" CPUs + AMD Instinct MI430X GPUs
+    - label: Role
+      value: Gauss Centre Tier-0 national HPC & HammerHAI EuroHPC AI Factory host
+milestones:
+  - date: '2025-11'
+    label: HLRS announces Herder supercomputer procurement on HPE Cray GX5000 with AMD Venice & MI430X
+    status: completed
+  - date: '2026'
+    label: HLRS Stuttgart data centre facility power and liquid-cooling infrastructure upgrades
+    status: in-progress
+  - date: '2027-12'
+    label: Target delivery and commissioning of Herder at University of Stuttgart
+    status: upcoming
+description: >-
+  <p><strong>Herder</strong> is the next-generation flagship supercomputer for the High-Performance Computing Center Stuttgart (<strong>HLRS</strong>), one of Germany's three national Gauss Centre Tier-0 supercomputing data centres and host of the HammerHAI EuroHPC AI Factory.</p>
+  <p>Announced in November 2025 on the <strong>HPE Cray Supercomputing GX5000</strong> platform powered by AMD EPYC "Venice" CPUs and AMD Instinct MI430X GPUs, Herder is scheduled for late-2027 delivery to serve automotive, aerospace, engineering simulation, and industrial generative AI workloads across Baden-Württemberg and Europe.</p>
+tags:
+  - supercomputer
+  - hpc
+  - ai-factory
+  - germany
+related:
+  - jupiter-exascale-fz-juelich
+  - blue-lion-lrz-garching

@@ -1,0 +1,47 @@
+name: Blackstone / QTS Calatorao Mega-Campus ("Project Rhodes")
+slug: blackstone-calatorao-rhodes
+programme: spain-aragon-castilla-hyperscale
+country: spain
+type: hyperscale-dc
+status: planned
+location: Calatorao (Zaragoza, Aragón), Spain
+contractor: Blackstone / QTS Data Centers
+date: '2026-02-15'
+target_window: 2027–2033 (300 MW initial phase scaling to 650–1,000 MW)
+flagship: true
+rank: 2
+sources:
+  - label: About Amazon / Aragón Regional Hyperscale Hub Reference
+    url: https://www.aboutamazon.eu/
+specs:
+  capacity_mw: 650
+  cost: Up to €13.5B total multi-phase buildout (€7.5B initial phase)
+  area_ha: 224
+  key_metrics:
+    - label: Power Trajectory
+      value: 300 MW initial power block scaling to 650–1,000 MW across 224-hectare Calatorao campus
+    - label: Regional Fast-Track
+      value: Granted Declaration of Regional Interest (DIGA) by Government of Aragón
+milestones:
+  - date: '2024-10'
+    label: Blackstone unveils €7.5B Project Rhodes hyperscale campus in Calatorao, Zaragoza
+    status: completed
+  - date: '2026-02'
+    label: Regional approvals advance expanded up-to-€13.5B multi-phase QTS campus roadmap
+    status: completed
+  - date: '2027–2033'
+    label: Phased buildout from 300 MW initial tranche toward 650–1,000 MW full scale
+    status: upcoming
+description: >-
+  <p>Managed by Blackstone subsidiary <strong>QTS Data Centers</strong> across a <strong>224-hectare</strong> site in <strong>Calatorao (Zaragoza)</strong>, <strong>Project Rhodes</strong> is one of Europe's largest planned hyperscale campuses—approved under Aragón's fast-track DIGA regime with an initial <strong>300 MW</strong> phase designed to scale toward <strong>650–1,000 MW</strong> and up to <strong>€13.5 billion</strong> in total investment.</p>
+tags:
+  - flagship
+  - hyperscale-dc
+  - blackstone
+  - qts
+  - spain
+  - aragon
+related:
+  - aws-aragon-spain
+  - microsoft-aragon-spain
+  - qts-blyth-cambois

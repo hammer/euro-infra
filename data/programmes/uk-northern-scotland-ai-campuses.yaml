@@ -1,0 +1,56 @@
+name: Northern England & Scotland Mega AI Campuses
+slug: uk-northern-scotland-ai-campuses
+url: https://www.nationalwealthfund.org.uk/
+country: uk
+region: uk-ireland
+sector: data-centers
+status: under-construction
+sponsor: Hyperscalers, Blackstone/QTS, CoreWeave/DataVita & UK National Wealth Fund
+operator: QTS (Blackstone), Amazon Web Services (prospective), CoreWeave / DataVita & Microsoft
+announced: '2024-04'
+construction_start: '2025-11'
+target_opening: 2026–2034 (DataVita/CoreWeave 2026–2029; QTS Blyth 2028–2033; Teesside 2029–2034)
+capacity_mw: 2300
+capacity_label: '2.3+ GW Planned · Blyth · Teesside · Scotland'
+budget:
+  amount: £12B+ (£10B QTS Blyth + £1.5B+ CoreWeave/DataVita Scotland + Skelton Grange & Teesside)
+  currency: GBP
+  price_base: Nominal disclosed project investment
+  date: '2026-09'
+  note: Includes Blackstone/QTS £10B Cambois (Blyth) campus, CoreWeave/DataVita £1.5B+ North Lanarkshire AI Growth Zone rollout (anchored by £300M debt facility with £202M National Wealth Fund guarantee), Microsoft Skelton Grange, and early-stage Teesside 1.4 GW grid site.
+map:
+  lon: -1.6
+  lat: 55.2
+  short_name: North UK & Scotland AI
+  subtitle: Blyth 720 MW · Teesside · Lanarkshire
+  accent: '#6d28d9'
+  label_side: top
+  illustration: hyperscale-dc
+  corridors:
+    - points:
+        - [-3.97, 55.86]
+        - [-1.52, 55.14]
+        - [-1.07, 54.61]
+        - [-1.47, 53.78]
+description: >-
+  <p>Northern England and Central Scotland are capturing Britain's largest brownfield AI mega-campuses, repurposing retired coal power stations and steelworks with heavy 400 kV transmission substations and proximity to North Sea offshore wind.</p>
+  <p>The buildout is led by Blackstone-owned <strong>QTS Cambois (Blyth)</strong> in Northumberland (£10B, <strong>720 MW</strong>, planning approved late 2025), <strong>CoreWeave &amp; DataVita's North Lanarkshire AI Growth Zone</strong> in Scotland (£1.5B+ rollout backed by a £300M financing with £202M UK National Wealth Fund guarantee in August 2026), <strong>Microsoft's Skelton Grange</strong> campus on a former Leeds power station, and the massive <strong>Teesworks / Redcar Steelworks</strong> AI mega-site targeting 1.4 GW of grid access by 2029 (with AWS emerging as leading prospective anchor).</p>
+news:
+  - title: CoreWeave & DataVita Close £300M Debt Facility Backed by £202M UK National Wealth Fund Guarantee in Scotland
+    url: https://www.datavita.co.uk/
+    source: DataVita / National Wealth Fund
+    date: '2026-08-14'
+  - title: Blackstone / QTS Secures Full Planning Approval for £10B, 720 MW Cambois AI Data Centre Campus in Blyth
+    url: https://www.nationalwealthfund.org.uk/
+    source: Northumberland / UK Infrastructure Tracker
+    date: '2025-11-28'
+tags:
+  - data-centers
+  - hyperscale
+  - ai-compute
+  - coreweave
+  - qts
+  - microsoft
+  - aws
+  - uk
+  - scotland

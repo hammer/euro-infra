@@ -1,0 +1,58 @@
+name: UK London, Hertfordshire & South Wales AI & Hyperscale Campuses
+slug: uk-london-south-ai-campuses
+url: https://epoch.ai/data/ai-data-centers/directory/google-waltham-cross
+country: uk
+region: uk-ireland
+sector: data-centers
+status: partial-operation
+sponsor: Hyperscalers, Neoclouds & UK AI Growth Zone Framework
+operator: Google, Equinix, Vantage Data Centers, Nebius, CoreWeave & Nscale
+announced: '2024-01'
+construction_start: '2024-01'
+target_opening: 2025–2030 (Google Waltham Cross & CoreWeave Crawley live; Equinix South Mimms & South Wales 2026–2030)
+capacity_mw: 540
+capacity_label: '540+ MW IT · London–Wales AI Corridor'
+budget:
+  amount: £10B+ ($3.3B Google Waltham Cross + £3.9B Equinix South Mimms + Vantage/Nebius & CoreWeave UK)
+  currency: GBP
+  price_base: Nominal disclosed & Epoch AI estimated capex
+  date: '2026-11'
+  note: Aggregates Epoch AI's $3.3B capital estimate for Google Waltham Cross, Equinix's £3.9B South Mimms (formerly DC01UK) campus investment, Vantage/Nebius South Wales AI Growth Zone, and CoreWeave UK buildouts; excludes Microsoft's exited Nscale Loughton lease.
+map:
+  lon: -0.4
+  lat: 51.6
+  short_name: UK London & Wales AI
+  subtitle: Waltham Cross · Equinix 250 MW · Cardiff
+  accent: '#6d28d9'
+  label_side: left
+  illustration: ai-campus
+  corridors:
+    - points:
+        - [-3.05, 51.58]
+        - [-0.20, 51.70]
+        - [-0.18, 51.12]
+description: >-
+  <p>Southern Britain remains Europe's largest commercial data centre market, anchored by the London–Hertfordshire M25 belt and a rapidly growing westward overflow into the <strong>South Wales AI Growth Zone</strong> as London substation queues stretch past 2030.</p>
+  <p>Flagship deployments include <strong>Google Waltham Cross</strong> in Cheshunt (tracked by Epoch AI at <strong>88 MW IT power</strong>, 124k H100-equivalents, and $3.3B estimated capex running TPU v6e for Google DeepMind), <strong>Equinix's £3.9B Hertfordshire Campus</strong> (formerly DC01UK at South Mimms, delivering 250+ MW compute / 400 MVA by 2030), <strong>Vantage Cardiff (148 MW) &amp; Nebius's South Wales AI partnership</strong>, and <strong>CoreWeave's UK Crawley/London</strong> GPU clusters. Highlighting the region's grid bottleneck, Microsoft withdrew from a planned 50–90 MW Nscale deployment in Loughton, Essex after grid energization slipped into the 2030s.</p>
+news:
+  - title: Epoch AI Tracks Google Waltham Cross Operational at 88 MW IT Power & 124k H100-Equivalents
+    url: https://epoch.ai/data/ai-data-centers/directory/google-waltham-cross
+    source: Epoch AI
+    date: '2026-09-03'
+  - title: Vantage Data Centers and Nebius Partner to Scale AI Infrastructure in South Wales AI Growth Zone
+    url: https://nebius.com/
+    source: Nebius / Vantage Data Centers
+    date: '2026-08-18'
+  - title: Equinix Acquires DC01UK South Mimms Site for £3.9B, 250+ MW Hertfordshire Sovereign AI Campus
+    url: https://www.equinix.com/
+    source: Equinix
+    date: '2025-11-20'
+tags:
+  - data-centers
+  - ai-compute
+  - epoch-ai
+  - google
+  - equinix
+  - nebius
+  - coreweave
+  - uk

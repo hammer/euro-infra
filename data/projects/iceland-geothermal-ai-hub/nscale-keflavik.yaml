@@ -1,0 +1,52 @@
+name: Nscale Keflavik AI Data Centre (Reykjanesbær)
+slug: nscale-keflavik
+programme: iceland-geothermal-ai-hub
+country: iceland
+type: ai-data-center
+status: operational
+location: Reykjanesbær / Keflavík (Suðurnes), Iceland
+contractor: Nscale (hosted at Verne Keflavík campus)
+date: '2026-09-22'
+target_window: Operational (5 MW live -> 10 MW projected Q4 2026 in Epoch AI; 15 MW Blackwell setup)
+flagship: true
+rank: 1
+sources:
+  - label: Epoch AI — Nscale Keflavik Data Center Profile
+    url: https://epoch.ai/data/ai-data-centers/directory/nscale-keflavik
+  - label: Nscale — Official Portal
+    url: https://www.nscale.com/
+  - label: Verne — Keflavík Sustainable Campus
+    url: https://www.verne.co/
+specs:
+  capacity_mw: 10
+  cost: $0.2B current -> $0.4B projected Q4 2026 (Epoch AI total capital cost incl. compute)
+  key_metrics:
+    - label: Epoch AI Compute (H100e)
+      value: 6k H100e live -> 12k H100-equivalents projected Q4 2026
+    - label: IT Power
+      value: 5 MW live -> 10 MW projected Q4 2026 (Epoch AI; within 15 MW NVIDIA Blackwell setup at Verne)
+    - label: Chip Owner & Hardware
+      value: Nscale (owned) · NVIDIA B300 / Blackwell liquid-cooled GPU clusters
+    - label: Power Source
+      value: 100% Icelandic geothermal & hydroelectric renewable baseload power
+milestones:
+  - date: '2025-11'
+    label: Nscale deploys initial liquid-cooled NVIDIA GPU cluster on Verne's Keflavík campus
+    status: completed
+  - date: '2026-09'
+    label: Epoch AI tracks 5 MW operational IT power (6k H100e) scaling to 10 MW / 12k H100e in Q4 2026
+    status: in-progress
+description: >-
+  <p><strong>Nscale Keflavík</strong> in Reykjanesbær, Iceland is tracked in <strong>Epoch AI's AI data centre directory</strong> as an operational liquid-cooled neocloud cluster owned by British/European AI infrastructure provider <strong>Nscale</strong>, running on 100% geothermal and hydroelectric power at Verne's former NATO Keflavík campus.</p>
+  <p>Epoch AI tracks <strong>5 MW of operational IT power</strong> (6k H100e, $0.2B est.) scaling to <strong>10 MW of IT power</strong> and <strong>12k H100-equivalents</strong> ($0.4B est.) in Q4 2026 using next-generation NVIDIA B300/Blackwell accelerators.</p>
+tags:
+  - flagship
+  - epoch-ai
+  - ai-data-center
+  - neocloud
+  - nscale
+  - iceland
+related:
+  - verne-global-keflavik
+  - microsoft-narvik-norway
+  - start-campus-sines

@@ -1,0 +1,55 @@
+name: Sweden AI Factories & Hyperscale Campuses
+slug: sweden-ai-hyperscale-campuses
+url: https://epoch.ai/data/ai-data-centers/directory/ecodatacenter-2
+country: sweden
+region: nordics
+sector: data-centers
+status: partial-operation
+sponsor: Global Hyperscalers, Brookfield Infrastructure & European AI Labs
+operator: EcoDataCenter (Mistral AI / CoreWeave), Brookfield, Microsoft & Meta
+announced: '2023-06'
+construction_start: '2024-09'
+target_opening: 2026–2033 (EcoDataCenter 2 Borlänge Q2 2028; Brookfield Strängnäs 750 MW 2027–2033)
+capacity_mw: 1200
+capacity_label: '1.2+ GW · Mistral AI · Brookfield 750 MW'
+budget:
+  amount: €12B+ (€9B Brookfield Strängnäs + $1.8B EcoDataCenter 2 Mistral + Microsoft & Meta)
+  currency: EUR
+  price_base: Nominal disclosed & Epoch AI estimated capex
+  date: '2026-10'
+  note: Includes Brookfield's expanded 750 MW (~€9B / SEK 95B) Strängnäs AI campus, Epoch AI's $1.8B estimate for Mistral AI's EcoDataCenter 2 in Borlänge, EcoDataCenter's 80 MW Falun hub, Microsoft Sweden Central, and Meta Luleå.
+map:
+  lon: 15.8
+  lat: 60.2
+  short_name: Sweden AI Campuses
+  subtitle: EcoDC 2 Mistral · Brookfield 750 MW
+  accent: '#6d28d9'
+  label_side: top
+  illustration: ai-campus
+  corridors:
+    - points:
+        - [15.43, 60.48]
+        - [17.03, 59.38]
+        - [17.14, 60.67]
+description: >-
+  <p>Sweden pairs fossil-free hydro, nuclear, and wind electricity with deep industrial brownfield sites—including retired paper mills in Dalarna—to attract Europe's largest sovereign AI and hyperscale builds.</p>
+  <p>Tracked in <strong>Epoch AI's directory</strong>, <strong>EcoDataCenter 2</strong> in Borlänge (on the former Kvarnsveden paper mill) is under construction for <strong>Mistral AI</strong>, projected at <strong>48 MW IT power</strong>, 139k H100e, and $1.8B estimated capital cost by Q2 2028, complementing EcoDataCenter's 80 MW low-carbon timber campus in nearby Falun. South of Dalarna, <strong>Brookfield Asset Management</strong> expanded its Strängnäs sovereign AI data centre blueprint from 300 MW to <strong>750 MW</strong> (~€9B), joining established hyperscale hubs at <strong>Microsoft Sweden Central</strong> (Gävle, Sandviken, Staffanstorp) and <strong>Meta Luleå</strong>.</p>
+news:
+  - title: Epoch AI Tracks Mistral AI's EcoDataCenter 2 in Borlänge Scaling to 48 MW & 139k H100e by Q2 2028
+    url: https://epoch.ai/data/ai-data-centers/directory/ecodatacenter-2
+    source: Epoch AI
+    date: '2026-09-22'
+  - title: Brookfield Expands Strängnäs Sovereign AI Data Centre Campus Target From 300 MW to 750 MW
+    url: https://www.brookfield.com/
+    source: Brookfield Asset Management
+    date: '2026-06-10'
+tags:
+  - data-centers
+  - epoch-ai
+  - ai-compute
+  - sweden
+  - mistral
+  - brookfield
+  - ecodatacenter
+  - microsoft
+  - meta

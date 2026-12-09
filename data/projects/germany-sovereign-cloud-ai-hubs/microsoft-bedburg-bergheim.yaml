@@ -1,0 +1,43 @@
+name: Microsoft Rhenish Mining Area (Bedburg & Bergheim) AI Cluster
+slug: microsoft-bedburg-bergheim
+programme: germany-sovereign-cloud-ai-hubs
+country: germany
+type: hyperscale-dc
+status: under-construction
+location: Bedburg, Bergheim, Elsdorf & Grevenbroich (North Rhine-Westphalia), Germany
+contractor: Microsoft Corporation
+date: '2026-06-15'
+target_window: 2026–2029 (€3.2B–€4B+ Germany AI & cloud capacity doubling)
+rank: 4
+sources:
+  - label: Microsoft Germany — Cloud & AI Infrastructure
+    url: https://www.microsoft.com/de-de/
+specs:
+  capacity_mw: 150
+  cost: €3.2B initial -> €4B+ expanded German AI & cloud infrastructure commitment
+  key_metrics:
+    - label: Regional Transformation
+      value: Multi-site cluster across Bedburg, Bergheim, Elsdorf & Grevenbroich in former lignite coal region
+    - label: Grid Synergy
+      value: Reuses existing high-voltage RWE transmission substations of the Rheinisches Revier
+milestones:
+  - date: '2024-02'
+    label: Microsoft commits €3.2B to double German AI & cloud data centre capacity in NRW and Rhine-Main
+    status: completed
+  - date: '2026-06'
+    label: Expanded €4B+ regional buildout progressing across Bedburg and Bergheim sites
+    status: in-progress
+  - date: '2027–2029'
+    label: Phased commissioning of Rhenish AI & Azure cloud campuses
+    status: upcoming
+description: >-
+  <p>Spearheading Germany's structural transition out of lignite mining in North Rhine-Westphalia's <em>Rheinisches Revier</em>, <strong>Microsoft</strong> is developing a multi-site hyperscale and AI cluster across <strong>Bedburg, Bergheim, Elsdorf, and Grevenbroich</strong> backed by an expanded <strong>€3.2B–€4B+</strong> German investment commitment.</p>
+  <p>Sited directly beside legacy RWE high-voltage substations (and only kilometres from Forschungszentrum Jülich's JUPITER exascale supercomputer), the cluster doubles Microsoft's German AI compute footprint through 2026–2029.</p>
+tags:
+  - hyperscale-dc
+  - microsoft
+  - germany
+related:
+  - jupiter-exascale-fz-juelich
+  - google-dietzenbach-hanau
+  - microsoft-alsace-mulhouse

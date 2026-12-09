@@ -1,0 +1,46 @@
+name: CoreWeave UK — Crawley & Greater London AI Clusters
+slug: coreweave-uk-crawley
+programme: uk-london-south-ai-campuses
+country: uk
+type: ai-data-center
+status: operational
+location: Crawley (West Sussex) & Greater London, United Kingdom
+contractor: CoreWeave & Digital Realty
+date: '2026-06-15'
+target_window: Operational (2025–2026; expanding within £2.5B+ UK investment)
+rank: 4
+sources:
+  - label: CoreWeave — Official Portal
+    url: https://www.coreweave.com/
+  - label: Digital Realty — Official Portal
+    url: https://www.digitalrealty.com/
+specs:
+  capacity_mw: 30
+  cost: Part of £2.5B+ CoreWeave UK AI infrastructure investment
+  key_metrics:
+    - label: Architecture & Chips
+      value: NVIDIA H200 & Blackwell GPU clusters (liquid-cooled AI cloud)
+    - label: Facility Partner
+      value: Digital Realty Crawley (West Sussex) & London Docklands availability footprint
+milestones:
+  - date: '2024-05'
+    label: CoreWeave opens European headquarters in London and commits initial £1B+ UK expansion
+    status: completed
+  - date: '2025-05'
+    label: Crawley AI data centre (with Digital Realty) enters service with NVIDIA H200 clusters
+    status: completed
+  - date: '2026-08'
+    label: UK expansion extends northward via £1.5B+ DataVita Scotland partnership
+    status: in-progress
+description: >-
+  <p><strong>CoreWeave's Crawley and Greater London AI clusters</strong>—anchored by its landmark Digital Realty deployment in Crawley, West Sussex—established the US GPU neocloud's premier British footprint serving UK AI labs and enterprise workloads with NVIDIA H200 and next-generation Blackwell infrastructure.</p>
+  <p>With tens of megawatts of dense GPU load live in southern England, CoreWeave has complemented its London-area inference footprint with larger training-oriented renewable capacity in Scotland (DataVita North Lanarkshire) and Norway (Øvrebø).</p>
+tags:
+  - ai-data-center
+  - neocloud
+  - coreweave
+  - uk
+related:
+  - coreweave-datavita-scotland
+  - coreweave-norway
+  - google-waltham-cross

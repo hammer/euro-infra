@@ -1,0 +1,60 @@
+name: Norway Hydropower & Arctic AI Data Centre Campuses
+slug: norway-arctic-hydro-ai-campuses
+url: https://epoch.ai/data/ai-data-centers/directory/microsoft-narvik-norway
+country: norway
+region: nordics
+sector: data-centers
+status: partial-operation
+sponsor: Global Hyperscalers & GPU Neoclouds
+operator: Nscale / Aker, CoreWeave / Bulk Infrastructure, Google & Green Mountain (TikTok)
+announced: '2023-03'
+construction_start: '2024-02'
+target_opening: 2025–2028 (CoreWeave Øvrebø, Google Skien & Hamar active; Narvik 92 MW Q4 2026)
+capacity_mw: 524
+capacity_label: '524+ MW IT · 100% Hydropower'
+budget:
+  amount: €6B+ ($3.5B Narvik + $1.6B CoreWeave Øvrebø + €600M+ Google Skien + Hamar 150 MW)
+  currency: EUR
+  price_base: Nominal disclosed & Epoch AI estimated capex
+  date: '2026-10'
+  note: Combines Epoch AI capital estimates (including compute) for Microsoft/Nscale Narvik ($3.5B) and CoreWeave Norway ($1.6B) with Google's Skien (Gromstul) 240 MW initial campus and Green Mountain's 150 MW OSL-Hamar TikTok hub.
+map:
+  lon: 8.2
+  lat: 59.5
+  short_name: Norway Hydro AI Hubs
+  subtitle: Narvik · Øvrebø · Skien 240 MW · Hamar
+  accent: '#6d28d9'
+  label_side: left
+  illustration: ai-campus
+  corridors:
+    - points:
+        - [7.78, 58.30]
+        - [9.61, 59.21]
+        - [11.07, 60.79]
+        - [14.50, 63.80]
+description: >-
+  <p>Norway has emerged as one of Europe's premier destinations for frontier AI training clusters thanks to near-100% dispatchable hydroelectric power, cool Nordic ambient air, and deep industrial transmission capacity from Agder in the south to Narvik inside the Arctic Circle.</p>
+  <p>Two flagship Norwegian sites feature in <strong>Epoch AI's global AI data centre directory</strong>: <strong>CoreWeave Norway</strong> at Bulk Infrastructure's N01 campus in Øvrebø, Agder (operational at <strong>42 MW IT power</strong>, 51k H100e, $1.6B est., NVIDIA B200, likely used by OpenAI) and <strong>Microsoft Narvik Norway</strong> in Bjerkvik, Nordland (under construction by Nscale/Aker, projected by Epoch AI at <strong>92 MW IT power</strong> and 265k H100e for Q4 2026 at $3.5B est.).</p>
+  <p>Alongside the Epoch AI neocloud clusters, <strong>Google's Skien (Gromstul)</strong> campus in Telemark is commissioning its initial <strong>240 MW</strong> allocation, and <strong>Green Mountain's OSL-Hamar</strong> campus scales to <strong>150 MW</strong> for TikTok's Project Clover European data localization.</p>
+news:
+  - title: Epoch AI Projects Microsoft / Nscale Narvik Norway Campus Reaching 92 MW IT Power & 265k H100e in Q4 2026
+    url: https://epoch.ai/data/ai-data-centers/directory/microsoft-narvik-norway
+    source: Epoch AI
+    date: '2026-08-24'
+  - title: Epoch AI Tracks CoreWeave Norway Operational at 42 MW IT Power & 51k H100-Equivalents in Agder
+    url: https://epoch.ai/data/ai-data-centers/directory/coreweave-norway
+    source: Epoch AI
+    date: '2026-08-12'
+  - title: Google Commences Commissioning of 240 MW Clean-Energy Data Centre Campus in Skien, Telemark
+    url: https://datacenters.google/
+    source: Google Data Centers
+    date: '2026-05-15'
+tags:
+  - data-centers
+  - epoch-ai
+  - ai-compute
+  - norway
+  - coreweave
+  - nscale
+  - microsoft
+  - google

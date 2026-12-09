@@ -1,0 +1,44 @@
+name: LRZ Garching — Blue Lion Supercomputer
+slug: blue-lion-lrz-garching
+programme: eurohpc-exascale-western-europe
+country: germany
+type: supercomputer
+status: under-construction
+location: Garching bei München (Bavaria), Germany
+contractor: Hewlett Packard Enterprise (HPE) with NVIDIA; hosted by Leibniz Supercomputing Centre (LRZ)
+date: '2026-06-15'
+target_window: 2027 (initial operation)
+rank: 4
+sources:
+  - label: Leibniz Supercomputing Centre (LRZ) — Official Portal
+    url: https://www.lrz.de/en/
+specs:
+  capacity_mw: 12
+  key_metrics:
+    - label: Performance Target
+      value: ~30× compute performance of predecessor SuperMUC-NG
+    - label: Architecture & Chips
+      value: HPE next-generation Cray platform · NVIDIA Vera Rubin architecture
+    - label: Cooling System
+      value: 100% direct warm-water liquid cooling with campus waste-heat reuse
+milestones:
+  - date: '2025-06'
+    label: LRZ awards Blue Lion supercomputer contract to HPE featuring NVIDIA Vera Rubin architecture
+    status: completed
+  - date: '2026'
+    label: Data centre electrical, warm-water cooling, and hall preparation at Garching campus
+    status: in-progress
+  - date: '2027'
+    label: Delivery, commissioning, and production entry within Germany's Gauss Centre for Supercomputing
+    status: upcoming
+description: >-
+  <p><strong>Blue Lion</strong> is the next-generation national flagship supercomputer under development at the Leibniz Supercomputing Centre (<strong>LRZ</strong>) in Garching near Munich, designed to succeed SuperMUC-NG with roughly 30 times greater performance for converged scientific simulation and frontier AI.</p>
+  <p>Contracted to Hewlett Packard Enterprise and utilizing NVIDIA's next-generation <strong>Vera Rubin</strong> architecture with 100% direct warm-water liquid cooling, Blue Lion upgrades one of Germany's three Gauss Centre for Supercomputing (GCS) Tier-0 data centres for 2027 delivery.</p>
+tags:
+  - supercomputer
+  - hpc
+  - germany
+  - munich
+related:
+  - jupiter-exascale-fz-juelich
+  - herder-hlrs-stuttgart

@@ -1,0 +1,60 @@
+name: Start Campus Sines Data Campus (SIN01–SIN06 — Nscale / Microsoft)
+slug: start-campus-sines
+programme: portugal-atlantic-ai-hub
+country: portugal
+type: ai-data-center
+status: operational
+location: Sines (Setúbal District, Alentejo Coast), Portugal
+contractor: Start Campus (Davidson Kempner & Pioneer Point) · AI chips owned by Nscale & used by Microsoft
+date: '2026-07-31'
+target_window: Operational (33 MW live -> 233 MW Epoch AI Q3 2027; 1.2 GW full masterplan 2025–2031)
+flagship: true
+rank: 1
+sources:
+  - label: Epoch AI — Start Campus Sines Data Center Profile
+    url: https://epoch.ai/data/ai-data-centers/directory/start-campus-sines-data-campus
+  - label: Start Campus — Sines 1.2 GW Campus Portal
+    url: https://www.startcampus.pt/
+  - label: Nscale — Official Portal
+    url: https://www.nscale.com/
+specs:
+  capacity_mw: 233
+  cost: $1.3B current -> $8.8B projected Q3 2027 (Epoch AI incl. compute) · €8.5B total 1.2 GW campus masterplan
+  key_metrics:
+    - label: Epoch AI Compute (H100e)
+      value: 32k H100e live -> 541k H100-equivalents projected Q3 2027 (largest in Europe)
+    - label: IT Power Trajectory
+      value: 33 MW IT power live -> 233 MW projected Q3 2027 (within 1.2 GW six-building SIN01–SIN06 masterplan)
+    - label: Chip Owner & User
+      value: Nscale (owned) · Microsoft (user) · Estimated NVIDIA B300 chips
+    - label: Cooling & Grid Advantage
+      value: Reuses retired Sines coal power station ocean-seawater cooling & 400 kV REN substation + subsea cable gateway
+milestones:
+  - date: '2024-11'
+    label: First building SIN01 enters commercial service at Sines Atlantic gateway
+    status: completed
+  - date: '2026-07'
+    label: Epoch AI verifies 33 MW live IT power (32k H100e) for Nscale/Microsoft & projects 233 MW / 541k H100e by Q3 2027
+    status: in-progress
+  - date: '2027-09'
+    label: Projected Q3 2027 energization of 233 MW IT block ($8.8B est. total capital cost)
+    status: upcoming
+  - date: '2028–2031'
+    label: Subsequent SIN03–SIN06 phases scaling campus toward 1.2 GW masterplan
+    status: upcoming
+description: >-
+  <p><strong>Start Campus Sines</strong> on Portugal's Atlantic coast is Europe's single largest projected near-term AI compute expansion in <strong>Epoch AI's tracker</strong>, repurposing the ocean-seawater cooling intakes and 400 kV transmission hub of the retired Sines coal power plant right beside major transatlantic, Latin American, and African subsea fibre landings.</p>
+  <p>Epoch AI tracks <strong>33 MW of operational IT power</strong> (32k H100e, $1.3B est.) operated by neocloud <strong>Nscale</strong> for <strong>Microsoft</strong>, projecting a massive surge to <strong>233 MW of IT power</strong> and <strong>541k H100-equivalents</strong> ($8.8B est. capital cost) by <strong>Q3 2027</strong> on NVIDIA B300 chips—inside Start Campus's broader <strong>1.2 GW (€8.5B)</strong> six-building masterplan.</p>
+tags:
+  - flagship
+  - epoch-ai
+  - ai-data-center
+  - neocloud
+  - nscale
+  - microsoft
+  - portugal
+related:
+  - merlin-edged-lisbon
+  - microsoft-narvik-norway
+  - nscale-keflavik
+  - deucalion-macc-guimaraes

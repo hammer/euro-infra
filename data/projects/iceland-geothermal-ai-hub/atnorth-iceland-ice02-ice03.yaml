@@ -1,0 +1,38 @@
+name: atNorth Iceland — ICE02 (Keflavík) & ICE03 (Akureyri) Expansions
+slug: atnorth-iceland-ice02-ice03
+programme: iceland-geothermal-ai-hub
+country: iceland
+type: ai-data-center
+status: under-construction
+location: Keflavík (ICE02) & Akureyri (ICE03), Iceland
+contractor: atNorth (backed by CPP Investments & Equinix)
+date: '2026-05-12'
+target_window: 2026–2028 (+35 MW ICE02 & +16 MW ICE03 expansions)
+rank: 3
+sources:
+  - label: atNorth — Iceland Data Centres (ICE02 & ICE03)
+    url: https://www.atnorth.com/
+specs:
+  capacity_mw: 51
+  key_metrics:
+    - label: Expansion Capacity
+      value: +35 MW added at ICE02 (Keflavík) + 16 MW added at ICE03 (Akureyri) = 51 MW new AI load
+    - label: Cooling & Power
+      value: Direct liquid cooling · 100% geothermal & hydro baseload · Sub-1.2 PUE
+milestones:
+  - date: '2025-10'
+    label: ICE03 Akureyri enters production in northern Iceland alongside ICE02 Keflavík buildout
+    status: completed
+  - date: '2026-05'
+    label: atNorth advances +35 MW ICE02 and +16 MW ICE03 AI capacity expansions
+    status: in-progress
+description: >-
+  <p>Nordic AI infrastructure operator <strong>atNorth</strong> is scaling its Icelandic footprint by an additional <strong>35 MW at ICE02 (Keflavík)</strong> and <strong>16 MW at ICE03 (Akureyri)</strong>—delivering 51 MW of high-density liquid-cooled renewable capacity tailored for AI training and sovereign HPC tenants across 2026–2028.</p>
+tags:
+  - ai-data-center
+  - atnorth
+  - iceland
+related:
+  - verne-global-keflavik
+  - atnorth-kouvola-finland
+  - coreweave-copenhagen-den01

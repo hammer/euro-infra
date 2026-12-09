@@ -1,0 +1,48 @@
+name: Equinix Hertfordshire Campus (formerly DC01UK, South Mimms)
+slug: equinix-dc01uk-south-mimms
+programme: uk-london-south-ai-campuses
+country: uk
+type: hyperscale-dc
+status: planned
+location: South Mimms (Hertfordshire, M25 Corridor), United Kingdom
+contractor: Equinix (acquired DC01UK site late 2025)
+date: '2025-11-20'
+target_window: 2028–2030 (initial completion phases by 2030)
+flagship: true
+rank: 2
+sources:
+  - label: Equinix — Official Portal
+    url: https://www.equinix.com/
+specs:
+  capacity_mw: 250
+  cost: £3.9B total investment
+  area_ha: 34.4
+  key_metrics:
+    - label: Power & Grid Access
+      value: 250+ MW compute capacity · 400 MVA apparent power via Elstree substation
+    - label: Site Footprint
+      value: 85-acre (34.4 ha) grey-belt site adjacent to M25/A1(M) South Mimms interchange
+    - label: Role
+      value: Flagship London-area hyperscale & UK sovereign AI campus
+milestones:
+  - date: '2025-01'
+    label: Hertsmere Borough Council approves outline planning permission for DC01UK campus
+    status: completed
+  - date: '2025-11'
+    label: Equinix acquires the 85-acre South Mimms site with a £3.9B investment commitment
+    status: completed
+  - date: '2030'
+    label: Target delivery of initial 250+ MW compute phases via Elstree 400 MVA grid connection
+    status: upcoming
+description: >-
+  <p>Originally permitted by Hertsmere Borough Council in January 2025 as <strong>DC01UK</strong> and acquired by <strong>Equinix</strong> in late 2025 under a <strong>£3.9 billion investment commitment</strong>, the 85-acre South Mimms campus in Hertfordshire is one of Europe's largest planned metropolitan hyperscale and AI data centre hubs.</p>
+  <p>Secured with <strong>400 MVA</strong> of grid capacity from the nearby Elstree substation to deliver <strong>250+ MW of critical IT compute</strong> by 2030, the campus anchors Greater London's north-orbital AI corridor directly west of Google's Waltham Cross facility.</p>
+tags:
+  - flagship
+  - hyperscale-dc
+  - equinix
+  - uk
+  - london
+related:
+  - google-waltham-cross
+  - qts-blyth-cambois

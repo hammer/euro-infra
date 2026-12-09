@@ -1,0 +1,56 @@
+name: FZ Jülich — JUPITER Exascale Supercomputer & AI Factory
+slug: jupiter-exascale-fz-juelich
+programme: eurohpc-exascale-western-europe
+country: germany
+type: supercomputer
+status: operational
+location: Jülich (North Rhine-Westphalia), Germany
+contractor: Eviden (Atos Group) & ParTec with NVIDIA & SiPearl; hosted by Jülich Supercomputing Centre (JSC)
+date: '2026-11-18'
+target_window: Operational (2025–2026; #5 TOP500 Nov 2026)
+flagship: true
+rank: 2
+sources:
+  - label: EuroHPC JU — Our Supercomputers (JUPITER)
+    url: https://www.eurohpc-ju.europa.eu/supercomputers/our-supercomputers_en
+  - label: Forschungszentrum Jülich — JUPITER Exascale Portal
+    url: https://www.fz-juelich.de/en/jsc/jupiter
+specs:
+  capacity_mw: 17
+  cost: ~€500M (EuroHPC JU & German Federal/NRW co-funding)
+  key_metrics:
+    - label: Performance (Nov 2026 TOP500)
+      value: 1 ExaFLOP/s sustained · 1,226.28 PFLOP/s peak (#5 globally; #16 Green500)
+    - label: Architecture & Chips
+      value: Eviden BullSequana XH3000 · NVIDIA GH200 Booster Module + SiPearl Rhea1 ARM Cluster Module
+    - label: Power & Cooling
+      value: ~11 MW average / 17 MW peak · Warm-water direct liquid cooling in modular data centre
+    - label: Storage
+      value: 20 PB ultra-fast flash partition + scalable parallel storage
+milestones:
+  - date: '2023-10'
+    label: EuroHPC JU procurement contract awarded to Eviden–ParTec consortium
+    status: completed
+  - date: '2024-09'
+    label: Modular JUPITER Data Centre containers erected at Forschungszentrum Jülich campus
+    status: completed
+  - date: '2025-11'
+    label: JUPITER Booster reaches exascale threshold and enters production as Europe's first exascale system
+    status: completed
+  - date: '2026-11'
+    label: Ranked #5 globally on TOP500 and #16 on Green500 while anchoring JUPITER AI Factory
+    status: completed
+description: >-
+  <p><strong>JUPITER</strong> (Joint Undertaking Pioneer for Innovative and Transformative Exascale Research) at Forschungszentrum Jülich is Europe's first operational exascale supercomputer, housed in a purpose-built modular direct-liquid-cooled data centre drawing ~11 MW average and up to 17 MW at peak load.</p>
+  <p>Built by Eviden and ParTec on the BullSequana XH3000 platform, JUPITER pairs a massive NVIDIA-accelerated Booster Module (delivering 1 ExaFLOP/s sustained and 1,226.28 PFLOP/s peak, #5 globally on the November 2026 TOP500) with a general-purpose Cluster Module powered by European <strong>SiPearl Rhea1</strong> ARM processors, serving both extreme-scale climate/medical digital twins and the <strong>JUPITER AI Factory</strong>.</p>
+tags:
+  - flagship
+  - supercomputer
+  - exascale
+  - eurohpc
+  - ai-factory
+  - germany
+related:
+  - alice-recoque-cea-tgcc
+  - blue-lion-lrz-garching
+  - herder-hlrs-stuttgart

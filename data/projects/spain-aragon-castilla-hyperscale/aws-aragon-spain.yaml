@@ -1,0 +1,53 @@
+name: AWS Aragón Mega-Region (Zaragoza, Huesca & Teruel)
+slug: aws-aragon-spain
+programme: spain-aragon-castilla-hyperscale
+country: spain
+type: hyperscale-dc
+status: under-construction
+location: Villanueva de Gállego, El Burgo de Ebro, Huesca & La Puebla de Híjar (Aragón), Spain
+contractor: Amazon Web Services (AWS)
+date: '2026-03-18'
+target_window: 2026–2035 (€33.7B expanded multi-GW investment through 2035)
+flagship: true
+rank: 1
+sources:
+  - label: Amazon News — AWS European Cloud & Spain Announcements
+    url: https://www.aboutamazon.com/news/aws
+  - label: About Amazon Europe — Spain Infrastructure
+    url: https://www.aboutamazon.eu/
+specs:
+  capacity_mw: 1200
+  cost: €33.7B total planned Spanish investment through 2035 (expanded March 2026 from €15.7B)
+  key_metrics:
+    - label: Regional Footprint
+      value: Multi-campus availability zones spanning Zaragoza, Huesca & new Teruel (La Puebla de Híjar) sites
+    - label: Industrial Ecosystem
+      value: Includes European server-assembly, manufacturing & hardware-recycling facilities in Aragón
+    - label: Power & Scale
+      value: Multi-gigawatt renewable solar/wind PPA portfolio anchoring AWS's largest continental EU zone
+milestones:
+  - date: '2022-11'
+    label: Initial AWS Europe (Spain) cloud region opens across Zaragoza and Huesca
+    status: completed
+  - date: '2024-05'
+    label: AWS announces €15.7B Aragón expansion plan across existing sites
+    status: completed
+  - date: '2026-03'
+    label: AWS more than doubles long-term Spanish commitment to €33.7B through 2035, adding Teruel & server assembly
+    status: completed
+  - date: '2026–2035'
+    label: Continuous multi-campus construction and energization across Zaragoza, Huesca, and Teruel
+    status: in-progress
+description: >-
+  <p>In March 2026, <strong>Amazon Web Services (AWS)</strong> expanded its long-term Spanish commitment to an unprecedented <strong>€33.7 billion through 2035</strong> (more than doubling its 2024 €15.7B plan), turning <strong>Aragón</strong> into continental Europe's largest single hyperscale and AI infrastructure cluster.</p>
+  <p>Spanning campuses in Villanueva de Gállego, El Burgo de Ebro, Huesca, and La Puebla de Híjar (Teruel) alongside local European server-assembly and hardware-recycling facilities, the multi-gigawatt region taps Spain's massive utility solar and wind corridors.</p>
+tags:
+  - flagship
+  - hyperscale-dc
+  - aws
+  - spain
+  - aragon
+related:
+  - blackstone-calatorao-rhodes
+  - microsoft-aragon-spain
+  - aws-sovereign-cloud-brandenburg

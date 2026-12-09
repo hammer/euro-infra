@@ -1,0 +1,55 @@
+name: EcoDataCenter 2 (Borlänge — Mistral AI Campus)
+slug: ecodatacenter-2-borlange
+programme: sweden-ai-hyperscale-campuses
+country: sweden
+type: ai-data-center
+status: under-construction
+location: Borlänge (Kvarnsveden, Dalarna), Sweden
+contractor: EcoDataCenter (AI chips owned and used by Mistral AI)
+date: '2026-09-22'
+target_window: Q2 2028 (48 MW IT power / 139k H100e Epoch AI projection)
+flagship: true
+rank: 1
+sources:
+  - label: Epoch AI — EcoDataCenter 2 Data Center Profile
+    url: https://epoch.ai/data/ai-data-centers/directory/ecodatacenter-2
+  - label: EcoDataCenter — Official Portal
+    url: https://ecodatacenter.tech/
+  - label: Mistral AI — Official Portal
+    url: https://mistral.ai/
+specs:
+  capacity_mw: 48
+  cost: $1.8B est. (Epoch AI Q2 2028 total capital cost incl. compute)
+  key_metrics:
+    - label: Epoch AI Compute (H100e)
+      value: 139k H100-equivalents projected by Q2 2028
+    - label: Chip Owner & User
+      value: Mistral AI (owned and used)
+    - label: IT Power
+      value: 48 MW IT power projected by Q2 2028 (within larger Kvarnsveden mega-campus masterplan)
+    - label: Site Heritage
+      value: Redeveloped former Stora Enso Kvarnsveden paper mill with existing high-voltage industrial grid feed
+milestones:
+  - date: '2024-03'
+    label: EcoDataCenter acquires former Kvarnsveden paper mill site in Borlänge for mega-scale AI campus
+    status: completed
+  - date: '2026-09'
+    label: Epoch AI tracks active construction projecting 48 MW IT power, 139k H100e & $1.8B capex for Mistral AI
+    status: in-progress
+  - date: '2028-06'
+    label: Target Q2 2028 delivery of Mistral AI compute block at EcoDataCenter 2
+    status: upcoming
+description: >-
+  <p><strong>EcoDataCenter 2</strong> in Borlänge, Dalarna transforms the retired Stora Enso <strong>Kvarnsveden paper mill</strong>—reusing its high-voltage industrial grid substation and fossil-free Swedish hydropower/wind supply—into a flagship European frontier AI campus.</p>
+  <p>Tracked in <strong>Epoch AI's directory</strong> as under construction for French frontier lab <strong>Mistral AI</strong> (owning and operating the chips), EcoDataCenter 2 is projected to deliver <strong>48 MW of IT power</strong> and <strong>139k H100-equivalents</strong> of AI compute at an estimated capital cost of <strong>$1.8 billion</strong> by Q2 2028, expanding Mistral's European compute alongside its Bruyères-le-Châtel cluster in France.</p>
+tags:
+  - flagship
+  - epoch-ai
+  - ai-data-center
+  - mistral
+  - ecodatacenter
+  - sweden
+related:
+  - mistral-bruyeres-le-chatel
+  - ecodatacenter-1-falun
+  - brookfield-strangnas-ai

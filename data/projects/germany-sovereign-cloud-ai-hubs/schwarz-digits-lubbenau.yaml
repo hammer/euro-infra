@@ -1,0 +1,45 @@
+name: Schwarz Digits / STACKIT Lübbenau 200 MW AI Campus
+slug: schwarz-digits-lubbenau
+programme: germany-sovereign-cloud-ai-hubs
+country: germany
+type: ai-data-center
+status: under-construction
+location: Lübbenau (Spreewald, Brandenburg), Germany
+contractor: Schwarz Digits (Schwarz Group / STACKIT sovereign European cloud)
+date: '2026-06-15'
+target_window: 2027–2030 (200 MW critical power sovereign AI campus)
+flagship: true
+rank: 2
+sources:
+  - label: Schwarz Digits — Sovereign European Cloud & AI Portal
+    url: https://schwarz-digits.de/en
+specs:
+  capacity_mw: 200
+  cost: €11B long-term sovereign AI & cloud infrastructure investment
+  key_metrics:
+    - label: Critical Power Capacity
+      value: ~200 MW critical power capacity on former coal-fired power plant brownfield
+    - label: Sovereignty Profile
+      value: 100% German/EU-owned cloud (Lidl/Kaufland parent Schwarz Group) insulated from non-EU jurisdiction
+milestones:
+  - date: '2025-11'
+    label: Schwarz Group unveils €11B, 200 MW sovereign AI data centre on former Lübbenau power station site
+    status: completed
+  - date: '2026'
+    label: Brownfield enabling works and high-voltage substation integration advancing in Brandenburg
+    status: in-progress
+  - date: '2027–2030'
+    label: Phased delivery of sovereign STACKIT AI and enterprise cloud data halls
+    status: upcoming
+description: >-
+  <p><strong>Schwarz Digits</strong> (the digital and STACKIT cloud division of Germany's Lidl/Kaufland parent Schwarz Group) is constructing a flagship <strong>200 MW sovereign AI data centre campus</strong> on a retired power-plant site in <strong>Lübbenau, Brandenburg</strong>—backed by an <strong>€11 billion</strong> long-term commitment.</p>
+  <p>Positioned alongside Brandenburg's AWS European Sovereign Cloud hub, Lübbenau represents Germany's largest domestically owned sovereign AI infrastructure buildout insulated from non-EU extraterritorial legislation.</p>
+tags:
+  - flagship
+  - ai-data-center
+  - sovereign-cloud
+  - schwarz-digits
+  - germany
+related:
+  - aws-sovereign-cloud-brandenburg
+  - telekom-nvidia-munich-ai

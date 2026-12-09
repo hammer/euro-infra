@@ -1,0 +1,49 @@
+name: Microsoft Southern Finland (Espoo, Kirkkonummi & Vihti)
+slug: microsoft-finland-espoo-kirkkonummi
+programme: finland-ai-hyperscale-campuses
+country: finland
+type: hyperscale-dc
+status: under-construction
+location: Espoo (Hepokorpi), Kirkkonummi (Kolabacken) & Vihti (Uusimaa), Finland
+contractor: Microsoft Corporation & Fortum (district waste-heat recovery partner)
+date: '2026-06-15'
+target_window: 2026–2029 (344+ MW combined across Espoo ~200 MW & Kirkkonummi 144 MW)
+flagship: true
+rank: 2
+sources:
+  - label: Fortum — World's Largest Data Centre Waste-Heat Recovery Partnership
+    url: https://www.fortum.com/
+  - label: Microsoft Finland Cloud Region
+    url: https://www.microsoft.com/fi-fi/
+specs:
+  capacity_mw: 344
+  key_metrics:
+    - label: Combined IT Power
+      value: ~344 MW (~200 MW Espoo Hepokorpi + 144 MW Kirkkonummi Kolabacken in 3 × 48 MW blocks)
+    - label: District Heating Integration
+      value: Fortum heat-pump recovery supplying ~40% of Espoo, Kauniainen & Kirkkonummi heating demand
+    - label: Power Source
+      value: 100% emission-free Finnish nuclear, hydro & wind electricity
+milestones:
+  - date: '2022-03'
+    label: Microsoft and Fortum announce world's largest data centre waste-heat recycling region in Southern Finland
+    status: completed
+  - date: '2026-06'
+    label: Phase 2 capital-region expansion initiated alongside HEL04–HEL06 Kirkkonummi construction
+    status: in-progress
+  - date: '2027–2029'
+    label: Phased commissioning of Espoo, Kirkkonummi, and Vihti availability zones
+    status: upcoming
+description: >-
+  <p><strong>Microsoft's Southern Finland datacenter region</strong> spans flagship campuses in <strong>Espoo (Hepokorpi, ~200 MW IT capacity)</strong>, <strong>Kirkkonummi (Kolabacken, 144 MW across three 48 MW buildings HEL04–HEL06)</strong>, and Vihti—collectively representing the world's largest data-centre-to-district-heating project in partnership with Finnish utility <strong>Fortum</strong>.</p>
+  <p>Powered by 100% emission-free electricity, the campuses capture excess server heat via Fortum heat-pump plants to warm tens of thousands of homes across Espoo, Kauniainen, and Kirkkonummi while delivering major European Azure and AI capacity through 2026–2029.</p>
+tags:
+  - flagship
+  - hyperscale-dc
+  - microsoft
+  - fortum
+  - finland
+related:
+  - nebius-mantsala
+  - microsoft-sweden-central
+  - atnorth-kouvola-finland

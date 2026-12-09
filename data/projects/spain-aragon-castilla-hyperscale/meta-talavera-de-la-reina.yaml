@@ -1,0 +1,43 @@
+name: Meta Talavera de la Reina 248 MW Hyperscale Campus
+slug: meta-talavera-de-la-reina
+programme: spain-aragon-castilla-hyperscale
+country: spain
+type: hyperscale-dc
+status: planned
+location: Talavera de la Reina (Toledo, Castilla-La Mancha), Spain
+contractor: Meta Platforms Inc.
+date: '2026-06-15'
+target_window: 2027–2032 (248 MW campus on 191 ha)
+rank: 4
+sources:
+  - label: Meta Data Centers — Official Portal
+    url: https://datacenters.atmeta.com/
+specs:
+  capacity_mw: 248
+  cost: €1B+ initial buildout commitment
+  area_ha: 191
+  key_metrics:
+    - label: Power & Site Area
+      value: ~248 MW estimated power capacity across a 191-hectare campus west of Madrid
+    - label: Role
+      value: Meta's fourth European hyperscale campus (first in Southern Europe) for AI & social workloads
+milestones:
+  - date: '2023-10'
+    label: Regional Castilla-La Mancha PSI urban & environmental approval granted for Talavera campus
+    status: completed
+  - date: '2026-06'
+    label: Site infrastructure and AI-ready campus design progressing for 248 MW buildout
+    status: in-progress
+  - date: '2027–2032'
+    label: Phased civil construction and commissioning of Southern European Meta campus
+    status: upcoming
+description: >-
+  <p>Spanning <strong>191 hectares</strong> in <strong>Talavera de la Reina</strong> (Toledo, ~115 km southwest of Madrid), <strong>Meta's Southern European hyperscale campus</strong> is planned for roughly <strong>248 MW</strong> of power capacity backed by Spanish solar renewables to support Meta's European AI and social-infrastructure workloads.</p>
+tags:
+  - hyperscale-dc
+  - meta
+  - spain
+related:
+  - meta-clonee-meath
+  - meta-lulea-sweden
+  - microsoft-aragon-spain

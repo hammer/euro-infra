@@ -1,0 +1,43 @@
+name: DCAI Copenhagen — Gefion Sovereign AI Supercomputer
+slug: gefion-dcai-copenhagen
+programme: nordic-uk-supercomputing-hubs
+country: denmark
+type: supercomputer
+status: operational
+location: Greater Copenhagen, Denmark
+contractor: NVIDIA (DGX SuperPOD) & Digital Realty; operated by Danish Centre for AI Innovation (DCAI)
+date: '2026-06-15'
+target_window: Operational (launched late 2024; full sovereign AI operations 2025–2026)
+rank: 3
+sources:
+  - label: DCAI — Danish Centre for AI Innovation (Gefion)
+    url: https://dcai.dk/
+  - label: Digital Realty — Official Portal
+    url: https://www.digitalrealty.com/
+specs:
+  capacity_mw: 3
+  cost: DKK 700M (~€94M; Novo Nordisk Foundation & EIFO)
+  key_metrics:
+    - label: Architecture & Chips
+      value: NVIDIA DGX SuperPOD · 1,528 NVIDIA H100 Tensor Core GPUs · Quantum-2 InfiniBand
+    - label: Hosting & Power
+      value: Hosted in Digital Realty Copenhagen renewable-powered data centre
+    - label: Focus Domains
+      value: Quantum computing, green energy materials, drug discovery & Danish sovereign AI
+milestones:
+  - date: '2024-10'
+    label: Gefion officially inaugurated in Copenhagen by HM King Frederik X and NVIDIA CEO Jensen Huang
+    status: completed
+  - date: '2025-06'
+    label: Sovereign AI projects enter production across healthcare, climate, and quantum simulation
+    status: completed
+description: >-
+  <p><strong>Gefion</strong> is Denmark's flagship sovereign AI supercomputer, funded by the Novo Nordisk Foundation and Denmark's Export and Investment Fund (EIFO) and operated by the Danish Centre for AI Innovation (DCAI) inside a renewable-powered Digital Realty facility in Greater Copenhagen.</p>
+  <p>Built as an NVIDIA DGX SuperPOD integrating 1,528 NVIDIA H100 GPUs over InfiniBand, Gefion anchors Denmark's national AI research ecosystem across life sciences, climate modelling, and quantum-hybrid workloads.</p>
+tags:
+  - supercomputer
+  - ai-infrastructure
+  - denmark
+related:
+  - coreweave-copenhagen-den01
+  - arrhenius-naiss-linkoping

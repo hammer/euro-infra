@@ -1,0 +1,38 @@
+name: Microsoft Austria East (Greater Vienna) Cloud Region
+slug: microsoft-vienna-austria-east
+programme: cee-southeast-europe-cloud-hubs
+country: austria
+type: hyperscale-dc
+status: operational
+location: Schwechat & Vösendorf (Greater Vienna), Austria
+contractor: Microsoft Corporation
+date: '2025-09-10'
+target_window: Operational & Expanding (3-data-centre Vienna region live 2025–2028)
+rank: 2
+sources:
+  - label: Microsoft Austria — Austria East Cloud Region
+    url: https://www.microsoft.com/de-at/
+specs:
+  capacity_mw: 45
+  key_metrics:
+    - label: Multi-AZ Footprint
+      value: Three independent availability-zone data centres around Vienna (Schwechat / Vösendorf)
+    - label: Energy Profile
+      value: Backed by Austrian renewable hydropower PPAs under EU GDPR & data-residency compliance
+milestones:
+  - date: '2025-09'
+    label: Microsoft officially inaugurates Austria East cloud region spanning three Vienna-area data centres
+    status: completed
+  - date: '2026–2028'
+    label: Phased AI and enterprise capacity scaling across Vienna availability zones
+    status: in-progress
+description: >-
+  <p>Inaugurated across three data centres around <strong>Greater Vienna</strong> (including Schwechat and Vösendorf), <strong>Microsoft's Austria East region</strong> provides renewable hydro-backed, EU-resident hyperscale cloud and AI infrastructure for Austria and Central Europe.</p>
+tags:
+  - hyperscale-dc
+  - microsoft
+  - austria
+  - vienna
+related:
+  - microsoft-warsaw-poland-central
+  - microsoft-athens-spata-greece

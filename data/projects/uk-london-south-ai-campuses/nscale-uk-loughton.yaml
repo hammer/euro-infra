@@ -1,0 +1,41 @@
+name: Nscale UK Loughton AI Campus (Grid-Delayed)
+slug: nscale-uk-loughton
+programme: uk-london-south-ai-campuses
+country: uk
+type: ai-data-center
+status: deferred
+location: Loughton (Essex, Greater London Fringe), United Kingdom
+contractor: Nscale (formerly contracted for Microsoft 50–90 MW UK AI deployment)
+date: '2026-10-15'
+target_window: Deferred into 2030s (following grid-connection delays)
+rank: 5
+sources:
+  - label: Nscale — Official Portal
+    url: https://www.nscale.com/
+specs:
+  capacity_mw: 50
+  key_metrics:
+    - label: Planned Scale
+      value: 50–90 MW AI data centre capacity (originally earmarked for Microsoft UK AI compute)
+    - label: Constraint
+      value: Microsoft exited anchor commitment after National Grid / DNO energization slipped into the 2030s
+milestones:
+  - date: '2025-09'
+    label: Nscale announces flagship UK sovereign AI campus plans in Loughton, Essex
+    status: completed
+  - date: '2026-10'
+    label: Microsoft withdraws from Loughton deployment as power-connection timelines slip into 2030s
+    status: deferred
+description: >-
+  <p>Originally slated to deliver <strong>50–90 MW</strong> of high-density liquid-cooled AI compute for Microsoft on London's northeast edge, <strong>Nscale's Loughton campus</strong> in Essex became a high-profile case study in Greater London's power-grid bottleneck.</p>
+  <p>After local electricity connection estimates slipped deep into the 2030s, Microsoft exited its anchor lease in 2026, prompting Nscale to concentrate near-term European GPU deliveries on power-ready sites in <strong>Narvik (Norway)</strong>, <strong>Sines (Portugal)</strong>, and <strong>Keflavík (Iceland)</strong>.</p>
+tags:
+  - ai-data-center
+  - neocloud
+  - nscale
+  - uk
+  - grid-constraint
+related:
+  - microsoft-narvik-norway
+  - start-campus-sines
+  - nscale-keflavik

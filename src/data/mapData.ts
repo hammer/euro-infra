@@ -51,6 +51,9 @@ export type IllustrationKey =
   | 'hvdc-subsea'
   | 'grid-400kv'
   | 'interconnector'
+  | 'ai-campus'
+  | 'hyperscale-dc'
+  | 'supercomputer'
   | `sector:${string}`;
 
 export interface ProgrammeMapSpec {
@@ -71,6 +74,8 @@ export interface ProgrammeMapSpec {
   labelSide: 'left' | 'right' | 'top' | 'bottom';
   /** Geographic anchor [lon, lat] that the subtle leader tick points to */
   anchorLonLat: [number, number];
+  /** Optional explicit SVG anchor [x, y] for inset territories such as Iceland */
+  anchorXY?: [number, number];
   corridors: CorridorSegment[];
   cities: CityDot[];
 }
@@ -504,7 +509,7 @@ export function pinLeaderPath(spec: ProgrammeMapSpec): {
   ax: number;
   ay: number;
 } {
-  const [ax, ay] = projectLonLat(spec.anchorLonLat[0], spec.anchorLonLat[1]);
+  const [ax, ay] = spec.anchorXY ?? projectLonLat(spec.anchorLonLat[0], spec.anchorLonLat[1]);
   const dx = ax - spec.pinX;
   const dy = ay - spec.pinY;
   const dist = Math.hypot(dx, dy) || 1;
@@ -563,6 +568,8 @@ const SECTOR_ACCENTS: Record<string, { accent: string; soft: string }> = {
   'bridge-tunnel': { accent: '#0891b2', soft: '#cffafe' },
   energy: { accent: '#b45309', soft: '#fef3c7' },
   grid: { accent: '#ca8a04', soft: '#fef9c3' },
+  'data-centers': { accent: '#6d28d9', soft: '#ede9fe' },
+  supercomputing: { accent: '#be185d', soft: '#fce7f3' },
   water: { accent: '#0284c7', soft: '#e0f2fe' },
   'port-airport': { accent: '#0f766e', soft: '#ccfbf1' },
   digital: { accent: '#7c3aed', soft: '#ede9fe' },
@@ -589,6 +596,7 @@ function inferAtlasRegion(prog: LoadedProgramme): AtlasRegion {
     cs.has('sweden') ||
     cs.has('norway') ||
     cs.has('finland') ||
+    cs.has('iceland') ||
     cs.has('estonia') ||
     cs.has('latvia') ||
     cs.has('lithuania')
@@ -621,7 +629,8 @@ export function resolveMapSpecs(programmes: LoadedProgramme[]): ProgrammeMapSpec
 
   for (const prog of programmes) {
     if (overrideMap.has(prog.slug) || !prog.map) continue;
-    const [px, py] = projectLonLat(prog.map.lon, prog.map.lat);
+    const isIcelandInset = prog.countries.length === 1 && prog.countries[0] === 'iceland';
+    const [px, py] = isIcelandInset ? [98, 70] : projectLonLat(prog.map.lon, prog.map.lat);
     const palette = SECTOR_ACCENTS[prog.sector] ?? SECTOR_ACCENTS.rail!;
     const cleanName = prog.map.short_name ?? prog.name.replace(/\s*\([^)]*\)\s*/g, '').slice(0, 22);
     resolved.push({
@@ -637,8 +646,9 @@ export function resolveMapSpecs(programmes: LoadedProgramme[]): ProgrammeMapSpec
       illustration: (prog.map.illustration as IllustrationKey) ?? (`sector:${prog.sector}` as IllustrationKey),
       pinX: Math.round(Math.max(40, Math.min(MAP_VIEWBOX.width - 40, px))),
       pinY: Math.round(Math.max(40, Math.min(MAP_VIEWBOX.height - 40, py))),
-      labelSide: prog.map.label_side ?? (px > MAP_VIEWBOX.width * 0.62 ? 'left' : 'right'),
+      labelSide: prog.map.label_side ?? (isIcelandInset ? 'right' : px > MAP_VIEWBOX.width * 0.62 ? 'left' : 'right'),
       anchorLonLat: [prog.map.lon, prog.map.lat],
+      anchorXY: isIcelandInset ? [64, 83] : undefined,
       corridors: prog.map.corridors ?? [],
       cities: [],
     });
@@ -674,6 +684,9 @@ const COUNTRY_GEO_BOUNDS: Record<string, [number, number, number, number]> = {
   serbia: [18.0, 24.5, 41.8, 46.8],
   'north-macedonia': [19.2, 24.2, 40.2, 43.2],
   greece: [19.0, 27.8, 35.4, 42.2],
+  finland: [19.0, 32.0, 59.2, 64.5],
+  poland: [13.5, 24.5, 48.8, 55.0],
+  luxembourg: [2.5, 9.5, 48.0, 51.5],
 };
 
 export interface CountryViewBox {
@@ -685,6 +698,7 @@ export function getCountryViewBoxMap(): Record<string, CountryViewBox> {
   const aspect = MAP_VIEWBOX.width / MAP_VIEWBOX.height;
   const out: Record<string, CountryViewBox> = {
     all: { viewBox: `0 0 ${MAP_VIEWBOX.width} ${MAP_VIEWBOX.height}`, scale: 1 },
+    iceland: { viewBox: '0 0 380 248', scale: 0.365 },
   };
 
   for (const [code, [minLon, maxLon, minLat, maxLat]] of Object.entries(COUNTRY_GEO_BOUNDS)) {

@@ -1,0 +1,42 @@
+name: Microsoft Dublin — Huntstown & Grange Castle Campuses
+slug: microsoft-dublin-huntstown
+programme: ireland-dublin-hyperscale-hub
+country: ireland
+type: hyperscale-dc
+status: under-construction
+location: Finglas (Huntstown) & Grange Castle, Dublin, Ireland
+contractor: Microsoft Corporation
+date: '2026-09-15'
+target_window: 2026–2029 (Huntstown Phases A & B under construction)
+flagship: true
+rank: 2
+sources:
+  - label: Microsoft Europe Cloud Infrastructure
+    url: https://www.microsoft.com/en-ie/
+specs:
+  capacity_mw: 150
+  key_metrics:
+    - label: Active Buildout
+      value: Huntstown Phases A & B in Finglas alongside multi-building Grange Castle North Europe region
+    - label: Grid Strategy
+      value: Co-located beside Huntstown power generation hub to meet Ireland's CRU/LEAP grid rules
+milestones:
+  - date: '2025-06'
+    label: Huntstown Phases A & B construction mobilized adjacent to Finglas power infrastructure
+    status: completed
+  - date: '2026–2029'
+    label: Phased commissioning of new North Europe Azure availability capacity
+    status: in-progress
+description: >-
+  <p>Anchoring Azure's flagship <strong>North Europe</strong> cloud region, Microsoft's Dublin portfolio spans its established Grange Castle campus and the actively constructing <strong>Huntstown Phases A &amp; B</strong> facilities in Finglas.</p>
+  <p>By siting new capacity directly alongside the Huntstown generation hub, Microsoft is delivering >100 MW of incremental Dublin cloud and AI capacity through <strong>2026–2029</strong> within Ireland's strict CRU onsite-generation and renewable-energy framework.</p>
+tags:
+  - flagship
+  - hyperscale-dc
+  - microsoft
+  - ireland
+  - dublin
+related:
+  - google-grange-castle-dublin
+  - vantage-dublin-profile-park
+  - microsoft-skelton-grange-leeds

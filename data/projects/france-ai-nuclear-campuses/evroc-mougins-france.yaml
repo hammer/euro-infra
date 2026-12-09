@@ -1,0 +1,43 @@
+name: Evroc Mougins 96 MW Sovereign AI Factory (Sophia Antipolis)
+slug: evroc-mougins-france
+programme: france-ai-nuclear-campuses
+country: france
+type: ai-data-center
+status: planned
+location: Mougins (near Sophia Antipolis, Alpes-Maritimes), France
+contractor: Evroc (European sovereign hyperscale cloud builder)
+date: '2026-04-15'
+target_window: 2027–2030 (96 MW AI factory campus)
+rank: 5
+sources:
+  - label: Evroc — European Sovereign Hyperscale Cloud
+    url: https://evroc.com/
+specs:
+  capacity_mw: 96
+  key_metrics:
+    - label: Critical Power Capacity
+      value: 96 MW sovereign AI factory & European cloud campus
+    - label: Mission
+      value: Stockholm-founded EU-sovereign hyperscaler alternative running on French nuclear baseload power
+milestones:
+  - date: '2025-02'
+    label: Evroc unveils 96 MW flagship AI factory in Mougins near Sophia Antipolis tech hub
+    status: completed
+  - date: '2026-04'
+    label: Site engineering and liquid-cooled sovereign AI infrastructure planning progress
+    status: in-progress
+  - date: '2027–2030'
+    label: Target phased delivery of initial Mougins AI compute blocks
+    status: upcoming
+description: >-
+  <p>Stockholm-founded European sovereign cloud challenger <strong>Evroc</strong> is developing a <strong>96 MW AI factory and hyperscale data centre</strong> in Mougins adjacent to France's Sophia Antipolis technology park.</p>
+  <p>Engineered to run on France's nuclear-backed grid with high-density liquid cooling, Mougins serves as Evroc's Mediterranean flagship alongside its Nordic sovereign cloud operations in Sweden.</p>
+tags:
+  - ai-data-center
+  - neocloud
+  - sovereign-cloud
+  - evroc
+  - france
+related:
+  - mistral-bruyeres-le-chatel
+  - campus-ia-fouju-france

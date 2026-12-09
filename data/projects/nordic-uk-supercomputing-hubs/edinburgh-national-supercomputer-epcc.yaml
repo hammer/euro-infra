@@ -1,0 +1,49 @@
+name: University of Edinburgh — UK National Supercomputing Facility (EPCC)
+slug: edinburgh-national-supercomputer-epcc
+programme: nordic-uk-supercomputing-hubs
+country: uk
+type: supercomputer
+status: under-construction
+location: Edinburgh (Easter Bush / Advanced Computing Facility, Scotland), United Kingdom
+contractor: University of Edinburgh / EPCC (UK DSIT & UKRI funded)
+date: '2026-06-15'
+target_window: 2027 (target delivery succeeding ARCHER2)
+flagship: true
+rank: 4
+sources:
+  - label: University of Edinburgh — Official News
+    url: https://www.ed.ac.uk/news
+  - label: EPCC — Edinburgh Parallel Computing Centre
+    url: https://www.epcc.ed.ac.uk/
+specs:
+  capacity_mw: 20
+  cost: £750M (UK Government DSIT capital commitment)
+  key_metrics:
+    - label: Role
+      value: UK's flagship next-generation national supercomputer succeeding ARCHER2
+    - label: Facility Scope
+      value: Purpose-built high-density liquid-cooled expansion at Edinburgh Advanced Computing Facility
+    - label: Groundbreaking
+      value: June 2026 construction start for 2027 commissioning
+milestones:
+  - date: '2025-06'
+    label: UK Government commits £750M for new national supercomputer hosted at University of Edinburgh
+    status: completed
+  - date: '2026-06'
+    label: Ground formally broken at Edinburgh's Advanced Computing Facility
+    status: completed
+  - date: '2027'
+    label: Target system installation and entry into national scientific & AI research service
+    status: upcoming
+description: >-
+  <p>The <strong>£750 million UK National Supercomputing Facility</strong> at the University of Edinburgh's Advanced Computing Facility (operated by EPCC) broke ground in <strong>June 2026</strong> to deliver the United Kingdom's next-generation national supercomputer succeeding ARCHER2.</p>
+  <p>Representing a major upgrade to Britain's sovereign scientific and AI computing capacity alongside Bristol's Isambard-AI, the liquid-cooled facility is targeted to come online in <strong>2027</strong> to power climate science, drug discovery, fusion modelling, and large-scale AI research.</p>
+tags:
+  - flagship
+  - supercomputer
+  - hpc
+  - uk
+  - scotland
+related:
+  - isambard-ai-bristol
+  - coreweave-datavita-scotland

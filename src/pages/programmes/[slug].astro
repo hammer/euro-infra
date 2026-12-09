@@ -41,6 +41,10 @@ const isTransportSector =
   programme.sector === 'rail' ||
   programme.sector === 'transit' ||
   programme.sector === 'bridge-tunnel';
+const isDataCenterSector =
+  programme.sector === 'data-centers' ||
+  programme.sector === 'supercomputing' ||
+  programme.sector === 'digital';
 const hasJourneyTimes = Boolean(programme.journey_times && programme.journey_times.length > 0);
 ---
 
@@ -70,7 +74,15 @@ const hasJourneyTimes = Boolean(programme.journey_times && programme.journey_tim
     )}
     {(programme.capacity_label || programme.capacity_mw || programme.length_km) && (
       <div class="fact card">
-        <span class="fact-k">{programme.capacity_label || programme.capacity_mw ? 'Power / Storage Scale' : 'Corridor Length'}</span>
+        <span class="fact-k">
+          {programme.capacity_label || programme.capacity_mw
+            ? programme.sector === 'supercomputing'
+              ? 'Compute / Facility Power'
+              : isDataCenterSector
+                ? 'IT Power / Compute Scale'
+                : 'Power / Storage Scale'
+            : 'Corridor Length'}
+        </span>
         <strong class="fact-v num">
           {programme.capacity_label ??
             (programme.capacity_mw ? formatCapacity(programme.capacity_mw, programme.storage_mwh) : `${programme.length_km} km`)}
@@ -82,7 +94,12 @@ const hasJourneyTimes = Boolean(programme.journey_times && programme.journey_tim
                 programme.isMultiCountry ? `${programme.countries.length} countries` : null,
               ]
                 .filter(Boolean)
-                .join(' · ') || 'Grid-scale clean infrastructure'
+                .join(' · ') ||
+              (programme.sector === 'supercomputing'
+                ? 'Exascale & sovereign HPC infrastructure'
+                : isDataCenterSector
+                  ? 'Hyperscale & AI data center capacity'
+                  : 'Grid-scale clean infrastructure')
             : `~${Math.round((programme.length_km ?? 0) * 0.621371)} miles${programme.isMultiCountry ? ` · ${programme.countries.length} countries` : ''}`}
         </span>
       </div>
@@ -139,7 +156,13 @@ const hasJourneyTimes = Boolean(programme.journey_times && programme.journey_tim
   )}
 
   <div class="section-header">
-    <h2>Tracked Civil Works &amp; Packages ({works.length})</h2>
+    <h2>
+      {programme.sector === 'supercomputing'
+        ? `Tracked Supercomputers & Facilities (${works.length})`
+        : isDataCenterSector
+          ? `Tracked Data Centres & Campuses (${works.length})`
+          : `Tracked Civil Works & Packages (${works.length})`}
+    </h2>
     {showWorkCountryFilter && (
       <span id="prog-works-count" class="muted" style="font-size:0.84rem;">
         {works.length} of {works.length} works

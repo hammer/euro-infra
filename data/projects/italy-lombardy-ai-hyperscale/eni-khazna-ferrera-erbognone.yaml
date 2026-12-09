@@ -1,0 +1,49 @@
+name: Eni & Khazna Ferrera Erbognone 500 MW Blue-Power AI Campus
+slug: eni-khazna-ferrera-erbognone
+programme: italy-lombardy-ai-hyperscale
+country: italy
+type: ai-data-center
+status: planned
+location: Ferrera Erbognone (Pavia, Lombardy), Italy
+contractor: Eni S.p.A. & Khazna Data Centers (UAE G42/MGX-backed joint venture)
+date: '2026-06-15'
+target_window: 2027–2032 (500 MW AI data centre campus powered by Blue Power + CCS)
+flagship: true
+rank: 1
+sources:
+  - label: Khazna Data Centers — Official Portal
+    url: https://khaznadatacenters.com/
+  - label: Eni — Official Corporate Portal
+    url: https://www.eni.com/en-IT/home.html
+specs:
+  capacity_mw: 500
+  key_metrics:
+    - label: Campus Capacity
+      value: 500 MW AI Data Centre Campus co-located at Eni's Ferrera Erbognone energy hub
+    - label: Dedicated Power Model
+      value: '"Blue Power" — high-efficiency CCGT power generation integrated with Carbon Capture & Storage (CCS)'
+    - label: Synergy
+      value: Adjacent to Eni's operational Green Data Center hosting HPC6 industrial supercomputer
+milestones:
+  - date: '2025-02'
+    label: Italy and UAE sign strategic energy & AI framework featuring Eni–Khazna Lombardy mega-campus
+    status: completed
+  - date: '2026-06'
+    label: Eni and Khazna advance engineering & permitting for 500 MW Blue-Power AI campus
+    status: in-progress
+  - date: '2027–2032'
+    label: Phased delivery of 500 MW AI halls and dedicated low-carbon CCGT+CCS power blocks
+    status: upcoming
+description: >-
+  <p>Jointly developed by Italian energy major <strong>Eni</strong> and UAE-backed <strong>Khazna Data Centers</strong> in <strong>Ferrera Erbognone</strong> (Pavia, south of Milan), this <strong>500 MW AI data centre campus</strong> pioneers Europe's first hyperscale "Blue Power" model—generating dedicated, grid-independent baseload electricity from high-efficiency combined-cycle gas turbines coupled with <strong>Carbon Capture and Storage (CCS)</strong>.</p>
+  <p>Directly adjacent to Eni's operational Green Data Center (home of the HPC6 industrial supercomputer), the campus bypasses northern Italy's grid queue to deliver massive sovereign and hyperscale AI compute between 2027 and 2032.</p>
+tags:
+  - flagship
+  - ai-data-center
+  - eni
+  - khazna
+  - italy
+related:
+  - eni-hpc6-ferrera-erbognone
+  - microsoft-milan-italy-north
+  - campus-ia-fouju-france

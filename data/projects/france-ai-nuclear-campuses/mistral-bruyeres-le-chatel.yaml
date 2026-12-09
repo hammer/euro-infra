@@ -1,0 +1,49 @@
+name: Mistral Bruyères-le-Châtel AI Data Centre
+slug: mistral-bruyeres-le-chatel
+programme: france-ai-nuclear-campuses
+country: france
+type: ai-data-center
+status: operational
+location: Bruyères-le-Châtel (Essonne, Île-de-France), France
+contractor: Mistral AI (chips likely owned and used by Mistral AI)
+date: '2026-11-27'
+target_window: Operational (2026; 31 MW IT power / 35k H100e live)
+flagship: true
+rank: 1
+sources:
+  - label: Epoch AI — Mistral Bruyères-le-Châtel Data Center Profile
+    url: https://epoch.ai/data/ai-data-centers/directory/mistral-bruyeres-le-chatel
+  - label: Mistral AI — Official Portal
+    url: https://mistral.ai/
+specs:
+  capacity_mw: 31
+  cost: $1.2B est. (Epoch AI total capital cost incl. compute)
+  key_metrics:
+    - label: Epoch AI Compute (H100e)
+      value: 35k H100-equivalents (operational)
+    - label: Chip Owner & User
+      value: Mistral AI (likely owned and used) · Estimated NVIDIA B300 chips
+    - label: IT Power
+      value: 31 MW IT power (satellite & cooling model verified Nov 2026)
+    - label: Co-Located Ecosystem
+      value: Essonne nuclear-backed grid hub immediately adjacent to CEA TGCC (Alice Recoque exascale centre)
+milestones:
+  - date: '2025-02'
+    label: Mistral AI unveils sovereign French AI cluster investment in Essonne, Île-de-France
+    status: completed
+  - date: '2026-11'
+    label: Epoch AI verifies operational status at 31 MW IT power, 35k H100e NVIDIA B300 & $1.2B est. capex
+    status: completed
+description: >-
+  <p><strong>Mistral Bruyères-le-Châtel</strong> in Essonne south of Paris is Europe's premier operational frontier-lab AI training cluster, tracked by <strong>Epoch AI</strong> at <strong>31 MW of IT power</strong>, <strong>35k H100-equivalents</strong> of compute, and an estimated capital cost of <strong>$1.2 billion</strong> deploying next-generation NVIDIA B300 hardware.</p>
+  <p>Powered by France's low-carbon nuclear grid right next to CEA's TGCC supercomputing centre (host of Europe's Alice Recoque exascale machine), the Essonne deployment forms Mistral AI's domestic anchor alongside its upcoming 48 MW <strong>EcoDataCenter 2</strong> expansion in Borlänge, Sweden.</p>
+tags:
+  - flagship
+  - epoch-ai
+  - ai-data-center
+  - mistral
+  - france
+related:
+  - alice-recoque-cea-tgcc
+  - ecodatacenter-2-borlange
+  - campus-ia-fouju-france

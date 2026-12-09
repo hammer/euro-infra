@@ -1,0 +1,43 @@
+name: GRNET Lavrio — Daedalus Supercomputer & Pharos AI Factory
+slug: daedalus-grnet-lavrio
+programme: eurohpc-southern-europe-supercomputers
+country: greece
+type: supercomputer
+status: operational
+location: Lavrio (Attica, Lavrion Technological Cultural Park), Greece
+contractor: Hewlett Packard Enterprise (HPE) with NVIDIA GH200; operated by GRNET
+date: '2026-11-18'
+target_window: Operational (2026 TOP500 debut #34; Pharos AI Factory active)
+rank: 4
+sources:
+  - label: EuroHPC JU — Our Supercomputers (Daedalus)
+    url: https://www.eurohpc-ju.europa.eu/supercomputers/our-supercomputers_en
+  - label: GRNET — National Infrastructures for Research and Technology
+    url: https://grnet.gr/en/
+specs:
+  capacity_mw: 5
+  key_metrics:
+    - label: Performance (Nov 2026 TOP500)
+      value: 85.69 PFLOP/s sustained · 115.08 PFLOP/s peak (#34 TOP500; #23 Green500)
+    - label: Architecture & Chips
+      value: HPE direct liquid cooled · NVIDIA GH200 Grace Hopper Superchips · 11 PB storage
+    - label: Facility & Power
+      value: Lavrion Technological Cultural Park (former historic power station) with renewable energy supply
+milestones:
+  - date: '2025-12'
+    label: Daedalus installation completed at Lavrion Technological Cultural Park in Attica
+    status: completed
+  - date: '2026-06'
+    label: Daedalus debuts on global TOP500 at #31 / #34 globally and anchors Greece's Pharos AI Factory
+    status: completed
+description: >-
+  <p><strong>Daedalus</strong> is Greece's flagship EuroHPC mid-range supercomputer hosted by GRNET inside the historic restored power-station complex of the <strong>Lavrion Technological Cultural Park</strong> in Attica.</p>
+  <p>Built on HPE's direct-liquid-cooled NVIDIA GH200 Grace Hopper architecture, Daedalus debuted on the 2026 TOP500 at 85.69 PFLOP/s sustained (#34 globally and #23 on the November 2026 Green500) and powers Greece's <strong>Pharos EuroHPC AI Factory</strong> serving health, culture/language, and sustainability AI workloads across Southeastern Europe.</p>
+tags:
+  - supercomputer
+  - eurohpc
+  - ai-factory
+  - greece
+related:
+  - leonardo-bologna-technopole
+  - microsoft-athens-spata-greece

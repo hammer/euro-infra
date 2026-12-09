@@ -1,0 +1,45 @@
+name: Microsoft Italy North (Greater Milan) €4.3B AI & Cloud Region
+slug: microsoft-milan-italy-north
+programme: italy-lombardy-ai-hyperscale
+country: italy
+type: hyperscale-dc
+status: under-construction
+location: Greater Milan (Lombardy), Italy
+contractor: Microsoft Corporation
+date: '2026-06-15'
+target_window: 2026–2029 (€4.3B Italy North hyperscale & AI buildout)
+flagship: true
+rank: 2
+sources:
+  - label: Microsoft Italy — Cloud & AI Infrastructure
+    url: https://www.microsoft.com/it-it/
+specs:
+  capacity_mw: 120
+  cost: €4.3B Italian AI & hyperscale cloud investment (largest Microsoft investment in Italy)
+  key_metrics:
+    - label: Strategic Role
+      value: Largest hyperscale cloud & AI hub serving Italy, the Mediterranean & North Africa
+    - label: Footprint
+      value: Multi-availability-zone expansion across Greater Milan (>100 MW combined scale)
+milestones:
+  - date: '2023-06'
+    label: Initial Azure Italy North region opens in Milan
+    status: completed
+  - date: '2024-10'
+    label: Microsoft announces €4.3B investment to expand Milan hyperscale & AI data centre capacity
+    status: completed
+  - date: '2026–2029'
+    label: Active multi-site construction expanding high-density AI halls around Milan
+    status: in-progress
+description: >-
+  <p>Anchored by Microsoft's largest-ever Italian investment of <strong>€4.3 billion</strong>, the <strong>Italy North</strong> hyperscale expansion scales Microsoft's Greater Milan multi-availability-zone footprint past 100 MW to serve Italian enterprise cloud migration, generative AI workloads, and Mediterranean subsea connectivity.</p>
+tags:
+  - flagship
+  - hyperscale-dc
+  - microsoft
+  - italy
+  - milan
+related:
+  - eni-khazna-ferrera-erbognone
+  - aws-data4-milan-campus
+  - leonardo-bologna-technopole

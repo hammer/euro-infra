@@ -1,0 +1,46 @@
+name: Vantage Cardiff (CWL1/CWL2) & Nebius South Wales AI Growth Zone
+slug: vantage-cardiff-nebius-wales
+programme: uk-london-south-ai-campuses
+country: uk
+type: ai-data-center
+status: under-construction
+location: Newport / Cardiff (South Wales AI Growth Zone), United Kingdom
+contractor: Vantage Data Centers & Nebius (AI cloud anchor partner)
+date: '2026-08-18'
+target_window: 2026–2029 (phased CWL1/CWL2 & South Wales AI rollout)
+flagship: true
+rank: 3
+sources:
+  - label: Nebius — Official Portal
+    url: https://nebius.com/
+specs:
+  capacity_mw: 148
+  key_metrics:
+    - label: Campus IT Power
+      value: Up to 148 MW critical IT load across Vantage CWL1 & CWL2 campuses
+    - label: Neocloud Anchor
+      value: Nebius & Vantage South Wales AI Growth Zone partnership (Aug 2026)
+    - label: Strategic Rationale
+      value: Bypasses London/Slough grid bottlenecks via South Wales 400 kV transmission headroom
+milestones:
+  - date: '2025-06'
+    label: Vantage expands Cardiff/Newport hyperscale footprint toward 148 MW masterplan
+    status: completed
+  - date: '2026-08'
+    label: Vantage Data Centers and Nebius announce major AI infrastructure deployment in South Wales AI Growth Zone
+    status: completed
+  - date: '2027–2029'
+    label: Phased energization of liquid-cooled AI halls across South Wales cluster
+    status: in-progress
+description: >-
+  <p><strong>Vantage Data Centers' Cardiff/Newport campus (CWL1/CWL2)</strong>—engineered for up to <strong>148 MW of critical IT load</strong>—anchors Britain's newly designated <strong>South Wales AI Growth Zone</strong>, offering abundant regional 400 kV transmission capacity outside London's congested grid.</p>
+  <p>In August 2026, European neocloud <strong>Nebius</strong> partnered with Vantage to deploy large-scale sovereign AI infrastructure into South Wales, reinforcing the M4 Western Corridor alongside Bristol's Isambard-AI supercomputer.</p>
+tags:
+  - ai-data-center
+  - nebius
+  - vantage
+  - uk
+  - wales
+related:
+  - isambard-ai-bristol
+  - nebius-mantsala

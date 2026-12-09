@@ -1,0 +1,53 @@
+name: Portugal Atlantic AI & Subsea Gateway Campuses
+slug: portugal-atlantic-ai-hub
+url: https://epoch.ai/data/ai-data-centers/directory/start-campus-sines-data-campus
+country: portugal
+region: southern-europe
+sector: data-centers
+status: partial-operation
+sponsor: International Infrastructure Investors, Nscale, Microsoft & Merlin-Edged
+operator: Start Campus (Nscale / Microsoft) & Merlin-Edged (Merlin Properties / Edged Energy)
+announced: '2021-04'
+construction_start: '2022-09'
+target_opening: 2025–2031 (Sines SIN01 live -> 233 MW Epoch Q3 2027 / 1.2 GW campus; Lisbon 180 MW 2026–2030)
+capacity_mw: 1380
+capacity_label: '1.38+ GW · Sines 1.2 GW · Lisbon 180–300 MW'
+budget:
+  amount: €10B+ ($8.8B Epoch AI Sines Q3 2027 / €8.5B Sines 1.2 GW + Merlin-Edged Lisbon)
+  currency: EUR
+  price_base: Nominal disclosed masterplan & Epoch AI capex
+  date: '2026-10'
+  note: Captures Start Campus Sines (tracked by Epoch AI at 33 MW live -> 233 MW / 541k H100e / $8.8B projected Q3 2027 within a 1.2 GW / €8.5B total campus masterplan) plus Merlin-Edged's 180–300 MW waterless AI campus in Vila Franca de Xira, Lisbon.
+map:
+  lon: -8.87
+  lat: 37.95
+  short_name: Portugal Atlantic AI
+  subtitle: Sines 1.2 GW (Nscale) · Lisbon 180 MW
+  accent: '#6d28d9'
+  label_side: left
+  illustration: ai-campus
+  corridors:
+    - points:
+        - [-8.87, 37.95]
+        - [-8.99, 38.95]
+description: >-
+  <p>Portugal's Atlantic coast—anchored by dense transatlantic, South American, and African subsea cable landings plus abundant solar and wind generation—is home to Europe's largest single projected AI compute expansion in <strong>Epoch AI's tracker</strong>.</p>
+  <p>At <strong>Start Campus Sines</strong> (reusing the former Sines coal power station's seawater cooling intakes and 400 kV REN substation), Nscale is deploying NVIDIA B300 infrastructure for Microsoft—scaling from <strong>33 MW live to 233 MW IT power and 541k H100-equivalents ($8.8B est.) by Q3 2027</strong> inside a <strong>1.2 GW (€8.5B)</strong> six-building masterplan. North of Sines, <strong>Merlin-Edged's Lisbon campus</strong> in Vila Franca de Xira adds <strong>180 MW</strong> (expandable to 300 MW) of waterless-cooling AI capacity backed by a 100 MWp EDP solar agreement.</p>
+news:
+  - title: Epoch AI Projects Start Campus Sines Scaling From 33 MW to 233 MW IT Power & 541k H100e by Q3 2027
+    url: https://epoch.ai/data/ai-data-centers/directory/start-campus-sines-data-campus
+    source: Epoch AI
+    date: '2026-07-31'
+  - title: Merlin Properties & Edged Energy Advance 180–300 MW Waterless Lisbon AI Campus in Vila Franca de Xira
+    url: https://www.merlinproperties.com/en/
+    source: Merlin Properties
+    date: '2026-05-10'
+tags:
+  - data-centers
+  - epoch-ai
+  - ai-compute
+  - portugal
+  - sines
+  - nscale
+  - microsoft
+  - merlin

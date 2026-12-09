@@ -1,0 +1,53 @@
+name: Campus IA Fouju (MGX / Bpifrance / Mistral / NVIDIA 1.4 GW AI Campus)
+slug: campus-ia-fouju-france
+programme: france-ai-nuclear-campuses
+country: france
+type: ai-data-center
+status: planned
+location: Fouju (Seine-et-Marne, Île-de-France), France
+contractor: France–UAE AI Consortium (MGX, Bpifrance, Mistral AI, NVIDIA & RTE grid partnership)
+date: '2026-09-15'
+target_window: 2027–2034+ (240 MW late 2027 · 700 MW late 2029 · up to 1,400 MW / 848 MW IT long-term)
+flagship: true
+rank: 2
+sources:
+  - label: Mistral AI — Official Portal
+    url: https://mistral.ai/
+  - label: EuroHPC JU — European AI Gigafactories Context
+    url: https://www.eurohpc-ju.europa.eu/ai-gigafactories_en
+specs:
+  capacity_mw: 848
+  cost: €30B–€50B France–UAE AI Campus investment framework
+  key_metrics:
+    - label: Phased Power Roadmap
+      value: 240 MW by late 2027 · 700 MW by late 2029 · Up to 1,400 MW total (848 MW IT load)
+    - label: Consortium Backing
+      value: MGX (UAE), Bpifrance, NVIDIA & Mistral AI with RTE 400 kV nuclear-backed grid supply
+    - label: Significance
+      value: Europe's flagship sovereign gigawatt-scale AI campus announced at the Paris AI Action Summit
+milestones:
+  - date: '2025-02'
+    label: France and UAE announce €30B–€50B 1 GW+ AI Campus framework at Paris AI Action Summit
+    status: completed
+  - date: '2026-06'
+    label: Fouju (Seine-et-Marne) masterplan advances with phased 240 MW / 700 MW RTE grid milestones
+    status: in-progress
+  - date: '2027-12'
+    label: Target energization of initial 240 MW Campus IA phase
+    status: upcoming
+  - date: '2029-12'
+    label: Target ramp to 700 MW (progressing toward 1,400 MW / 848 MW IT full buildout)
+    status: upcoming
+description: >-
+  <p><strong>Campus IA Fouju</strong> in Seine-et-Marne (southeast of Paris) is continental Europe's flagship sovereign gigawatt AI campus, backed by a <strong>€30B–€50B France–UAE investment framework</strong> bringing together Abu Dhabi's <strong>MGX</strong>, French public investment bank <strong>Bpifrance</strong>, <strong>NVIDIA</strong>, and <strong>Mistral AI</strong>.</p>
+  <p>Leveraging fast-tracked RTE high-voltage nuclear grid capacity, the campus is engineered for up to <strong>1,400 MW gross / 848 MW IT load</strong>, targeting an initial <strong>240 MW by late 2027</strong> and <strong>700 MW by late 2029</strong>.</p>
+tags:
+  - flagship
+  - ai-data-center
+  - mgx
+  - mistral
+  - france
+related:
+  - mistral-bruyeres-le-chatel
+  - data4-escaudain-france
+  - brookfield-strangnas-ai

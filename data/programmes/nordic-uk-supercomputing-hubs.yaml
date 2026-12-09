@@ -1,0 +1,65 @@
+name: Nordic & UK National Supercomputing & AI Factory Centres
+slug: nordic-uk-supercomputing-hubs
+url: https://www.eurohpc-ju.europa.eu/supercomputers/our-supercomputers_en
+countries:
+  - finland
+  - sweden
+  - denmark
+  - uk
+region: nordics
+sector: supercomputing
+status: partial-operation
+sponsor: EuroHPC JU, CSC Finland, NAISS Sweden, Novo Nordisk Foundation & UK DSIT
+operator: CSC (Kajaani), NAISS (Linköping), DCAI (Copenhagen), EPCC (Edinburgh) & BriCS (Bristol)
+announced: '2020-10'
+construction_start: '2021-03'
+target_opening: 2022–2027 (LUMI, Arrhenius, Gefion & Isambard-AI live; LUMI-AI & Edinburgh £750M 2027)
+capacity_mw: 40
+capacity_label: '40+ MW · LUMI-AI · Edinburgh £750M'
+budget:
+  amount: €1.5B+ (€387.8M LUMI-AI + £750M Edinburgh + LUMI, Arrhenius, Gefion & Isambard-AI)
+  currency: EUR
+  price_base: Nominal procurement & facility capex
+  date: '2026-11'
+  note: Combines EuroHPC JU 50/50 co-funded Nordic deployments (LUMI, LUMI-AI €387.8M contract, Arrhenius), Denmark's privately/sovereignly backed Gefion AI supercomputer, and UK DSIT investments (£750M Edinburgh National Supercomputing Facility + £225M Isambard-AI).
+map:
+  lon: 16.8
+  lat: 57.5
+  short_name: Nordic & UK HPC
+  subtitle: LUMI-AI · Arrhenius · Gefion · Edinburgh
+  accent: '#be185d'
+  label_side: right
+  illustration: supercomputer
+  corridors:
+    - points:
+        - [26.8, 63.3]
+        - [15.58, 58.40]
+        - [12.57, 55.68]
+    - points:
+        - [-3.19, 55.95]
+        - [-2.59, 51.45]
+description: >-
+  <p>Northern Europe and the United Kingdom pair ultra-green hydropower and waste-heat-recovering supercomputer data centres with major 2026 sovereign AI compute procurements.</p>
+  <p>In <strong>Kajaani, Finland</strong>, CSC's former paper-mill hosting data centre houses the 386 PFLOP/s <strong>LUMI</strong> pre-exascale system (#11 TOP500 Nov 2026), Finland's national <strong>Roihu</strong> supercomputer (launched 2026), and the newly contracted <strong>€387.8 million LUMI-AI</strong> EuroHPC AI Factory supercomputer running on 100% hydroelectricity while supplying district heat to Kajaani. Sweden's <strong>Arrhenius</strong> system (#45 TOP500, Linköping) and Denmark's <strong>Gefion</strong> sovereign NVIDIA DGX SuperPOD (Copenhagen) expand the Nordic sovereign AI backbone.</p>
+  <p>In the United Kingdom, <strong>Isambard-AI</strong> (4 MW, Bristol) anchors the UK AI Research Resource, while the University of Edinburgh's Advanced Computing Facility broke ground in <strong>June 2026</strong> on the <strong>£750 million UK National Supercomputing Facility</strong> scheduled for 2027 delivery to succeed ARCHER2.</p>
+news:
+  - title: LUMI (#11) and Arrhenius (#45) Rank Among Global Top 50 on November 2026 TOP500
+    url: https://www.eurohpc-ju.europa.eu/supercomputers/our-supercomputers_en
+    source: EuroHPC JU
+    date: '2026-11-18'
+  - title: Ground Broken on £750M UK National Supercomputing Facility at University of Edinburgh
+    url: https://www.ed.ac.uk/news
+    source: University of Edinburgh
+    date: '2026-06-15'
+  - title: EuroHPC JU Signs €387.8M Procurement Contract for LUMI-AI Supercomputer in Kajaani
+    url: https://www.csc.fi/en/
+    source: CSC – IT Center for Science / EuroHPC JU
+    date: '2026-04-20'
+tags:
+  - supercomputing
+  - eurohpc
+  - ai-factory
+  - finland
+  - sweden
+  - denmark
+  - uk

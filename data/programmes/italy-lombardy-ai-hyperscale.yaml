@@ -1,0 +1,53 @@
+name: Italy (Milan & Lombardy) Hyperscale & Blue-Power AI Campuses
+slug: italy-lombardy-ai-hyperscale
+url: https://www.eni.com/en-IT/home.html
+country: italy
+region: southern-europe
+sector: data-centers
+status: under-construction
+sponsor: Global Hyperscalers, Eni S.p.A., Khazna Data Centers & Data4
+operator: Eni / Khazna, Microsoft, AWS & Data4
+announced: '2024-10'
+construction_start: '2025-03'
+target_opening: 2026–2032 (Microsoft €4.3B & AWS/Data4 Milan 2026–2029; Eni–Khazna 500 MW 2027–2032)
+capacity_mw: 750
+capacity_label: '750+ MW · Eni–Khazna 500 MW · Milan €5.5B+'
+budget:
+  amount: €10B+ (€4.3B Microsoft Italy North + €1.2B+ AWS Milan + Eni–Khazna 500 MW Blue Power Campus)
+  currency: EUR
+  price_base: Nominal disclosed multi-year investment
+  date: '2026-10'
+  note: Tracks Milan/Lombardy's rapid rise into Europe's top-tier Mediterranean cloud & AI corridor, led by Eni & UAE-backed Khazna's 500 MW Blue Power (CCGT + CCS) campus in Ferrera Erbognone, Microsoft's €4.3B Italy North expansion, and AWS/Data4 Milan metro builds.
+map:
+  lon: 9.0
+  lat: 45.2
+  short_name: Milan & Lombardy AI
+  subtitle: Eni–Khazna 500 MW · Microsoft €4.3B
+  accent: '#6d28d9'
+  label_side: left
+  illustration: ai-campus
+  corridors:
+    - points:
+        - [8.86, 45.11]
+        - [9.19, 45.46]
+description: >-
+  <p>Greater Milan and Lombardy have surged into continental Europe's fastest-growing Tier-1 Mediterranean data centre metro, serving Italian enterprise cloud demand and Mediterranean subsea links to North Africa and the Middle East.</p>
+  <p>Flagship developments include <strong>Eni and Khazna Data Centers' 500 MW AI campus</strong> at Ferrera Erbognone (bypassing Lombardy grid limits via "Blue Power" CCGT electricity paired with Carbon Capture and Storage alongside Eni's HPC6 supercomputer), <strong>Microsoft's €4.3 billion Italy North</strong> hyperscale and AI buildout, and <strong>AWS (€1.2B+) and Data4's</strong> multi-hundred-megawatt Milan metro campuses.</p>
+news:
+  - title: Eni and Khazna Data Centers Advance 500 MW Blue-Power AI Data Centre Campus in Ferrera Erbognone
+    url: https://khaznadatacenters.com/
+    source: Eni / Khazna Data Centers
+    date: '2026-06-15'
+  - title: Microsoft Executes €4.3B Italy North Hyperscale Cloud & AI Infrastructure Expansion Around Milan
+    url: https://www.eni.com/en-IT/media/press-release.html
+    source: Italy Digital Infrastructure Reports
+    date: '2025-10-15'
+tags:
+  - data-centers
+  - ai-compute
+  - hyperscale
+  - italy
+  - milan
+  - eni
+  - microsoft
+  - aws

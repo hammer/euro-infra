@@ -1,0 +1,53 @@
+name: CoreWeave & DataVita — North Lanarkshire AI Growth Zone (Scotland)
+slug: coreweave-datavita-scotland
+programme: uk-northern-scotland-ai-campuses
+country: uk
+type: ai-data-center
+status: under-construction
+location: Airdrie / Chapelhall (North Lanarkshire, Scotland), United Kingdom
+contractor: CoreWeave & DataVita (backed by UK National Wealth Fund guarantee)
+date: '2026-08-14'
+target_window: 2026–2029 (DV1 expansion & DV3 NVIDIA Grace Blackwell campus)
+flagship: true
+rank: 3
+sources:
+  - label: DataVita — Scottish AI Data Centre Portal
+    url: https://www.datavita.co.uk/
+  - label: CoreWeave — Official Portal
+    url: https://www.coreweave.com/
+  - label: UK National Wealth Fund
+    url: https://www.nationalwealthfund.org.uk/
+specs:
+  capacity_mw: 100
+  cost: £1.5B+ rollout (£300M debt facility Aug 2026 with £202M National Wealth Fund guarantee)
+  key_metrics:
+    - label: Financing Milestone
+      value: £300M debt facility closed Aug 2026 backed by £202M UK National Wealth Fund guarantee
+    - label: Architecture & Cooling
+      value: DV1 expansion & DV3 new build · NVIDIA Grace Blackwell clusters · Closed-loop liquid cooling
+    - label: Energy Context
+      value: North Lanarkshire AI Growth Zone powered by abundant Scottish onshore/offshore wind
+milestones:
+  - date: '2025-10'
+    label: CoreWeave and DataVita announce £1.5B+ Scottish AI data centre partnership in North Lanarkshire
+    status: completed
+  - date: '2026-08'
+    label: £300M financing closed with £202M UK National Wealth Fund guarantee to build DV3 & expand DV1
+    status: completed
+  - date: '2027–2029'
+    label: Phased commissioning of liquid-cooled Grace Blackwell AI capacity across Chapelhall/Airdrie
+    status: in-progress
+description: >-
+  <p>Anchored in Scotland's <strong>North Lanarkshire AI Growth Zone</strong> near Airdrie and Chapelhall, <strong>CoreWeave and DataVita</strong> are delivering a <strong>£1.5 billion+</strong> sovereign AI infrastructure expansion across DataVita's DV1 and new-build DV3 facilities.</p>
+  <p>In August 2026, the partners closed a landmark <strong>£300 million debt facility</strong> backed by a <strong>£202 million guarantee from the UK National Wealth Fund</strong>, deploying closed-loop liquid-cooled NVIDIA Grace Blackwell superclusters directly beside Scotland's surplus wind-generation grid.</p>
+tags:
+  - flagship
+  - ai-data-center
+  - neocloud
+  - coreweave
+  - scotland
+  - uk
+related:
+  - coreweave-uk-crawley
+  - edinburgh-national-supercomputer-epcc
+  - coreweave-norway

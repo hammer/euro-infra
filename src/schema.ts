@@ -87,6 +87,8 @@ export const SectorEnum = z.enum([
   'bridge-tunnel',
   'energy',
   'grid',
+  'data-centers',
+  'supercomputing',
   'water',
   'port-airport',
   'digital',
@@ -170,6 +172,9 @@ export const ProjectTypeEnum = z.enum([
   'hvdc-link',
   'substation-ohl',
   'interconnector',
+  'ai-data-center',
+  'hyperscale-dc',
+  'supercomputer',
   'other',
 ]);
 

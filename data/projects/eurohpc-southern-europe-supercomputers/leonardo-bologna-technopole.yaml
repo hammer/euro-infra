@@ -1,0 +1,53 @@
+name: Bologna Technopole — Leonardo Supercomputer & IT4LIA AI Factory
+slug: leonardo-bologna-technopole
+programme: eurohpc-southern-europe-supercomputers
+country: italy
+type: supercomputer
+status: operational
+location: Bologna (Emilia-Romagna), Italy
+contractor: Eviden (Atos BullSequana XH2000) with NVIDIA; hosted by CINECA at Tecnopolo di Bologna
+date: '2026-11-18'
+target_window: Operational (Leonardo live; IT4LIA AI Factory / LISA expansion 2026–2027)
+flagship: true
+rank: 1
+sources:
+  - label: EuroHPC JU — Our Supercomputers (Leonardo)
+    url: https://www.eurohpc-ju.europa.eu/supercomputers/our-supercomputers_en
+  - label: EuroHPC JU — AI Factories Network
+    url: https://www.eurohpc-ju.europa.eu/ai-factories_en
+specs:
+  capacity_mw: 20
+  cost: ~€240M (Leonardo) + IT4LIA AI Factory expansion
+  key_metrics:
+    - label: Performance (Nov 2026 TOP500)
+      value: 249.04 PFLOP/s sustained · 315.74 PFLOP/s peak (#13 TOP500; #96 Green500)
+    - label: Architecture & Chips
+      value: BullSequana XH2000 · 13,824 NVIDIA Ampere "Da Vinci" GPUs + LISA AI partition · >105 PB storage
+    - label: Power Envelope
+      value: 7.4 MW IT / ~9 MW operational load within 20 MW-capable Bologna Technopole facility
+    - label: Co-Located Hub
+      value: Tecnopolo di Bologna (DAMA) — co-located with ECMWF European Weather Data Centre
+milestones:
+  - date: '2022-11'
+    label: Leonardo inaugurated at converted Manifattura Tabacchi Bologna Technopole data centre
+    status: completed
+  - date: '2025-12'
+    label: IT4LIA EuroHPC AI Factory and LISA AI-optimised partition launched at CINECA Bologna
+    status: completed
+  - date: '2026-11'
+    label: Ranked #13 globally on TOP500 while scaling national and EU AI Factory training workloads
+    status: in-progress
+description: >-
+  <p><strong>Leonardo</strong> is Italy's EuroHPC pre-exascale supercomputer hosted by CINECA inside the converted historic Manifattura Tabacchi complex at the <strong>Bologna Technopole</strong> (DAMA), directly alongside the European Centre for Medium-Range Weather Forecasts (ECMWF) data centre.</p>
+  <p>Delivering 249.04 PFLOP/s sustained (#13 globally on the November 2026 TOP500) with 13,824 NVIDIA GPUs across 1,240 sqm of computing floor space, Leonardo operates at ~9 MW inside a 20 MW-capable data centre that now hosts Italy's <strong>IT4LIA EuroHPC AI Factory</strong> and LISA GPU expansion.</p>
+tags:
+  - flagship
+  - supercomputer
+  - eurohpc
+  - ai-factory
+  - italy
+  - bologna
+related:
+  - marenostrum-5-bsc-barcelona
+  - eni-hpc6-ferrera-erbognone
+  - alps-cscs-lugano

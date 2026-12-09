@@ -1,0 +1,40 @@
+name: MACC Guimarães — Deucalion EuroHPC Supercomputer
+slug: deucalion-macc-guimaraes
+programme: eurohpc-southern-europe-supercomputers
+country: portugal
+type: supercomputer
+status: operational
+location: Guimarães (Braga District), Portugal
+contractor: Fujitsu Technology Solutions (PRIMEHPC ARM) & Eviden (BullSequana x86); hosted by FCT / CNCA
+date: '2026-11-18'
+target_window: Operational (#377 TOP500 Nov 2026)
+rank: 5
+sources:
+  - label: EuroHPC JU — Our Supercomputers (Deucalion)
+    url: https://www.eurohpc-ju.europa.eu/supercomputers/our-supercomputers_en
+  - label: MACC — Minho Advanced Computing Centre
+    url: https://www.macc.fccn.pt/
+specs:
+  capacity_mw: 2
+  key_metrics:
+    - label: Performance (Nov 2026 TOP500)
+      value: 4.01 PFLOP/s sustained · 5.01 PFLOP/s peak (#377 TOP500; #142 Green500)
+    - label: Architecture
+      value: Fujitsu A64FX ARM (1,632 nodes) + AMD EPYC x86 (500 nodes) + NVIDIA A100 GPU partition · 11 PB storage
+milestones:
+  - date: '2023-09'
+    label: Deucalion inaugurated at Minho Advanced Computing Centre (MACC) in Guimarães
+    status: completed
+  - date: '2026-11'
+    label: Active EuroHPC petascale operations supporting Iberian climate, ocean, and AI research
+    status: completed
+description: >-
+  <p><strong>Deucalion</strong> is Portugal's EuroHPC petascale supercomputer hosted at the Minho Advanced Computing Centre (MACC) in Guimarães and managed by FCT/CNCA.</p>
+  <p>Powered by green electricity and combining a 1,632-node Fujitsu A64FX ARM partition with Atos BullSequana AMD EPYC and NVIDIA A100 partitions (4.01 PFLOP/s sustained, #377 TOP500 and #142 Green500 in November 2026), Deucalion complements Portugal's booming commercial AI infrastructure at Sines and Lisbon.</p>
+tags:
+  - supercomputer
+  - eurohpc
+  - portugal
+related:
+  - marenostrum-5-bsc-barcelona
+  - start-campus-sines

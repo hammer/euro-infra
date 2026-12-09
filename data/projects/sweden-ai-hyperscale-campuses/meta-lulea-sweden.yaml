@@ -1,0 +1,37 @@
+name: Meta Luleå Hyperscale Data Centre Campus
+slug: meta-lulea-sweden
+programme: sweden-ai-hyperscale-campuses
+country: sweden
+type: hyperscale-dc
+status: operational
+location: Luleå (Norrbotten), Sweden
+contractor: Meta Platforms Inc.
+date: '2026-06-15'
+target_window: Operational (multi-building sub-Arctic campus; ongoing AI upgrades)
+rank: 5
+sources:
+  - label: Meta Data Centers — Official Portal
+    url: https://datacenters.atmeta.com/
+specs:
+  capacity_mw: 120
+  key_metrics:
+    - label: Power & Cooling
+      value: '>120 MW multi-building campus · 100% Lule River hydroelectricity · Sub-Arctic free-air cooling'
+    - label: Significance
+      value: Meta's first European hyperscale data centre (opened 2013; expanded across 3 major halls)
+milestones:
+  - date: '2013-06'
+    label: First Luleå data centre building enters service just south of the Arctic Circle
+    status: completed
+  - date: '2025-12'
+    label: Multi-building >120 MW campus operates with ongoing AI hardware modernisation
+    status: completed
+description: >-
+  <p>Located in <strong>Luleå, Norrbotten</strong> near the Arctic Circle, <strong>Meta's Luleå campus</strong> pioneered hyperscale sub-Arctic computing in Europe, using cold Nordic air and 100% local hydroelectricity from the Lule River across >120 MW of multi-building IT infrastructure.</p>
+tags:
+  - hyperscale-dc
+  - meta
+  - sweden
+related:
+  - meta-odense-google-fredericia
+  - meta-clonee-meath

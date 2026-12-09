@@ -1,0 +1,40 @@
+name: Deutsche Telekom & NVIDIA Industrial AI Cloud (Munich)
+slug: telekom-nvidia-munich-ai
+programme: germany-sovereign-cloud-ai-hubs
+country: germany
+type: ai-data-center
+status: operational
+location: Munich (Bavaria), Germany
+contractor: Deutsche Telekom, NVIDIA & SAP
+date: '2026-09-15'
+target_window: Late 2026–2028 (scaling toward 20 MW sovereign industrial AI cloud)
+rank: 5
+sources:
+  - label: Deutsche Telekom — Industrial AI Cloud Portal
+    url: https://www.telekom.com/en
+specs:
+  capacity_mw: 20
+  cost: ~€1B Industrial AI Cloud initiative
+  key_metrics:
+    - label: Target Power
+      value: ~20 MW sovereign industrial GPU cluster in Munich by late 2026
+    - label: Focus
+      value: World's first sovereign Industrial AI Cloud for European automotive, robotics & manufacturing (with SAP)
+milestones:
+  - date: '2025-11'
+    label: Deutsche Telekom and NVIDIA unveil Munich Industrial AI Cloud partnership alongside SAP
+    status: completed
+  - date: '2026-09'
+    label: Cluster deployment scaling toward 20 MW capacity for European industrial digital twins & AI
+    status: in-progress
+description: >-
+  <p>Built by <strong>Deutsche Telekom</strong> with <strong>NVIDIA</strong> and <strong>SAP</strong> in Munich, the <strong>Industrial AI Cloud</strong> is a sovereign European GPU cloud scaling toward <strong>20 MW</strong> of high-density AI capacity to serve German and European manufacturers, robotics developers, and digital-twin engineering workloads under strict EU data governance.</p>
+tags:
+  - ai-data-center
+  - sovereign-cloud
+  - deutsche-telekom
+  - nvidia
+  - germany
+related:
+  - blue-lion-lrz-garching
+  - schwarz-digits-lubbenau

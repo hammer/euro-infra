@@ -21,6 +21,10 @@ export function getStaticPaths() {
 
 const { project, programmeSlug } = Astro.props;
 const programme = getProgrammeBySlug(programmeSlug);
+const isDataCenterWork =
+  project.type === 'ai-data-center' ||
+  project.type === 'hyperscale-dc' ||
+  project.type === 'supercomputer';
 const relatedProjects = (project.related ?? [])
   .map((s) => getProjectBySlug(s))
   .filter((p): p is NonNullable<typeof p> => Boolean(p));
@@ -48,13 +52,19 @@ const relatedProjects = (project.related ?? [])
   <section class="specs-grid">
     {project.contractor && (
       <div class="spec card">
-        <span class="spec-k">Contractor / JV</span>
+        <span class="spec-k">{isDataCenterWork ? 'Operator / Vendor / Developer' : 'Contractor / JV'}</span>
         <strong class="spec-v">{project.contractor}</strong>
       </div>
     )}
     {(project.specs?.capacity_mw || project.specs?.storage_mwh) && (
       <div class="spec card">
-        <span class="spec-k">{project.specs?.storage_mwh ? 'Power / Storage Capacity' : 'Generation / Transfer Capacity'}</span>
+        <span class="spec-k">
+          {project.specs?.storage_mwh
+            ? 'Power / Storage Capacity'
+            : isDataCenterWork
+              ? 'IT / Facility Power'
+              : 'Generation / Transfer Capacity'}
+        </span>
         <strong class="spec-v num">{formatCapacity(project.specs.capacity_mw, project.specs.storage_mwh)}</strong>
       </div>
     )}

@@ -1,0 +1,41 @@
+name: Vantage Dublin — Profile Park Campus (DUB11 & DUB12)
+slug: vantage-dublin-profile-park
+programme: ireland-dublin-hyperscale-hub
+country: ireland
+type: hyperscale-dc
+status: under-construction
+location: Profile Park (Clondalkin, Dublin), Ireland
+contractor: Vantage Data Centers
+date: '2026-08-15'
+target_window: 2026–2028 (52 MW critical IT load + onsite power plant)
+rank: 3
+sources:
+  - label: Vantage Data Centers — Official Portal
+    url: https://vantage-dc.com/
+specs:
+  capacity_mw: 52
+  cost: €1B+ campus investment
+  key_metrics:
+    - label: Critical IT Power
+      value: 52 MW across DUB11 & DUB12 buildings
+    - label: Power Solution
+      value: Integrated onsite multifuel generation plant bypassing Dublin grid-import limits
+milestones:
+  - date: '2024-06'
+    label: Construction launched on DUB11 & DUB12 hyperscale halls at Profile Park, Clondalkin
+    status: completed
+  - date: '2026–2028'
+    label: Staged commissioning of 52 MW IT capacity and onsite generation infrastructure
+    status: in-progress
+description: >-
+  <p><strong>Vantage Data Centers' Profile Park campus (DUB11 &amp; DUB12)</strong> in Clondalkin is a <strong>52 MW</strong> hyperscale campus engineered with an integrated onsite multifuel generation plant to comply with Ireland's CRU large-energy-user requirements.</p>
+  <p>Coming online in phases between <strong>2026 and 2028</strong>, the campus illustrates the European shift toward self-supplied power blocks in grid-constrained Tier-1 hubs.</p>
+tags:
+  - hyperscale-dc
+  - vantage
+  - ireland
+  - dublin
+related:
+  - google-grange-castle-dublin
+  - microsoft-dublin-huntstown
+  - vantage-cardiff-nebius-wales

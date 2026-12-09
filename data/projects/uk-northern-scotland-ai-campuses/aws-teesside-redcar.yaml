@@ -1,0 +1,48 @@
+name: AWS Teesside (Redcar Steelworks) AI Mega-Campus
+slug: aws-teesside-redcar
+programme: uk-northern-scotland-ai-campuses
+country: uk
+type: hyperscale-dc
+status: planned
+location: Redcar (Teesworks Industrial Zone, Teesside), United Kingdom
+contractor: Amazon Web Services (prospective anchor) & Teesworks
+date: '2026-09-15'
+target_window: 2029–2034 (1.4 GW grid access targeted by 2029)
+flagship: true
+rank: 2
+sources:
+  - label: Teesworks — Industrial & Energy Regeneration Zone
+    url: https://www.teesworks.co.uk/
+  - label: About Amazon Europe — Cloud Infrastructure
+    url: https://www.aboutamazon.eu/
+specs:
+  capacity_mw: 1400
+  key_metrics:
+    - label: Power Trajectory
+      value: 1.4 GW initial grid access targeted by 2029 · Long-term roadmap up to 3.2 GW
+    - label: Site Context
+      value: Former Redcar Steelworks industrial brownfield within Teesside clean-energy & offshore-wind landfall hub
+    - label: Prospective Anchor
+      value: Amazon Web Services (AWS) emerged in 2026 as leading contender for UK's largest AI campus
+milestones:
+  - date: '2025-11'
+    label: Teesworks advances multi-gigawatt AI Growth Zone planning & private-wire energy framework
+    status: completed
+  - date: '2026-09'
+    label: AWS emerges as leading prospective developer for multi-GW Redcar AI campus
+    status: in-progress
+  - date: '2029–2034'
+    label: Target phased energization starting with 1.4 GW grid tranche by 2029
+    status: upcoming
+description: >-
+  <p>Situated on the former <strong>Redcar Steelworks</strong> brownfield inside the Teesworks industrial zone, the <strong>Teesside AI Mega-Campus</strong> is positioned as Britain's largest prospective AI data centre cluster, with access to heavy industrial grid infrastructure targeting <strong>1.4 GW by 2029</strong> and scaling up to <strong>3.2 GW</strong> in the 2030s.</p>
+  <p>Following earlier exploratory talks with AI labs, <strong>Amazon Web Services (AWS)</strong> surfaced in 2026 as the leading contender to anchor the multi-gigawatt campus directly beside Teesside's offshore wind landfalls and gas-with-CCS power developments.</p>
+tags:
+  - flagship
+  - hyperscale-dc
+  - aws
+  - uk
+  - teesside
+related:
+  - qts-blyth-cambois
+  - aws-aragon-spain

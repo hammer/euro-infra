@@ -1,0 +1,40 @@
+name: Merlin-Edged Bilbao-Arasur 160+ MW AI Campus
+slug: merlin-edged-bilbao-arasur
+programme: spain-aragon-castilla-hyperscale
+country: spain
+type: hyperscale-dc
+status: operational
+location: Rivabellosa / Arasur Industrial Park (Álava, Basque Country), Spain
+contractor: Merlin Properties & Edged Energy
+date: '2026-06-15'
+target_window: Operational & Expanding (2024–2030; scaling past 160 MW across phased buildings)
+rank: 5
+sources:
+  - label: Merlin Properties — Bilbao-Arasur Data Centre Campus
+    url: https://www.merlinproperties.com/en/
+  - label: Edged Energy — Waterless AI Campuses
+    url: https://edged.us/
+specs:
+  capacity_mw: 160
+  key_metrics:
+    - label: Campus Scale
+      value: 160+ MW active & planned IT capacity across multi-building Basque Country campus
+    - label: Connectivity & Cooling
+      value: Direct link to MAREA & Grace Hopper transatlantic subsea cables at Sopela · Waterless closed-loop cooling
+milestones:
+  - date: '2024-06'
+    label: Initial BIO01 waterless AI building enters operation at Arasur near Bilbao
+    status: completed
+  - date: '2026–2030'
+    label: Multi-building expansion scaling campus past 160 MW for hyperscale and AI tenants
+    status: in-progress
+description: >-
+  <p><strong>Merlin-Edged's Bilbao-Arasur campus</strong> in Álava (Basque Country) connects directly to the transatlantic MAREA and Grace Hopper subsea fibre landings at Bilbao, scaling past <strong>160 MW</strong> of zero-water-consumption, AI-ready hyperscale capacity through 2030 alongside Merlin's sister campuses in Lisbon, Madrid, and Barcelona.</p>
+tags:
+  - hyperscale-dc
+  - merlin
+  - edged
+  - spain
+related:
+  - merlin-edged-lisbon
+  - aws-aragon-spain

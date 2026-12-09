@@ -1,0 +1,55 @@
+name: Central & Southeast Europe Hyperscale Cloud Hubs (Warsaw, Vienna & Athens)
+slug: cee-southeast-europe-cloud-hubs
+url: https://www.microsoft.com/en-us/
+countries:
+  - poland
+  - austria
+  - greece
+region: central-europe
+sector: data-centers
+status: partial-operation
+sponsor: Global Hyperscalers (Microsoft & Regional Cloud Partners)
+operator: Microsoft Corporation (Poland Central, Austria East & Greece Regions)
+announced: '2020-10'
+construction_start: '2023-05'
+target_opening: 2025–2029 (Poland Central & Austria East live & expanding; Athens Spata 2026–2029)
+capacity_mw: 150
+capacity_label: '150+ MW · Warsaw · Vienna · Athens'
+budget:
+  amount: €2.5B+ (PLN 2.8B Poland expansion + Austria East 3-DC region + Greece GR for GRowth region)
+  currency: EUR
+  price_base: Nominal disclosed regional investment commitments
+  date: '2026-10'
+  note: Tracks major >=10 MW hyperscale cloud regions expanding across Central and Southeast Europe through 2029, anchored by Microsoft's Warsaw (60+ MW), Vienna (Austria East), and Spata/Athens (Greece) multi-AZ campuses.
+map:
+  lon: 20.9
+  lat: 52.2
+  short_name: CEE & SE Cloud Hubs
+  subtitle: Warsaw · Vienna · Athens Spata
+  accent: '#4338ca'
+  label_side: right
+  illustration: hyperscale-dc
+  corridors:
+    - points:
+        - [21.01, 52.23]
+        - [16.37, 48.21]
+        - [23.92, 37.96]
+description: >-
+  <p>Central and Southeast Europe represent the EU's fastest-expanding frontier for sovereign regional cloud zones, led by multi-campus hyperscale deployments in <strong>Warsaw</strong>, <strong>Greater Vienna</strong>, and <strong>East Attica (Athens)</strong>.</p>
+  <p>Key active and under-construction hubs include <strong>Microsoft Poland Central</strong> in Warsaw (60+ MW hyperscale cluster backed by a PLN 2.8B expansion investment), <strong>Microsoft Austria East</strong> (three renewable hydro-backed availability zones around Vienna in Schwechat/Vösendorf), and <strong>Microsoft Greece</strong> in Spata, East Attica (3 campuses under the <em>GR for GRowth</em> programme serving the Eastern Mediterranean).</p>
+news:
+  - title: Microsoft Commits PLN 2.8B Expansion to Poland Central Hyperscale Cloud & AI Cluster Near Warsaw
+    url: https://www.microsoft.com/pl-pl/
+    source: Microsoft Poland
+    date: '2026-02-17'
+  - title: Microsoft Inaugurates Three-Data-Centre Austria East Cloud Region Around Greater Vienna
+    url: https://www.microsoft.com/de-at/
+    source: Microsoft Austria
+    date: '2025-09-10'
+tags:
+  - data-centers
+  - hyperscale
+  - poland
+  - austria
+  - greece
+  - microsoft

@@ -1,0 +1,54 @@
+name: Microsoft / Nscale Narvik Norway AI Campus (Bjerkvik)
+slug: microsoft-narvik-norway
+programme: norway-arctic-hydro-ai-campuses
+country: norway
+type: ai-data-center
+status: under-construction
+location: Bjerkvik (Narvik, Nordland), Norway
+contractor: Nscale & Aker (chips likely owned by Nscale and likely used by Microsoft)
+date: '2026-08-24'
+target_window: Q4 2026 (92 MW Epoch AI initial block; larger multi-hundred MW Arctic roadmap 2027–2030)
+flagship: true
+rank: 1
+sources:
+  - label: Epoch AI — Microsoft Narvik Norway Data Center Profile
+    url: https://epoch.ai/data/ai-data-centers/directory/microsoft-narvik-norway
+  - label: Nscale — Official Portal
+    url: https://www.nscale.com/
+specs:
+  capacity_mw: 92
+  cost: $3.5B est. (Epoch AI Q4 2026 initial 92 MW phase incl. compute)
+  key_metrics:
+    - label: Epoch AI Compute (H100e)
+      value: 265k H100-equivalents projected Q4 2026 (0 live -> 265k projected)
+    - label: Chip Owner & User
+      value: Nscale (likely owned) · Microsoft (likely primary user)
+    - label: IT Power
+      value: 92 MW IT power projected Q4 2026 (part of broader 230–520 MW Narvik Arctic hydro hub)
+    - label: Power Source
+      value: 100% surplus Arctic renewable hydroelectricity with closed-loop liquid cooling
+milestones:
+  - date: '2025-07'
+    label: Nscale and Norwegian industrial partners advance Bjerkvik / Narvik Arctic AI gigafactory site
+    status: completed
+  - date: '2026-08'
+    label: Epoch AI tracks active construction projecting 92 MW IT power, 265k H100e & $3.5B capex for Q4 2026
+    status: in-progress
+  - date: '2027–2030'
+    label: Subsequent multi-hundred MW Arctic hydro AI campus expansion phases
+    status: upcoming
+description: >-
+  <p><strong>Microsoft Narvik Norway</strong> (located in Bjerkvik near Narvik inside Norway's Arctic Circle) is Europe's second-largest projected near-term AI cluster in Epoch AI's directory, under construction by <strong>Nscale</strong> to deliver an estimated <strong>92 MW of IT power</strong> and <strong>265k H100-equivalents</strong> of compute (estimated $3.5B total capital cost) in Q4 2026.</p>
+  <p>Tapping abundant northern Norwegian surplus hydropower and sub-Arctic ambient cooling, the Bjerkvik buildout serves as the anchor phase of a wider multi-hundred-megawatt Arctic AI hub.</p>
+tags:
+  - flagship
+  - epoch-ai
+  - ai-data-center
+  - neocloud
+  - nscale
+  - microsoft
+  - norway
+related:
+  - coreweave-norway
+  - start-campus-sines
+  - nscale-keflavik

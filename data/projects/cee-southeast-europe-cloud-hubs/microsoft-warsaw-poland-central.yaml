@@ -1,0 +1,45 @@
+name: Microsoft Poland Central (Warsaw) Hyperscale Region
+slug: microsoft-warsaw-poland-central
+programme: cee-southeast-europe-cloud-hubs
+country: poland
+type: hyperscale-dc
+status: operational
+location: Greater Warsaw (Masovian Voivodeship), Poland
+contractor: Microsoft Corporation
+date: '2026-02-17'
+target_window: Operational & Expanding (60+ MW live; PLN 2.8B expansion 2026–2029)
+flagship: true
+rank: 1
+sources:
+  - label: Microsoft Poland — Cloud & AI Infrastructure
+    url: https://www.microsoft.com/pl-pl/
+specs:
+  capacity_mw: 60
+  cost: PLN 2.8B (~€650M) expansion commitment (building on $1B initial region)
+  key_metrics:
+    - label: Regional Role
+      value: Premier Central & Eastern European hyperscale cloud & AI hub (WAW01+ multi-AZ cluster)
+    - label: Capacity Scale
+      value: 60+ MW live hyperscale footprint expanding under PLN 2.8B cybersecurity & AI package
+milestones:
+  - date: '2023-04'
+    label: Azure Poland Central opens in Greater Warsaw as Microsoft's first CEE cloud region
+    status: completed
+  - date: '2026-02'
+    label: Microsoft commits PLN 2.8B expansion for Polish AI, hyperscale compute & defense cybersecurity
+    status: completed
+  - date: '2026–2029'
+    label: Phased expansion of Warsaw availability zones and AI compute halls
+    status: in-progress
+description: >-
+  <p><strong>Microsoft's Poland Central region</strong> around Warsaw is the cornerstone hyperscale cloud and AI hub for Central and Eastern Europe, operating at <strong>60+ MW</strong> and backed by a <strong>PLN 2.8 billion</strong> expansion commitment to scale sovereign AI compute and national cybersecurity resilience through 2029.</p>
+tags:
+  - flagship
+  - hyperscale-dc
+  - microsoft
+  - poland
+  - warsaw
+related:
+  - microsoft-vienna-austria-east
+  - microsoft-athens-spata-greece
+  - aws-sovereign-cloud-brandenburg

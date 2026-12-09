@@ -1,0 +1,45 @@
+name: Google Hamina & Northern Finland Expansion (Kajaani, Muhos & Vaala)
+slug: google-finland-hamina-north
+programme: finland-ai-hyperscale-campuses
+country: finland
+type: hyperscale-dc
+status: under-construction
+location: Hamina (Kymenlaakso) & Kajaani / Muhos / Vaala (Northern Finland), Finland
+contractor: Google LLC (with Fortum long-term nuclear & clean-power PPAs)
+date: '2026-06-20'
+target_window: 2026–2031 (Hamina expansion operational; Northern Finland greenfield campuses late 2020s)
+rank: 5
+sources:
+  - label: Google Data Centers — Finland & Global Locations
+    url: https://datacenters.google/
+  - label: Fortum — Carbon-Free Nordic Power PPAs
+    url: https://www.fortum.com/
+specs:
+  capacity_mw: 300
+  cost: €13B multi-year Finnish digital infrastructure & clean energy commitment (incl. €1B Hamina expansion)
+  key_metrics:
+    - label: Existing & New Sites
+      value: Seawater-cooled Hamina paper-mill campus + new northern sites in Kajaani, Muhos & Vaala
+    - label: Power & Heat
+      value: Long-term nuclear/renewable PPAs with Fortum · Hamina waste-heat recovery into city district heating
+milestones:
+  - date: '2024-05'
+    label: Google commits €1B expansion to Hamina campus with Finland's first off-site Google heat-recovery link
+    status: completed
+  - date: '2025-11'
+    label: Google acquires major greenfield industrial plots in Kajaani, Muhos, and Vaala in northern Finland
+    status: completed
+  - date: '2026–2031'
+    label: Multi-billion-euro Finnish cloud & AI buildout backed by long-term Fortum nuclear PPAs
+    status: in-progress
+description: >-
+  <p>Building on its iconic seawater-cooled former Summa paper mill campus in <strong>Hamina</strong> (where waste heat supplies ~80% of the local district heating network), <strong>Google</strong> has launched a massive multi-year <strong>€13 billion Finnish digital infrastructure and clean-energy expansion</strong> reaching northern Finland across <strong>Kajaani, Muhos, and Vaala</strong>.</p>
+  <p>Backed by multi-decade nuclear and renewable power purchase agreements with <strong>Fortum</strong>, Google's Finnish portfolio positions it alongside CSC's LUMI/LUMI-AI hub in Kajaani and Nebius in southern Finland.</p>
+tags:
+  - hyperscale-dc
+  - google
+  - finland
+related:
+  - lumi-csc-kajaani
+  - google-skien-gromstul
+  - nebius-mantsala

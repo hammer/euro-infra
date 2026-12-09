@@ -1,0 +1,85 @@
+name: EuroHPC Exascale & Western Europe Supercomputing Centres
+slug: eurohpc-exascale-western-europe
+url: https://www.eurohpc-ju.europa.eu/supercomputers/our-supercomputers_en
+countries:
+  - france
+  - germany
+  - switzerland
+  - luxembourg
+region: western-europe
+sector: supercomputing
+status: partial-operation
+sponsor: EuroHPC Joint Undertaking, EU Digital Europe Programme & National Research Ministries
+operator: GENCI / CEA (TGCC), Forschungszentrum Jülich (JSC), CSCS, LRZ, HLRS & LuxProvide
+announced: '2022-06'
+construction_start: '2023-10'
+target_opening: 2025–2027 (JUPITER & Alps live; Alice Recoque, Blue Lion & Herder 2027)
+capacity_mw: 85
+capacity_label: '2+ ExaFLOP/s · ~85 MW HPC'
+budget:
+  amount: €1.5B+ (€500M JUPITER + €354.8M Alice Recoque + Alps, Blue Lion, Herder & MeluXina)
+  currency: EUR
+  price_base: Nominal procurement & facility capex
+  date: '2026-11'
+  note: Co-funded 50% by EuroHPC JU (Digital Europe Programme) and 50% by participating hosting consortia (France, Germany, Netherlands, Greece, Luxembourg) alongside Swiss ETH Domain and German Gauss Centre national supercomputing capital budgets.
+map:
+  lon: 6.4
+  lat: 49.0
+  short_name: West EuroHPC Exascale
+  subtitle: JUPITER · Alice Recoque · Alps · Blue Lion
+  accent: '#be185d'
+  label_side: bottom
+  illustration: supercomputer
+  corridors:
+    - points:
+        - [2.19, 48.59]
+        - [6.07, 49.79]
+        - [6.41, 50.90]
+    - points:
+        - [6.41, 50.90]
+        - [9.11, 48.74]
+        - [11.67, 48.26]
+    - points:
+        - [9.11, 48.74]
+        - [8.96, 46.01]
+description: >-
+  <p>Western and Central Europe anchor the continent's transition into the <strong>exascale supercomputing era</strong>, combining EuroHPC Joint Undertaking flagship procurements with national sovereign AI and scientific computing centres in France, Germany, Switzerland, and Luxembourg.</p>
+  <p>In late 2025, <strong>JUPITER</strong> at Forschungszentrum Jülich became Europe's first operational exascale supercomputer (ranked #5 globally on the November 2026 TOP500 at 1 ExaFLOP sustained / 1,226 PFLOP/s peak). On 18 November 2025, EuroHPC JU and Eviden signed the €354.8 million contract for Europe's second exascale machine, <strong>Alice Recoque</strong>, hosted by the Jules Verne consortium (GENCI, CEA, SURF, GRNET) at CEA's TGCC supercomputing centre in Bruyères-le-Châtel near Paris for 2027 full production.</p>
+  <p>Alongside the two EuroHPC exascale systems, the Swiss National Supercomputing Centre's <strong>Alps</strong> (Lugano, cooled by Lake Lugano), Germany's next-generation Gauss Centre machines <strong>Blue Lion</strong> (LRZ Garching) and <strong>Herder</strong> (HLRS Stuttgart), and Luxembourg's <strong>MeluXina</strong> form a tightly linked direct-liquid-cooled compute backbone for European climate modelling, digital twins, and sovereign frontier AI.</p>
+people:
+  - name: Anders Jensen
+    slug: anders-jensen-eurohpc
+    role: Executive Director, EuroHPC Joint Undertaking
+    url: https://www.eurohpc-ju.europa.eu/contract-signed-alice-recoque-europes-new-exascale-supercomputer-2025-11-18_en
+    description: Leads the European High Performance Computing Joint Undertaking procuring Europe's exascale supercomputers (JUPITER, Alice Recoque) and EuroHPC AI Factories network.
+  - name: Philippe Lavocat
+    slug: philippe-lavocat-genci
+    role: Chief Executive Officer, GENCI (Jules Verne Consortium Lead)
+    url: https://www.genci.fr/en
+    description: Heads France's national supercomputing agency GENCI, hosting entity for the Alice Recoque exascale supercomputer at CEA TGCC.
+news:
+  - title: JUPITER Booster Holds #5 Globally on November 2026 TOP500 as Europe's First Exascale Supercomputer
+    url: https://www.eurohpc-ju.europa.eu/supercomputers/our-supercomputers_en
+    source: EuroHPC JU
+    date: '2026-11-18'
+  - title: Contract Signed for Alice Recoque, Europe's Second Exascale Supercomputer at CEA TGCC
+    url: https://www.eurohpc-ju.europa.eu/contract-signed-alice-recoque-europes-new-exascale-supercomputer-2025-11-18_en
+    source: EuroHPC JU
+    date: '2025-11-18'
+  - title: HLRS Stuttgart Announces Herder Next-Generation HPC & AI Supercomputer on HPE Cray GX5000
+    url: https://www.hlrs.de/
+    source: HLRS Stuttgart
+    date: '2025-11-17'
+  - title: LRZ Garching Contracts HPE to Build Blue Lion Supercomputer With NVIDIA Vera Rubin Architecture
+    url: https://www.lrz.de/en/
+    source: Leibniz Supercomputing Centre (LRZ)
+    date: '2025-06-10'
+tags:
+  - supercomputing
+  - eurohpc
+  - exascale
+  - ai-factory
+  - france
+  - germany
+  - switzerland
+  - luxembourg

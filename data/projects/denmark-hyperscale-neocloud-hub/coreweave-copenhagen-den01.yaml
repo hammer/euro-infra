@@ -1,0 +1,44 @@
+name: CoreWeave Copenhagen — atNorth DEN01 AI Deployment (Ballerup)
+slug: coreweave-copenhagen-den01
+programme: denmark-hyperscale-neocloud-hub
+country: denmark
+type: ai-data-center
+status: operational
+location: Ballerup (Greater Copenhagen), Denmark
+contractor: CoreWeave & atNorth (DEN01 campus)
+date: '2026-07-15'
+target_window: Operational (2026; 22.5 MW IT power NVIDIA Blackwell cluster)
+flagship: true
+rank: 1
+sources:
+  - label: atNorth — DEN01 Copenhagen Campus
+    url: https://www.atnorth.com/
+  - label: CoreWeave — Official Portal
+    url: https://www.coreweave.com/
+specs:
+  capacity_mw: 22.5
+  key_metrics:
+    - label: Critical IT Power
+      value: 22.5 MW dedicated high-density AI capacity
+    - label: Chips & Cooling
+      value: NVIDIA Blackwell liquid-cooled GPU infrastructure · Integrated municipal district-heating reuse
+milestones:
+  - date: '2025-10'
+    label: CoreWeave leases 22.5 MW high-density AI block at atNorth DEN01 in Ballerup
+    status: completed
+  - date: '2026-07'
+    label: Majority of 22.5 MW NVIDIA Blackwell deployment enters production with Copenhagen heat recovery
+    status: completed
+description: >-
+  <p><strong>CoreWeave's Copenhagen AI deployment</strong> at <strong>atNorth's DEN01</strong> data centre in Ballerup brings <strong>22.5 MW of liquid-cooled NVIDIA Blackwell</strong> neocloud capacity online in Greater Copenhagen, coupled with a local municipal district-heating reuse agreement.</p>
+tags:
+  - flagship
+  - ai-data-center
+  - neocloud
+  - coreweave
+  - atnorth
+  - denmark
+related:
+  - gefion-dcai-copenhagen
+  - coreweave-norway
+  - atnorth-kouvola-finland

@@ -1,0 +1,43 @@
+name: AWS Milan & Data4 Cornaredo / Vittuone Campuses
+slug: aws-data4-milan-campus
+programme: italy-lombardy-ai-hyperscale
+country: italy
+type: hyperscale-dc
+status: operational
+location: Cornaredo, Vittuone & Greater Milan (Lombardy), Italy
+contractor: Amazon Web Services (AWS) & Data4 Group
+date: '2026-06-15'
+target_window: Operational & Expanding (2025–2029; >150 MW combined Milan metro capacity)
+rank: 3
+sources:
+  - label: Data4 Group — Milan Campus Portal
+    url: https://www.data4group.com/en/
+  - label: About Amazon Europe — Italy Cloud Infrastructure
+    url: https://www.aboutamazon.eu/
+specs:
+  capacity_mw: 150
+  cost: €1.2B+ AWS Milan cloud expansion + €1B+ Data4 Milan campus investment
+  key_metrics:
+    - label: Combined Milan Hub
+      value: AWS Europe (Milan) €1.2B+ expansion + Data4 Cornaredo/Vittuone multi-building AI-ready campus
+    - label: Regulatory Context
+      value: Advancing within Lombardy's tightened 2026 regional data-centre zoning & grid rules
+milestones:
+  - date: '2024-06'
+    label: AWS announces €1.2B Milan cloud expansion while Data4 scales Cornaredo & Vittuone AI campuses
+    status: completed
+  - date: '2026–2029'
+    label: Phased commissioning of new Milan hyperscale & liquid-cooled colocation halls
+    status: in-progress
+description: >-
+  <p><strong>AWS's €1.2 billion+ Milan cloud expansion</strong> and <strong>Data4's flagship Cornaredo and Vittuone campuses</strong> anchor Greater Milan's surging hyperscale colocation cluster, adding >150 MW of cloud and AI capacity through 2029 alongside Microsoft's €4.3B buildout and Eni–Khazna's 500 MW campus.</p>
+tags:
+  - hyperscale-dc
+  - aws
+  - data4
+  - italy
+  - milan
+related:
+  - microsoft-milan-italy-north
+  - eni-khazna-ferrera-erbognone
+  - data4-escaudain-france
