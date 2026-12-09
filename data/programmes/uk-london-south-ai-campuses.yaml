@@ -26,11 +26,20 @@ map:
   accent: '#6d28d9'
   label_side: left
   illustration: ai-campus
-  corridors:
-    - points:
-        - [-3.05, 51.58]
-        - [-0.20, 51.70]
-        - [-0.18, 51.12]
+  corridors: []
+  sites:
+    - label: Cardiff / Newport (Vantage & Nebius)
+      lon: -3.05
+      lat: 51.58
+    - label: Waltham Cross (Google)
+      lon: -0.03
+      lat: 51.69
+    - label: South Mimms (Equinix)
+      lon: -0.22
+      lat: 51.70
+    - label: Crawley (CoreWeave)
+      lon: -0.18
+      lat: 51.12
 description: >-
   <p>Southern Britain remains Europe's largest commercial data centre market, anchored by the London–Hertfordshire M25 belt and a rapidly growing westward overflow into the <strong>South Wales AI Growth Zone</strong> as London substation queues stretch past 2030.</p>
   <p>Flagship deployments include <strong>Google Waltham Cross</strong> in Cheshunt (tracked by Epoch AI at <strong>88 MW IT power</strong>, 124k H100-equivalents, and $3.3B estimated capex running TPU v6e for Google DeepMind), <strong>Equinix's £3.9B Hertfordshire Campus</strong> (formerly DC01UK at South Mimms, delivering 250+ MW compute / 400 MVA by 2030), <strong>Vantage Cardiff (148 MW) &amp; Nebius's South Wales AI partnership</strong>, and <strong>CoreWeave's UK Crawley/London</strong> GPU clusters. Highlighting the region's grid bottleneck, Microsoft withdrew from a planned 50–90 MW Nscale deployment in Loughton, Essex after grid energization slipped into the 2030s.</p>

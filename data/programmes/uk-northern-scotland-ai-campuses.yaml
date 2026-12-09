@@ -26,12 +26,20 @@ map:
   accent: '#6d28d9'
   label_side: top
   illustration: hyperscale-dc
-  corridors:
-    - points:
-        - [-3.97, 55.86]
-        - [-1.52, 55.14]
-        - [-1.07, 54.61]
-        - [-1.47, 53.78]
+  corridors: []
+  sites:
+    - label: North Lanarkshire (CoreWeave / DataVita)
+      lon: -3.97
+      lat: 55.86
+    - label: Blyth / Cambois (QTS 720 MW)
+      lon: -1.52
+      lat: 55.14
+    - label: Teesside / Redcar (AWS)
+      lon: -1.07
+      lat: 54.61
+    - label: Leeds (Microsoft Skelton Grange)
+      lon: -1.47
+      lat: 53.78
 description: >-
   <p>Northern England and Central Scotland are capturing Britain's largest brownfield AI mega-campuses, repurposing retired coal power stations and steelworks with heavy 400 kV transmission substations and proximity to North Sea offshore wind.</p>
   <p>The buildout is led by Blackstone-owned <strong>QTS Cambois (Blyth)</strong> in Northumberland (£10B, <strong>720 MW</strong>, planning approved late 2025), <strong>CoreWeave &amp; DataVita's North Lanarkshire AI Growth Zone</strong> in Scotland (£1.5B+ rollout backed by a £300M financing with £202M UK National Wealth Fund guarantee in August 2026), <strong>Microsoft's Skelton Grange</strong> campus on a former Leeds power station, and the massive <strong>Teesworks / Redcar Steelworks</strong> AI mega-site targeting 1.4 GW of grid access by 2029 (with AWS emerging as leading prospective anchor).</p>

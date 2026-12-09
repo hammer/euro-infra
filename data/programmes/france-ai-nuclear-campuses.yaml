@@ -26,12 +26,23 @@ map:
   accent: '#6d28d9'
   label_side: left
   illustration: ai-campus
-  corridors:
-    - points:
-        - [3.34, 50.33]
-        - [2.19, 48.59]
-        - [2.83, 48.54]
-        - [7.49, 47.78]
+  corridors: []
+  sites:
+    - label: Escaudain (Data4 700 MW)
+      lon: 3.34
+      lat: 50.33
+    - label: Bruyères-le-Châtel (Mistral AI)
+      lon: 2.19
+      lat: 48.59
+    - label: Fouju (Campus IA 1.4 GW)
+      lon: 2.83
+      lat: 48.54
+    - label: Mulhouse (Microsoft)
+      lon: 7.49
+      lat: 47.78
+    - label: Mougins (Evroc 96 MW)
+      lon: 7.00
+      lat: 43.60
 description: >-
   <p>Leveraging Europe's largest fleet of carbon-free nuclear baseload generation and fast-tracked RTE industrial grid connections, France has positioned itself as continental Europe's premier sovereign AI data centre hub.</p>
   <p>The ecosystem spans <strong>Mistral Bruyères-le-Châtel</strong> (tracked by Epoch AI as operational at <strong>31 MW IT power</strong>, 35k H100e, and $1.2B estimated capex running NVIDIA B300 right beside CEA TGCC's Alice Recoque exascale site), the landmark <strong>Campus IA Fouju</strong> in Seine-et-Marne backed by MGX (UAE), Bpifrance, NVIDIA, and Mistral AI (targeting <strong>240 MW by late 2027</strong>, <strong>700 MW by late 2029</strong>, and up to 1,400 MW / 848 MW IT load long-term), <strong>Data4's €5B, 700 MW Escaudain</strong> brownfield campus in Northern France, <strong>Microsoft's €2B+ Alsace AI campus</strong> in Mulhouse/Petit-Landau, and sovereign European cloud challenger <strong>Evroc's 96 MW Mougins AI factory</strong>.</p>

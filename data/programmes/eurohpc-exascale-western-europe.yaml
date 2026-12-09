@@ -30,18 +30,26 @@ map:
   accent: '#be185d'
   label_side: bottom
   illustration: supercomputer
-  corridors:
-    - points:
-        - [2.19, 48.59]
-        - [6.07, 49.79]
-        - [6.41, 50.90]
-    - points:
-        - [6.41, 50.90]
-        - [9.11, 48.74]
-        - [11.67, 48.26]
-    - points:
-        - [9.11, 48.74]
-        - [8.96, 46.01]
+  corridors: []
+  sites:
+    - label: Bruyères-le-Châtel (Alice Recoque)
+      lon: 2.19
+      lat: 48.59
+    - label: Bissen (MeluXina)
+      lon: 6.07
+      lat: 49.79
+    - label: Jülich (JUPITER)
+      lon: 6.41
+      lat: 50.90
+    - label: Stuttgart (Herder)
+      lon: 9.11
+      lat: 48.74
+    - label: Garching (Blue Lion)
+      lon: 11.67
+      lat: 48.26
+    - label: Lugano (Alps)
+      lon: 8.96
+      lat: 46.01
 description: >-
   <p>Western and Central Europe anchor the continent's transition into the <strong>exascale supercomputing era</strong>, combining EuroHPC Joint Undertaking flagship procurements with national sovereign AI and scientific computing centres in France, Germany, Switzerland, and Luxembourg.</p>
   <p>In late 2025, <strong>JUPITER</strong> at Forschungszentrum Jülich became Europe's first operational exascale supercomputer (ranked #5 globally on the November 2026 TOP500 at 1 ExaFLOP sustained / 1,226 PFLOP/s peak). On 18 November 2025, EuroHPC JU and Eviden signed the €354.8 million contract for Europe's second exascale machine, <strong>Alice Recoque</strong>, hosted by the Jules Verne consortium (GENCI, CEA, SURF, GRNET) at CEA's TGCC supercomputing centre in Bruyères-le-Châtel near Paris for 2027 full production.</p>

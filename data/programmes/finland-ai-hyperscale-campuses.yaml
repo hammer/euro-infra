@@ -26,12 +26,20 @@ map:
   accent: '#6d28d9'
   label_side: right
   illustration: ai-campus
-  corridors:
-    - points:
-        - [24.65, 60.20]
-        - [25.32, 60.63]
-        - [26.70, 60.87]
-        - [27.19, 60.57]
+  corridors: []
+  sites:
+    - label: Espoo / Kirkkonummi (Microsoft)
+      lon: 24.65
+      lat: 60.20
+    - label: Mäntsälä (Nebius 145 MW)
+      lon: 25.32
+      lat: 60.63
+    - label: Kouvola (atNorth / TikTok)
+      lon: 26.70
+      lat: 60.87
+    - label: Hamina (Google)
+      lon: 27.19
+      lat: 60.57
 description: >-
   <p>Finland has rapidly emerged as continental Europe's fastest-growing AI and hyperscale compute corridor, underpinned by low-carbon nuclear and wind electricity, abundant grid capacity, and world-leading municipal district-heat integration.</p>
   <p>Flagship facilities include <strong>Nebius Mäntsälä</strong> (tracked by Epoch AI at <strong>75 MW IT power</strong> / 49k H100e live and scaling to <strong>145 MW / 226k H100e / $5.5B</strong> by Q4 2027, possibly used by Microsoft), <strong>Microsoft's Southern Finland region</strong> (~200 MW Espoo Hepokorpi + 144 MW Kirkkonummi Kolabacken recovering heat for Fortum's district grid), <strong>atNorth's 430 MW Kouvola mega-campus</strong> (first halls opening 2027), <strong>TikTok &amp; Hyperco's 150 MW Kouvola campus</strong>, and <strong>Google's seawater-cooled Hamina hub plus €13B Northern Finland</strong> (Kajaani, Muhos, Vaala) land and nuclear-PPA expansion.</p>

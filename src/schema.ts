@@ -110,6 +110,15 @@ export const ProgrammeMapPinSchema = z.object({
       })
     )
     .optional(),
+  sites: z
+    .array(
+      z.object({
+        label: z.string(),
+        lon: z.number().min(-25).max(45),
+        lat: z.number().min(32).max(72),
+      })
+    )
+    .optional(),
 });
 
 export const ProgrammeSchema = z

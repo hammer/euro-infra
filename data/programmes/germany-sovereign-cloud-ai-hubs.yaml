@@ -26,14 +26,20 @@ map:
   accent: '#4338ca'
   label_side: top
   illustration: hyperscale-dc
-  corridors:
-    - points:
-        - [6.58, 50.99]
-        - [8.85, 50.07]
-        - [13.89, 51.87]
-    - points:
-        - [8.85, 50.07]
-        - [11.58, 48.14]
+  corridors: []
+  sites:
+    - label: Bedburg / Bergheim (Microsoft)
+      lon: 6.58
+      lat: 50.99
+    - label: Dietzenbach / Hanau (Google €5.5B)
+      lon: 8.85
+      lat: 50.07
+    - label: Brandenburg / Lübbenau (AWS & Schwarz)
+      lon: 13.89
+      lat: 51.87
+    - label: Munich (Telekom / NVIDIA AI)
+      lon: 11.58
+      lat: 48.14
 description: >-
   <p>With Frankfurt's core grid queues stretching past 2030, Germany's data centre buildout has pivoted decisively toward <strong>strictly sovereign EU cloud zones</strong> and coal-transition brownfields in Brandenburg and North Rhine-Westphalia.</p>
   <p>Landmark commitments total over <strong>€28 billion</strong>: <strong>AWS's €7.8B European Sovereign Cloud</strong> launching in Brandenburg, <strong>Schwarz Digits' (STACKIT) €11B, 200 MW Lübbenau AI campus</strong> on a former Brandenburg power plant site, <strong>Google's €5.5B (2026–2029) Germany package</strong> building a new heat-recovering data centre in Dietzenbach alongside Hanau, <strong>Microsoft's €3.2B–€4B+ Rhenish mining area</strong> campuses in Bedburg and Bergheim, and <strong>Deutsche Telekom &amp; NVIDIA's 20 MW Industrial AI Cloud</strong> in Munich.</p>

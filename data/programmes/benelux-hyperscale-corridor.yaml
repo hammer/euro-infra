@@ -28,11 +28,17 @@ map:
   accent: '#4338ca'
   label_side: top
   illustration: hyperscale-dc
-  corridors:
-    - points:
-        - [3.82, 50.45]
-        - [5.01, 52.81]
-        - [6.83, 53.44]
+  corridors: []
+  sites:
+    - label: Saint-Ghislain (Google €5B)
+      lon: 3.82
+      lat: 50.45
+    - label: Middenmeer (Microsoft & Google)
+      lon: 5.01
+      lat: 52.81
+    - label: Eemshaven / Winschoten (Google)
+      lon: 6.83
+      lat: 53.44
 description: >-
   <p>The Benelux corridor links Amsterdam's AMS-IX subsea fibre hub with major regional hyperscale campuses in North Holland, Groningen, and Wallonia—expanding outside Amsterdam's municipal moratorium into power-rich coastal and industrial zones.</p>
   <p>In Belgium, <strong>Google</strong> committed an additional <strong>€5 billion</strong> over two years to scale its flagship <strong>Saint-Ghislain</strong> campus (280–365+ MW supported renewable grid power) and new Farciennes site. In the Netherlands, <strong>Microsoft's Middenmeer (Agriport)</strong> mega-campus (>200 MW, accounting for >1% of Dutch electricity demand) and <strong>Google's Eemshaven, Middenmeer, and new Winschoten</strong> campuses (>250 MW combined) anchor Western Europe's core cloud infrastructure.</p>

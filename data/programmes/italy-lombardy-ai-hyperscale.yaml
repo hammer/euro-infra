@@ -26,10 +26,14 @@ map:
   accent: '#6d28d9'
   label_side: left
   illustration: ai-campus
-  corridors:
-    - points:
-        - [8.86, 45.11]
-        - [9.19, 45.46]
+  corridors: []
+  sites:
+    - label: Ferrera Erbognone (Eni–Khazna 500 MW)
+      lon: 8.86
+      lat: 45.11
+    - label: Greater Milan (Microsoft, AWS & Data4)
+      lon: 9.19
+      lat: 45.46
 description: >-
   <p>Greater Milan and Lombardy have surged into continental Europe's fastest-growing Tier-1 Mediterranean data centre metro, serving Italian enterprise cloud demand and Mediterranean subsea links to North Africa and the Middle East.</p>
   <p>Flagship developments include <strong>Eni and Khazna Data Centers' 500 MW AI campus</strong> at Ferrera Erbognone (bypassing Lombardy grid limits via "Blue Power" CCGT electricity paired with Carbon Capture and Storage alongside Eni's HPC6 supercomputer), <strong>Microsoft's €4.3 billion Italy North</strong> hyperscale and AI buildout, and <strong>AWS (€1.2B+) and Data4's</strong> multi-hundred-megawatt Milan metro campuses.</p>

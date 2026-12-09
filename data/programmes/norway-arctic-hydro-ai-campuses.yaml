@@ -26,12 +26,17 @@ map:
   accent: '#6d28d9'
   label_side: left
   illustration: ai-campus
-  corridors:
-    - points:
-        - [7.78, 58.30]
-        - [9.61, 59.21]
-        - [11.07, 60.79]
-        - [14.50, 63.80]
+  corridors: []
+  sites:
+    - label: Øvrebø (CoreWeave Norway)
+      lon: 7.78
+      lat: 58.30
+    - label: Skien (Google 240 MW)
+      lon: 9.61
+      lat: 59.21
+    - label: Hamar (Green Mountain / TikTok)
+      lon: 11.07
+      lat: 60.79
 description: >-
   <p>Norway has emerged as one of Europe's premier destinations for frontier AI training clusters thanks to near-100% dispatchable hydroelectric power, cool Nordic ambient air, and deep industrial transmission capacity from Agder in the south to Narvik inside the Arctic Circle.</p>
   <p>Two flagship Norwegian sites feature in <strong>Epoch AI's global AI data centre directory</strong>: <strong>CoreWeave Norway</strong> at Bulk Infrastructure's N01 campus in Øvrebø, Agder (operational at <strong>42 MW IT power</strong>, 51k H100e, $1.6B est., NVIDIA B200, likely used by OpenAI) and <strong>Microsoft Narvik Norway</strong> in Bjerkvik, Nordland (under construction by Nscale/Aker, projected by Epoch AI at <strong>92 MW IT power</strong> and 265k H100e for Q4 2026 at $3.5B est.).</p>

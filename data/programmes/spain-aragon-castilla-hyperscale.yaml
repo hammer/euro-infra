@@ -26,12 +26,20 @@ map:
   accent: '#4338ca'
   label_side: right
   illustration: hyperscale-dc
-  corridors:
-    - points:
-        - [-2.95, 42.71]
-        - [-0.88, 41.65]
-        - [-1.34, 41.52]
-        - [-4.83, 39.96]
+  corridors: []
+  sites:
+    - label: Bilbao-Arasur (Merlin-Edged)
+      lon: -2.95
+      lat: 42.71
+    - label: Aragón / Zaragoza (AWS & Microsoft)
+      lon: -0.88
+      lat: 41.65
+    - label: Calatorao (Blackstone / QTS)
+      lon: -1.34
+      lat: 41.52
+    - label: Talavera de la Reina (Meta 248 MW)
+      lon: -4.83
+      lat: 39.96
 description: >-
   <p>Fast-tracked regional permitting, vast flat industrial land, and abundant solar and wind generation have transformed Spain's <strong>Aragón</strong> region (Zaragoza, Huesca, Teruel)—alongside Castilla-La Mancha and the Basque Country—into continental Europe's largest multi-gigawatt hyperscale zone.</p>
   <p>In March 2026, <strong>Amazon Web Services (AWS)</strong> dramatically expanded its Aragón commitment to <strong>€33.7 billion through 2035</strong>, spanning campuses across Zaragoza, Huesca, and Teruel plus local European server assembly. Joining AWS are <strong>Blackstone/QTS's Project Rhodes</strong> in Calatorao (300 MW initial scaling toward 650–1,000 MW, up to €13.5B), <strong>Microsoft's €5.3B+ Aragón campuses</strong>, <strong>Meta's 248 MW Talavera de la Reina campus</strong>, and <strong>Merlin-Edged's 160+ MW Bilbao-Arasur</strong> waterless AI campus.</p>

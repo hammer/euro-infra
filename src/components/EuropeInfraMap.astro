@@ -724,15 +724,17 @@ const inspectorPayload = Object.fromEntries(
             >
               <title>{prog.name} — Click for details</title>
 
-              <path
-                d={leader.d}
-                fill="none"
-                stroke={spec.accent}
-                stroke-width="1.4"
-                stroke-dasharray="2.5 2.5"
-                opacity="0.65"
-                class="leader-line"
-              />
+              {Math.hypot(leader.ax - spec.pinX, leader.ay - spec.pinY) >= 2 && (
+                <path
+                  d={leader.d}
+                  fill="none"
+                  stroke={spec.accent}
+                  stroke-width="1.4"
+                  stroke-dasharray="2.5 2.5"
+                  opacity="0.65"
+                  class="leader-line"
+                />
+              )}
 
               {spec.corridors.map((seg) => {
                 const d = corridorToPath(seg.points);
@@ -764,6 +766,28 @@ const inspectorPayload = Object.fromEntries(
 
               <circle cx={leader.ax} cy={leader.ay} r="6.5" fill={spec.accent} opacity="0.18" class="anchor-halo" />
               <circle cx={leader.ax} cy={leader.ay} r="3.4" fill="#ffffff" stroke={spec.accent} stroke-width="2" />
+
+              {spec.sites && spec.sites.length > 0 && (
+                <g class="site-dots-group" aria-hidden="true">
+                  {spec.sites.map((site) => {
+                    const [sx, sy] = projectLonLat(site.lon, site.lat);
+                    if (sx < 14 || sx > MAP_VIEWBOX.width - 14 || sy < 14 || sy > MAP_VIEWBOX.height - 14) {
+                      return null;
+                    }
+                    const anchor = sx > MAP_VIEWBOX.width * 0.78 ? 'end' : 'start';
+                    const dx = anchor === 'end' ? -7 : 7;
+                    return (
+                      <g class="site-dot-node">
+                        <circle cx={sx} cy={sy} r="6.5" fill={spec.accent} opacity="0.22" />
+                        <circle cx={sx} cy={sy} r="3.2" fill="#ffffff" stroke={spec.accent} stroke-width="2" />
+                        <text x={sx + dx} y={sy + 3} text-anchor={anchor} class="city-label">
+                          {site.label}
+                        </text>
+                      </g>
+                    );
+                  })}
+                </g>
+              )}
 
               {spec.cities.map((city) => {
                 const [cx, cy] = projectLonLat(city.lon, city.lat);
@@ -1478,8 +1502,14 @@ const inspectorPayload = Object.fromEntries(
     letter-spacing: -0.01em;
   }
 
-  .pill-compact-only {
+  .pill-compact-only,
+  .site-dots-group {
     display: none;
+  }
+
+  .map-corridor-group.is-active .site-dots-group,
+  .map-corridor-group:focus-visible .site-dots-group {
+    display: inline;
   }
 
   .map-pin.is-active .pill-compact-only,

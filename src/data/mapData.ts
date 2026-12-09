@@ -77,6 +77,7 @@ export interface ProgrammeMapSpec {
   /** Optional explicit SVG anchor [x, y] for inset territories such as Iceland */
   anchorXY?: [number, number];
   corridors: CorridorSegment[];
+  sites?: Array<{ label: string; lon: number; lat: number }>;
   cities: CityDot[];
 }
 
@@ -650,6 +651,7 @@ export function resolveMapSpecs(programmes: LoadedProgramme[]): ProgrammeMapSpec
       anchorLonLat: [prog.map.lon, prog.map.lat],
       anchorXY: isIcelandInset ? [64, 83] : undefined,
       corridors: prog.map.corridors ?? [],
+      sites: prog.map.sites ?? [],
       cities: [],
     });
   }

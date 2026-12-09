@@ -30,13 +30,23 @@ map:
   accent: '#be185d'
   label_side: right
   illustration: supercomputer
-  corridors:
-    - points:
-        - [-8.29, 41.44]
-        - [2.11, 41.39]
-        - [8.86, 45.11]
-        - [11.34, 44.49]
-        - [24.05, 37.71]
+  corridors: []
+  sites:
+    - label: Guimarães (Deucalion)
+      lon: -8.29
+      lat: 41.44
+    - label: Barcelona (MareNostrum 5)
+      lon: 2.11
+      lat: 41.39
+    - label: Ferrera Erbognone (Eni HPC6)
+      lon: 8.86
+      lat: 45.11
+    - label: Bologna (Leonardo)
+      lon: 11.34
+      lat: 44.49
+    - label: Lavrio (Daedalus)
+      lon: 24.05
+      lat: 37.71
 description: >-
   <p>Southern Europe hosts two of EuroHPC's original three pre-exascale supercomputing flagships alongside one of Europe's largest industrial supercomputing facilities and rapid 2026 AI Factory upgrades across Italy, Spain, Greece, and Portugal.</p>
   <p>At the <strong>Bologna Technopole</strong> (CINECA), the 249 PFLOP/s <strong>Leonardo</strong> system (#13 TOP500 Nov 2026) sits beside ECMWF's European weather data centre and anchors Italy's <strong>IT4LIA AI Factory</strong> (including the LISA AI partition) within a 20 MW-capable hosting facility. In Barcelona, <strong>MareNostrum 5</strong> (#18 TOP500, 20 MW dedicated facility at BSC-CNS) executed a €129 million AI Factory upgrade in 2026 to expand large language model training capacity.</p>

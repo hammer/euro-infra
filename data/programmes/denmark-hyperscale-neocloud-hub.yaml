@@ -26,12 +26,20 @@ map:
   accent: '#4338ca'
   label_side: left
   illustration: hyperscale-dc
-  corridors:
-    - points:
-        - [9.57, 56.49]
-        - [9.75, 55.57]
-        - [10.40, 55.40]
-        - [12.36, 55.73]
+  corridors: []
+  sites:
+    - label: Viborg / Foulum (Apple)
+      lon: 9.57
+      lat: 56.49
+    - label: Fredericia (Google)
+      lon: 9.75
+      lat: 55.57
+    - label: Odense (Meta)
+      lon: 10.40
+      lat: 55.40
+    - label: Ballerup (CoreWeave / atNorth)
+      lon: 12.36
+      lat: 55.73
 description: >-
   <p>Denmark combines dense transatlantic and North Sea subsea fibre landings, abundant wind and solar generation, and mandatory municipal district-heating integration across Jutland, Funen, and Zealand.</p>
   <p>Alongside established >50–100+ MW European hyperscale campuses operated by <strong>Meta (Odense)</strong>, <strong>Google (Fredericia)</strong>, and <strong>Apple (Viborg/Foulum)</strong>, Denmark's AI neocloud ecosystem jumped forward in 2026 as <strong>CoreWeave</strong> brought the majority of its <strong>22.5 MW NVIDIA Blackwell</strong> deployment online at <strong>atNorth's DEN01</strong> facility in Ballerup (Greater Copenhagen) with district heat recovery—right alongside Denmark's Gefion sovereign AI supercomputer.</p>

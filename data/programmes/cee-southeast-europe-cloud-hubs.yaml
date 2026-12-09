@@ -29,11 +29,17 @@ map:
   accent: '#4338ca'
   label_side: right
   illustration: hyperscale-dc
-  corridors:
-    - points:
-        - [21.01, 52.23]
-        - [16.37, 48.21]
-        - [23.92, 37.96]
+  corridors: []
+  sites:
+    - label: Warsaw (Microsoft Poland Central)
+      lon: 21.01
+      lat: 52.23
+    - label: Vienna (Microsoft Austria East)
+      lon: 16.37
+      lat: 48.21
+    - label: Athens / Spata (Microsoft Greece)
+      lon: 23.92
+      lat: 37.96
 description: >-
   <p>Central and Southeast Europe represent the EU's fastest-expanding frontier for sovereign regional cloud zones, led by multi-campus hyperscale deployments in <strong>Warsaw</strong>, <strong>Greater Vienna</strong>, and <strong>East Attica (Athens)</strong>.</p>
   <p>Key active and under-construction hubs include <strong>Microsoft Poland Central</strong> in Warsaw (60+ MW hyperscale cluster backed by a PLN 2.8B expansion investment), <strong>Microsoft Austria East</strong> (three renewable hydro-backed availability zones around Vienna in Schwechat/Vösendorf), and <strong>Microsoft Greece</strong> in Spata, East Attica (3 campuses under the <em>GR for GRowth</em> programme serving the Eastern Mediterranean).</p>
