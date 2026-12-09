@@ -1,0 +1,76 @@
+name: Niš–Preševo Corridor X Modernisation & Serbia–North Macedonia Border Link
+slug: nis-presevo-corridor-x-modernisation
+programme: western-balkans-eastern-mediterranean
+country: serbia
+type: mainline
+status: planned
+location: Niš – Brestovac – Leskovac – Vranje – Preševo (North Macedonia border), Serbia
+contractor: Procurement pending (WBIF technical preparation; Niš–Brestovac initial EU IPA section)
+date: 2025-05-15
+target_window: "2030s (subject to joint EU WBIF / EIB / EBRD investment financing)"
+flagship: false
+rank: 6
+sources:
+  - label: WBIF — Niš–Preševo–Border With North Macedonia Railway Project (PRJ-SRB-TRA-001)
+    url: https://wbif.eu/project-detail/PRJ-SRB-TRA-001
+  - label: Government of Serbia — Niš–Skopje High-Speed Railway Memorandum With North Macedonia (Nov 2023)
+    url: https://www.srbija.gov.rs/vest/en/215763/nis-skopje-high-speed-railway-to-improve-relations-between-serbia-north-macedonia.php
+  - label: EBRD — Rail Crossing Between North Macedonia and Serbia Receives €28M EU Grant (2025)
+    url: https://www.ebrd.com/home/news-and-events/news/2025/ebrd-financed-rail-crossing-between-north-macedonia-and-serbia-receives-28-million-eu-grant.html
+specs:
+  length_km: 151
+  cost: "~€448.7M est. WBIF modernisation scope (incl. €62.7M Niš–Brestovac EU IPA initial phase; higher under full HSR realignment)"
+  key_metrics:
+    - label: Passenger Service Status (Dec 2026)
+      value: "Regular cross-border passenger trains across the Serbia–North Macedonia border remain suspended"
+    - label: Joint Border Station
+      value: "EBRD-financed & €28M EU-grant-backed Tabanovce–Preševo one-stop rail border facility"
+    - label: Bilateral Strategy
+      value: "Nov 17, 2023 Serbia–North Macedonia MoU to build high-speed Niš–Skopje rail with joint EU funding"
+milestones:
+  - date: "2023-11-17"
+    label: Serbia and North Macedonia sign intergovernmental memorandum to develop high-speed Niš–Skopje railway and seek EU funding jointly
+    status: completed
+  - date: "2024–2025"
+    label: Initial 23 km Niš–Brestovac EU IPA reconstruction (€62.7M) advances alongside WBIF preparation (PRJ-SRB-TRA-001) for Brestovac–Preševo
+    status: in-progress
+  - date: "2025"
+    label: EBRD-backed Serbia–North Macedonia rail border crossing secures €28M EU grant for joint one-stop border controls
+    status: completed
+  - date: "2027–2033"
+    label: Financial close, heavy-civils tendering and reconstruction of Brestovac–Preševo corridor to restore through Belgrade–Skopje passenger rail
+    status: upcoming
+description: >
+  <p>Extending roughly <strong>151 km</strong> south from <strong>Niš</strong>
+  through Leskovac and Vranje to the North Macedonian border at
+  <strong>Preševo</strong>, this southern Serbian leg of Corridor X forms the
+  northern half of the severed <strong>Belgrade&ndash;Thessaloniki passenger
+  rail gap</strong>. As of December 2026, regular international passenger
+  trains remain suspended across the Serbia&ndash;North Macedonia frontier,
+  even as container freight trains continue traversing the single-track
+  corridor between Piraeus and Central Europe.</p>
+
+  <p>Under WBIF project <code>PRJ-SRB-TRA-001</code> (historically scoped at
+  roughly <strong>€448.7 million</strong> for reconstruction across
+  Brestovac&ndash;Vinarci, Oreovac&ndash;Vranjska Banja, Ristovac&ndash;Bujanovac,
+  and Bukarevac&ndash;Preševo, following the EU IPA-backed 23 km
+  <strong>Niš&ndash;Brestovac</strong> initial phase at €62.7M), Serbia and
+  North Macedonia elevated corridor ambition on <strong>November 17,
+  2023</strong> by signing a bilateral memorandum to jointly develop a
+  <strong>high-speed Niš&ndash;Skopje line</strong> and apply together for EU
+  financing. Supported by <a href="/people/aleksandra-sofronijevic">Aleksandra
+  Sofronijević</a> and the Transport Community under
+  <a href="/people/matej-zakonjsek">Matej Zakonjšek</a>, parallel EBRD and
+  <strong>€28 million EU grant</strong> works are modernising the shared
+  Tabanovce&ndash;Preševo border crossing into a one-stop facility to cut
+  freight dwell times ahead of full mainline reconstruction.</p>
+tags:
+  - mainline
+  - cross-border
+  - serbia
+  - corridor-x
+  - wbif
+  - planned
+related:
+  - belgrade-nis-high-speed-railway
+  - north-macedonia-corridor-x-hsr

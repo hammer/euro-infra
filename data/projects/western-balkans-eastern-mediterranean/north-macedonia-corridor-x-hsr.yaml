@@ -1,0 +1,86 @@
+name: North Macedonia Corridor X High-Speed Railway (Tabanovce–Skopje–Gevgelija)
+slug: north-macedonia-corridor-x-hsr
+programme: western-balkans-eastern-mediterranean
+country: north-macedonia
+type: mainline
+status: planned
+location: Tabanovce (Serbian border) – Kumanovo – Skopje – Veles – Gevgelija (Greek border), North Macedonia
+contractor: Pre-procurement / UK–North Macedonia G2G financing & contractor dialogues (2025–2027)
+date: 2026-07-15
+target_window: "2027–2031 (target completion 2031)"
+flagship: true
+rank: 7
+sources:
+  - label: UK Government (GOV.UK) — Landmark £5B G2G Strategic Partnership With North Macedonia (May 2025)
+    url: https://www.gov.uk/government/news/landmark-government-partnership-signed-with-north-macedonia
+  - label: SeeNews — North Macedonia & UK Sign €6B Infrastructure Financing Deal Covering Corridor X Rail (May 2025)
+    url: https://seenews.com/news/north-macedonia-uk-sign-6-bln-euro-infrastructure-financing-deal-1275721
+  - label: WBIF — Corridor X Railway Upgrading in North Macedonia (PRJ-MKD-TRA-005)
+    url: https://wbif.eu/project/PRJ-MKD-TRA-005
+  - label: MIA — New Skopje Freight Bypass Completed Ahead of Schedule to Accelerate Corridor X (Jul 2026)
+    url: https://new.mia.mk/en/story/nikoloski-new-skopje-bypass-rail-to-accelerate-corridor-x
+specs:
+  length_km: 215
+  cost: "~€2.0B est. (backed by May 2025 UK £5B / ~€6B UKEF G2G framework + EU WBIF/EBRD support)"
+  key_metrics:
+    - label: Target Performance
+      value: "Double-track modernised spine for 160–200 km/h passenger & 120 km/h 740 m freight (~1.5h border-to-border)"
+    - label: Passenger Status (Dec 2026)
+      value: "Regular passenger trains suspended across both borders (Tabanovce–Serbia & Gevgelija–Greece)"
+    - label: Enabling Milestone (Jul 2026)
+      value: "Reconstructed Skopje freight bypass completed ahead of schedule; joint Tabanovce border station funded"
+milestones:
+  - date: "2023-11-17"
+    label: North Macedonia and Serbia sign bilateral memorandum to develop Niš–Skopje high-speed rail and jointly pursue EU funding
+    status: completed
+  - date: "2025-05-22"
+    label: UK and North Macedonia sign historic £5B (~€6B) G2G Strategic Partnership unlocking UK Export Finance support for ~€2.0B Corridor X railway overhaul
+    status: completed
+  - date: "2026-07"
+    label: Reconstructed Skopje freight bypass railway opens ahead of schedule, diverting Corridor X cargo trains away from central Skopje
+    status: completed
+  - date: "2026–2027"
+    label: Completion of Corridor X feasibility reviews, UKEF/financier structuring, contractor selection and targeted initial groundbreaking
+    status: in-progress
+  - date: "2027–2031"
+    label: Multi-year reconstruction and track doubling from Tabanovce to Gevgelija targeting 2031 operational readiness
+    status: upcoming
+description: >
+  <p>Stretching <strong>215 km</strong> down the Vardar river valley from
+  <strong>Tabanovce</strong> on the Serbian border through
+  <strong>Skopje</strong> to <strong>Gevgelija</strong> on the Greek border,
+  North Macedonia's <strong>Corridor X railway</strong> is the geographic
+  linchpin of the entire EU Western Balkans&ndash;Eastern Mediterranean
+  corridor. As of December 2026, regular cross-border passenger services are
+  suspended at <em>both</em> ends of the country, making Corridor X's upgrade
+  essential to achieving the European Commission's 2040 non-stop rail targets
+  of <strong>6h 30m Budapest&ndash;Skopje</strong>, <strong>8h 50m
+  Budapest&ndash;Thessaloniki</strong>, and <strong>12h 50m
+  Budapest&ndash;Athens</strong>.</p>
+
+  <p>Estimated at roughly <strong>€2.0 billion</strong>, the planned overhaul
+  reconstructs the legacy line and adds a parallel track to enable
+  <strong>160&ndash;200 km/h passenger</strong> and <strong>120 km/h freight</strong>
+  operations (handling standard 740 m EU freight trains across the country in
+  about 90 minutes). On <strong>May 22, 2025</strong>, North Macedonia and the
+  United Kingdom signed a landmark <strong>£5 billion (~€6 billion)</strong>
+  Government-to-Government Strategic Partnership backed by <strong>UK Export
+  Finance (UKEF)</strong> to unlock project financing alongside EU WBIF
+  preparation (<code>PRJ-MKD-TRA-005</code>). Under Deputy PM and Transport
+  Minister <a href="/people/aleksandar-nikoloski">Aleksandar Nikoloski</a>,
+  enabling freight bottlenecks are already being cleared — including the
+  reconstructed <strong>Skopje freight bypass</strong> completed ahead of
+  schedule in <strong>July 2026</strong> and an EBRD/EU-grant-backed joint
+  border railway station at <strong>Tabanovce</strong> — with full Corridor X
+  modernisation targeted for <strong>2031</strong>.</p>
+tags:
+  - flagship
+  - high-speed-rail
+  - mainline
+  - north-macedonia
+  - corridor-x
+  - ukef
+  - wbif
+related:
+  - nis-presevo-corridor-x-modernisation
+  - athens-thessaloniki-idomeni-modernisation

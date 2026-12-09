@@ -1,0 +1,79 @@
+name: Belgrade–Novi Sad–Subotica 200 km/h High-Speed Railway (Serbian Section)
+slug: belgrade-novi-sad-subotica-hsr
+programme: western-balkans-eastern-mediterranean
+country: serbia
+type: mainline
+status: operational
+location: Belgrade Centre (Prokop) – Stara Pazova – Novi Sad – Subotica – Kelebija border, Serbia
+contractor: CRIC–CCCC Consortium (Belgrade–Stara Pazova & Novi Sad–Subotica) & RZD International (Stara Pazova–Novi Sad)
+date: 2025-10-08
+target_window: "Operational (Belgrade–Novi Sad Mar 2022 · Novi Sad–Subotica Oct 2025)"
+flagship: true
+rank: 3
+sources:
+  - label: SeeNews — Serbia Launches First High-Speed Train on Belgrade–Subotica Route (Oct 2025)
+    url: https://seenews.com/news/serbia-launches-first-high-speed-train-on-belgrade-subotica-route-1282690
+  - label: Wikipedia — Budapest–Belgrade Railway
+    url: https://en.wikipedia.org/wiki/Budapest%E2%80%93Belgrade_railway
+  - label: CHOICE — Budapest–Belgrade Railway Operational Assessment (2026)
+    url: https://chinaobservers.eu/budapest-belgrade-railway-a-flagship-project-a-decade-of-promises-and-the-question-of-returns/
+specs:
+  length_km: 183.1
+  cost: "~$2.0B (~€1.9B across three Serbian construction lots)"
+  key_metrics:
+    - label: Operating Speed
+      value: "200 km/h commercial Soko services (ETCS Level 2, 25 kV AC double track)"
+    - label: Journey Time
+      value: "Belgrade–Novi Sad ~36 min · Belgrade–Subotica ~68–70 min"
+    - label: Flagship Structures
+      value: "1.1 km twin-bore Čortanovci Tunnel & 3.0 km Danube floodplain viaduct (RZD Int'l)"
+milestones:
+  - date: "2017–2021"
+    label: Construction of Belgrade–Stara Pazova (34.5 km, CRIC–CCCC) and Stara Pazova–Novi Sad (40.4 km, RZD International incl. Čortanovci Tunnel & Viaduct)
+    status: completed
+  - date: "2022-03-19"
+    label: 75 km Belgrade–Novi Sad 200 km/h Soko commercial high-speed service opens
+    status: completed
+  - date: "2024-11-01"
+    label: Tragic concrete canopy collapse at Novi Sad railway station halts planned late-2024 opening of northern extension for structural safety reviews
+    status: completed
+  - date: "2025-10-03"
+    label: 108.1 km Novi Sad–Subotica–Kelebija section formally inaugurated following safety re-evaluations; commercial 200 km/h passenger trains launch October 8, 2025
+    status: completed
+  - date: "2027"
+    label: Integration into direct cross-border Belgrade–Budapest and Vienna–Belgrade services once Hungarian ETCS certification completes
+    status: upcoming
+description: >
+  <p>The <strong>183.1 km Serbian section of the Budapest&ndash;Belgrade
+  high-speed railway</strong> is the first operational 200 km/h corridor in the
+  Western Balkans, linking <strong>Belgrade Centre (Prokop)</strong> through
+  <strong>Stara Pazova</strong> and <strong>Novi Sad</strong> to
+  <strong>Subotica</strong> on the Hungarian border. Delivered in three major
+  lots (~$2.0 billion combined) — Belgrade&ndash;Stara Pazova (34.5 km,
+  CRIC&ndash;CCCC), Stara Pazova&ndash;Novi Sad (40.4 km, RZD International,
+  anchored by the twin-bore <strong>Čortanovci Tunnel</strong> and 3 km Danube
+  floodplain viaduct), and Novi Sad&ndash;Subotica&ndash;Kelebija (108.1 km,
+  CRIC&ndash;CCCC) — the line is equipped with 25 kV AC electrification and
+  <strong>ETCS Level 2</strong>.</p>
+
+  <p>The southern 75 km leg between Belgrade and Novi Sad entered commercial
+  service on <strong>March 19, 2022</strong>, slashing journey times to ~36
+  minutes on <em>Soko</em> express trains. The 108.1 km northern extension to
+  Subotica was originally slated for late 2024, but was postponed for nearly a
+  year after the tragic <strong>November 1, 2024</strong> collapse of the
+  concrete entrance canopy at Novi Sad railway station prompted nationwide
+  safety audits and legal proceedings. Following technical clearance, the
+  Novi Sad&ndash;Subotica section opened on <strong>October 3–8, 2025</strong>,
+  cutting Belgrade&ndash;Subotica travel to roughly <strong>68–70
+  minutes</strong>. Until Hungary certifies ETCS on its connecting
+  <a href="/projects/western-balkans-eastern-mediterranean/budapest-kelebia-railway-hungary">Budapest&ndash;Kelebia</a>
+  section, international passengers transfer at Subotica and Szeged.</p>
+tags:
+  - flagship
+  - high-speed-rail
+  - mainline
+  - serbia
+  - operational
+related:
+  - budapest-kelebia-railway-hungary
+  - belgrade-nis-high-speed-railway

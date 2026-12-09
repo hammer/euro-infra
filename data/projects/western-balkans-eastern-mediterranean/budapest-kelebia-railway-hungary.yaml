@@ -1,0 +1,83 @@
+name: Budapest–Kelebia High-Speed & Freight Railway (Hungarian Section)
+slug: budapest-kelebia-railway-hungary
+programme: western-balkans-eastern-mediterranean
+country: hungary
+type: mainline
+status: testing
+location: Budapest Ferencváros / Soroksár – Kiskunhalas – Kelebia (Serbian border), Hungary
+contractor: CRE Consortium (RM International, China Tiejiuju Engineering & China Railway Electrification)
+date: 2026-11-18
+target_window: "2027 (passenger launch subject to ETCS certification; freight active Feb 2026)"
+flagship: true
+rank: 2
+sources:
+  - label: The Rail Agenda — Budapest–Belgrade Passenger Trains Miss December 2026 Timetable
+    url: https://www.therailagenda.com/p/budapestbelgrade-trains-miss-december
+  - label: Vreme — Belgrade–Budapest High-Speed Train Deadline Postponed Again Over ETCS
+    url: https://vreme.com/en/ekonomija/brzi-voz-beograd-budimpesta-rok/
+  - label: CHOICE — Budapest–Belgrade Railway Freight Launch & Return Analysis (2026)
+    url: https://chinaobservers.eu/budapest-belgrade-railway-a-flagship-project-a-decade-of-promises-and-the-question-of-returns/
+  - label: ÖBB Press — 2027 Timetable Plans Two Daily Direct Vienna–Belgrade Trains
+    url: https://presse-oebb.at/news-oebb-timetable-2027-attractive-services-new-direct-connections-and-modern-trains?id=250179&menueid=29807&l=english
+specs:
+  length_km: 152
+  cost: "~$2.1B (~€1.9B–€2.1B; 85% China Exim Bank loan + 15% Hungarian state)"
+  key_metrics:
+    - label: Design Speed
+      value: "160 km/h double-track electrified (25 kV AC), 22.5 t axle load for 740 m freight"
+    - label: Freight Status (2026)
+      value: "Regular commercial freight services operational since February 27, 2026"
+    - label: Passenger Blocker (Dec 2026)
+      value: "Chinese-installed ETCS train-control software bugs requiring TÜV / EU re-certification"
+milestones:
+  - date: "2020–2025"
+    label: Full double-track reconstruction, station rebuilding & 25 kV AC electrification across 152 km Soroksár–Kelebia section by CRE Consortium
+    status: completed
+  - date: "2026-02-27"
+    label: First regular commercial freight train departs Budapest Ferencváros for Kelebia, opening the Hungarian section to cargo traffic
+    status: completed
+  - date: "2026-10"
+    label: Full-load dynamic runs and ÖBB/Srbijavoz 2027 timetable planning target December 13, 2026 cross-border passenger debut
+    status: completed
+  - date: "2026-11"
+    label: Hungarian Ministry of Transport postpones December 13 passenger launch indefinitely after ETCS software glitches surface during TÜV-audited safety certification
+    status: in-progress
+  - date: "2027"
+    label: Completion of error-free ETCS certification enabling direct Budapest–Belgrade (~3h) and ÖBB Vienna–Belgrade (~6h 30m) passenger trains
+    status: upcoming
+description: >
+  <p>The <strong>Hungarian section of the Budapest&ndash;Belgrade railway</strong>
+  rebuilds and double-tracks roughly <strong>152 km</strong> between Soroksár
+  (166 km from Budapest Ferencváros) and the Serbian border at
+  <strong>Kelebia</strong> to <strong>160 km/h</strong>, 25 kV AC electrified,
+  22.5-tonne axle-load standards. Delivered by the Sino-Hungarian
+  <strong>CRE Consortium</strong> (RM International, China Tiejiuju Engineering,
+  and China Railway Electrification Engineering) and financed 85% through a
+  <strong>China Exim Bank</strong> preferential loan (~$2.1B total), it forms
+  the northern EU leg of the Central Europe&ndash;Aegean rail corridor.</p>
+
+  <p>Heavy track and electrification civils finished in time for regular
+  <strong>freight trains to begin operating on February 27, 2026</strong>,
+  connecting inland cargo from the Port of Piraeus and Serbia into Budapest
+  Ferencváros. Passenger commissioning, however, has been held back by
+  signalling certification: because this is Hungary's first mainline fitted
+  with Chinese-supplied <strong>ETCS</strong> train-control software to EU
+  interoperability standards, authorities mandated independent
+  <strong>TÜV</strong> safety audits. After minor software bugs forced repeated
+  test cycles in autumn 2026, Hungarian Transport Minister
+  <a href="/people/david-vitezy">Dávid Vitézy</a> confirmed in November 2026
+  that passenger trains would miss the <strong>December 13, 2026</strong>
+  European timetable change with no firm restart date — keeping passengers on
+  temporary Szeged&ndash;Subotica transfers and holding back ÖBB's planned
+  twice-daily 2027 direct <strong>Vienna&ndash;Belgrade</strong> trains (~6.5
+  hours) until final Hungarian certification is granted.</p>
+tags:
+  - flagship
+  - mainline
+  - hungary
+  - etcs
+  - cross-border
+  - testing
+related:
+  - deli-korvasut-budapest-southern-ring
+  - belgrade-novi-sad-subotica-hsr

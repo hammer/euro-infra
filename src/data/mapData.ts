@@ -16,7 +16,7 @@ export interface CityDot {
   anchor?: 'start' | 'middle' | 'end';
 }
 
-export type AtlasRegion = 'uk' | 'west' | 'alps-italy' | 'iberia' | 'north';
+export type AtlasRegion = 'uk' | 'west' | 'alps-italy' | 'iberia' | 'north' | 'southeast';
 
 export const ATLAS_REGIONS: Array<{ id: 'all' | AtlasRegion; label: string }> = [
   { id: 'all', label: 'All Europe' },
@@ -25,6 +25,7 @@ export const ATLAS_REGIONS: Array<{ id: 'all' | AtlasRegion; label: string }> = 
   { id: 'alps-italy', label: 'Alps & Italy' },
   { id: 'iberia', label: 'Iberia' },
   { id: 'north', label: 'Nordics & Baltics' },
+  { id: 'southeast', label: 'Balkans & SE' },
 ];
 
 export type IllustrationKey =
@@ -42,6 +43,7 @@ export type IllustrationKey =
   | 'fehmarnbelt-tunnel'
   | 'nordic-rail-tunnels'
   | 'rail-baltica'
+  | 'western-balkans-eastern-mediterranean'
   | 'offshore-wind'
   | 'solar'
   | 'battery-storage'
@@ -442,6 +444,50 @@ export const PROGRAMME_MAP_SPECS: ProgrammeMapSpec[] = [
       { label: 'Vilnius', lon: 25.28, lat: 54.69, dx: 7, dy: 4, anchor: 'start' },
     ],
   },
+  {
+    slug: 'western-balkans-eastern-mediterranean',
+    shortName: 'WB–East Med Rail',
+    subtitle: 'Budapest–Belgrade–Skopje–Piraeus',
+    regionGroup: 'southeast',
+    accent: '#be123c',
+    accentSoft: '#ffe4e6',
+    illustration: 'western-balkans-eastern-mediterranean',
+    pinX: 842,
+    pinY: 492,
+    labelSide: 'right',
+    anchorLonLat: [21.90, 43.32],
+    corridors: [
+      // Vienna–Budapest connecting link into Budapest–Belgrade–Niš
+      {
+        points: [
+          [16.37, 48.21], // Vienna
+          [19.04, 47.50], // Budapest
+          [19.67, 46.10], // Subotica / Kelebia
+          [19.83, 45.27], // Novi Sad
+          [20.46, 44.82], // Belgrade
+          [21.90, 43.32], // Niš
+        ],
+      },
+      // Niš–Skopje–Thessaloniki–Athens–Piraeus southern spine
+      {
+        points: [
+          [21.90, 43.32], // Niš
+          [21.43, 42.00], // Skopje
+          [22.94, 40.64], // Thessaloniki
+          [22.42, 39.64], // Larissa
+          [23.73, 37.98], // Athens
+          [23.65, 37.94], // Piraeus
+        ],
+      },
+    ],
+    cities: [
+      { label: 'Budapest', lon: 19.04, lat: 47.50, dx: 6, dy: -6, anchor: 'start' },
+      { label: 'Belgrade', lon: 20.46, lat: 44.82, dx: -7, dy: 4, anchor: 'end' },
+      { label: 'Skopje', lon: 21.43, lat: 42.00, dx: -7, dy: 4, anchor: 'end' },
+      { label: 'Thessaloniki', lon: 22.94, lat: 40.64, dx: 7, dy: 2, anchor: 'start' },
+      { label: 'Athens', lon: 23.73, lat: 37.98, dx: 7, dy: 5, anchor: 'start' },
+    ],
+  },
 ];
 
 export function corridorToPath(points: Array<[number, number]>): string {
@@ -526,6 +572,17 @@ function inferAtlasRegion(prog: LoadedProgramme): AtlasRegion {
   const cs = new Set(prog.countries);
   if (cs.has('uk') || cs.has('ireland')) return 'uk';
   if (cs.has('spain') || cs.has('portugal')) return 'iberia';
+  if (
+    cs.has('hungary') ||
+    cs.has('serbia') ||
+    cs.has('north-macedonia') ||
+    cs.has('greece') ||
+    cs.has('bulgaria') ||
+    cs.has('romania') ||
+    cs.has('croatia')
+  ) {
+    return 'southeast';
+  }
   if (cs.has('italy') || cs.has('switzerland') || cs.has('austria') || cs.has('slovenia')) return 'alps-italy';
   if (
     cs.has('denmark') ||
@@ -613,6 +670,10 @@ const COUNTRY_GEO_BOUNDS: Record<string, [number, number, number, number]> = {
   estonia: [19.5, 29.0, 55.5, 60.5],
   latvia: [19.5, 29.0, 55.0, 59.5],
   lithuania: [19.5, 28.0, 53.5, 58.0],
+  hungary: [15.5, 23.8, 45.2, 49.2],
+  serbia: [18.0, 24.5, 41.8, 46.8],
+  'north-macedonia': [19.2, 24.2, 40.2, 43.2],
+  greece: [19.0, 27.8, 35.4, 42.2],
 };
 
 export interface CountryViewBox {

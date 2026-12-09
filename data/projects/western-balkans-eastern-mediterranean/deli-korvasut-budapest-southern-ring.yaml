@@ -1,0 +1,82 @@
+name: Déli Körvasút (Budapest Southern Ring Railway — Kelenföld to Ferencváros)
+slug: deli-korvasut-budapest-southern-ring
+programme: western-balkans-eastern-mediterranean
+country: hungary
+type: mainline
+status: under-construction
+location: Budapest (Kelenföld – Southern Danube Railway Bridge – Ferencváros), Hungary
+contractor: Re-tender pending following Oct 9, 2026 suspension/termination of V-Híd Építő Zrt.
+date: 2026-10-09
+target_window: "Post-2027 (delayed from late 2027 pending replacement procurement)"
+flagship: true
+rank: 1
+sources:
+  - label: RailHub — Budapest Southern Ring Work Halted Over EU Audit Warning (Oct 2026)
+    url: https://www.railhub.eu/en/budapest-southern-ring-work-halted/
+  - label: Hungarian Ministry of Construction & Transport — Déli Körvasút Phase II Portal
+    url: https://beruhazas.gov.hu/projektek/budapest-kelenfold-ferencvaros-vasutvonalszakasz-kapacitasbovitesenek-epitesi-munkai-deli-korvasut-ii-utem/45547
+  - label: Déli Körvasút Official Project Website
+    url: https://delikorvasut.hu/
+specs:
+  length_km: 5.4
+  cost: "HUF 337.9B net contract (~€850M–€900M); €290M EU CEF2 + HUF 210.4B IKOP Plusz"
+  key_metrics:
+    - label: Capacity Expansion
+      value: "Widens Budapest's primary Danube rail bottleneck from 2 tracks to 3–4 tracks"
+    - label: Strategic Corridor Role
+      value: "Links Vienna–Győr (Kelenföld) across the Danube directly onto Budapest–Belgrade (Ferencváros)"
+    - label: Physical Progress (Oct 2026)
+      value: "~42% complete at time of contract suspension (Szerémi & Gubacsi bridges installed 2025)"
+milestones:
+  - date: "2021–2024"
+    label: Three-span Southern Connecting Danube Railway Bridge superstructure replaced; HUF 337.9B Phase II contract awarded to V-Híd Építő Zrt.
+    status: completed
+  - date: "2025-04"
+    label: New Szerémi Street railway bridge structure completed; Gubacsi Street bridge steel decks craned into place (Aug–Sep 2025)
+    status: completed
+  - date: "2025"
+    label: Structural works commence on new Nádorkert and Közvágóhíd suburban interchange stations under live rail traffic
+    status: completed
+  - date: "2026-10-09"
+    label: Minister Dávid Vitézy halts works at ~42% completion and initiates termination of V-Híd following European Court of Auditors conflict-of-interest warning to protect EU funds
+    status: completed
+  - date: "2027+"
+    label: Replacement public procurement tender and remobilisation to complete 3rd/4th tracks and urban stops
+    status: in-progress
+description: >
+  <p>The <strong>Déli Körvasút (Budapest Southern Ring Railway)</strong> is the
+  critical urban Danube rail bottleneck connecting Austria's
+  <strong>Vienna&ndash;Győr</strong> mainline at <strong>Budapest-Kelenföld</strong>
+  across the Danube directly into <strong>Ferencváros</strong> — the northern
+  departure hub of the Budapest&ndash;Belgrade line and the wider TEN-T
+  Western Balkans&ndash;Eastern Mediterranean Corridor. Spanning 5.4 km across
+  southern Budapest, Phase II widens the heavily saturated two-track viaduct
+  and embankment corridor to <strong>three and four tracks</strong>, replaces
+  major road-rail bridges (including Szerémi Street and Gubacsi Street), adds
+  acoustic enclosures, and builds two new metro/tram-linked stops at
+  <strong>Nádorkert</strong> and <strong>Közvágóhíd</strong>.</p>
+
+  <p>Backed by <strong>€290 million</strong> in EU Connecting Europe Facility
+  (CEF2) grants and over <strong>HUF 210.4 billion</strong> in EU Cohesion
+  (IKOP Plusz) allocations against a <strong>HUF 337.9 billion</strong>
+  (~€850M&ndash;€900M) net construction contract, the works reached roughly
+  <strong>42% physical completion</strong> with major bridge superstructures
+  lifted into place in 2025. However, on <strong>October 9, 2026</strong>,
+  Hungary's Minister of Transport and Investment
+  <a href="/people/david-vitezy">Dávid Vitézy</a> suspended construction and
+  moved to terminate main contractor <strong>V-Híd Építő Zrt.</strong> after a
+  European Court of Auditors investigation flagged procurement conflicts of
+  interest and warned that retaining the contract risked clawback of EU
+  co-financing. The original late-2027 completion target is now delayed pending
+  contract settlement and a fresh European-compliant tender.</p>
+tags:
+  - flagship
+  - mainline
+  - bridge
+  - hungary
+  - budapest
+  - cef
+  - bottleneck
+related:
+  - budapest-kelebia-railway-hungary
+  - belgrade-novi-sad-subotica-hsr

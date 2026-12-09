@@ -1,0 +1,73 @@
+name: Stalać–Đunis Double-Track & Tunnels Bottleneck (Belgrade–Niš Subsection 3.2)
+slug: stalac-djunis-railway-bottleneck
+programme: western-balkans-eastern-mediterranean
+country: serbia
+type: tunnel
+status: under-construction
+location: Stalać – Đunis (South Morava Gorge, Rasina / Nišava Districts), Serbia
+contractor: Gülermak Ağır Sanayi İnşaat ve Taahhüt A.Ş. & YSE Yapı Sanayi ve Ticaret A.Ş. JV
+date: 2025-11-27
+target_window: "2028–2029"
+flagship: false
+rank: 5
+sources:
+  - label: Türkiye Today — Turkish JV Gülermak & YSE Yapı Wins Belgrade–Niš Stalać–Đunis Railway Contract
+    url: https://www.turkiyetoday.com/business/turkish-infrastructure-firm-gulermak-wins-400m-railway-tender-in-serbia-149963
+  - label: SeeNews — Serbia Advances Belgrade–Niš Section 3 Tenders Around Stalać–Đunis
+    url: https://seenews.com/news/serbia-opens-tender-for-belgrade-nis-railway-section-revamp-1299260
+  - label: WBIF — Belgrade–Niš 200 km/h Railway Corridor X Financing
+    url: https://wbif.eu/news-details/belgrade-nis-200-kmh-eu-financial-package-22-bn-railway-corridor-x
+specs:
+  length_km: 17.8
+  cost: "€348.9M (Design-Build contract EIB-GtP/1/2021/3.5)"
+  key_metrics:
+    - label: Engineering Scope
+      value: "Eliminates last single-track gorge bottleneck on Belgrade–Niš via new NATM tunnels & double track"
+    - label: Design Speed
+      value: "Up to 160 km/h through rugged South Morava valley alignment"
+    - label: Station Works
+      value: "Full reconstruction of Stalać and Đunis railway stations + alignment cut-offs"
+milestones:
+  - date: "2025-04-25"
+    label: Gülermak and YSE Yapı joint venture publicly discloses tender award notification for Stalać–Đunis Subsection 3.2
+    status: completed
+  - date: "2025-11-27"
+    label: Formal €348.9M Design-Build contract (EIB-GtP/1/2021/3.5) signed with Infrastruktura Železnice Srbije under EIB procurement rules
+    status: completed
+  - date: "2026"
+    label: Mobilisation, detailed design, preparatory earthworks and tunnel portal works advance along the 17.8 km gorge corridor
+    status: in-progress
+  - date: "2028–2029"
+    label: Completion of double-track tunnelled realignment and reconstructed Stalać and Đunis stations integrating with Section 3 mainline
+    status: upcoming
+description: >
+  <p>The <strong>17.8 km Stalać&ndash;Đunis subsection (Subsection 3.2)</strong>
+  is the most technically demanding civil engineering bottleneck along the
+  <a href="/projects/western-balkans-eastern-mediterranean/belgrade-nis-high-speed-railway">Belgrade&ndash;Niš
+  High-Speed Railway</a>. Threading through the narrow South Morava river
+  gorge in central Serbia, the legacy single-track alignment severely restricts
+  Corridor X freight and passenger throughput and requires extensive alignment
+  straightening, New Austrian Tunnelling Method (<strong>NATM</strong>)
+  tunnels, new bridges, and a second electrified track engineered for speeds up
+  to <strong>160 km/h</strong>.</p>
+
+  <p>Following an EIB-governed international tender, Serbian Railways
+  Infrastructure formally signed the <strong>€348.9 million</strong>
+  Design-Build contract (<code>EIB-GtP/1/2021/3.5</code>) on <strong>November
+  27, 2025</strong> with the Turkish joint venture of
+  <strong>Gülermak</strong> and <strong>YSE Yapı</strong> — making
+  Stalać&ndash;Đunis the first major heavy-civils lot to break ground under
+  the €2.2B Team Europe Belgrade&ndash;Niš financing package. Scope includes
+  reconstruction of both <strong>Stalać</strong> and <strong>Đunis</strong>
+  stations and seamless tie-in with the adjacent Paraćin&ndash;Stalać and
+  Đunis&ndash;Trupale lots tendered in 2026.</p>
+tags:
+  - tunnel
+  - natm
+  - bottleneck
+  - serbia
+  - eib
+  - wbif
+related:
+  - belgrade-nis-high-speed-railway
+  - nis-presevo-corridor-x-modernisation

@@ -1,0 +1,83 @@
+name: Athens–Thessaloniki–Idomeni Spine Reconstruction & Full ETCS Level 1 Rollout
+slug: athens-thessaloniki-idomeni-modernisation
+programme: western-balkans-eastern-mediterranean
+country: greece
+type: rail-systems
+status: testing
+location: Piraeus – Athens – Domokos – Larissa – Thessaloniki – Idomeni (North Macedonia border), Greece
+contractor: METKA (Metlen), Alstom & Greek Rail Consortia (overseen by Railways of Greece S.A.)
+date: 2026-09-03
+target_window: "2026–2027 (physical track restoration complete Aug 2026; ETCS Level 1 certification phasing autumn 2026)"
+flagship: true
+rank: 8
+sources:
+  - label: The National Herald — Greece Declares Remote Traffic Management Active on Athens–Thessaloniki Line (Sep 2026)
+    url: https://www.thenationalherald.com/greeces-main-railway-line-finally-has-fully-operational-remote-traffic-management-system/
+  - label: To Vima — Rail Safety Certification & ETCS Licensing Status on Athens–Thessaloniki Spine (2026)
+    url: https://www.tovima.com/society/rail-safety-questions-persist-on-main-athens-thessaloniki-line/
+  - label: AMNA — €450M Thessaly Rail Upgrade & Storm Daniel Restoration Programme
+    url: https://www.amna.gr/en/article/932140/Thessaly-rail-upgrade-movesahead-completion-set-for-2026
+  - label: GTP — New Railways of Greece S.A. Formed Merging OSE, ERGOSE & GAIAOSE (Sep 2025)
+    url: https://news.gtp.gr/2025/09/08/new-railways-of-greece-company-formed-to-oversee-rail-network/
+specs:
+  length_km: 580
+  cost: "~€491M+ (~€450.1M Thessaly Storm Daniel reconstruction + €40.9M Thessaloniki–Idomeni signalling & ETCS)"
+  key_metrics:
+    - label: Corridor Scope
+      value: "502 km Piraeus/Athens–Thessaloniki double-track spine + 76 km Thessaloniki–Idomeni border link"
+    - label: Flood Resilience (Aug 2026)
+      value: "Domokos–Krannonas trackbed, bridge & hydraulic reconstruction certified complete end of Aug 2026"
+    - label: Digital Safety & Institutional Reform
+      value: "100% remote traffic control active Sep 2026; ETCS Level 1 safety cases phasing under unified Railways of Greece S.A."
+milestones:
+  - date: "2023-09"
+    label: Storms Daniel and Elias wash out Thessaly trackbeds and signalling along Domokos–Larissa corridor and regional branches
+    status: completed
+  - date: "2025-09"
+    label: Legacy entities OSE, ERGOSE and GAIAOSE merged into unified Railways of Greece Single-Member S.A. under Laws 5167/2024 and 5220/2025
+    status: completed
+  - date: "2026-08"
+    label: Completion certificate issued for heavy Storm Daniel civil and hydraulic restoration between Domokos and Krannonas (~€450M Thessaly package incl. branches)
+    status: completed
+  - date: "2026-09-03"
+    label: Greek Ministry of Transport declares 100% remote traffic control and signalling active across Athens–Thessaloniki mainline
+    status: completed
+  - date: "2026–2027"
+    label: Final safety-case licensing for full ETCS Level 1 automatic braking across all sections and new Coradia Stream EMU rollout cutting Athens–Thessaloniki under 3.5h
+    status: in-progress
+description: >
+  <p>Greece's <strong>580 km Piraeus&ndash;Athens&ndash;Thessaloniki&ndash;Idomeni
+  railway spine</strong> anchors the southern maritime gateway of the EU
+  Western Balkans&ndash;Eastern Mediterranean Corridor, connecting the Port of
+  <strong>Piraeus</strong> (linked to Athens Central via a 19-minute suburban
+  train) and <strong>Thessaloniki</strong> north to the North Macedonian
+  frontier. While intercity trains operate between Athens and Thessaloniki and
+  container freight trains haul port cargo north across the Balkans, the
+  corridor suffered both catastrophic flood washouts during <strong>Storms
+  Daniel and Elias (September 2023)</strong> and historic signalling deficits.</p>
+
+  <p>Backed by roughly <strong>€450.1 million</strong> in EU Recovery and
+  Resilience Facility (RRF) and national funds for Thessaly restoration (led on
+  the core <strong>Domokos&ndash;Krannonas</strong> double-track artery by
+  METKA/Metlen, alongside the Paleofarsalos&ndash;Kalambaka and
+  Larissa&ndash;Volos branches) plus <strong>€40.9 million</strong> for
+  signalling and ETCS on the 76 km <strong>Thessaloniki&ndash;Idomeni</strong>
+  border line, Greece restructured OSE, ERGOSE, and GAIAOSE into a single
+  infrastructure manager — <strong>Railways of Greece S.A.</strong> — under
+  Minister <a href="/people/christos-dimas">Christos Dimas</a>. Physical flood
+  rebuilding on Domokos&ndash;Krannonas received its completion certificate at
+  the end of <strong>August 2026</strong>, and authorities declared 100% remote
+  traffic management active along Athens&ndash;Thessaloniki on <strong>September
+  2&ndash;3, 2026</strong>, while final ETCS Level 1 operational safety-case
+  licensing continues phasing in through late 2026 to clear higher speeds ahead
+  of new Coradia Stream trainsets.</p>
+tags:
+  - flagship
+  - rail-systems
+  - etcs
+  - greece
+  - rrf
+  - piraeus
+related:
+  - sepolia-underground-rail-tunnel-athens
+  - north-macedonia-corridor-x-hsr

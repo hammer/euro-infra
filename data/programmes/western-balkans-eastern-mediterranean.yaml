@@ -1,0 +1,365 @@
+name: Western Balkans–Eastern Mediterranean Rail Corridor (Budapest–Belgrade–Skopje–Piraeus)
+slug: western-balkans-eastern-mediterranean
+url: https://transport.ec.europa.eu/transport-themes/infrastructure-and-investment/trans-european-transport-network-ten-t/western-balkans-eastern-mediterranean-corridor_en
+wikipedia: https://en.wikipedia.org/wiki/Budapest%E2%80%93Belgrade_railway
+countries:
+  - hungary
+  - serbia
+  - north-macedonia
+  - greece
+region: southeast-europe
+sector: rail
+status: under-construction
+sponsor: European Commission (DG MOVE — TEN-T), Transport Community & Ministries of Hungary, Serbia, North Macedonia and Greece
+operator: MÁV (Hungary) · Infrastruktura Železnice Srbije (Serbia) · MZ Infrastructure (North Macedonia) · Railways of Greece S.A. (Greece)
+announced: "2024-07"
+construction_start: "2017"
+target_opening: "2026–2040 (Budapest–Belgrade passenger 2027 · Belgrade–Niš 2029–2030 · North Macedonia Corridor X ~2031 · Full TEN-T 2040)"
+length_km: 1550
+budget:
+  amount: "€10.5B+ core Budapest–Piraeus rail upgrades (€58.5B total WB-EM TEN-T rail pipeline)"
+  currency: EUR
+  price_base: "Nominal multi-year EU WBIF/EIB/EBRD, China Exim Bank, UKEF & national allocations (Sep 2026 WB-EM Work Plan)"
+  date: "2026-09"
+  note: "Aggregates major capital packages along the Budapest–Belgrade–Niš–Skopje–Thessaloniki–Athens/Piraeus rail spine: ~€3.9B–€4.1B Budapest–Belgrade, ~€0.85B–€0.9B Budapest Southern Ring (Déli Körvasút), €2.775B Belgrade–Niš (€2.2B Team Europe package), ~€0.45B Niš–Preševo, ~€2.0B North Macedonia Corridor X, and ~€0.57B+ Greece Thessaly flood recovery, ETCS & Sepolia tunnel. The European Commission's Sep 2026 WB-EM Work Plan values all rail projects across the wider 14-country corridor at €58.5B (€17.6B secured, €40.9B funding gap)."
+country_segments:
+  - country: hungary
+    length_km: 166
+    implementer: MÁV / Ministry of Transport and Investment (ÉKM)
+    status: "Budapest–Kelebia freight opened Feb 27, 2026; passenger launch delayed past Dec 13, 2026 pending ETCS certification; Déli Körvasút (~42% built) halted Oct 9, 2026 for re-tender"
+    target_opening: "2027 (Budapest–Belgrade passenger) · post-2027 (Déli Körvasút)"
+    note: "Links Austria's Vienna–Budapest Railjet corridor via Kelenföld–Ferencváros (Déli Körvasút) south to the Serbian border at Kelebia."
+    url: https://delikorvasut.hu/
+  - country: serbia
+    length_km: 564
+    implementer: Infrastruktura Železnice Srbije (Serbian Railways Infrastructure)
+    status: "183 km Belgrade–Novi Sad–Subotica 200 km/h line operational (Oct 2025); Belgrade–Niš Stalać–Đunis lot contracted (€348.9M) & Section 3 tendering; Niš–Preševo in WBIF preparation"
+    target_opening: "Operational (North) · 2029–2030 (Belgrade–Niš) · 2030s (Niš–Preševo)"
+    note: "Combines operational 200 km/h northern Soko high-speed line with €2.775B EU/EIB/EBRD-backed Belgrade–Niš modernisation and 151 km southern Corridor X pipeline."
+    url: https://corridor10.rs/en/pre-qualification-call-forthe-procurement-of-works-execution-services-for-section-3-paracin-trupale-medurovo-on-the-future-high-speed-line-belgrade-nis-launched/
+  - country: north-macedonia
+    length_km: 215
+    implementer: PE for Railway Infrastructure — Railways of the Republic of North Macedonia (MZ Infrastructure)
+    status: "Regular cross-border passenger trains suspended at both Serbian & Greek borders; Skopje freight bypass finished Jul 2026; ~€2.0B Corridor X high-speed upgrade advancing under May 2025 UK–MK UKEF partnership & WBIF"
+    target_opening: "2031 target (Tabanovce–Skopje–Gevgelija Corridor X)"
+    note: "Central missing passenger link of the corridor; joint EBRD/EU-funded Tabanovce border station advancing with Serbia."
+    url: https://wbif.eu/project/PRJ-MKD-TRA-005
+  - country: greece
+    length_km: 588
+    implementer: Railways of Greece Single-Member S.A. (merged OSE, ERGOSE & GAIAOSE)
+    status: "Athens–Thessaloniki Domokos–Krannonas Storm Daniel restoration certified Aug 2026 & remote control active Sep 2026 (ETCS Level 1 certification phasing autumn 2026); Sepolia tunnel in Athens targeting ~2028"
+    target_opening: "2026–2028 (Full ETCS certification & Sepolia Tunnel)"
+    note: "Connects the Port of Piraeus (via 19-min suburban link to Athens Central) and Thessaloniki port north to the Idomeni border."
+    url: https://news.gtp.gr/2025/09/08/new-railways-of-greece-company-formed-to-oversee-rail-network/
+journey_times:
+  - route: Vienna – Belgrade (via Budapest, planned ÖBB/MÁV)
+    before: "No direct train (transfers at Budapest, Szeged & Subotica)"
+    after: "~6h 30m – 6h 40m"
+    savings: "Restores direct service (suspended 2019)"
+    note: "ÖBB's 2027 timetable schedules 2x daily direct EuroCity trains via Budapest and Kelebia, subject to Hungarian ETCS/regulatory approval."
+  - route: Budapest – Belgrade (High-Speed Corridor)
+    before: "~8h+ (suspended 2019; 2026 requires Szeged–Subotica transfer)"
+    after: "~2h 45m – 3h 15m"
+    savings: "−5h+"
+    note: "183 km Serbian section operational at 200 km/h (Oct 2025) and Hungarian freight running (Feb 2026), but passenger opening missed Dec 13, 2026 timetable pending ETCS software certification."
+  - route: Belgrade – Niš (200 km/h Modernisation)
+    before: "~6h 00m (legacy line)"
+    after: "~1h 40m"
+    savings: "−4h 20m"
+    note: "EU Global Gateway flagship backed by €2.2B EIB/EBRD/WBIF financial package (€2.775B total investment)."
+  - route: Budapest – Skopje (EC 2040 Benchmark)
+    before: "No through passenger train (border trains suspended)"
+    after: "6h 30m (2040 est., non-stop)"
+    savings: "Closes severed Balkan passenger gap"
+    note: "European Commission COM(2025) 903 / TEN-T 2040 estimate assuming planned Corridor X upgrades and excluding intermediate stops."
+  - route: Budapest – Thessaloniki (EC 2040 Benchmark)
+    before: "No through passenger train (Belgrade–Thessaloniki gap)"
+    after: "8h 50m (2040 est., non-stop)"
+    savings: "Restores Central Europe–Aegean passenger rail"
+    note: "European Commission 2040 estimate assuming planned cross-border upgrades and excluding intermediate stops."
+  - route: Budapest – Athens / Piraeus (EC 2040 Benchmark)
+    before: "No through passenger train (+19-min suburban Athens–Piraeus)"
+    after: "12h 50m to Athens (2040 est., non-stop)"
+    savings: "Continuous Danube-to-Aegean rail axis"
+    note: "European Commission 2040 estimate to Athens excluding intermediate stops; passengers connect to Piraeus via Athens's 19-minute suburban rail link."
+funding:
+  - source: Team Europe — EU WBIF Grant, EIB & EBRD (Belgrade–Niš Package)
+    amount: "€2.2B (€1.1B EIB + €550M EBRD + €598M EU WBIF grant)"
+    share: "~79% of €2.775B total Belgrade–Niš cost"
+    period: "2023–2030"
+    note: "Signed Feb 28, 2023; includes the largest single EU grant to Serbia and the EBRD's largest sovereign loan in Serbia."
+    url: https://www.eib.org/en/press/all/2023-080-team-europe-eu-eib-and-ebrd-announce-financial-package-to-improve-the-belgrade-nis-railway
+  - source: China Exim Bank Preferential Loans & National Budgets (Budapest–Belgrade)
+    amount: "~$3.5B–$4.0B (~€3.5B–€4.0B combined HU + RS)"
+    share: "~85% China Exim Bank + 15% state budgets (+ RZD credit on Stara Pazova–Novi Sad)"
+    period: "2017–2026"
+    note: "Financed 152–166 km Hungarian reconstruction (~$2.1B) and 183 km Serbian high-speed line (~$2.0B)."
+    url: https://chinaobservers.eu/budapest-belgrade-railway-a-flagship-project-a-decade-of-promises-and-the-question-of-returns/
+  - source: EU CEF2 & Cohesion (IKOP Plusz) — Budapest Southern Ring (Déli Körvasút)
+    amount: "€290M EU CEF2 + HUF 210.4B IKOP Plusz (HUF 337.9B net contract)"
+    share: "EU CEF2 / Cohesion + Hungarian State"
+    period: "2021–2028"
+    note: "Under Oct 2026 contract termination and re-tender by Hungary's Ministry of Transport and Investment to preserve EU co-funding following a European Court of Auditors probe."
+    url: https://www.railhub.eu/en/budapest-southern-ring-work-halted/
+  - source: UK–North Macedonia G2G Strategic Partnership (UKEF) & EU WBIF/EBRD
+    amount: "Up to £5B (~€6B) UKEF envelope (incl. ~€2.0B Corridor X rail) + €28M EU Tabanovce grant"
+    share: "UK Export Finance + EU WBIF / EBRD"
+    period: "2025–2031"
+    note: "Landmark G2G financing framework signed May 22, 2025 supporting North Macedonia's 215 km Tabanovce–Skopje–Gevgelija railway overhaul alongside EU/EBRD border upgrades."
+    url: https://www.gov.uk/government/news/landmark-government-partnership-signed-with-north-macedonia
+  - source: EU Recovery & Resilience Facility (RRF) & CEF — Greece PAThEP Spine
+    amount: "~€450M Thessaly rail reconstruction + €122M–€151M Sepolia tunnel + €41M Idomeni signalling"
+    share: "EU RRF / CEF + Greek Public Investment Programme"
+    period: "2018–2028"
+    note: "Rebuilds Storm Daniel flood damage between Domokos and Larissa/Krannonas, installs full-corridor ETCS Level 1, and places Athens's central approach underground."
+    url: https://www.amna.gr/en/article/932140/Thessaly-rail-upgrade-movesahead-completion-set-for-2026
+description: >
+  <p>The <strong>Western Balkans&ndash;Eastern Mediterranean (WB-EM) European
+  Transport Corridor</strong> is the European Union's southern continental rail
+  artery established under the revised TEN-T Regulation (EU) 2024/1679, running
+  from <strong>Budapest</strong> south through <strong>Belgrade</strong>,
+  <strong>Niš</strong>, <strong>Skopje</strong>, <strong>Thessaloniki</strong>,
+  and <strong>Athens</strong> to the <strong>Port of Piraeus</strong> — with
+  <strong>Vienna</strong> feeding directly into the corridor at Budapest via
+  existing Railjet services and our tracked
+  <a href="/programmes/alpine-base-tunnels">Alpine Base Tunnels</a>. While
+  intermodal container trains already carry maritime freight inland from
+  Piraeus across the Balkans into Central Europe, as of <strong>December
+  2026</strong> no operator runs a through Vienna&ndash;Piraeus passenger
+  train: regular passenger services remain suspended across both of North
+  Macedonia's borders (with Serbia at Preševo/Tabanovce and with Greece at
+  Gevgelija/Idomeni).</p>
+
+  <p>On <strong>30 September 2026</strong>, European Coordinator
+  <a href="/people/marian-jean-marinescu">Marian-Jean Marinescu</a> and DG MOVE
+  published the first binding WB-EM Corridor Work Plan, highlighting a
+  <strong>€58.5 billion</strong> corridor-wide rail investment pipeline
+  (€17.6B secured; €40.9B funding gap) where only 10% of lines have ETCS and
+  19% support speeds of 160 km/h or higher. Alongside the European Commission's
+  November 2025 High-Speed Rail Action Plan (<em>COM(2025) 903</em>), which
+  projects 2040 non-stop travel times from Budapest of <strong>6h 30m to
+  Skopje</strong>, <strong>8h 50m to Thessaloniki</strong>, and <strong>12h 50m
+  to Athens</strong>, bilateral diplomacy has also accelerated — including
+  <strong>May 2025</strong> ministerial talks in Belgrade between Greece's
+  <a href="/people/christos-dimas">Christos Dimas</a> and Serbia's
+  <a href="/people/aleksandra-sofronijevic">Aleksandra Sofronijević</a> focused
+  on linking Budapest, Belgrade, Skopje, and Piraeus by modern rail.</p>
+
+  <p>Across the core axis, delivery is sharply split between northern civils
+  nearing cross-border passenger commissioning, central EU/UKEF megaprojects
+  entering execution, and southern Greek digital safety recovery. In the north,
+  Serbia's 183 km 200 km/h
+  <a href="/projects/western-balkans-eastern-mediterranean/belgrade-novi-sad-subotica-hsr">Belgrade&ndash;Novi
+  Sad&ndash;Subotica</a> line opened fully in October 2025 and Hungary's
+  <a href="/projects/western-balkans-eastern-mediterranean/budapest-kelebia-railway-hungary">Budapest&ndash;Kelebia</a>
+  section began freight operations in February 2026, yet ETCS software
+  certification issues postponed cross-border passenger service past December
+  2026 — leaving ÖBB's planned 2027 direct 6.5-hour Vienna&ndash;Belgrade
+  trains awaiting Hungarian regulatory sign-off — while Budapest's
+  <a href="/projects/western-balkans-eastern-mediterranean/deli-korvasut-budapest-southern-ring">Déli
+  Körvasút</a> Danube ring hit an October 2026 procurement reset. South of
+  Belgrade, the €2.775B
+  <a href="/projects/western-balkans-eastern-mediterranean/belgrade-nis-high-speed-railway">Belgrade&ndash;Niš
+  200 km/h railway</a> has contracted its €348.9M
+  <a href="/projects/western-balkans-eastern-mediterranean/stalac-djunis-railway-bottleneck">Stalać&ndash;Đunis</a>
+  tunnel bottleneck and opened Section 3 pre-qualification, Serbia and North
+  Macedonia are advancing
+  <a href="/projects/western-balkans-eastern-mediterranean/nis-presevo-corridor-x-modernisation">Niš&ndash;Preševo</a>
+  and the ~€2.0B
+  <a href="/projects/western-balkans-eastern-mediterranean/north-macedonia-corridor-x-hsr">Tabanovce&ndash;Skopje&ndash;Gevgelija</a>
+  Corridor X overhaul, and Greece completed Storm Daniel track restoration on
+  the
+  <a href="/projects/western-balkans-eastern-mediterranean/athens-thessaloniki-idomeni-modernisation">Athens&ndash;Thessaloniki&ndash;Idomeni
+  spine</a> alongside Athens's
+  <a href="/projects/western-balkans-eastern-mediterranean/sepolia-underground-rail-tunnel-athens">Sepolia
+  Underground Tunnel</a>.</p>
+contractors:
+  - name: CRIC–CCCC Consortium & RZD International
+    role: Serbian Budapest–Belgrade 200 km/h High-Speed Rail Design-Build
+    country: serbia
+    members:
+      - China Railway International Co. (CRIC)
+      - China Communications Construction Company (CCCC)
+      - RZD International (Stara Pazova–Novi Sad & Čortanovci Tunnel/Viaduct)
+    section: 183.1 km Belgrade Centre–Stara Pazova–Novi Sad–Subotica–Kelebija border (operational Oct 2025)
+    contract_value: "~$2.0B (~€1.9B combined lots)"
+    url: https://seenews.com/news/serbia-launches-first-high-speed-train-on-belgrade-subotica-route-1282690
+  - name: CRE Consortium (RM International / China Tiejiuju / CREEC)
+    role: Hungarian Budapest–Kelebia 160 km/h Double-Track & Signalling EPC
+    country: hungary
+    members:
+      - RM International Zrt.
+      - China Tiejiuju Engineering Group
+      - China Railway Electrification Engineering Group (CREEC)
+    section: ~152 km Soroksár–Kelebia double-track upgrade & ETCS/signalling (freight active Feb 2026; ETCS testing)
+    contract_value: "~$2.1B (~€1.9B–€2.1B)"
+    url: https://chinaobservers.eu/budapest-belgrade-railway-a-flagship-project-a-decade-of-promises-and-the-question-of-returns/
+  - name: Gülermak & YSE Yapı Joint Venture
+    role: Belgrade–Niš Subsection 3.2 Heavy Civils & NATM Tunnels Design-Build
+    country: serbia
+    members:
+      - Gülermak Ağır Sanayi İnşaat ve Taahhüt A.Ş.
+      - YSE Yapı Sanayi ve Ticaret A.Ş.
+    section: 17.8 km Stalać–Đunis double-track realignment, tunnels & station reconstruction (signed Nov 2025)
+    contract_value: "€348.9M"
+    url: https://www.turkiyetoday.com/business/turkish-infrastructure-firm-gulermak-wins-400m-railway-tender-in-serbia-149963
+  - name: V-Híd Építő Zrt. (Suspended / Under Termination Oct 2026)
+    role: Budapest Southern Ring Railway (Déli Körvasút) Main Civils Contractor
+    country: hungary
+    members:
+      - V-Híd Építő Zrt.
+    section: 5.4 km Kelenföld–Ferencváros 3–4 track Danube expansion (~42% built; halted Oct 2026 for re-tender)
+    contract_value: "HUF 337.9B (~€850M–€900M net; re-tendering)"
+    url: https://www.railhub.eu/en/budapest-southern-ring-work-halted/
+  - name: METKA / Metlen, Alstom & Greek Rail Consortia
+    role: Athens–Thessaloniki Thessaly Storm Daniel Restoration & ETCS Level 1
+    country: greece
+    members:
+      - METKA (Metlen Energy & Metals)
+      - Alstom (ETCS & signalling systems)
+      - Intrakat / Aktor (Sepolia Underground Rail Tunnel JV)
+    section: Domokos–Krannonas flood recovery, corridor ETCS/remote control & 2.36 km Sepolia quadruple-track tunnel
+    contract_value: "~€450M (Thessaly) + €66.6M contract / €122M–€151M budget (Sepolia)"
+    url: https://www.amna.gr/en/article/932140/Thessaly-rail-upgrade-movesahead-completion-set-for-2026
+people:
+  - name: Marian-Jean Marinescu
+    role: European Coordinator, Western Balkans–Eastern Mediterranean European Transport Corridor (DG MOVE)
+    urls:
+      - label: European Commission — WB-EM Corridor Portal
+        url: https://transport.ec.europa.eu/transport-themes/infrastructure-and-investment/trans-european-transport-network-ten-t/western-balkans-eastern-mediterranean-corridor_en
+      - label: 2026 WB-EM Corridor Work Plan (EU Publications Office)
+        url: https://op.europa.eu/en/publication-detail/-/publication/a0c8aa91-bcd4-11f1-81de-01aa75ed71a1
+    description: >
+      <p>European Coordinator overseeing the Western Balkans&ndash;Eastern
+      Mediterranean European Transport Corridor under Regulation (EU)
+      2024/1679. Authored the first binding WB-EM Corridor Work Plan published
+      on 30 September 2026, setting 2030/2040 compliance milestones and
+      quantifying the corridor's €58.5B rail investment pipeline and €40.9B
+      funding gap.</p>
+  - name: Matej Zakonjšek
+    role: Director, Permanent Secretariat of the Transport Community (Belgrade)
+    urls:
+      - label: Transport Community — Annual Summit & WB-EM Integration
+        url: https://www.transport-community.org/annual-summit/annual-summit-2026/
+    description: >
+      <p>Leads the Belgrade-based Transport Community Permanent Secretariat,
+      aligning Western Balkans rail infrastructure, ERTMS deployment, and
+      one-stop border crossings (such as Tabanovce&ndash;Preševo) with EU TEN-T
+      rules across Serbia, North Macedonia, and regional partners.</p>
+  - name: Dávid Vitézy
+    role: Minister of Transport and Investment, Hungary (appointed May 2026)
+    formerly: State Secretary for Transport (2022); Founding CEO, Budapest Transport Centre BKK (2010–2014)
+    urls:
+      - label: Wikipedia — Dávid Vitézy
+        url: https://en.wikipedia.org/wiki/D%C3%A1vid_Vit%C3%A9zy
+    description: >
+      <p>Appointed Hungary's Minister of Transport and Investment in May 2026.
+      Directed strict TÜV/European ETCS safety testing that postponed passenger
+      launch on the Chinese-built Budapest&ndash;Kelebia railway past December
+      2026, and ordered the October 2026 suspension and re-tender of Budapest's
+      Déli Körvasút to protect €290M+ in EU CEF2 and Cohesion co-financing.</p>
+  - name: Aleksandra Sofronijević
+    role: Minister of Construction, Transport and Infrastructure, Republic of Serbia (appointed April 2025)
+    formerly: State Secretary, Ministry of Construction, Transport and Infrastructure (2014–2025)
+    urls:
+      - label: Wikipedia — Aleksandra Sofronijević
+        url: https://en.wikipedia.org/wiki/Aleksandra_Sofronijevi%C4%87
+      - label: Government of Serbia — May 2025 Serbia–Greece Connectivity Talks
+        url: https://www.srbija.gov.rs/vest/en/249343/infrastructural-connectivity-between-serbia-greece-discussed.php
+    description: >
+      <p>Serbia's Minister of Construction, Transport and Infrastructure since
+      April 2025. Oversees Serbia's Corridor X rail pipeline including the
+      €2.775B Belgrade&ndash;Niš modernisation and Niš&ndash;Preševo studies,
+      and co-chaired the May 2025 Belgrade bilateral talks with Greece on the
+      Budapest&ndash;Belgrade&ndash;Skopje&ndash;Piraeus rail link.</p>
+  - name: Aleksandar Nikoloski
+    role: Deputy Prime Minister & Minister of Transport, Republic of North Macedonia
+    urls:
+      - label: Transport Community — North Macedonia Connectivity Talks
+        url: https://www.transport-community.org/news/transport-community-and-north-macedonia-discuss-transport-reforms-and-regional-connectivity/
+    description: >
+      <p>North Macedonia's Deputy Prime Minister and Minister of Transport
+      leading the ~€2.0B Corridor X high-speed rail overhaul (Tabanovce&ndash;
+      Skopje&ndash;Gevgelija) targeting 2031 completion under the May 2025
+      UK&ndash;North Macedonia financing framework alongside EU/EBRD border
+      upgrades and the Skopje freight bypass completed in July 2026.</p>
+  - name: Christos Dimas
+    role: Minister of Infrastructure and Transport, Hellenic Republic (appointed March 2025)
+    urls:
+      - label: Wikipedia — Christos Dimas
+        url: https://en.wikipedia.org/wiki/Christos_Dimas
+    description: >
+      <p>Greek Minister of Infrastructure and Transport since March 2025.
+      Guided the corporate merger of OSE, ERGOSE, and GAIAOSE into Railways of
+      Greece S.A., oversaw Storm Daniel track restoration and remote control /
+      ETCS rollout on Athens&ndash;Thessaloniki, and led Greece's May 2025
+      talks with Serbia on Budapest&ndash;Skopje&ndash;Piraeus rail links.</p>
+news:
+  - title: "Budapest–Belgrade International Passenger Launch Postponed Past December 13, 2026 Timetable Over Hungarian ETCS Software Bugs"
+    url: https://www.therailagenda.com/p/budapestbelgrade-trains-miss-december
+    source: The Rail Agenda / Vreme
+    date: 2026-11-18
+  - title: "ÖBB Unveils 2027 Timetable Scheduling Two Daily Direct Vienna–Belgrade Trains (~6.5 Hours via Budapest), Subject to Hungarian Approval"
+    url: https://presse-oebb.at/news-oebb-timetable-2027-attractive-services-new-direct-connections-and-modern-trains?id=250179&menueid=29807&l=english
+    source: ÖBB Press
+    date: 2026-10-15
+  - title: "Hungary Halts Budapest Southern Ring (Déli Körvasút) at ~42% Complete and Moves to Terminate V-Híd Contract After EU Audit Warning"
+    url: https://www.railhub.eu/en/budapest-southern-ring-work-halted/
+    source: RailHub
+    date: 2026-10-09
+  - title: "European Commission Publishes First Binding Work Plan for Western Balkans–Eastern Mediterranean TEN-T Corridor (€58.5B Rail Pipeline)"
+    url: https://transport.ec.europa.eu/news-events/news/work-plans-ten-t-european-coordinators-published-2026-09-30_en
+    source: European Commission (DG MOVE)
+    date: 2026-09-30
+  - title: "Greece Declares Remote Traffic Control & Signalling Active Along Athens–Thessaloniki Spine Following August 2026 Domokos–Krannonas Restoration"
+    url: https://www.thenationalherald.com/greeces-main-railway-line-finally-has-fully-operational-remote-traffic-management-system/
+    source: The National Herald
+    date: 2026-09-03
+  - title: "Serbia Launches EIB International Pre-Qualification Tender for Belgrade–Niš Section 3 (Paraćin–Trupale–Međurovo, 65 km)"
+    url: https://corridor10.rs/en/pre-qualification-call-forthe-procurement-of-works-execution-services-for-section-3-paracin-trupale-medurovo-on-the-future-high-speed-line-belgrade-nis-launched/
+    source: Koridori Srbije / Serbian Railways Infrastructure
+    date: 2026-08-04
+  - title: "North Macedonia Completes Reconstructed Skopje Freight Bypass Railway Ahead of Schedule to Accelerate Corridor X Cargo"
+    url: https://new.mia.mk/en/story/nikoloski-new-skopje-bypass-rail-to-accelerate-corridor-x
+    source: MIA (North Macedonia)
+    date: 2026-07-15
+  - title: "Regular Freight Trains Begin Running on Reconstructed Hungarian Section of Budapest–Belgrade Railway Between Ferencváros and Kelebia"
+    url: https://chinaobservers.eu/budapest-belgrade-railway-a-flagship-project-a-decade-of-promises-and-the-question-of-returns/
+    source: CHOICE / China Observers
+    date: 2026-02-27
+  - title: "Serbia Signs €348.9M Stalać–Đunis Heavy-Civils Design-Build Contract With Turkish JV Gülermak & YSE Yapı on Belgrade–Niš Corridor"
+    url: https://www.turkiyetoday.com/business/turkish-infrastructure-firm-gulermak-wins-400m-railway-tender-in-serbia-149963
+    source: Türkiye Today / EIB Procurement
+    date: 2025-11-27
+  - title: "European Commission Adopts High-Speed Rail Action Plan COM(2025) 903 Setting 2040 Benchmarks From Budapest to Skopje (6h30), Thessaloniki (8h50) & Athens (12h50)"
+    url: https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:52025DC0903
+    source: European Commission (EUR-Lex)
+    date: 2025-11-05
+  - title: "Serbia Opens 108 km Novi Sad–Subotica High-Speed Section, Completing Entire 183 km 200 km/h Belgrade–Subotica Line"
+    url: https://seenews.com/news/serbia-launches-first-high-speed-train-on-belgrade-subotica-route-1282690
+    source: SeeNews
+    date: 2025-10-08
+  - title: "UK and North Macedonia Sign Landmark £5B (~€6B) G2G Strategic Partnership Supporting Corridor X High-Speed Rail Financing"
+    url: https://www.gov.uk/government/news/landmark-government-partnership-signed-with-north-macedonia
+    source: UK Government (GOV.UK)
+    date: 2025-05-22
+  - title: "Serbian and Greek Transport Ministers Meet in Belgrade to Advance Budapest–Belgrade–Skopje–Piraeus Rail Corridor Integration"
+    url: https://www.srbija.gov.rs/vest/en/249343/infrastructural-connectivity-between-serbia-greece-discussed.php
+    source: Government of Serbia
+    date: 2025-05-15
+  - title: "Team Europe (EU, EIB & EBRD) Announces €2.2 Billion Financial Package for 230 km Belgrade–Niš 200 km/h High-Speed Railway"
+    url: https://www.eib.org/en/press/all/2023-080-team-europe-eu-eib-and-ebrd-announce-financial-package-to-improve-the-belgrade-nis-railway
+    source: European Investment Bank (EIB)
+    date: 2023-02-28
+tags:
+  - high-speed-rail
+  - cross-border
+  - ten-t
+  - wb-em-corridor
+  - corridor-x
+  - hungary
+  - serbia
+  - north-macedonia
+  - greece
+  - wbif
+  - 2027-2030

@@ -1,0 +1,71 @@
+name: Sepolia Underground Quadruple-Track Rail Tunnel (Athens–Piraeus Mainline Approach)
+slug: sepolia-underground-rail-tunnel-athens
+programme: western-balkans-eastern-mediterranean
+country: greece
+type: green-tunnel
+status: under-construction
+location: Athens Central Station (Larissa) – Sepolia – Three Bridges (Treis Gefyres), Athens, Greece
+contractor: Intrakat – Aktor (Sidirodromika Erga ATE) Joint Venture
+date: 2026-06-01
+target_window: "2028 (delayed from original 2023 completion target)"
+flagship: false
+rank: 9
+sources:
+  - label: Ypodomes — Five Mega Infrastructure Projects to Watch in Greece in 2026 (Sepolia Underground Tunnel)
+    url: https://ypodomes.com/from-rail-to-motorways-and-stadiums-5-mega-infrastructure-projects-to-watch-in-greece-in-2026/
+  - label: Tornos News — Contract Signed for Sepolia Underground Railway Tunnel in Athens (Intrakat–Aktor JV)
+    url: https://tornosnews.gr/en/transport/33483-contract-for-sepolia-underground-railway-tunnel-in-athens-signed.html
+specs:
+  length_km: 2.36
+  cost: "€122M ex-VAT budget (€151.3M incl. VAT; €66.58M initial discounted contract)"
+  key_metrics:
+    - label: Underground Tunnel Length
+      value: "1.91 km twin cut-and-cover quadruple-track electrified rail box (2.36 km total works)"
+    - label: Corridor Function
+      value: "Eliminates surface level crossings on the Piraeus–Athens Central–Thessaloniki trunk approach"
+    - label: Urban Regeneration
+      value: "Topped with a continuous linear urban park reconnecting divided Sepolia neighbourhoods"
+milestones:
+  - date: "2018-12"
+    label: Contract signed with Intrakat–Aktor JV (€66.58M discounted offer against €122M ex-VAT budget) on 52-month baseline schedule
+    status: completed
+  - date: "2020–2025"
+    label: Complex surgical cut-and-cover box excavation past live Athens Metro Line 2 tunnels and trunk water mains experiences multi-year technical delays
+    status: completed
+  - date: "2026"
+    label: Structural undergrounding works continue across twin cut-and-cover corridors under unified Railways of Greece S.A. oversight
+    status: in-progress
+  - date: "2028"
+    label: Targeted commissioning of full quadruple-track underground mainline between Athens Central and Treis Gefyres plus surface linear park
+    status: upcoming
+description: >
+  <p>The <strong>Sepolia Underground Railway Tunnel</strong> is Athens's most
+  complex heavy-rail urban bottleneck project, placing a <strong>1.91 km</strong>
+  section (within a <strong>2.36 km</strong> quadruple-track electrified
+  corridor) completely underground between <strong>Athens Central Railway
+  Station (Larissa)</strong> and <strong>Three Bridges (Treis Gefyres)</strong>.
+  Removing the last surface-level railway crossings on the northern exit from
+  Athens Central unlocks full four-track separation between Piraeus suburban
+  trains, intercity Athens&ndash;Thessaloniki expresses, and corridor freight
+  while reconnecting central Athens neighbourhoods beneath a new surface
+  <strong>linear urban park</strong>.</p>
+
+  <p>Contracted to the <strong>Intrakat&ndash;Aktor</strong> joint venture
+  against an initial €122 million ex-VAT (€151.3 million incl. VAT) budget, the
+  project has suffered major multi-year slippage from its original 2023 target
+  due to utility relocations and surgical excavation tolerances immediately
+  adjacent to active <strong>Athens Metro Line 2</strong> tunnels and municipal
+  water mains. Active cut-and-cover construction continues through 2026 toward
+  a revised completion window around <strong>2028</strong>, pairing with the
+  broader
+  <a href="/projects/western-balkans-eastern-mediterranean/athens-thessaloniki-idomeni-modernisation">Athens&ndash;Thessaloniki&ndash;Idomeni
+  modernisation</a>.</p>
+tags:
+  - green-tunnel
+  - cut-and-cover
+  - greece
+  - athens
+  - piraeus
+  - bottleneck
+related:
+  - athens-thessaloniki-idomeni-modernisation

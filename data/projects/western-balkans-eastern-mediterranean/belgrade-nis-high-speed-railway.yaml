@@ -1,0 +1,86 @@
+name: Belgrade–Niš 200 km/h High-Speed Railway Modernisation
+slug: belgrade-nis-high-speed-railway
+programme: western-balkans-eastern-mediterranean
+country: serbia
+type: mainline
+status: under-construction
+location: Belgrade Centre – Velika Plana – Paraćin – Stalać – Đunis – Trupale – Niš, Serbia
+contractor: Staged EIB/EBRD international Design-Build lots (Subsection 3.2 Gülermak & YSE Yapı; Section 3 remaining lots tendering 2026)
+date: 2026-10-02
+target_window: "2029–2030 (phased sections)"
+flagship: true
+rank: 4
+sources:
+  - label: EIB — Team Europe (EU, EIB & EBRD) Announces €2.2B Belgrade–Niš Financial Package (Feb 2023)
+    url: https://www.eib.org/en/press/all/2023-080-team-europe-eu-eib-and-ebrd-announce-financial-package-to-improve-the-belgrade-nis-railway
+  - label: EBRD — EBRD, EU and EIB Support High-Speed Rail in Serbia With €2.2 Billion
+    url: https://www.ebrd.com/home/news-and-events/news/2023/ebrd-eu-and-eib-support-highspeed-rail-in-serbia-with-22-billion.html
+  - label: WBIF — Belgrade–Niš 200 km/h Railway Corridor X Package
+    url: https://wbif.eu/news-details/belgrade-nis-200-kmh-eu-financial-package-22-bn-railway-corridor-x
+  - label: Koridori Srbije — Section 3 (Paraćin–Trupale–Međurovo) Pre-Qualification Call (Aug 2026)
+    url: https://corridor10.rs/en/pre-qualification-call-forthe-procurement-of-works-execution-services-for-section-3-paracin-trupale-medurovo-on-the-future-high-speed-line-belgrade-nis-launched/
+  - label: EU Tenders Electronic Daily (TED) — Belgrade–Niš Section 3 Procurement Notice
+    url: https://op.europa.eu/en/web/public-procurement/procurement-details/-/procurement/b800714e-a8a0-310b-831f-07fdcb95dd52
+specs:
+  length_km: 230
+  cost: "€2.775B total investment (€2.2B Team Europe package: €1.1B EIB + €550M EBRD + €598M EU WBIF grant + Serbian state)"
+  key_metrics:
+    - label: Design Speed
+      value: "Up to 200 km/h passenger (120 km/h freight), double-track 25 kV AC & ETCS"
+    - label: Journey Time Reduction
+      value: "Cuts Belgrade–Niš from ~6 hours down to ~1 hour 40 minutes"
+    - label: Corridor Packaging
+      value: "3 major sections: Belgrade–Velika Plana, Velika Plana–Paraćin & Paraćin–Niš/Međurovo"
+milestones:
+  - date: "2023-02-28"
+    label: Team Europe (European Commission, EIB & EBRD) and Serbia sign €2.2B international financing package (€598M WBIF grant + €1.1B EIB + €550M EBRD) toward €2.775B total cost
+    status: completed
+  - date: "2025-11-27"
+    label: First heavy-civils lot (Subsection 3.2 Stalać–Đunis, 17.8 km) signed for €348.9M with Turkish JV Gülermak & YSE Yapı
+    status: completed
+  - date: "2026-08-04"
+    label: Serbian Railways Infrastructure launches EIB international Design-Build pre-qualification for remaining Section 3 subsections (Paraćin–Stalać 20.8 km, Đunis–Trupale 37.7 km, Trupale–Međurovo 6.7 km; deadline Oct 2, 2026)
+    status: in-progress
+  - date: "2027–2030"
+    label: Contract awards for Section 1, Section 2 and remaining Section 3 lots, heavy track doubling, ETCS installation & phased 200 km/h commissioning
+    status: upcoming
+description: >
+  <p>The <strong>230 km Belgrade&ndash;Niš High-Speed Railway
+  Modernisation</strong> is the European Union's flagship Global Gateway rail
+  megaproject in the Western Balkans, extending 200 km/h standard-gauge
+  double-track performance south from Belgrade into central and southern
+  Serbia. Backed by a landmark <strong>€2.2 billion Team Europe financial
+  package</strong> signed on <strong>February 28, 2023</strong> — comprising a
+  <strong>€1.1 billion EIB loan</strong>, a <strong>€550 million EBRD loan</strong>
+  (the EBRD's largest sovereign loan in Serbia), and a <strong>€598 million EU
+  investment grant</strong> via the Western Balkans Investment Framework
+  (WBIF) alongside Serbian state co-financing for a total estimated investment
+  of <strong>€2.775 billion</strong> — the upgrade will slash Belgrade&ndash;Niš
+  passenger travel from roughly <strong>6 hours to 1 hour 40 minutes</strong>.</p>
+
+  <p>Structured into three main sections (<strong>Belgrade&ndash;Velika
+  Plana</strong>, <strong>Velika Plana&ndash;Paraćin</strong>, and
+  <strong>Paraćin&ndash;Trupale&ndash;Međurovo/Niš</strong>) under EIB
+  procurement rules, execution has moved from preparation into major civil
+  contracting under Serbian Transport Minister
+  <a href="/people/aleksandra-sofronijevic">Aleksandra Sofronijević</a>.
+  Following the November 2025 signing of the €348.9M
+  <a href="/projects/western-balkans-eastern-mediterranean/stalac-djunis-railway-bottleneck">Stalać&ndash;Đunis
+  tunnel bottleneck</a> (Subsection 3.2), Serbian Railways Infrastructure
+  opened international Design-Build pre-qualification on <strong>August 4,
+  2026</strong> (closing October 2, 2026) for the remaining 65.2 km of Section
+  3 (Paraćin&ndash;Stalać, Đunis&ndash;Trupale, and Trupale&ndash;Međurovo)
+  plus companion supervision contracts to deliver full 200 km/h ETCS operation
+  toward 2029&ndash;2030.</p>
+tags:
+  - flagship
+  - high-speed-rail
+  - mainline
+  - serbia
+  - wbif
+  - eib
+  - ebrd
+related:
+  - belgrade-novi-sad-subotica-hsr
+  - stalac-djunis-railway-bottleneck
+  - nis-presevo-corridor-x-modernisation

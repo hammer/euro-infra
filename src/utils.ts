@@ -63,6 +63,8 @@ export const COUNTRY_LABELS: Record<string, string> = {
   bulgaria: 'Bulgaria',
   croatia: 'Croatia',
   slovenia: 'Slovenia',
+  serbia: 'Serbia',
+  'north-macedonia': 'North Macedonia',
   luxembourg: 'Luxembourg',
   'cross-border': 'Cross-Border (EU)',
 };
@@ -95,6 +97,8 @@ export const COUNTRY_CODES: Record<string, string> = {
   bulgaria: 'BG',
   croatia: 'HR',
   slovenia: 'SI',
+  serbia: 'RS',
+  'north-macedonia': 'MK',
   luxembourg: 'LU',
 };
 
