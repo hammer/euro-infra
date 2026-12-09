@@ -1,0 +1,57 @@
+name: Granton to Edinburgh City Centre Tram Corridor (Roseburn Path / Orchard Brae — On Hold)
+slug: granton-to-city-centre-tram-corridor
+programme: edinburgh-trams-north-south
+country: uk
+type: mainline
+status: deferred
+location: Granton Waterfront – Crewe Toll / Western General – Haymarket / City Centre (Edinburgh), UK
+contractor: City of Edinburgh Council (paused pending regional SEStransit strategy)
+date: 2026-09-10
+target_window: "Deferred / On Hold (re-evaluated post-autumn 2027)"
+rank: 2
+sources:
+  - label: BBC News — Edinburgh Granton to BioQuarter Tram Route Decision
+    url: https://www.bbc.co.uk/news/articles/ckgwe73egg6o
+  - label: City of Edinburgh Council — Trams from Granton to BioQuarter and Beyond
+    url: https://www.edinburgh.gov.uk/public-transport/trams-granton-bioquarter-beyond
+specs:
+  length_km: 6
+  cost: "£350M–£480M (Roseburn Path option) vs. £650M–£850M (Orchard Brae option)"
+  key_metrics:
+    - label: 2025 Consultation Result
+      value: "Roseburn Path: 68% opposed / 32% support; Orchard Brae: 44% opposed / 32% support"
+    - label: Sep 2026 Decision
+      value: "Put on hold for future phases while Council prioritises southern BioQuarter leg & completes SEStransit study"
+milestones:
+  - date: "2025-08"
+    label: Public consultation launches comparing Roseburn Path (former rail line) vs. Orchard Brae on-street route to Granton Waterfront
+    status: completed
+  - date: "2026-09-10"
+    label: Council Transport and Environment Committee votes to place northern Granton routes on hold following heavy public pushback over Roseburn Path active-travel corridor
+    status: deferred
+  - date: "2027-10"
+    label: Northern mass-transit options to be reconsidered alongside regional SEStransit study
+    status: upcoming
+description: >
+  <p>The northern leg from <strong>Granton Waterfront</strong> to central
+  Edinburgh proved the most politically contested section of the proposed
+  North&ndash;South tram line. While the former railway alignment along the
+  <strong>Roseburn Path</strong> offered lower capital costs
+  (£350M&ndash;£480M), it drew <strong>68% opposition</strong> in the autumn
+  2025 public consultation from residents, cyclists, and nature advocates,
+  whereas the more expensive on-street <strong>Orchard Brae</strong> option
+  (£650M&ndash;£850M) raised severe road-space and cycle-safety concerns.</p>
+
+  <p>On <strong>10 September 2026</strong>, councillors voted to place the
+  northern Granton tram alignments on hold while prioritising the southern
+  BioQuarter leg and awaiting broader regional rapid-transit findings under
+  <strong>SEStransit</strong> in autumn 2027.</p>
+tags:
+  - transit
+  - tram
+  - deferred
+  - edinburgh
+  - scotland
+  - uk
+related:
+  - edinburgh-city-centre-to-bioquarter-tram

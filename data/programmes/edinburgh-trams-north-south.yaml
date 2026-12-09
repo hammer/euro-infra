@@ -1,0 +1,78 @@
+name: Edinburgh Trams North–South Line (Granton to BioQuarter & Beyond)
+slug: edinburgh-trams-north-south
+url: https://www.edinburgh.gov.uk/public-transport/trams-granton-bioquarter-beyond
+wikipedia: https://en.wikipedia.org/wiki/Edinburgh_Trams
+country: uk
+region: uk-ireland
+sector: transit
+status: planned
+sponsor: City of Edinburgh Council & Transport Scotland (SEStransit Regional Study)
+operator: Edinburgh Trams (Transport for Edinburgh)
+announced: "2024-02"
+target_opening: "2030s (phased: City Centre–BioQuarter prioritized first; Outline Business Case post-autumn 2027)"
+length_km: 14
+budget:
+  amount: "£2.5B–£2.9B (full North–South; ~£1.7B prioritized southern BioQuarter leg)"
+  currency: GBP
+  price_base: "2025–2026 Strategic Business Case (SBC) estimate"
+  date: "2026-09"
+  note: "Full multi-stage Granton–BioQuarter–Beyond vision estimated at £2.0B–£2.9B (£2.5B–£2.9B in council SBC). On September 10, 2026, councillors prioritized the ~£1.7B southern City Centre–BioQuarter/Royal Infirmary section while putting the northern Granton route options (Roseburn Path £350M–£480M vs. Orchard Brae £650M–£850M) on hold pending the autumn 2027 SEStransit regional strategy."
+map:
+  lon: -3.19
+  lat: 55.95
+  short_name: "Edinburgh Tram N–S"
+  subtitle: "Granton – City Centre – BioQuarter"
+  accent: "#0d9488"
+  label_side: left
+  illustration: "sector:transit"
+  corridors:
+    - points:
+        - [-3.23, 55.98]
+        - [-3.21, 55.96]
+        - [-3.19, 55.95]
+        - [-3.17, 55.93]
+        - [-3.13, 55.92]
+description: >
+  <p>The <strong>Edinburgh Trams North&ndash;South Line (Granton to Edinburgh
+  BioQuarter / Royal Infirmary and Beyond)</strong> is Scotland's largest
+  planned urban light-rail expansion, following the June 2023 opening of the
+  Trams to Newhaven extension. Led by the <strong>City of Edinburgh
+  Council</strong>, the proposed ~14 km corridor links major waterfront
+  regeneration at <strong>Granton</strong> in north Edinburgh through the
+  city centre to the <strong>Royal Infirmary of Edinburgh</strong> and
+  <strong>Edinburgh BioQuarter</strong> life-sciences campus in the south-east,
+  with longer-term extensions envisioned into Midlothian (Shawfair/Sheriffhall)
+  and East Lothian.</p>
+
+  <p>A 12-week public consultation held from <strong>August to November
+  2025</strong> revealed deep public opposition to building the northern leg
+  along the tree-lined <strong>Roseburn Path</strong> active-travel corridor
+  (68% against vs. 32% in favour, despite its lower £350M&ndash;£480M cost),
+  while the alternative on-street <strong>Orchard Brae</strong> alignment
+  (£650M&ndash;£850M) also lacked clear public backing. On <strong>10 September
+  2026</strong>, the Council's Transport and Environment Committee approved a
+  revised <strong>Strategic Business Case (SBC)</strong> splitting delivery:
+  prioritising the <strong>~£1.7 billion southern City Centre to BioQuarter /
+  Royal Infirmary leg</strong> as Phase 1, while pausing the northern Granton
+  routes ahead of the regional <strong>SEStransit</strong> study (due autumn
+  2027) and Outline Business Case development.</p>
+news:
+  - title: "Edinburgh Councillors Approve Strategic Business Case Prioritising ~£1.7B BioQuarter Tram Leg While Putting Granton Routes on Hold"
+    url: https://www.bbc.co.uk/news/articles/ckgwe73egg6o
+    source: BBC News
+    date: 2026-09-10
+  - title: "Trams from Granton to BioQuarter and Beyond — Strategic Business Case & Consultation Portal"
+    url: https://www.edinburgh.gov.uk/public-transport/trams-granton-bioquarter-beyond
+    source: City of Edinburgh Council
+    date: 2026-09-10
+  - title: "12-Week Public Consultation Opens on £2B–£2.9B Edinburgh North–South Tram Routes (Roseburn Path vs. Orchard Brae)"
+    url: https://www.edinburgh.gov.uk/public-transport/trams-granton-bioquarter-beyond
+    source: City of Edinburgh Council
+    date: 2025-08-25
+tags:
+  - transit
+  - light-rail
+  - tram
+  - edinburgh
+  - scotland
+  - uk

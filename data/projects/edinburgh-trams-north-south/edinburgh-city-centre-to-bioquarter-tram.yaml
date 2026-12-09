@@ -1,0 +1,58 @@
+name: Edinburgh City Centre to BioQuarter & Royal Infirmary Tram (Phase 1 Priority)
+slug: edinburgh-city-centre-to-bioquarter-tram
+programme: edinburgh-trams-north-south
+country: uk
+type: mainline
+status: planned
+location: Edinburgh City Centre – North/South Bridges – Cameron Toll – Royal Infirmary & BioQuarter (Scotland), UK
+contractor: City of Edinburgh Council (Strategic Business Case / Outline Business Case development)
+date: 2026-09-10
+target_window: "2030s (OBC following autumn 2027 SEStransit study)"
+flagship: true
+rank: 1
+sources:
+  - label: City of Edinburgh Council — Trams from Granton to BioQuarter and Beyond
+    url: https://www.edinburgh.gov.uk/public-transport/trams-granton-bioquarter-beyond
+  - label: BBC News — Edinburgh Tram Extension Coverage
+    url: https://www.bbc.co.uk/news/articles/ckgwe73egg6o
+  - label: Edinburgh Trams Official Website
+    url: https://edinburghtrams.com/
+specs:
+  length_km: 8
+  cost: "~£1.7B (prioritized southern leg SBC estimate)"
+  key_metrics:
+    - label: Core Destinations
+      value: "Links Princes Street / City Centre via Bridges & Nicolson Street to University of Edinburgh, Cameron Toll, Royal Infirmary & BioQuarter"
+    - label: Regional Integration
+      value: "Aligned with autumn 2027 SEStransit strategy for future extensions to Shawfair, Sheriffhall & Midlothian / East Lothian"
+milestones:
+  - date: "2025-11"
+    label: 12-week public consultation on North–South tram alignments closes
+    status: completed
+  - date: "2026-09-10"
+    label: Transport and Environment Committee approves Strategic Business Case, making the ~£1.7B southern City Centre–BioQuarter/Royal Infirmary leg the immediate Phase 1 priority
+    status: completed
+  - date: "2027-10"
+    label: Regional SEStransit strategy & South Suburban Railway feasibility inputs expected ahead of Outline Business Case (OBC)
+    status: upcoming
+  - date: "2030s"
+    label: Target statutory consent, procurement, construction & opening of southern BioQuarter tram line
+    status: upcoming
+description: >
+  <p>Following the City of Edinburgh Council's <strong>10 September 2026</strong>
+  Strategic Business Case decision, the <strong>City Centre to Edinburgh
+  BioQuarter &amp; Royal Infirmary</strong> southern section (~£1.7 billion) is
+  the prioritized first phase of Edinburgh's second tram line. Running south
+  from the existing east&ndash;west tram spine via the Bridges, Nicolson Street,
+  Newington, and Cameron Toll, it delivers high-capacity rapid transit directly
+  to Scotland's flagship hospital and medical research campus while establishing
+  the launchpad for regional extensions into Midlothian and East Lothian.</p>
+tags:
+  - flagship
+  - transit
+  - tram
+  - edinburgh
+  - scotland
+  - uk
+related:
+  - granton-to-city-centre-tram-corridor
