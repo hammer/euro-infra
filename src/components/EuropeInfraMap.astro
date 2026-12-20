@@ -5,11 +5,8 @@ import {
   MOUNTAIN_RANGES,
   SEA_LABELS,
   corridorToPath,
-  pinLeaderPath,
   resolveMapSpecs,
-  spaceAtlasPins,
-  layoutAtlasPills,
-  getCountryViewBoxMap,
+  layoutAtlas,
   type IllustrationKey,
 } from '../data/mapData';
 import type { LoadedProgramme, LoadedProject } from '../data/loader';
@@ -310,76 +307,14 @@ function vignetteSvgInner(key: IllustrationKey): string {
 
 const resolvedSpecs = resolveMapSpecs(programmes);
 
-// Compute dynamic tight bounding viewBox for Energy layer first so label collision uses actual zoomed scale
-const countryViewBoxes = getCountryViewBoxMap();
-const transportSpecs = resolvedSpecs.filter((s) => (s.domain ?? 'transport') === 'transport');
-const energySpecs = resolvedSpecs.filter((s) => s.domain === 'energy');
-const dataCenterSpecs = resolvedSpecs.filter((s) => s.domain === 'data-centers');
-let energyPinScale = 0.9;
-if (energySpecs.length > 0) {
-  const xs: number[] = [];
-  const ys: number[] = [];
-  for (const s of energySpecs) {
-    xs.push(s.pinX);
-    ys.push(s.pinY);
-    for (const seg of s.corridors) {
-      for (const [lon, lat] of seg.points) {
-        const [px, py] = projectLonLat(lon, lat);
-        xs.push(px);
-        ys.push(py);
-      }
-    }
-  }
-  const minX = Math.max(0, Math.min(...xs) - 105);
-  const maxX = Math.min(MAP_VIEWBOX.width, Math.max(...xs) + 135);
-  const minY = Math.max(0, Math.min(...ys) - 45);
-  const maxY = Math.min(MAP_VIEWBOX.height, Math.max(...ys) + 45);
-  let w = maxX - minX;
-  let h = maxY - minY;
-  const aspect = MAP_VIEWBOX.width / MAP_VIEWBOX.height;
-  if (w / h > aspect) h = w / aspect;
-  else w = h * aspect;
-  if (w < MAP_VIEWBOX.width * 0.8) {
-    const cx = (minX + maxX) / 2;
-    const cy = (minY + maxY) / 2;
-    const vx = Math.max(0, Math.min(MAP_VIEWBOX.width - w, cx - w / 2));
-    const vy = Math.max(0, Math.min(MAP_VIEWBOX.height - h, cy - h / 2));
-    const sc = Math.round((w / MAP_VIEWBOX.width) * 1000) / 1000;
-    countryViewBoxes.__energyFit = {
-      viewBox: `${Math.round(vx)} ${Math.round(vy)} ${Math.round(w)} ${Math.round(h)}`,
-      scale: sc,
-    };
-    energyPinScale = Math.max(0.45, Math.min(0.88, sc * 1.05));
-  }
-}
-
-// In a country view the smaller emblems can sit much closer to their routes.
-const countryPins = energySpecs.map((spec) => ({ ...spec }));
-const countryPinScale = 0.5;
-spaceAtlasPins(countryPins, countryPinScale);
-spaceAtlasPins(energySpecs, energyPinScale);
-const energyViews = getCountryViewBoxMap(countryPins);
-
-// Run label collision pass independently per domain at its actual rendered zoom scale
-const placedPills = new Map([
-  ...layoutAtlasPills(transportSpecs, 1),
-  ...layoutAtlasPills(energySpecs, energyPinScale),
-  ...layoutAtlasPills(dataCenterSpecs, 1),
-]);
-const countryPills = layoutAtlasPills(countryPins, countryPinScale);
-const energyPositions = Object.fromEntries(energySpecs.map((spec, i) => {
-  const initial = placedPills.get(spec.slug)!;
-  const positions = [spec, countryPins[i]!].map((pin, index) => {
-    const pill = index === 0 ? initial : countryPills.get(pin.slug)!;
-    return {
-      transform: `translate(${pin.pinX}, ${pin.pinY})`,
-      leader: pinLeaderPath(pin).d,
-      label: `translate(${pill.x - initial.x}, ${pill.y - initial.y})`,
-      compact: pill.compactOnly,
-    };
-  });
-  return [spec.slug, positions];
-}));
+// Each selectable layer needs its own collision pass, especially the combined view.
+const domains = ['transport', 'energy', 'data-centers', 'all'] as const;
+const layouts = Object.fromEntries(domains.map((domain) => [
+  domain,
+  Object.fromEntries(['all', ...trackedCountryKeys].map((code) => [
+    code, layoutAtlas(resolvedSpecs, domain, code),
+  ])),
+]));
 
 const mapItems = resolvedSpecs.map((spec) => {
   const prog = programmeBySlug.get(spec.slug);
@@ -388,10 +323,10 @@ const mapItems = resolvedSpecs.map((spec) => {
   const topWorks = progWorks.filter((w) => w.flagship).slice(0, 3);
   const displayWorks = topWorks.length > 0 ? topWorks : progWorks.slice(0, 3);
   const topJourney = prog.journey_times?.[0];
-  const leader = pinLeaderPath(spec);
   const countryCodes = formatCountryCodes(prog.countries);
-  const pill = placedPills.get(spec.slug) ?? { x: 26, y: -11, w: 110, h: 22, compactOnly: false };
   const domain = getSectorDomain(prog.sector);
+  const pill = layouts[domain]!.all!.pins[spec.slug]!;
+  const [ax, ay] = pill.anchor;
 
   return {
     spec,
@@ -412,7 +347,8 @@ const mapItems = resolvedSpecs.map((spec) => {
       name: w.name,
       href: `/projects/${w.primaryProgramme}/${w.slug}`,
     })),
-    leader,
+    ax,
+    ay,
     pill,
     vignetteMarkup: vignetteSvgInner(spec.illustration),
   };
@@ -734,7 +670,7 @@ const inspectorPayload = Object.fromEntries(
 
         <!-- Layer 1: Geographic Corridors & City Anchors -->
         <g class="atlas-corridors">
-          {mapItems.map(({ spec, prog, domain, leader }) => (
+          {mapItems.map(({ spec, prog, domain, ax, ay, pill }) => (
             <a
               href={`/programmes/${spec.slug}`}
               class={`map-programme-link map-corridor-group ${initialDomain !== 'all' && domain !== initialDomain ? 'layer-hidden' : ''}`}
@@ -746,27 +682,28 @@ const inspectorPayload = Object.fromEntries(
             >
               <title>{prog.name} — Click for details</title>
 
-              {Math.hypot(leader.ax - spec.pinX, leader.ay - spec.pinY) >= 2 && (
-                <path
-                  d={leader.d}
-                  fill="none"
-                  stroke={spec.accent}
-                  stroke-width="1.4"
-                  stroke-dasharray="2.5 2.5"
-                  opacity="0.65"
-                  class="leader-line"
-                />
-              )}
+              <!-- Start behind the opaque emblem so the leader stays attached at every zoom. -->
+              <line
+                x1={pill.pinX} y1={pill.pinY} x2={ax} y2={ay}
+                stroke={spec.accent}
+                stroke-width="1.4"
+                stroke-dasharray="2.5 2.5"
+                vector-effect="non-scaling-stroke"
+                opacity="0.65"
+                class="leader-line"
+                display={Math.hypot(ax - pill.pinX, ay - pill.pinY) > 21 * layouts[domain]!.all!.scale ? 'inline' : 'none'}
+              />
 
               {spec.corridors.map((seg) => {
                 const d = corridorToPath(seg.points);
                 return (
-                  <g>
+                  <g data-countries={seg.countries?.join(',')}>
                     <path
                       d={d}
                       fill="none"
                       stroke="#ffffff"
                       stroke-width="5.6"
+                      class="corridor-halo"
                       stroke-linecap="round"
                       stroke-linejoin="round"
                       opacity="0.92"
@@ -786,8 +723,10 @@ const inspectorPayload = Object.fromEntries(
                 );
               })}
 
-              <circle cx={leader.ax} cy={leader.ay} r="6.5" fill={spec.accent} opacity="0.18" class="anchor-halo" />
-              <circle cx={leader.ax} cy={leader.ay} r="3.4" fill="#ffffff" stroke={spec.accent} stroke-width="2" />
+              <g class="route-anchor" transform={`translate(${ax}, ${ay})`}>
+                <circle r="6.5" fill={spec.accent} opacity="0.18" class="anchor-halo" />
+                <circle r="3.4" fill="#ffffff" stroke={spec.accent} stroke-width="2" />
+              </g>
 
               {spec.sites && spec.sites.length > 0 && (
                 <g class="site-dots-group" aria-hidden="true">
@@ -845,8 +784,8 @@ const inspectorPayload = Object.fromEntries(
             >
               <title>{prog.name} — Click to open programme</title>
 
-              <g transform={`translate(${spec.pinX}, ${spec.pinY})`} class="pin-inner">
-                <g class="pin-scaler">
+              <g transform={`translate(${pill.pinX}, ${pill.pinY})`} class="pin-inner">
+                <g class="pin-scaler" transform={`scale(${layouts[domain]!.all!.scale})`}>
                 <!-- Generous invisible touch/click target -->
                 <circle cx="0" cy="0" r="24" fill="transparent" />
 
@@ -867,29 +806,29 @@ const inspectorPayload = Object.fromEntries(
                 <circle cx="0" cy="0" r="18.5" fill="none" stroke="rgba(15,23,42,0.08)" stroke-width="0.9" />
 
                 <!-- Compact single-line desktop label pill (auto-hides on narrow phones or crowded clusters unless active) -->
-                <g class={`pin-label-pill ${pill.compactOnly ? 'pill-compact-only' : ''}`}>
-                  <rect
-                    x={pill.x}
-                    y={pill.y}
-                    width={pill.w}
-                    height={pill.h}
-                    rx="11"
-                    fill="rgba(255,255,255,0.95)"
-                    stroke="#cbd5e1"
-                    stroke-width="1"
-                    filter="url(#pill-shadow)"
-                    class="pill-bg"
-                  />
-                  <circle cx={pill.x + 10.5} cy={pill.y + 11} r="3.4" fill={spec.accent} />
-                  <text x={pill.x + 18.5} y={pill.y + 14.5} class="pill-text">
-                    {spec.shortName}
-                  </text>
+                <g class={`pin-label-pill ${pill.compactOnly ? 'pill-compact-only' : ''}`} transform={`translate(${pill.x}, ${pill.y})`}>
+                  <g id={`atlas-label-${spec.slug}`}>
+                    <rect
+                      width={pill.w}
+                      height={pill.h}
+                      rx="11"
+                      fill="rgba(255,255,255,0.95)"
+                      stroke="#cbd5e1"
+                      stroke-width="1"
+                      filter="url(#pill-shadow)"
+                      class="pill-bg"
+                    />
+                    <circle cx="10.5" cy="11" r="3.4" fill={spec.accent} />
+                    <text x="18.5" y="14.5" class="pill-text">{spec.shortName}</text>
+                  </g>
                 </g>
                 </g>
               </g>
             </a>
           ))}
         </g>
+        <!-- A temporary label sits above the other pins without intercepting their clicks. -->
+        <use id="atlas-active-label" pointer-events="none" aria-hidden="true" />
       </svg>
     </div>
 
@@ -984,9 +923,10 @@ const inspectorPayload = Object.fromEntries(
   </div>
 </section>
 
-<script define:vars={{ inspectorPayload, countryViewBoxes, energyViews, energyPinScale, energyPositions, initialDomain }}>
+<script define:vars={{ inspectorPayload, layouts, initialDomain }}>
   const atlas = document.getElementById('euro-atlas');
   const atlasSvg = document.getElementById('atlas-svg');
+  const activeLabel = document.getElementById('atlas-active-label');
   const regionBtns = document.querySelectorAll('[data-region-filter]');
   const domainBtns = document.querySelectorAll('[data-domain-filter]');
   const countrySelect = document.getElementById('atlas-country-select');
@@ -1036,30 +976,30 @@ const inspectorPayload = Object.fromEntries(
 
     function updateViewBoxAndScale() {
       if (!atlasSvg) return;
-      let target = countryViewBoxes.all;
-      if (activeCountry !== 'all' && countryViewBoxes[activeCountry]) {
-        target = activeDomain === 'energy' ? energyViews[activeCountry] : countryViewBoxes[activeCountry];
-      } else if (activeDomain === 'energy' && countryViewBoxes.__energyFit) {
-        target = countryViewBoxes.__energyFit;
-      }
-      atlasSvg.setAttribute('viewBox', target.viewBox);
-      const pinScale = activeDomain === 'energy' && activeCountry === 'all'
-        ? energyPinScale
-        : target.scale < 0.95 ? Math.max(0.42, Math.min(0.88, target.scale * 1.02)) : 1;
-      if (activeDomain === 'energy') {
-        atlasSvg.querySelectorAll('[data-domain="energy"][data-programme]').forEach((group) => {
-          const position = energyPositions[group.dataset.programme][activeCountry === 'all' ? 0 : 1];
-          group.querySelector('.pin-inner')?.setAttribute('transform', position.transform);
-          group.querySelector('.leader-line')?.setAttribute('d', position.leader);
-          const label = group.querySelector('.pin-label-pill');
-          label?.setAttribute('transform', position.label);
-          label?.classList.toggle('pill-compact-only', position.compact);
-        });
-      }
-      atlasSvg.style.setProperty('--map-zoom-scale', String(pinScale.toFixed(3)));
-      atlasSvg.querySelectorAll('.pin-scaler').forEach((g) => {
-        if (pinScale < 0.99) g.setAttribute('transform', `scale(${pinScale.toFixed(3)})`);
-        else g.removeAttribute('transform');
+      const { viewBox, scale, pins } = layouts[activeDomain][activeCountry];
+      atlasSvg.setAttribute('viewBox', viewBox);
+      atlasSvg.style.setProperty('--map-zoom-scale', String(scale));
+      atlasSvg.querySelectorAll('.map-programme-link:not(.layer-hidden)').forEach((group) => {
+        const { pinX, pinY, x, y, compactOnly, anchor: [ax, ay] } = pins[group.dataset.programme];
+        const line = group.querySelector('.leader-line');
+        if (line) {
+          line.setAttribute('x1', pinX);
+          line.setAttribute('y1', pinY);
+          line.setAttribute('x2', ax);
+          line.setAttribute('y2', ay);
+          const distance = Math.hypot(ax - pinX, ay - pinY);
+          line.setAttribute('display', distance > 21 * scale ? 'inline' : 'none');
+          group.querySelector('.route-anchor').setAttribute('transform', `translate(${ax}, ${ay})`);
+          group.querySelectorAll('g[data-countries]').forEach((branch) => {
+            branch.setAttribute('display', matchesCountry(branch) ? 'inline' : 'none');
+          });
+          return;
+        }
+        group.querySelector('.pin-inner').setAttribute('transform', `translate(${pinX}, ${pinY})`);
+        group.querySelector('.pin-scaler').setAttribute('transform', `scale(${scale})`);
+        const label = group.querySelector('.pin-label-pill');
+        label.setAttribute('transform', `translate(${x}, ${y})`);
+        label.classList.toggle('pill-compact-only', compactOnly);
       });
     }
 
@@ -1115,6 +1055,8 @@ const inspectorPayload = Object.fromEntries(
     }
 
     function applyMapFilters(syncTable = false) {
+      if (activeSlug) highlightProgramme(null);
+      pinnedSlug = null;
       atlas.dataset.domain = activeDomain;
       atlas.dataset.country = activeCountry;
       atlas.dataset.region = activeRegion;
@@ -1154,9 +1096,6 @@ const inspectorPayload = Object.fromEntries(
 
       if (isDesktopSplit()) {
         renderInspector(getFirstVisibleSlug());
-      } else if (pinnedSlug) {
-        pinnedSlug = null;
-        renderInspector(null);
       }
 
       if (syncTable) {
@@ -1241,6 +1180,16 @@ const inspectorPayload = Object.fromEntries(
         clearTimer = null;
       }
       activeSlug = slug;
+
+      const { pins, scale } = layouts[activeDomain][activeCountry];
+      const pin = pins[slug];
+      if (pin?.compactOnly) {
+        activeLabel.setAttribute('href', `#atlas-label-${slug}`);
+        activeLabel.setAttribute('transform',
+          `translate(${pin.pinX}, ${pin.pinY}) scale(${scale}) translate(${pin.x}, ${pin.y})`);
+      } else {
+        activeLabel.removeAttribute('href');
+      }
 
       atlas.classList.toggle('has-active', Boolean(slug));
       atlas.querySelectorAll('[data-programme]').forEach((el) => {
@@ -1529,6 +1478,15 @@ const inspectorPayload = Object.fromEntries(
     vector-effect: non-scaling-stroke;
   }
 
+  /* The combined overview already carries every programme emblem. */
+  .atlas-card[data-domain="all"][data-country="all"] .map-corridor-group:not(.is-active) .city-label {
+    display: none;
+  }
+
+  .atlas-card[data-domain="all"][data-country="all"]:not(.has-active) .map-corridor-group:not(.region-dimmed) {
+    opacity: 0.55;
+  }
+
   .pill-text {
     font-size: 10.6px;
     font-weight: 700;
@@ -1543,11 +1501,6 @@ const inspectorPayload = Object.fromEntries(
 
   .map-corridor-group.is-active .site-dots-group,
   .map-corridor-group:focus-visible .site-dots-group {
-    display: inline;
-  }
-
-  .map-pin.is-active .pill-compact-only,
-  .map-pin:focus-visible .pill-compact-only {
     display: inline;
   }
 
@@ -1881,13 +1834,26 @@ const inspectorPayload = Object.fromEntries(
       display: none;
     }
 
+    .corridor-halo {
+      stroke-width: 3;
+    }
+
+    .corridor-stroke {
+      stroke-width: 1.6;
+    }
+
+    .map-corridor-group.is-active .corridor-stroke {
+      stroke-width: 2.5;
+    }
+
     .pin-label-pill,
     .city-label {
       display: none;
     }
 
-    .map-pin.is-active .pin-label-pill {
+    .map-pin.is-active .pin-label-pill:not(.pill-compact-only) {
       display: inline;
+      pointer-events: none;
     }
 
     .desktop-only-hint {

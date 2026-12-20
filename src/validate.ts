@@ -35,6 +35,14 @@ async function main() {
           errors++;
         }
       }
+      for (const segment of result.data.map?.corridors ?? []) {
+        for (const code of segment.countries ?? []) {
+          if (!progCountries.includes(code)) {
+            console.error(`❌ ${file}: map corridor country "${code}" is outside the programme`);
+            errors++;
+          }
+        }
+      }
       for (const seg of result.data.country_segments ?? []) {
         if (!(seg.country in COUNTRY_LABELS)) {
           console.error(`❌ ${file}: unrecognized country_segments country "${seg.country}"`);

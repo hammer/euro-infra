@@ -5,6 +5,7 @@ import { getSectorDomain, type InfraDomain } from '../utils';
 export interface CorridorSegment {
   points: Array<[number, number]>; // [lon, lat] pairs
   tunnel?: boolean; // dashed line for major tunnels / undersea crossings
+  countries?: string[]; // Restrict a branch of a multi-link programme to the countries it serves.
 }
 
 export interface CityDot {
@@ -407,12 +408,8 @@ export const PROGRAMME_MAP_SPECS: ProgrammeMapSpec[] = [
     pinY: 60,
     labelSide: 'left',
     anchorLonLat: [11.97, 57.71],
-    corridors: [
-      // Nordic triangle linking the three tunnel cities
-      { points: [[10.75, 59.91], [11.97, 57.71]], tunnel: true },
-      { points: [[11.97, 57.71], [18.07, 59.33]] },
-      { points: [[10.75, 59.91], [18.07, 59.33]] },
-    ],
+    // These are separate urban tunnel projects in each city.
+    corridors: [],
     cities: [
       { label: 'Oslo', lon: 10.75, lat: 59.91, dx: -7, dy: 2, anchor: 'end' },
       { label: 'Gothenburg', lon: 11.97, lat: 57.71, dx: 7, dy: 4, anchor: 'start' },
@@ -505,24 +502,8 @@ export function corridorToPath(points: Array<[number, number]>): string {
     .join(' ');
 }
 
-export function pinLeaderPath(spec: ProgrammeMapSpec): {
-  d: string;
-  ax: number;
-  ay: number;
-} {
-  const [ax, ay] = spec.anchorXY ?? projectLonLat(spec.anchorLonLat[0], spec.anchorLonLat[1]);
-  const dx = ax - spec.pinX;
-  const dy = ay - spec.pinY;
-  const dist = Math.hypot(dx, dy) || 1;
-  // Start just outside circular emblem edge (r = 22)
-  const r = Math.min(22, dist * 0.45);
-  const sx = Math.round((spec.pinX + (dx / dist) * r) * 10) / 10;
-  const sy = Math.round((spec.pinY + (dy / dist) * r) * 10) / 10;
-  return {
-    d: `M${sx},${sy} L${ax},${ay}`,
-    ax,
-    ay,
-  };
+function atlasAnchor(spec: ProgrammeMapSpec): [number, number] {
+  return spec.anchorXY ?? projectLonLat(...spec.anchorLonLat);
 }
 
 export const MOUNTAIN_RANGES: Array<{ label: string; peaks: Array<[number, number]>; labelLonLat: [number, number] }> = [
@@ -691,46 +672,55 @@ const COUNTRY_GEO_BOUNDS: Record<string, [number, number, number, number]> = {
   luxembourg: [2.5, 9.5, 48.0, 51.5],
 };
 
-export interface CountryViewBox {
-  viewBox: string;
-  scale: number; // width / 1040 (< 1 when zoomed in)
+interface AtlasFrame {
+  x: number;
+  y: number;
+  width: number;
+  height: number;
 }
 
-export function getCountryViewBoxMap(pins: ProgrammeMapSpec[] = []): Record<string, CountryViewBox> {
-  const aspect = MAP_VIEWBOX.width / MAP_VIEWBOX.height;
-  const out: Record<string, CountryViewBox> = {
-    all: { viewBox: `0 0 ${MAP_VIEWBOX.width} ${MAP_VIEWBOX.height}`, scale: 1 },
-    iceland: { viewBox: '0 0 380 248', scale: 0.365 },
-  };
+const fullFrame: AtlasFrame = { x: 0, y: 0, ...MAP_VIEWBOX };
 
-  for (const [code, [minLon, maxLon, minLat, maxLat]] of Object.entries(COUNTRY_GEO_BOUNDS)) {
-    let [x1, y2] = projectLonLat(minLon, minLat);
-    let [x2, y1] = projectLonLat(maxLon, maxLat);
-    // A cross-border link or a displaced emblem can lie outside the country's outline.
-    for (const pin of pins) {
-      if (!pin.countries?.includes(code)) continue;
-      x1 = Math.min(x1, pin.pinX - 24);
-      x2 = Math.max(x2, pin.pinX + 24);
-      y1 = Math.min(y1, pin.pinY - 24);
-      y2 = Math.max(y2, pin.pinY + 24);
-    }
-    let w = Math.max(240, x2 - x1);
-    let h = Math.max(160, y2 - y1);
-    if (w / h > aspect) {
-      h = w / aspect;
-    } else {
-      w = h * aspect;
-    }
-    const cx = (x1 + x2) / 2;
-    const cy = (y1 + y2) / 2;
-    const vx = Math.max(0, Math.min(MAP_VIEWBOX.width - w, cx - w / 2));
-    const vy = Math.max(0, Math.min(MAP_VIEWBOX.height - h, cy - h / 2));
-    out[code] = {
-      viewBox: `${Math.round(vx)} ${Math.round(vy)} ${Math.round(w)} ${Math.round(h)}`,
-      scale: Math.round((w / MAP_VIEWBOX.width) * 1000) / 1000,
-    };
+/** Fit the country and the visible programmes, including both ends of international routes. */
+function atlasFrame(code: string, pins: ProgrammeMapSpec[], fitEnergy: boolean): AtlasFrame {
+  if (code === 'iceland') return { x: 0, y: 0, width: 380, height: 248 };
+  const bounds = COUNTRY_GEO_BOUNDS[code];
+  if (!bounds && (!fitEnergy || !pins.length)) return fullFrame;
+
+  let left: number = MAP_VIEWBOX.width, right = 0;
+  let top: number = MAP_VIEWBOX.height, bottom = 0;
+  function include(x: number, y: number, pad: number) {
+    left = Math.min(left, x - pad);
+    right = Math.max(right, x + pad);
+    top = Math.min(top, y - pad);
+    bottom = Math.max(bottom, y + pad);
   }
-  return out;
+  if (bounds) {
+    const [west, east, south, north] = bounds;
+    include(...projectLonLat(west, south), 0);
+    include(...projectLonLat(east, north), 0);
+  }
+  for (const pin of pins) {
+    include(pin.pinX, pin.pinY, 24);
+    include(...atlasAnchor(pin), 12);
+    for (const segment of pin.corridors) {
+      for (const point of segment.points) include(...projectLonLat(...point), 12);
+    }
+    for (const city of pin.cities) include(...projectLonLat(city.lon, city.lat), 32);
+  }
+  if (fitEnergy) {
+    left -= 105;
+    right += 135;
+    top -= 45;
+    bottom += 45;
+  }
+  const aspect = MAP_VIEWBOX.width / MAP_VIEWBOX.height;
+  const width = Math.ceil(Math.max(240, right - left, (bottom - top) * aspect));
+  if (width >= MAP_VIEWBOX.width * (fitEnergy ? 0.8 : 1)) return fullFrame;
+  const height = Math.round(width / aspect);
+  const x = Math.round(Math.max(0, Math.min(MAP_VIEWBOX.width - width, (left + right - width) / 2)));
+  const y = Math.round(Math.max(0, Math.min(MAP_VIEWBOX.height - height, (top + bottom - height) / 2)));
+  return { x, y, width, height };
 }
 
 export interface PlacedPill {
@@ -743,7 +733,7 @@ export interface PlacedPill {
 
 /** Separate crowded emblems before placing labels. Leader lines retain the geographic anchors. */
 export function spaceAtlasPins(pins: ProgrammeMapSpec[], scale: number) {
-  const spacing = 48 * scale; // The hit area has a radius of 24 SVG units.
+  const spacing = 51 * scale; // Two 24-unit hit areas, plus a little breathing room.
   const inset = spacing / 2;
   // Moving one pair can disturb its neighbours. Bound the build-time work for dense groups.
   for (let pass = 0; pass < 40; pass++) {
@@ -779,7 +769,7 @@ export function spaceAtlasPins(pins: ProgrammeMapSpec[], scale: number) {
  * Keeps preferred `labelSide` when free; tries alternate sides if colliding or out-of-bounds;
  * marks `compactOnly: true` (shown on hover/focus) when dense regions saturate at 40–100+ programmes.
  */
-export function layoutAtlasPills(specs: ProgrammeMapSpec[], pinScale = 1): Map<string, PlacedPill> {
+function layoutAtlasPills(specs: ProgrammeMapSpec[], pinScale: number, frame: AtlasFrame): Map<string, PlacedPill> {
   const placedBoxes: Array<{ x1: number; y1: number; x2: number; y2: number }> = [];
   const result = new Map<string, PlacedPill>();
   const pad = 3 * pinScale;
@@ -835,14 +825,16 @@ export function layoutAtlasPills(specs: ProgrammeMapSpec[], pinScale = 1): Map<s
     ];
 
     let chosen: PlacedPill | null = null;
+    let fallback: PlacedPill | null = null;
     for (const side of sides) {
       const cand = candidateRect(spec, side, pillW, pillH);
       const inBounds =
-        cand.abs.x1 >= 6 &&
-        cand.abs.x2 <= MAP_VIEWBOX.width - 6 &&
-        cand.abs.y1 >= 6 &&
-        cand.abs.y2 <= MAP_VIEWBOX.height - 6;
+        cand.abs.x1 >= frame.x + pad &&
+        cand.abs.x2 <= frame.x + frame.width - pad &&
+        cand.abs.y1 >= frame.y + pad &&
+        cand.abs.y2 <= frame.y + frame.height - pad;
       if (!inBounds) continue;
+      fallback ??= { x: cand.x, y: cand.y, w: pillW, h: pillH, compactOnly: true };
 
       const hitsPill = placedBoxes.some((b) => overlaps(cand.abs, b));
       const hitsEmblem = emblems.some((e) => e.slug !== spec.slug && overlaps(cand.abs, e));
@@ -853,12 +845,57 @@ export function layoutAtlasPills(specs: ProgrammeMapSpec[], pinScale = 1): Map<s
       }
     }
 
-    if (!chosen) {
-      const fallback = candidateRect(spec, spec.labelSide, pillW, pillH);
-      chosen = { x: fallback.x, y: fallback.y, w: pillW, h: pillH, compactOnly: true };
-    }
-    result.set(spec.slug, chosen);
+    result.set(spec.slug, chosen ?? fallback ?? {
+      x: -pillW / 2, y: 26, w: pillW, h: pillH, compactOnly: true,
+    });
   }
 
   return result;
+}
+
+type AtlasDomain = InfraDomain | 'all';
+
+export interface AtlasLayout {
+  viewBox: string;
+  scale: number;
+  pins: Record<string, PlacedPill & { pinX: number; pinY: number; anchor: [number, number] }>;
+}
+
+function pinForCountry(spec: ProgrammeMapSpec, country: string): ProgrammeMapSpec {
+  if (country === 'all') return { ...spec };
+  const corridors = spec.corridors.filter((seg) => !seg.countries || seg.countries.includes(country));
+  if (corridors.length === spec.corridors.length || !corridors.length) return { ...spec, corridors };
+  // Keep the marker near the selected links even when the group spans several seas.
+  const points = corridors.flatMap((seg) => seg.points);
+  const lon = points.reduce((sum, [x]) => sum + x, 0) / points.length;
+  const lat = points.reduce((sum, [, y]) => sum + y, 0) / points.length;
+  const [pinX, pinY] = projectLonLat(lon, lat);
+  return { ...spec, corridors, pinX, pinY, anchorXY: [pinX, pinY] };
+}
+
+/** Place only the visible programmes together. Each view starts from the original anchors. */
+export function layoutAtlas(specs: ProgrammeMapSpec[], domain: AtlasDomain, country = 'all'): AtlasLayout {
+  const pins = specs
+    .filter((s) => domain === 'all' || domain === s.domain)
+    .filter((s) => country === 'all' || s.countries?.includes(country))
+    .map((s) => pinForCountry(s, country));
+  const fitEnergy = domain === 'energy' && country === 'all';
+  let frame = atlasFrame(country, pins, fitEnergy);
+  const zoom = frame.width / MAP_VIEWBOX.width;
+  let scale = 1;
+  if (country !== 'all') scale = Math.max(0.42, Math.min(0.88, zoom * 1.02));
+  else if (domain === 'all') scale = 0.76;
+  else if (fitEnergy) scale = Math.min(0.9, Math.max(0.45, zoom * 1.05));
+  scale = Math.round(scale * 1000) / 1000;
+  spaceAtlasPins(pins, scale);
+  // Spacing can push an outer marker beyond the original country outline.
+  if (country !== 'all') frame = atlasFrame(country, pins, false);
+  const pills = layoutAtlasPills(pins, scale, frame);
+  return {
+    viewBox: `${frame.x} ${frame.y} ${frame.width} ${frame.height}`,
+    scale,
+    pins: Object.fromEntries(pins.map((pin) => [
+      pin.slug, { pinX: pin.pinX, pinY: pin.pinY, anchor: atlasAnchor(pin), ...pills.get(pin.slug)! },
+    ])),
+  };
 }

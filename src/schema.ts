@@ -107,6 +107,7 @@ export const ProgrammeMapPinSchema = z.object({
       z.object({
         points: z.array(z.tuple([z.number(), z.number()])).min(2),
         tunnel: z.boolean().optional(),
+        countries: z.array(z.string()).nonempty().optional(),
       })
     )
     .optional(),

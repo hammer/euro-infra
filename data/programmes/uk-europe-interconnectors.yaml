@@ -45,6 +45,7 @@ map:
     - - 8.11
       - 53.52
     tunnel: true
+    countries: [uk, germany]
   - points:
     - - 1.56
       - 52.21
@@ -53,6 +54,7 @@ map:
     - - 4.1
       - 51.96
     tunnel: true
+    countries: [uk, netherlands]
   - points:
     - - 0.72
       - 51.45
@@ -61,6 +63,7 @@ map:
     - - 3.2
       - 51.33
     tunnel: true
+    countries: [uk, belgium]
   - points:
     - - 1.55
       - 52.45
@@ -69,12 +72,14 @@ map:
     - - 7.25
       - 53.25
     tunnel: true
+    countries: [uk, germany]
   - points:
     - - -3.45
       - 53.26
     - - -6.15
       - 53.35
     tunnel: true
+    countries: [uk, ireland]
 description: '<p>Five major subsea HVDC interconnectors totaling <strong>6.75 GW</strong> are linking
   Great Britain more tightly into Continental Europe''s and Ireland''s grids ahead of 2032. Leading the
   wave is <strong>NeuConnect</strong> (1.4 GW, £2.4B), the first-ever direct electricity link between

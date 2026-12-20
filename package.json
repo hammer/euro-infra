@@ -12,7 +12,8 @@
     "sweep-ledger": "tsx scripts/sweep-ledger.ts",
     "test:changelog": "tsx tests/changelog-unit.ts",
     "test:sweep-ledger": "tsx tests/sweep-ledger-unit.ts",
-    "test:smoke": "tsx tests/site-smoke.ts"
+    "test:smoke": "tsx tests/site-smoke.ts",
+    "test:atlas": "tsx tests/atlas-layout.ts"
   },
   "devDependencies": {
     "tsx": "^4.7.0",
