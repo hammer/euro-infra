@@ -696,7 +696,7 @@ export interface CountryViewBox {
   scale: number; // width / 1040 (< 1 when zoomed in)
 }
 
-export function getCountryViewBoxMap(): Record<string, CountryViewBox> {
+export function getCountryViewBoxMap(pins: ProgrammeMapSpec[] = []): Record<string, CountryViewBox> {
   const aspect = MAP_VIEWBOX.width / MAP_VIEWBOX.height;
   const out: Record<string, CountryViewBox> = {
     all: { viewBox: `0 0 ${MAP_VIEWBOX.width} ${MAP_VIEWBOX.height}`, scale: 1 },
@@ -704,8 +704,16 @@ export function getCountryViewBoxMap(): Record<string, CountryViewBox> {
   };
 
   for (const [code, [minLon, maxLon, minLat, maxLat]] of Object.entries(COUNTRY_GEO_BOUNDS)) {
-    const [x1, y2] = projectLonLat(minLon, minLat);
-    const [x2, y1] = projectLonLat(maxLon, maxLat);
+    let [x1, y2] = projectLonLat(minLon, minLat);
+    let [x2, y1] = projectLonLat(maxLon, maxLat);
+    // A cross-border link or a displaced emblem can lie outside the country's outline.
+    for (const pin of pins) {
+      if (!pin.countries?.includes(code)) continue;
+      x1 = Math.min(x1, pin.pinX - 24);
+      x2 = Math.max(x2, pin.pinX + 24);
+      y1 = Math.min(y1, pin.pinY - 24);
+      y2 = Math.max(y2, pin.pinY + 24);
+    }
     let w = Math.max(240, x2 - x1);
     let h = Math.max(160, y2 - y1);
     if (w / h > aspect) {
@@ -731,6 +739,39 @@ export interface PlacedPill {
   w: number;
   h: number;
   compactOnly: boolean;
+}
+
+/** Separate crowded emblems before placing labels. Leader lines retain the geographic anchors. */
+export function spaceAtlasPins(pins: ProgrammeMapSpec[], scale: number) {
+  const spacing = 48 * scale; // The hit area has a radius of 24 SVG units.
+  const inset = spacing / 2;
+  // Moving one pair can disturb its neighbours. Bound the build-time work for dense groups.
+  for (let pass = 0; pass < 40; pass++) {
+    let moved = false;
+    for (let i = 0; i < pins.length; i++) {
+      const a = pins[i]!;
+      for (let j = i + 1; j < pins.length; j++) {
+        const b = pins[j]!;
+        const dx = b.pinX - a.pinX;
+        const dy = b.pinY - a.pinY;
+        const distance = Math.hypot(dx, dy);
+        if (distance >= spacing - 0.1) continue;
+        const shift = (spacing - distance) / 2;
+        const x = distance ? shift * dx / distance : shift;
+        const y = distance ? shift * dy / distance : 0;
+        a.pinX = Math.max(inset, Math.min(MAP_VIEWBOX.width - inset, a.pinX - x));
+        a.pinY = Math.max(inset, Math.min(MAP_VIEWBOX.height - inset, a.pinY - y));
+        b.pinX = Math.max(inset, Math.min(MAP_VIEWBOX.width - inset, b.pinX + x));
+        b.pinY = Math.max(inset, Math.min(MAP_VIEWBOX.height - inset, b.pinY + y));
+        moved = true;
+      }
+    }
+    if (!moved) break;
+  }
+  for (const pin of pins) {
+    pin.pinX = Math.round(pin.pinX * 10) / 10;
+    pin.pinY = Math.round(pin.pinY * 10) / 10;
+  }
 }
 
 /**

@@ -7,6 +7,7 @@ import {
   corridorToPath,
   pinLeaderPath,
   resolveMapSpecs,
+  spaceAtlasPins,
   layoutAtlasPills,
   getCountryViewBoxMap,
   type IllustrationKey,
@@ -314,7 +315,7 @@ const countryViewBoxes = getCountryViewBoxMap();
 const transportSpecs = resolvedSpecs.filter((s) => (s.domain ?? 'transport') === 'transport');
 const energySpecs = resolvedSpecs.filter((s) => s.domain === 'energy');
 const dataCenterSpecs = resolvedSpecs.filter((s) => s.domain === 'data-centers');
-let energyPinScale = 1;
+let energyPinScale = 0.9;
 if (energySpecs.length > 0) {
   const xs: number[] = [];
   const ys: number[] = [];
@@ -352,12 +353,33 @@ if (energySpecs.length > 0) {
   }
 }
 
+// In a country view the smaller emblems can sit much closer to their routes.
+const countryPins = energySpecs.map((spec) => ({ ...spec }));
+const countryPinScale = 0.5;
+spaceAtlasPins(countryPins, countryPinScale);
+spaceAtlasPins(energySpecs, energyPinScale);
+const energyViews = getCountryViewBoxMap(countryPins);
+
 // Run label collision pass independently per domain at its actual rendered zoom scale
 const placedPills = new Map([
   ...layoutAtlasPills(transportSpecs, 1),
   ...layoutAtlasPills(energySpecs, energyPinScale),
   ...layoutAtlasPills(dataCenterSpecs, 1),
 ]);
+const countryPills = layoutAtlasPills(countryPins, countryPinScale);
+const energyPositions = Object.fromEntries(energySpecs.map((spec, i) => {
+  const initial = placedPills.get(spec.slug)!;
+  const positions = [spec, countryPins[i]!].map((pin, index) => {
+    const pill = index === 0 ? initial : countryPills.get(pin.slug)!;
+    return {
+      transform: `translate(${pin.pinX}, ${pin.pinY})`,
+      leader: pinLeaderPath(pin).d,
+      label: `translate(${pill.x - initial.x}, ${pill.y - initial.y})`,
+      compact: pill.compactOnly,
+    };
+  });
+  return [spec.slug, positions];
+}));
 
 const mapItems = resolvedSpecs.map((spec) => {
   const prog = programmeBySlug.get(spec.slug);
@@ -962,7 +984,7 @@ const inspectorPayload = Object.fromEntries(
   </div>
 </section>
 
-<script define:vars={{ inspectorPayload, countryViewBoxes, initialDomain }}>
+<script define:vars={{ inspectorPayload, countryViewBoxes, energyViews, energyPinScale, energyPositions, initialDomain }}>
   const atlas = document.getElementById('euro-atlas');
   const atlasSvg = document.getElementById('atlas-svg');
   const regionBtns = document.querySelectorAll('[data-region-filter]');
@@ -1016,12 +1038,24 @@ const inspectorPayload = Object.fromEntries(
       if (!atlasSvg) return;
       let target = countryViewBoxes.all;
       if (activeCountry !== 'all' && countryViewBoxes[activeCountry]) {
-        target = countryViewBoxes[activeCountry];
+        target = activeDomain === 'energy' ? energyViews[activeCountry] : countryViewBoxes[activeCountry];
       } else if (activeDomain === 'energy' && countryViewBoxes.__energyFit) {
         target = countryViewBoxes.__energyFit;
       }
       atlasSvg.setAttribute('viewBox', target.viewBox);
-      const pinScale = target.scale < 0.95 ? Math.max(0.42, Math.min(0.88, target.scale * 1.02)) : 1;
+      const pinScale = activeDomain === 'energy' && activeCountry === 'all'
+        ? energyPinScale
+        : target.scale < 0.95 ? Math.max(0.42, Math.min(0.88, target.scale * 1.02)) : 1;
+      if (activeDomain === 'energy') {
+        atlasSvg.querySelectorAll('[data-domain="energy"][data-programme]').forEach((group) => {
+          const position = energyPositions[group.dataset.programme][activeCountry === 'all' ? 0 : 1];
+          group.querySelector('.pin-inner')?.setAttribute('transform', position.transform);
+          group.querySelector('.leader-line')?.setAttribute('d', position.leader);
+          const label = group.querySelector('.pin-label-pill');
+          label?.setAttribute('transform', position.label);
+          label?.classList.toggle('pill-compact-only', position.compact);
+        });
+      }
       atlasSvg.style.setProperty('--map-zoom-scale', String(pinScale.toFixed(3)));
       atlasSvg.querySelectorAll('.pin-scaler').forEach((g) => {
         if (pinScale < 0.99) g.setAttribute('transform', `scale(${pinScale.toFixed(3)})`);
