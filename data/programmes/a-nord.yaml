@@ -1,0 +1,89 @@
+name: A-Nord (Emden–Osterath)
+slug: a-nord
+url: https://www.amprion.net/Netzausbau/Unsere-Projekte/A-Nord/Projektfortschritt.html
+country: germany
+region: central-europe
+sector: grid
+status: under-construction
+sponsor: German Federal Requirements Plan, project 1
+operator: Amprion
+construction_start: 2023-10
+target_opening: 2027 (Emden converter targeted for December)
+length_km: 300
+capacity_mw: 2000
+capacity_label: 2 GW underground HVDC
+budget:
+  amount: ~€3B
+  currency: EUR
+  price_base: Amprion investment estimate, price year unspecified
+  date: 2025-04
+  note: The roughly €1.5B planning and civil engineering package sits within this figure. ULTRANET has
+    a separate budget.
+map:
+  lon: 7.28
+  lat: 52.34
+  short_name: A-Nord
+  subtitle: 2 GW · Emden to Osterath
+  accent: '#166473'
+  label_side: left
+  illustration: grid-400kv
+  corridors:
+  - points:
+    - [7.27, 53.33]
+    - [7.36, 53.15]
+    - [7.29, 52.69]
+    - [7.1, 52.45]
+    - [6.7, 51.83]
+    - [6.42, 51.71]
+    - [6.62, 51.25]
+    tunnel: true
+description: >
+  <p><strong>A-Nord</strong> will bring wind power from the North Sea to the Rhineland. At Meerbusch-Osterath
+  the converter can feed the local AC grid or pass electricity south on <a href="/programmes/ultranet">ULTRANET</a>.
+  Both sections of Corridor A carry up to 2 GW. A transfer from Emden to Philippsburg uses both sections,
+  so their ratings cannot be added together.</p>
+
+  <p>Construction began at Meppen in October 2023. Amprion is installing the buried cables in ducts along
+  a roughly 300 km route. Crews shared the crossing beneath the Ems with two offshore connections and
+  used a trench in the Rhine riverbed for the southern crossing.</p>
+contractors:
+- name: A-Nord civil works alliance
+  role: Route planning and civil engineering for Amprion
+  members:
+  - Bogenstahl
+  - Bohlen & Doyen
+  - Heitkamp & Hülscher
+  - Heitkamp Erd- und Straßenbau
+  - Rohrleitungsbau Niederrhein
+  - Klaus Stewering
+  - Fischer Teamplan
+  contract_value: ~€1.5B
+  url: https://www.amprion.net/Presse/Presse-Detailseite_80640.html
+people:
+- name: Matthias Gierlich
+  role: A-Nord project director, Amprion
+  description: Gierlich oversees delivery of the buried connection between Emden and Osterath.
+  url: https://www.amprion.net/Presse/Presse-Detailseite_93057.html
+news:
+- title: Crews finish drilling 14 bores beneath the Ems for three cable projects
+  url: https://www.amprion.net/Presse/Presse-Detailseite_96577.html
+  source: Amprion
+  date: '2026-07-08'
+- title: Amprion completes duct construction on a 77 km section in Lower Saxony
+  url: https://www.amprion.net/Presse/Presse-Detailseite_93057.html
+  source: Amprion
+  date: '2026-04-07'
+- title: Construction begins in North Rhine-Westphalia at Rhede
+  url: https://www.amprion.net/Presse/Presse-Detailseite_80640.html
+  source: Amprion
+  date: '2025-04-11'
+- title: Amprion marks the start of converter construction at Emden-Petkum
+  url: https://www.amprion.net/Presse/Presse-Detailseite_68160.html
+  source: Amprion
+  date: '2024-06-10'
+tags:
+- grid
+- hvdc
+- germany
+- corridor-a
+- a-nord

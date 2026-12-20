@@ -1,0 +1,55 @@
+name: Gatika and Cubnezais converter stations
+slug: biscay-gatika-cubnezais-converters
+programme: bay-of-biscay-interconnector
+countries:
+- spain
+- france
+type: power
+status: under-construction
+location: Bizkaia, Spain and Gironde, France
+contractor: Hitachi Energy and VINCI
+date: '2026-10-29'
+target_window: 2028 (tests planned from mid-2027)
+flagship: false
+rank: 2
+sources:
+- label: INELFE award of the two converter stations
+  url: https://www.inelfe.eu/en/news/inelfe-awards-main-contracts-electricity-interconnection-project-across-biscay-gulf
+- label: Cubnezais foundation works and Gatika construction
+  url: https://www.inelfe.eu/en/news/electrical-connection-between-france-and-spain-bay-biscay-has-achieved-new-milestone-laying
+- label: Gatika construction update
+  url: https://www.ree.es/es/sala-de-prensa/actualidad/nota-de-prensa-interconexiones/2026/09/el-secretario-de-estado-de-energia-ceo-redeia-gatika-interconexion-francia
+- label: October construction report
+  url: https://www.ree.es/es/sala-de-prensa/actualidad/nota-de-prensa-interconexiones/2026/10/red-electrica-inicia-tendido-cable-subterraneo-interconexion-francia-golfo-bizkaia
+- label: INELFE testing and station schedule
+  url: https://www.inelfe.eu/en/projects/bay-biscay
+specs:
+  key_metrics:
+  - label: Grid interface
+    value: Two 1 GW DC links between the Spanish and French AC grids
+milestones:
+- date: '2023'
+  label: INELFE awards the converter package
+  status: completed
+- date: '2026-09-21'
+  label: Red Eléctrica reports on works at Gatika
+  status: completed
+- date: '2027'
+  label: INELFE targets initial tests from mid-year
+  status: upcoming
+- date: '2028'
+  label: Both terminals due for full service
+  status: upcoming
+description: >
+  <p>At each end a converter station connects the paired DC links to the local AC network. The underground
+  land cables terminate at the stations beside existing substations, allowing the operators to control
+  the direction and size of the transfer.</p>
+tags:
+- grid
+- hvdc
+- interconnector
+- subsea
+- spain
+- france
+related:
+- biscay-hvdc-cables

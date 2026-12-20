@@ -1,0 +1,62 @@
+name: DC34 and DC35 land connections to Bürstadt and Hofheim
+slug: rhein-main-dc34-dc35
+programme: rhein-main-link
+country: germany
+type: hvdc-link
+status: planned
+location: Ovelgönne and Rastede area to Bürstadt and Hofheim am Taunus
+contractor: Amprion with Sumitomo Electric on DC35
+date: '2026-12-18'
+target_window: 2033 (DC34) and 2035 (DC35)
+flagship: true
+rank: 1
+sources:
+- label: Bundesnetzagentur project 82 to Bürstadt
+  url: https://www.netzausbau.de/Vorhaben/vorhabendaten/bbplg/82/config.html?nn=336668
+- label: Bundesnetzagentur project 82a to Hofheim
+  url: https://www.netzausbau.de/Vorhaben/vorhabendaten/bbplg/82a/config.html
+- label: Amprion cost and scope breakdown
+  url: https://www.amprion.net/Netzausbau/Unsere-Projekte/Rhein-Main-Link/FAQ.html
+- label: DC35 cable award
+  url: https://www.amprion.net/Press/Press-Detail-Page_94848.html
+- label: Amprion consent and construction schedule
+  url: https://www.amprion.net/Netzausbau/Unsere-Projekte/Rhein-Main-Link/Projektfortschritt.html
+- label: Diemelstadt–Frankenberg filing
+  url: https://www.amprion.net/Presse/Presse-Detailseite_103424.html
+specs:
+  capacity_mw: 4000
+  key_metrics:
+  - label: DC34
+    value: About 567 km to Bürstadt in the regulator’s plan
+  - label: DC35
+    value: About 512 km to Hofheim in the regulator’s plan
+milestones:
+- date: '2024-05-31'
+  label: Regulator selects a preferred corridor
+  status: completed
+- date: '2026-05-21'
+  label: Amprion signs the DC35 cable supply contract
+  status: completed
+- date: 2026-11
+  label: Diemelstadt–Frankenberg plans submitted
+  status: completed
+- date: '2028'
+  label: Amprion targets the first half of the year for construction to start
+  status: upcoming
+- date: '2033'
+  label: First circuit to Bürstadt due
+  status: upcoming
+- date: '2035'
+  label: Second circuit to Hofheim due
+  status: upcoming
+description: >
+  <p>The two land connections will take power from a northern converter to separate points in the Hesse
+  grid. The project numbers 82 and 82a identify the circuits in the federal plan. Each carries up to 2
+  GW.</p>
+tags:
+- grid
+- hvdc
+- germany
+- rhein-main-link
+related:
+- rhein-main-offshore-connections

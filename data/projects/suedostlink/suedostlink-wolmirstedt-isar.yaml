@@ -1,0 +1,57 @@
+name: Wolmirstedt–Isar HVDC line (project 5)
+slug: suedostlink-wolmirstedt-isar
+programme: suedostlink
+country: germany
+type: hvdc-link
+status: under-construction
+location: Saxony-Anhalt via Saxony and Thuringia to Lower Bavaria
+contractor: Siemens Energy, NKT and Prysmian, with PORR on section A1.1
+date: '2026-12-04'
+target_window: '2027'
+flagship: true
+rank: 1
+sources:
+- label: Federal regulator project 5 schedule
+  url: https://www.netzausbau.de/Vorhaben/vorhabendaten/bbplg/05/config.html
+- label: 50Hertz construction start and section A1
+  url: https://www.50hertz.com/xspProxy/api/staticfiles/50hertz-client/dokumente/netz/suedostlink/abschnitt%20a1/50hertz_fl_bauma%C3%9Fnahmen_suedostlink_dinlang_aktualisierung_abschnitt_a1_web.pdf#page=2
+- label: Hohe Börde transition and overhead section
+  url: https://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2025/20250331_SOL_A1.html
+- label: Last route consent
+  url: https://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2025/20250725_SOL.html?r=1
+- label: Siemens Energy terminal specifications
+  url: https://assets.siemens-energy.com/dam/e9baf2e2-364e-4a6e-a27b-b0290185d06f/Siemens-Energy-PR-German-SuedOstLink-electricity-highway--pdf_Original%20file.pdf#page=1
+- label: PORR works near Magdeburg
+  url: https://www.porr.de/projekte/detail/suedostlink
+specs:
+  length_km: 543
+  capacity_mw: 2000
+  key_metrics:
+  - label: Voltage
+    value: 525 kV
+  - label: Section A1
+    value: 88 km, including about 18 km overhead
+milestones:
+- date: '2024'
+  label: 50Hertz begins early construction in Saxony-Anhalt in summer
+  status: completed
+- date: '2025-03-31'
+  label: Wolmirstedt to Könnern approved
+  status: completed
+- date: '2025-07-25'
+  label: Regulator completes route approvals
+  status: completed
+- date: '2027'
+  label: First 2 GW link due in service
+  status: upcoming
+description: >
+  <p>The connection feeds electricity into Bavaria at Isar. South of Wolmirstedt, an overhead line reaches
+  a transition station west of Magdeburg. Crews are installing ducts for the onward underground route
+  past the Bode and Saale crossings.</p>
+tags:
+- grid
+- hvdc
+- germany
+- suedostlink
+related:
+- suedostlink-plus

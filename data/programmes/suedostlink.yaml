@@ -1,0 +1,93 @@
+name: SuedOstLink and SuedOstLink+ (Eastern Germany–Bavaria)
+slug: suedostlink
+url: https://www.50hertz.com/de/Netz/Netzausbau/ProjekteanLand/SuedOstLink
+country: germany
+region: central-europe
+sector: grid
+status: under-construction
+sponsor: German Federal Requirements Plan, projects 5 and 5a
+operator: 50Hertz and TenneT Germany
+construction_start: '2024'
+target_opening: 2027 (Wolmirstedt) and 2032 (second link from the Schwerin area)
+capacity_mw: 4000
+capacity_label: 2 GW per circuit · 4 GW at full build
+budget:
+  amount: ~€500M each for two cable lots (project 5 only)
+  currency: EUR
+  price_base: May 2020 contract values, NKT at market prices and Prysmian subject to options
+  date: 2020-05
+  note: Cable awards for the initial connection only. The contracts exclude converters, other civil works
+    and the second connection. An overall programme cost has not been established here.
+map:
+  lon: 12.07
+  lat: 50.45
+  short_name: SuedOstLink
+  subtitle: 2 GW + 2 GW to Isar
+  accent: '#6d399a'
+  label_side: right
+  illustration: grid-400kv
+  corridors:
+  - points:
+    - [11.63, 52.27]
+    - [11.43, 52.12]
+    - [11.78, 51.67]
+    - [12, 50.88]
+    - [11.95, 50.29]
+    - [12.2, 49.1]
+    - [12.29, 48.61]
+    tunnel: true
+  - points:
+    - [11.32, 53.56]
+    - [11.28, 52.9]
+    - [11.43, 52.12]
+    tunnel: true
+description: >
+  <p>The first <strong>SuedOstLink</strong> circuit runs from Wolmirstedt near Magdeburg to Isar in Bavaria.
+  Its first 18 km use overhead lines. At Hohe Börde the circuit changes to underground cable and joins
+  the alignment planned for the second link.</p>
+
+  <p>The second circuit starts farther north, near Schwerin. Only its northern extension to the Magdeburg
+  area carries the <strong>SuedOstLink+</strong> name. The federal regulator’s December 2026 schedules
+  give 2027 for the first 2 GW and 2032 for the second, revising the 2030 date in the original approval
+  announcement.</p>
+contractors:
+- name: NKT
+  role: Northern section of the first link for 50Hertz
+  contract_value: ~€500M
+  url: https://investors.nkt.com/company-announcements/2020/nkt-awarded-major-share-of-suedostlink-one-of-the-german-high-voltage-dc-corridor-projects/
+- name: Prysmian
+  role: First link cable package for TenneT
+  contract_value: ~€500M depending on options
+  url: https://www.prysmian.com/en/press-releases/prysmian-secures-approx-euro500m-suedostlink-cable-corridor-project-in-germany
+- name: Siemens Energy
+  role: Wolmirstedt and Isar converter systems
+  url: https://assets.siemens-energy.com/dam/e9baf2e2-364e-4a6e-a27b-b0290185d06f/Siemens-Energy-PR-German-SuedOstLink-electricity-highway--pdf_Original%20file.pdf#page=1
+- name: PORR
+  role: Duct works near Magdeburg
+  url: https://www.porr.de/projekte/detail/suedostlink
+news:
+- title: Regulator lists 2032 for the second circuit from the Schwerin area to Isar
+  url: https://www.netzausbau.de/355680
+  source: Bundesnetzagentur
+  date: '2026-12-04'
+- title: Regulator retains 2027 commissioning for the first 543 km connection
+  url: https://www.netzausbau.de/Vorhaben/vorhabendaten/bbplg/05/config.html
+  source: Bundesnetzagentur
+  date: '2026-12-04'
+- title: Final SuedOstLink section receives planning approval
+  url: https://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2025/20250725_SOL.html?r=1
+  source: Bundesnetzagentur
+  date: '2025-07-25'
+- title: Regulator approves 88 km between Wolmirstedt and Könnern
+  url: https://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2025/20250331_SOL_A1.html
+  source: Bundesnetzagentur
+  date: '2025-03-31'
+- title: Siemens Energy announces converter order for Wolmirstedt and Isar
+  url: https://assets.siemens-energy.com/dam/e9baf2e2-364e-4a6e-a27b-b0290185d06f/Siemens-Energy-PR-German-SuedOstLink-electricity-highway--pdf_Original%20file.pdf#page=1
+  source: Siemens Energy
+  date: '2021-05-31'
+tags:
+- grid
+- hvdc
+- germany
+- suedostlink

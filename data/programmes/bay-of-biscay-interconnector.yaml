@@ -1,0 +1,109 @@
+name: Bay of Biscay Interconnector (Spain–France)
+slug: bay-of-biscay-interconnector
+url: https://www.inelfe.eu/en/projects/bay-biscay
+countries:
+- spain
+- france
+region: western-europe
+sector: grid
+status: under-construction
+sponsor: Red Eléctrica and RTE
+operator: INELFE, the joint venture of Red Eléctrica and RTE
+construction_start: 2023-10
+target_opening: 2028 (tests planned from mid-2027)
+length_km: 400
+capacity_mw: 2000
+capacity_label: 2 GW · two 1 GW circuits
+budget:
+  amount: ~€3.13B
+  currency: EUR
+  price_base: EIB project estimate, price year unspecified
+  date: 2025-06
+  note: The European Investment Bank lists €3,129M for the whole link. Its €1.6B financing commitment
+    covers part of that cost.
+funding:
+- source: European Investment Bank
+  amount: €1.6B
+  note: Financing for the Spanish and French project partners.
+  url: https://www.eib.org/en/press/all/2025-241-eib-supports-with-eur1-6-bn-the-strategic-bay-of-biscay-electricity-interconnection-between-spain-and-france?pk_campaign=ENER+Newsletter+June+2025
+- source: Connecting Europe Facility
+  amount: €578M
+  note: EU grant for the interconnection.
+  url: https://www.inelfe.eu/en/news/inelfe-awards-main-contracts-electricity-interconnection-project-across-biscay-gulf
+country_segments:
+- country: spain
+  implementer: Red Eléctrica
+  status: Gatika–Lemoiz land cables under installation. Marine cable laying off Bizkaia complete.
+  url: https://www.ree.es/es/sala-de-prensa/actualidad/nota-de-prensa-interconexiones/2026/10/red-electrica-inicia-tendido-cable-subterraneo-interconexion-francia-golfo-bizkaia
+- country: france
+  implementer: RTE
+  status: Landfalls in Landes and Gironde and the Cubnezais converter station under construction.
+  url: https://www.inelfe.eu/en/projects/bay-biscay
+map:
+  lon: -2.12
+  lat: 44.26
+  short_name: Bay of Biscay
+  subtitle: 2 GW · Spain–France
+  accent: '#155c9a'
+  label_side: left
+  illustration: interconnector
+  corridors:
+  - points:
+    - [-2.87, 43.36]
+    - [-2.9, 43.43]
+    - [-2.7, 43.59]
+    - [-1.66, 43.59]
+    - [-1.43, 43.64]
+    - [-1.37, 43.69]
+    - [-1.59, 43.93]
+    - [-1.42, 44.86]
+    - [-1.2, 44.88]
+    - [-0.41, 45.08]
+    tunnel: true
+description: >
+  <p>The <strong>Bay of Biscay</strong> connection will run from Gatika near Bilbao to Cubnezais north
+  of Bordeaux. Two 1 GW links will carry power in either direction. The operators expect total exchange
+  capacity across the Spanish–French border to rise from 2.8 GW to 5 GW, including the existing network.</p>
+
+  <p>About 300 km of the 400 km route lies at sea. Onshore sections connect the converters and take the
+  cables around the Capbreton submarine canyon. By October 2026 crews had finished laying the subsea cables
+  off Bizkaia and started the underground run inland to Gatika.</p>
+contractors:
+- name: NKT and Prysmian
+  role: Land and submarine cable systems
+  url: https://www.inelfe.eu/en/news/inelfe-awards-main-contracts-electricity-interconnection-project-across-biscay-gulf
+- name: Hitachi Energy and VINCI
+  role: Converters at Gatika and Cubnezais
+  url: https://www.inelfe.eu/en/news/inelfe-awards-main-contracts-electricity-interconnection-project-across-biscay-gulf
+people:
+- name: Emmanuel Gosset
+  role: Project lead for France, Bay of Biscay Interconnector
+  url: https://www.inelfe.eu/en/projects/bay-biscay
+- name: Juan Prieto
+  role: Project lead for Spain, Bay of Biscay Interconnector
+  url: https://www.inelfe.eu/en/projects/bay-biscay
+news:
+- title: Underground cable laying starts between Gatika and Lemoiz after the Bizkaia marine section is
+    laid
+  url: https://www.ree.es/es/sala-de-prensa/actualidad/nota-de-prensa-interconexiones/2026/10/red-electrica-inicia-tendido-cable-subterraneo-interconexion-francia-golfo-bizkaia
+  source: Red Eléctrica
+  date: '2026-10-29'
+- title: Red Eléctrica reports progress at Gatika converter station
+  url: https://www.ree.es/es/sala-de-prensa/actualidad/nota-de-prensa-interconexiones/2026/09/el-secretario-de-estado-de-energia-ceo-redeia-gatika-interconexion-francia
+  source: Red Eléctrica
+  date: '2026-09-21'
+- title: NKT Victoria begins laying cable from Lemoiz
+  url: https://www.ree.es/es/sala-de-prensa/actualidad/nota-de-prensa/2026/08/red-electrica-inicia-tendido-del-cable-submarino-interconexion-con-francia-golfo-de-bizkaia
+  source: Red Eléctrica
+  date: '2026-08-03'
+- title: EIB commits €1.6 billion to the Spain–France interconnector
+  url: https://www.eib.org/en/press/all/2025-241-eib-supports-with-eur1-6-bn-the-strategic-bay-of-biscay-electricity-interconnection-between-spain-and-france?pk_campaign=ENER+Newsletter+June+2025
+  source: European Investment Bank
+  date: '2025-06-16'
+tags:
+- grid
+- hvdc
+- interconnector
+- subsea
+- spain
+- france

@@ -1,0 +1,111 @@
+name: Bornholm Energy Island (Denmark–Germany offshore grid)
+slug: bornholm-energy-island
+url: https://bornholmenergyisland.eu/en/
+countries:
+- denmark
+- germany
+region: nordics
+sector: grid
+status: planned
+sponsor: Denmark and Germany
+operator: Energinet and 50Hertz
+target_opening: 2034 (German connection target), 2036 (full project including wind farms)
+capacity_mw: 3200
+capacity_label: 2 GW to Germany + 1.2 GW to Zealand
+budget:
+  amount: ~€7B (energy island grid project)
+  currency: EUR
+  price_base: Joint transmission operator estimate, price year unspecified
+  date: 2025-09
+  note: Includes the Bornholm transmission infrastructure. The governments’ separate support arrangements
+    for offshore wind generation are outside this estimate.
+funding:
+- source: EU Connecting Europe Facility
+  amount: €645M
+  note: Grant for the joint offshore grid project.
+  url: https://energy.ec.europa.eu/news/energy-highways-germany-and-denmark-agree-joint-development-bornholm-energy-island-offshore-wind-2026-01-26_en?prefLang=pt
+country_segments:
+- country: denmark
+  implementer: Energinet
+  status: Environmental permit for Danish facilities and the Zealand cable. Building works expected to
+    begin in 2027.
+  url: https://bornholmenergyisland.eu/en/index/environmental-permit-granted-for-bornholm-energy-island-s-onshore-facilities-in-denmark
+- country: germany
+  implementer: 50Hertz
+  status: Separate permitting process for the cable and Rappenhagen terminal. Commissioning targeted for
+    2034.
+  url: https://www.50hertz.com/en/Grid/Griddevelopement/Offshoreprojects/BornholmEnergyIsland
+map:
+  lon: 14.91
+  lat: 55.06
+  short_name: Bornholm
+  subtitle: Denmark–Germany grid hub
+  accent: '#2469a1'
+  label_side: top
+  illustration: interconnector
+  corridors:
+  - points:
+    - [12.2, 55.6]
+    - [12.42, 55.32]
+    - [13.29, 54.94]
+    - [14.91, 55.06]
+    tunnel: true
+  - points:
+    - [14.91, 55.06]
+    - [14.18, 54.72]
+    - [13.69, 54.15]
+    - [13.48, 54.09]
+    tunnel: true
+description: >
+  <p>The Danish island of <strong>Bornholm</strong> will collect electricity from offshore wind farms
+  in the Baltic and send it to two national grids. The planned cables have ratings of 2 GW towards Germany
+  and 1.2 GW towards Zealand. Together they serve a planned 3 GW of wind generation and will also allow
+  electricity trading between the two countries.</p>
+
+  <p>Denmark granted environmental permission for the Zealand cable and Danish stations in March 2026.
+  The German route has a separate permitting process. 50Hertz lists 2034 for its connection, while the
+  joint project expects the complete system, including the wind farms, in 2036.</p>
+contractors:
+- name: Siemens Energy
+  role: Four converter systems across Bornholm, Zealand and Germany
+  url: https://www.50hertz.com/Portals/1/Dokumente/Medien/Pressemitteilungen/2025/20250905_BEI_Siemens-Energy_EN.pdf?ver=w7N3pcoA1NdW6yBIQ8GtOQ%3D%3D#page=1
+- name: NKT
+  role: Sea and land cables for both links
+  url: https://bornholmenergyisland.eu/en/
+- name: Per Aarsleff
+  role: Danish converter buildings, 400 kV station building and site works
+  url: https://bornholmenergyisland.eu/en/index/bornholm-energy-island-takes-next-step-with-construction-contract-award
+people:
+- name: Kim Søgaard Mikkelsen
+  role: Bornholm Energy Island project director, Energinet
+  description: Mikkelsen leads Energinet’s work on the Danish part of the joint grid project.
+  url: https://bornholmenergyisland.eu/en/index/local-company-wins-contract-for-energy-island-bornholm
+news:
+- title: Energinet selects Aarsleff to build the Danish converter and high-voltage station buildings
+  url: https://bornholmenergyisland.eu/en/index/bornholm-energy-island-takes-next-step-with-construction-contract-award
+  source: Bornholm Energy Island
+  date: '2026-07-30'
+- title: Energinet selects a local firm for site clearance on Bornholm
+  url: https://bornholmenergyisland.eu/en/index/local-company-wins-contract-for-energy-island-bornholm
+  source: Bornholm Energy Island
+  date: '2026-05-21'
+- title: Danish environmental permit covers island facilities and the Zealand cable
+  url: https://bornholmenergyisland.eu/en/index/environmental-permit-granted-for-bornholm-energy-island-s-onshore-facilities-in-denmark
+  source: Bornholm Energy Island
+  date: '2026-03-04'
+- title: Denmark and Germany agree on the framework for the island’s offshore wind generation
+  url: https://energy.ec.europa.eu/news/energy-highways-germany-and-denmark-agree-joint-development-bornholm-energy-island-offshore-wind-2026-01-26_en?prefLang=pt
+  source: European Commission
+  date: '2026-01-26'
+- title: Operators order four converter systems from Siemens Energy
+  url: https://www.50hertz.com/Portals/1/Dokumente/Medien/Pressemitteilungen/2025/20250905_BEI_Siemens-Energy_EN.pdf?ver=w7N3pcoA1NdW6yBIQ8GtOQ%3D%3D#page=1
+  source: 50Hertz and Energinet
+  date: '2025-09-04'
+tags:
+- grid
+- hvdc
+- interconnector
+- offshore-wind
+- denmark
+- germany
+- baltic-sea

@@ -1,0 +1,70 @@
+name: Rhein-Main-Link (North Sea–Hesse)
+slug: rhein-main-link
+url: https://www.amprion.net/Netzausbau/Unsere-Projekte/Rhein-Main-Link/Projektfortschritt.html
+country: germany
+region: central-europe
+sector: grid
+status: planned
+sponsor: German Federal Requirements Plan, projects 82 and 82a–c
+operator: Amprion
+target_opening: 2033 (DC34), 2035 (DC35), offshore connections unconfirmed
+length_km: 600
+capacity_mw: 8000
+capacity_label: 8 GW planned · four 2 GW systems
+budget:
+  amount: €5.1B (DC34 only)
+  currency: EUR
+  price_base: Amprion planning and construction estimate, price year unspecified
+  date: 2026-12
+  note: Amprion’s undated estimate was checked in December 2026. The other three systems share works along
+    the corridor. Multiplying the estimate by four would overstate costs.
+map:
+  lon: 8.76
+  lat: 51.63
+  short_name: Rhein-Main-Link
+  subtitle: 8 GW planned · four systems
+  accent: '#ba5b20'
+  label_side: left
+  illustration: grid-400kv
+  corridors:
+  - points:
+    - [8.21, 53.31]
+    - [8.24, 52.88]
+    - [8.65, 51.99]
+    - [9.01, 51.47]
+    - [8.82, 51.05]
+    - [8.48, 50.33]
+    - [8.44, 50.08]
+    - [8.45, 49.64]
+    tunnel: true
+description: >
+  <p>Amprion plans to lay four 2 GW cable systems along a common corridor of roughly 600 km through Lower
+  Saxony, North Rhine-Westphalia and Hesse. Two start at a converter in northern Germany. The other two
+  will bring offshore wind power inland to Kriftel and the southern Rhine plain.</p>
+
+  <p>Planning documents are going to the federal regulator in stages. Amprion expects to start construction
+  in the first half of 2028. Its <strong>€5.1 billion</strong> estimate covers the first system, DC34.
+  The separate Sumitomo award covers cables for DC35.</p>
+contractors:
+- name: Sumitomo Electric
+  role: German manufacture and supply of 525 kV cable for DC35
+  contract_value: ~€2B
+  url: https://www.amprion.net/Press/Press-Detail-Page_94848.html
+news:
+- title: Amprion announces consultation after filing plans for Diemelstadt–Frankenberg
+  url: https://www.amprion.net/Presse/Presse-Detailseite_103424.html
+  source: Amprion
+  date: '2026-12-14'
+- title: Amprion presents the proposed route from Usingen to Niedernhausen
+  url: https://www.amprion.net/Presse/Presse-Detailseite_101889.html
+  source: Amprion
+  date: '2026-10-29'
+- title: Sumitomo signs a €2 billion contract for DC35 cable supply
+  url: https://www.amprion.net/Press/Press-Detail-Page_94848.html
+  source: Amprion
+  date: '2026-05-21'
+tags:
+- grid
+- hvdc
+- germany
+- rhein-main-link

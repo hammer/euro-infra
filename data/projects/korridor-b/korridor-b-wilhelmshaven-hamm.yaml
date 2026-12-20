@@ -1,0 +1,52 @@
+name: Wilhelmshaven–Hamm underground link and Schmehausen converter
+slug: korridor-b-wilhelmshaven-hamm
+programme: korridor-b
+country: germany
+type: hvdc-link
+status: under-construction
+location: Wilhelmshaven area to Hamm-Uentrop, Germany
+contractor: Amprion with Sumitomo Electric on cable supply
+date: '2026-10-01'
+target_window: '2032'
+flagship: true
+rank: 2
+sources:
+- label: Amprion converter application and site preparation
+  url: https://www.amprion.net/Presse/Presse-Detailseite_100416.html
+- label: Amprion release dates
+  url: https://www.amprion.net/Netzausbau/Unsere-Projekte/Korridor-B/Presse.html
+- label: Federal regulator project 49 schedule
+  url: https://netzausbau.de/Vorhaben/vorhabendaten/bbplg/49/config.html
+- label: Sumitomo cable agreement
+  url: https://www.amprion.net/Press/Press-Detail-Page_94848.html
+- label: Amprion on the shared route
+  url: https://www.amprion.net/Netzausbau/Unsere-Projekte/Korridor-B/Aktuelles/Pressemitteilungen/31.03.2026-Energiekorridor-B-integriert-Offshore-Netzanbindungssystem/
+specs:
+  capacity_mw: 2000
+  key_metrics:
+  - label: Route estimates
+    value: About 270 km according to Amprion, about 256 km in the regulator’s register
+milestones:
+- date: '2024'
+  label: Amprion secures cable supply from Sumitomo
+  status: completed
+- date: '2026'
+  label: Early site preparation starts at Hamm in early summer
+  status: completed
+- date: '2026-10-01'
+  label: Amprion announces the converter permit application
+  status: completed
+- date: '2032'
+  label: Link due in service
+  status: upcoming
+description: >
+  <p>The Schmehausen converter will connect the second circuit to the AC network near the Lippborg and
+  Uentrop substations. The state authority in Arnsberg handles consent for the converter while the federal
+  regulator considers the cable route.</p>
+tags:
+- grid
+- hvdc
+- germany
+- korridor-b
+related:
+- korridor-b-elbb

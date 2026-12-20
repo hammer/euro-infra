@@ -1,0 +1,59 @@
+name: Bornholm–Rappenhagen interconnector
+slug: bornholm-germany-interconnector
+programme: bornholm-energy-island
+countries:
+- denmark
+- germany
+type: interconnector
+status: planned
+location: Bornholm to Rappenhagen in Mecklenburg-Western Pomerania, Germany
+contractor: 50Hertz with Siemens Energy and NKT
+date: '2026-11-19'
+target_window: 2034 (50Hertz target)
+flagship: true
+rank: 2
+sources:
+- label: 50Hertz technical profile, consents and 2034 schedule
+  url: https://www.50hertz.com/en/Grid/Griddevelopement/Offshoreprojects/BornholmEnergyIsland
+- label: Joint converter award and investment estimate
+  url: https://www.50hertz.com/Portals/1/Dokumente/Medien/Pressemitteilungen/2025/20250905_BEI_Siemens-Energy_EN.pdf?ver=w7N3pcoA1NdW6yBIQ8GtOQ%3D%3D#page=1
+- label: NKT cable procurement
+  url: https://bornholmenergyisland.eu/en/
+- label: Separate permitting of the German cable
+  url: https://bornholmenergyisland.eu/en/index/environmental-permit-granted-for-bornholm-energy-island-s-onshore-facilities-in-denmark
+- label: Joint project construction update
+  url: https://bornholmenergyisland.eu/en/index/bornholm-energy-island-takes-next-step-with-construction-contract-award
+specs:
+  capacity_mw: 2000
+  key_metrics:
+  - label: Voltage
+    value: ±525 kV direct current
+  - label: Grid connection
+    value: Underground land cable to a new converter and transformer station at Rappenhagen
+milestones:
+- date: '2025-09-04'
+  label: Siemens Energy converter order announced
+  status: completed
+- date: '2026'
+  label: German route follows its own environmental assessment
+  status: in-progress
+- date: '2026-11-19'
+  label: 50Hertz presents the Rappenhagen station plans in Kemnitz
+  status: completed
+- date: '2034'
+  label: 50Hertz targets commissioning of the German link
+  status: upcoming
+description: >
+  <p>The larger circuit crosses the Baltic to the coast of Mecklenburg-Western Pomerania. An underground
+  cable continues inland to Rappenhagen. The German permitting process covers the offshore sections, the
+  land crossing and the new grid station.</p>
+tags:
+- grid
+- hvdc
+- interconnector
+- offshore-wind
+- denmark
+- germany
+- baltic-sea
+related:
+- bornholm-zealand-grid-hub

@@ -1,0 +1,56 @@
+name: IJmuiden Ver Alpha and Nederwiek 1 connections to Zeeland
+slug: zeeland-ijmuiden-alpha-nederwiek-1
+programme: dutch-north-sea-2gw
+country: netherlands
+type: hvdc-link
+status: under-construction
+location: Dutch North Sea to the Sloe industrial area, Zeeland
+contractor: Hitachi Energy, Prysmian and Dura Vermeer
+date: '2026-09-29'
+target_window: 2029–2030 (cable supplier) or 2031–2032 (converter supplier)
+flagship: true
+rank: 3
+sources:
+- label: TenneT Zeeland construction programme
+  url: https://debouw.app/projects/net-op-zee-ijmuiden-ver-alpha-en-nederwiek-1
+- label: Dura Vermeer on the Alpha converter site
+  url: https://www.duravermeer.nl/nieuws/converterstation-ijmuiden-ver-alpha
+- label: Prysmian cable lengths and dates
+  url: https://nl.prysmian.com/nieuws/offshore-energy-transmission-nederland-hvdc
+- label: Hitachi Energy Alpha converter data
+  url: https://www.hitachienergy.com/news-and-events/customer-stories/ijmuiden-ver-alpha
+- label: Hitachi Energy Nederwiek 1 converter data
+  url: https://www.hitachienergy.com/uk-ie/en/news-and-events/customer-stories/nederwiek-1
+specs:
+  capacity_mw: 4000
+  key_metrics:
+  - label: Alpha
+    value: 176 km including 164 km offshore
+  - label: Nederwiek 1
+    value: 217 km including 208 km offshore
+milestones:
+- date: 2024-06
+  label: Construction begins on the onshore Alpha station
+  status: completed
+- date: '2025'
+  label: Nederwiek 1 station work starts
+  status: completed
+- date: '2026-09-29'
+  label: Dura Vermeer reports on construction at Alpha
+  status: completed
+- date: 2029–2032
+  label: Supplier estimates span four years across the two systems
+  status: upcoming
+description: >
+  <p>The two connections come ashore in Zeeland. TenneT coordinated cable installation for both projects.
+  The two onshore converters will each feed up to 2 GW to the local high-voltage network.</p>
+tags:
+- grid
+- hvdc
+- subsea
+- offshore-wind
+- netherlands
+- tennet
+related:
+- maasvlakte-ijmuiden-beta-gamma
+- maasvlakte-nederwiek-2

@@ -1,0 +1,94 @@
+name: Korridor B (North Sea–North Rhine-Westphalia)
+slug: korridor-b
+url: https://www.amprion.net/Netzausbau/Unsere-Projekte/Korridor-B/?filter=Pressemitteilung
+country: germany
+region: central-europe
+sector: grid
+status: under-construction
+sponsor: German Federal Requirements Plan, projects 48 and 49
+operator: Amprion
+announced: '2021'
+construction_start: 2026-06
+target_opening: 2032 (Hamm) and 2033 (Polsum)
+capacity_mw: 4000
+capacity_label: 4 GW · two 525 kV links
+budget:
+  amount: ~€300M (ElbB tunnel contract only)
+  currency: EUR
+  price_base: Construction award, price year unspecified
+  date: 2026-03
+  note: This is the civil works award for the Elbe crossing on the Heide West line. The full two-line
+    investment has a wider scope.
+map:
+  lon: 8.35
+  lat: 52.81
+  short_name: Korridor B
+  subtitle: 4 GW · North Sea to the Ruhr
+  accent: '#087f78'
+  label_side: right
+  illustration: grid-400kv
+  corridors:
+  - points:
+    - [9.04, 54.18]
+    - [9.38, 53.78]
+    - [8.87, 53.17]
+    - [8.04, 52.85]
+    - [7.43, 52.15]
+    - [7.09, 51.64]
+    tunnel: true
+  - points:
+    - [8.1, 53.52]
+    - [8.04, 52.85]
+    - [7.43, 52.15]
+    - [7.97, 51.68]
+    tunnel: true
+description: >
+  <p><strong>Korridor B</strong> brings power from the North Sea coast to two industrial areas in North
+  Rhine-Westphalia. The buried links from Heide West to Polsum and from Wilhelmshaven to Hamm share part
+  of their route. The regulator expects the Hamm connection first in 2032 and Polsum in 2033.</p>
+
+  <p>The northern line needs a tunnel beneath the Elbe. Amprion began preparing both banks in June 2026
+  and reported planning approval on 18 December. This crossing, called <strong>ElbB</strong>, is separate
+  from the nearby ElbX tunnel for SuedLink.</p>
+contractors:
+- name: BEMO Tunnelling and ÖSTU-STETTIN
+  role: ElbB tunnel construction
+  contract_value: ~€300M
+  url: https://www.amprion.net/Netzausbau/Unsere-Projekte/Korridor-B/Aktuelles/Pressemitteilungen/06.03.2026-BEMO-Tunnelling-und-OeSTU-STETTIN-bauen-Elbquerung-von-Korridor-B/
+- name: NKT
+  role: Heide West–Polsum cables
+  url: https://www.amprion.net/Presse/Presse-Detailseite_63936.html
+- name: Sumitomo Electric
+  role: Wilhelmshaven–Hamm cables
+  url: https://www.amprion.net/Press/Press-Detail-Page_94848.html
+people:
+- name: Thomas Hüging
+  role: ElbB tunnel project manager, Amprion
+  description: Hüging manages Korridor B’s crossing beneath the Elbe.
+  url: https://www.amprion.net/Netzausbau/Unsere-Projekte/Korridor-B/Aktuelles/Pressemitteilungen/06.03.2026-BEMO-Tunnelling-und-OeSTU-STETTIN-bauen-Elbquerung-von-Korridor-B/
+news:
+- title: Amprion secures permission to build the ElbB tunnel
+  url: https://www.amprion.net/Presse/Presse-Detailseite_103616.html
+  source: Amprion
+  date: '2026-12-18'
+- title: Amprion applies for consent for the Hamm-Uentrop converter
+  url: https://www.amprion.net/Presse/Presse-Detailseite_100416.html
+  source: Amprion
+  date: '2026-10-01'
+- title: Amprion plans to use spare ducts for an offshore connection on part of Korridor B
+  url: https://www.amprion.net/Netzausbau/Unsere-Projekte/Korridor-B/Aktuelles/Pressemitteilungen/31.03.2026-Energiekorridor-B-integriert-Offshore-Netzanbindungssystem/
+  source: Amprion
+  date: '2026-03-31'
+- title: BEMO and ÖSTU-STETTIN secure the €300 million Elbe tunnel contract
+  url: https://www.amprion.net/Netzausbau/Unsere-Projekte/Korridor-B/Aktuelles/Pressemitteilungen/06.03.2026-BEMO-Tunnelling-und-OeSTU-STETTIN-bauen-Elbquerung-von-Korridor-B/
+  source: Amprion
+  date: '2026-03-06'
+- title: NKT wins the Heide West–Polsum cable order
+  url: https://www.amprion.net/Presse/Presse-Detailseite_63936.html
+  source: Amprion
+  date: '2024-03-05'
+tags:
+- grid
+- hvdc
+- germany
+- korridor-b

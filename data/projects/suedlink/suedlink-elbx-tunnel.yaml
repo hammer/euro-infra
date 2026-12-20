@@ -1,0 +1,43 @@
+name: ElbX cable tunnel beneath the Elbe
+slug: suedlink-elbx-tunnel
+programme: suedlink
+country: germany
+type: tunnel
+status: structurally-complete
+location: Wewelsfleth, Schleswig-Holstein to Wischhafen, Lower Saxony
+contractor: PORR for TenneT
+date: '2026-06-30'
+target_window: 2028 (power transmission)
+flagship: true
+rank: 2
+sources:
+- label: PORR breakthrough report
+  url: https://www.porr.de/news-presse/mitteilungen/detail/durchschlag-der-elbquerung-elbx-erreicht-1
+- label: TransnetBW excavation progress
+  url: https://www.transnetbw.de/de/newsroom/news/suedlink-letzte-abschnitte-genehmigt
+- label: Commissioning target
+  url: https://www.transnetbw.de/de/newsroom/news/bundesweit-laufen-auf-allen-suedlink-baustellen-die-arbeiten-weiterhin-mit-hochdruck
+specs:
+  length_km: 5.2
+milestones:
+- date: '2025-10-10'
+  label: More than 2 km excavated by the time the last route section received consent
+  status: completed
+- date: '2026-06-22'
+  label: PORR achieves breakthrough on the Lower Saxony bank of the Elbe
+  status: completed
+- date: '2028'
+  label: SuedLink commissioning target
+  status: upcoming
+description: >
+  <p>This tunnel takes the two SuedLink circuits below the Elbe between Schleswig-Holstein and Lower Saxony.
+  The June breakthrough completed the bore. Cable installation and system tests must follow before the
+  corridor can carry electricity.</p>
+tags:
+- grid
+- hvdc
+- germany
+- suedlink
+related:
+- suedlink-cable-corridor
+- korridor-b-elbb

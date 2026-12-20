@@ -1,0 +1,51 @@
+name: IJmuiden Ver Beta and Gamma connections to Maasvlakte
+slug: maasvlakte-ijmuiden-beta-gamma
+programme: dutch-north-sea-2gw
+country: netherlands
+type: hvdc-link
+status: under-construction
+location: Dutch North Sea to Maasvlakte, Port of Rotterdam
+contractor: GE Vernova and Seatrium for HVDC systems, NKT for cables and BAM for converter buildings
+date: '2026-12-18'
+target_window: 2029 and 2030
+flagship: true
+rank: 1
+sources:
+- label: BAM construction update and commissioning dates
+  url: https://www.bam.com/en/press/press-releases/2026/12/bam-to-build-third-converter-station-for-tennet-at-the-maasvlakte
+- label: GE Vernova contract scope and values
+  url: https://www.gevernova.com/electrification/news-press/ge-vernova-and-seatrium-consortium-awarded-third-contract-build-hvdc-system-tennets
+- label: NKT 525 kV cable package
+  url: https://investors.nkt.com/company-announcements/2023/nkt-awarded-record-orders-for-worlds-first-525-kv-xlpe-hvdc-submarine-cable-projects-for-offshore-wind/
+specs:
+  capacity_mw: 4000
+  key_metrics:
+  - label: Converter stations
+    value: Two separate 2 GW connections into the Rotterdam area
+milestones:
+- date: 2023-03
+  label: TenneT awards the two HVDC systems
+  status: completed
+- date: '2025'
+  label: BAM starts construction of the onshore stations
+  status: completed
+- date: '2026-12-18'
+  label: BAM reports the first station at an advanced stage
+  status: completed
+- date: 2029–2030
+  label: Connections due to enter service in successive years
+  status: upcoming
+description: >
+  <p>Beta and Gamma send electricity from the IJmuiden Ver wind area to two different stations at Maasvlakte.
+  Each building houses equipment that converts the incoming direct current into alternating current for
+  the Dutch network.</p>
+tags:
+- grid
+- hvdc
+- subsea
+- offshore-wind
+- netherlands
+- tennet
+related:
+- maasvlakte-nederwiek-2
+- zeeland-ijmuiden-alpha-nederwiek-1

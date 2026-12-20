@@ -1,0 +1,41 @@
+name: NOR-16-3 and NOR-16-5 offshore grid connections
+slug: rhein-main-offshore-connections
+programme: rhein-main-link
+country: germany
+type: hvdc-link
+status: planned
+location: North Sea corridor N-III to Kriftel and the Bürstadt–Biebesheim area
+contractor: Amprion
+date: '2026-12-15'
+target_window: Commissioning dates open
+flagship: true
+rank: 2
+sources:
+- label: Regulator’s project 82b to Kriftel
+  url: https://netzausbau.de/Vorhaben/ansicht/de.html?gruppe=bbplg&nummer=82b
+- label: Regulator’s project 82c to southern Hesse
+  url: https://www.netzausbau.de/Vorhaben/vorhabendaten/bbplg/82c/config.html?nn=336668
+- label: Amprion on the four systems
+  url: https://www.amprion.net/Netzausbau/Unsere-Projekte/Rhein-Main-Link/FAQ.html
+- label: Amprion route presentation and individual ratings
+  url: https://www.amprion.net/MicroSites/Rhein-Main-Link/RML__KOMM_ToeB-Information-zur-%C2%A721-Antragstrasse-NW1.pdf#page=4
+specs:
+  capacity_mw: 4000
+milestones:
+- date: '2024-05-31'
+  label: Federal regulator identifies the preferred corridor
+  status: completed
+- date: 2026–2027
+  label: Route approval documents submitted in stages
+  status: in-progress
+description: >
+  <p>The two offshore systems will share the land corridor with DC34 and DC35. NOR-16-3 heads to Kriftel.
+  The southern connection point for NOR-16-5 lies in a search area along the Rhine. The regulator lists
+  both service dates as open.</p>
+tags:
+- grid
+- hvdc
+- germany
+- rhein-main-link
+related:
+- rhein-main-dc34-dc35

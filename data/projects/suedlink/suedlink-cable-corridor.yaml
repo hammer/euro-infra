@@ -1,0 +1,65 @@
+name: SuedLink twin cable routes and converters
+slug: suedlink-cable-corridor
+programme: suedlink
+country: germany
+type: hvdc-link
+status: under-construction
+location: Brunsbüttel to Leingarten and Wilster to Bergrheinfeld, Germany
+contractor: NKT and Prysmian for cables, Siemens Energy for the Brunsbüttel–Großgartach converters
+date: '2026-12-03'
+target_window: End of 2028
+flagship: true
+rank: 1
+sources:
+- label: TransnetBW cable lots and manufacturing
+  url: https://www.transnetbw.de/de/newsroom/news/es-geht-voran-erdkabel-fuer-suedlink-gehen-in-produktion
+- label: Siemens Energy converter scope
+  url: https://www.siemens-energy.com/content/siemensenergy-aem/global/en/home/references/suedlink-energy-transfer.html
+- label: TransnetBW 2024 corridor estimate
+  url: https://www.transnetbw.de/_Resources/Persistent/2/c/e/d/2cedd763245366e591a86f76131b7429314ebebe/20240216%20Pressemitteilung%20Alle%20SuedLink-Abschnitte%20in%20der%20Genehmigung.pdf#page=2
+- label: Six-state construction update
+  url: https://www.transnetbw.de/de/newsroom/news/suedlink-letzte-abschnitte-genehmigt
+- label: TransnetBW mine section redesign
+  url: https://www.transnetbw.de/de/newsroom/news/bundesweit-laufen-auf-allen-suedlink-baustellen-die-arbeiten-weiterhin-mit-hochdruck
+- label: EIB southern section appraisal
+  url: https://www.eib.org/en/projects/all/20250486
+- label: TransnetBW on converter awards
+  url: https://www.transnetbw.de/de/newsroom/news/suedlink-auftrag-fuer-zwei-konverteranlagen-vergeben
+specs:
+  length_km: 700
+  capacity_mw: 4000
+  key_metrics:
+  - label: Cable supply
+    value: About 2,500 km of cable for the two connections
+  - label: Mine section
+    value: 3 km subject to design changes at Bad Friedrichshall-Kochendorf
+milestones:
+- date: '2021-08-23'
+  label: Operators announce the award for the Brunsbüttel and Großgartach converters
+  status: completed
+- date: '2022-05-02'
+  label: TransnetBW reports production of 525 kV underground cables
+  status: completed
+- date: '2023'
+  label: Construction begins on SuedLink
+  status: completed
+- date: '2025-10-10'
+  label: Last section receives approval
+  status: completed
+- date: '2026-09-29'
+  label: TransnetBW confirms a local redesign at the salt mine
+  status: completed
+- date: '2028'
+  label: Both links due to enter service by year end
+  status: upcoming
+description: >
+  <p>The two circuits have different endpoints and cable suppliers. NKT supplies the line to Baden-Württemberg
+  and Prysmian the link to Bavaria. The 700 km figure describes the route. Manufacturing requires much
+  more cable because each link has several conductors.</p>
+tags:
+- grid
+- hvdc
+- germany
+- suedlink
+related:
+- suedlink-elbx-tunnel

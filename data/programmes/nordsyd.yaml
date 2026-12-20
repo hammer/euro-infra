@@ -1,0 +1,93 @@
+name: NordSyd (Sweden’s north–south transmission upgrade)
+slug: nordsyd
+url: https://www.svk.se/nordsyd
+country: sweden
+region: nordics
+sector: grid
+status: under-construction
+sponsor: Svenska kraftnät
+operator: Svenska kraftnät
+target_opening: Stages from 2029 to the late 2030s
+capacity_mw: 3200
+capacity_label: ~3.2 GW increase across SE2–SE3
+budget:
+  amount: Over SEK 100B
+  currency: SEK
+  price_base: Svenska kraftnät investment estimate, price year unspecified
+  date: 2026-10
+  note: The estimate covers all four transmission corridors and associated substations. The Uppsala contract
+    is one package within it.
+map:
+  lon: 16.31
+  lat: 61.4
+  short_name: NordSyd
+  subtitle: Sweden · 400 kV upgrade
+  accent: '#247754'
+  label_side: right
+  illustration: grid-400kv
+  corridors:
+  - points:
+    - [17.19, 63.13]
+    - [17.08, 62.37]
+    - [17.05, 61.61]
+    - [17.4, 60.45]
+    - [17.7, 59.92]
+    - [17.86, 59.7]
+  - points:
+    - [17.19, 63.13]
+    - [15.67, 62.04]
+    - [16, 60.8]
+    - [16.54, 59.61]
+  - points:
+    - [14.64, 63.18]
+    - [13.67, 61.52]
+    - [13.11, 59.35]
+description: >
+  <p>Sweden’s national grid operator plans to replace six ageing lines between the SE2 and SE3 electricity
+  bidding zones with four pairs of 400 kV lines. The programme comprises the Uppsala, Västerås, Karlstad
+  and Hallsberg corridors. Svenska kraftnät is still studying the Hallsberg route.</p>
+
+  <p>The programme overview projects an increase from 7.3 GW to about 10.5 GW across the boundary. An
+  October 2026 contract announcement uses 10.4 GW. The figure shown here is the roughly 3.2 GW increase
+  implied by the programme overview, excluding existing transfer capacity.</p>
+
+  <p>The new Nässe substation entered service in November 2025. The December 2026 approval update clears
+  all four Uppsala line sections for construction. The operator expects those lines to enter service in
+  stages from 2029 to 2031.</p>
+contractors:
+- name: Dalekovod
+  role: Construction and removal of transmission lines in the Uppsala package
+  contract_value: ~SEK 3.38B
+  url: https://www.svk.se/press-och-nyheter/nyheter/allmanna-nyheter/2026/affarspaket-uppsala--en-miljardupphandling-for-att-sakra-elnatsutbyggnaden/
+people:
+- name: Anna Isenberg
+  role: NordSyd programme manager, Svenska kraftnät
+  description: Isenberg coordinates the renewal of high-voltage routes between northern and central Sweden.
+  url: https://www.svk.se/utveckling-av-kraftsystemet/transmissionsnatet/transmissionsnatsprojekt/njutanger-mehedeby/aktuellt/svenska-kraftnat-ansoker-om-natkoncession-for-nya-kraftledningar-mellan-njutanger-och-mehedeby/
+news:
+- title: Svenska kraftnät confirms permission for all four Uppsala power line sections
+  url: https://www.svk.se/utveckling-av-kraftsystemet/transmissionsnatet/transmissionsnatsprojekt/mehedeby---jalla/aktuellt/vi-har-fatt-tillstand-att-bygga-kraftledningarna-i-uppsalaomradet/
+  source: Svenska kraftnät
+  date: '2026-12-10'
+- title: Dalekovod secures the Uppsala transmission package worth about SEK 3.38 billion
+  url: https://www.svk.se/press-och-nyheter/nyheter/allmanna-nyheter/2026/affarspaket-uppsala--en-miljardupphandling-for-att-sakra-elnatsutbyggnaden/
+  source: Svenska kraftnät
+  date: '2026-10-07'
+- title: Svenska kraftnät approves investment in Plenninge and Jälla substations
+  url: https://www.svk.se/press-och-nyheter/nyheter/allmanna-nyheter/2026/svenska-kraftnat-miljardsatsar-for-ett-vaxande-uppsala/
+  source: Svenska kraftnät
+  date: '2026-06-02'
+- title: Grid operator seeks consent for two 400 kV lines from Njutånger to Mehedeby
+  url: https://www.svk.se/utveckling-av-kraftsystemet/transmissionsnatet/transmissionsnatsprojekt/njutanger-mehedeby/aktuellt/svenska-kraftnat-ansoker-om-natkoncession-for-nya-kraftledningar-mellan-njutanger-och-mehedeby/
+  source: Svenska kraftnät
+  date: '2026-02-05'
+- title: Vattjom–Njutånger routes enter the concession process
+  url: https://www.svk.se/utveckling-av-kraftsystemet/transmissionsnatet/transmissionsnatsprojekt/vattjomnjutanger/aktuellt/svenska-kraftnat-ansoker-om-natkoncession-for-nya-kraftledningar-mellan-vattjom-och-njutanger/
+  source: Svenska kraftnät
+  date: '2026-02-05'
+tags:
+- grid
+- sweden
+- nordsyd
+- transmission
+- 400kv

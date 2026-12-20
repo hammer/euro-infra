@@ -1,0 +1,65 @@
+name: ULTRANET hybrid overhead line
+slug: ultranet-hybrid-line
+programme: ultranet
+country: germany
+type: hvdc-link
+status: testing
+location: Meerbusch-Osterath via Mannheim-Wallstadt to Philippsburg, Germany
+contractor: Amprion and TransnetBW, with LTB Leitungsbau and EQOS Energie on section B1
+date: '2026-12-11'
+target_window: 2027 (Amprion expects spring, TransnetBW the end of Q3)
+flagship: true
+rank: 1
+sources:
+- label: Joint first-power announcement and investment scope
+  url: https://www.transnetbw.de/de/newsroom/news/erster-Gleichstromfluss-bei-ULTRANET
+- label: TransnetBW commissioning programme
+  url: https://www.transnetbw.de/de/3239plus/netzbau/ultranet
+- label: Amprion approvals and regular service forecast
+  url: https://www.amprion.net/Netzausbau/Unsere-Projekte/Ultranet/Projektfortschritt.html
+- label: TransnetBW section B1 works
+  url: https://www.transnetbw.de/de/newsroom/news/wichtiger-meilenstein-fuer-die-energiewende-transnetbw-schliesst-leitungsbau-fuer-ultranet-im-abschnitt-b1-ab
+- label: Amprion hybrid pylon design
+  url: https://www.amprion.net/Netzausbau/Unsere-Projekte/Ultranet/
+- label: Euronews on power flows in neighbouring grids
+  url: https://www.euronews.com/2026/12/11/why-germanys-new-power-line-matters-for-its-neighbours
+specs:
+  length_km: 342
+  capacity_mw: 2000
+  key_metrics:
+  - label: Southern section
+    value: 42 km, including a crossing above 37 working railway tracks at Mannheim
+  - label: Shared pylons
+    value: AC and DC circuits use the same structures on much of the route
+milestones:
+- date: 2023-10
+  label: Preparatory works begin on section B1
+  status: completed
+- date: '2025-10-31'
+  label: The last planning approval clears the full route
+  status: completed
+- date: '2026-10-21'
+  label: TransnetBW reports all B1 pylons and conductors complete
+  status: completed
+- date: '2026-12-04'
+  label: First DC power flows between the terminals
+  status: completed
+- date: 2026–2027
+  label: Both operators test the line and converters together
+  status: in-progress
+- date: '2027'
+  label: Regular power transfers expected after trials
+  status: upcoming
+description: >
+  <p>Crews replaced pylons on 16 km of the northern part of section B1. Further south, EQOS strung additional
+  conductors on more than 21 km of line. Crossing Mannheim’s freight yard meant installing the new circuit
+  over 37 tracks while trains continued running.</p>
+tags:
+- grid
+- hvdc
+- germany
+- corridor-a
+- ultranet
+related:
+- ultranet-converters
+- a-nord-underground-link

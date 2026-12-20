@@ -1,0 +1,62 @@
+name: Osterath and Philippsburg converter stations
+slug: ultranet-converters
+programme: ultranet
+country: germany
+type: power
+status: testing
+location: Meerbusch-Osterath, North Rhine-Westphalia and Philippsburg, Baden-Württemberg
+contractor: Siemens at Osterath for Amprion and Siemens Energy at Philippsburg for TransnetBW
+date: '2026-12-04'
+target_window: 2027 (Amprion expects spring, TransnetBW the end of Q3)
+flagship: false
+rank: 2
+sources:
+- label: TransnetBW on early site preparation
+  url: https://www.transnetbw.de/_Resources/Persistent/0/5/c/9/05c982da1621441f12f28e24e60282203bc7432f/Newsletter%20DIALOG%20Netzbau%20Projektraum%20Rhein-Neckar%20Karlsruhe_Ausgabe%20Dezember%202020.pdf#page=4
+- label: Amprion on Siemens’ role at Osterath
+  url: https://www.amprion.net/Presse/Presse-Detailseite_49984.html
+- label: Osterath foundation ceremony
+  url: https://www.amprion.net/Presse/Presse-Detailseite_53056.html
+- label: TransnetBW on voltage support at Philippsburg
+  url: https://www.transnetbw.de/de/newsroom/news/Inbetriebnahme-ULTRANET-Konverter
+- label: Joint commissioning announcement
+  url: https://www.transnetbw.de/de/newsroom/news/erster-Gleichstromfluss-bei-ULTRANET
+- label: TransnetBW trial schedule
+  url: https://www.transnetbw.de/de/3239plus/netzbau/ultranet
+- label: Amprion’s forecast for regular service
+  url: https://www.amprion.net/Netzausbau/Unsere-Projekte/Ultranet/Projektfortschritt.html
+specs:
+  key_metrics:
+  - label: Osterath
+    value: Multi-terminal connection for ULTRANET and A-Nord
+  - label: Philippsburg
+    value: Built on the nuclear power station site
+milestones:
+- date: 2019-03
+  label: Site filling starts at Philippsburg
+  status: completed
+- date: '2023-05-31'
+  label: Osterath foundation stone laid
+  status: completed
+- date: '2024-11-29'
+  label: Philippsburg begins reactive power support in STATCOM mode
+  status: completed
+- date: '2026-12-04'
+  label: Osterath inaugurated and end-to-end power tests begin
+  status: completed
+- date: '2027'
+  label: Regular active power operation targeted
+  status: upcoming
+description: >
+  <p>The Philippsburg converter could stabilise voltage locally while the line was still being built.
+  The December 2026 tests added a different task, transferring active power between the two substations.
+  Osterath will eventually route electricity between the local AC network and two DC lines.</p>
+tags:
+- grid
+- hvdc
+- germany
+- corridor-a
+- ultranet
+related:
+- ultranet-hybrid-line
+- a-nord-underground-link

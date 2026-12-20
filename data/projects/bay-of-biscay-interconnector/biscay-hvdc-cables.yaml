@@ -1,0 +1,64 @@
+name: Bay of Biscay subsea cables and underground approaches
+slug: biscay-hvdc-cables
+programme: bay-of-biscay-interconnector
+countries:
+- spain
+- france
+type: interconnector
+status: under-construction
+location: Gatika and Lemoiz via the Bay of Biscay and Landes to Cubnezais
+contractor: NKT HV Cables and Prysmian Powerlink
+date: '2026-10-29'
+target_window: 2028 (tests planned from mid-2027)
+flagship: true
+rank: 1
+sources:
+- label: INELFE route, landfalls and testing schedule
+  url: https://www.inelfe.eu/en/projects/bay-biscay
+- label: Red Eléctrica on the 13 km onshore section and marine works
+  url: https://www.ree.es/es/sala-de-prensa/actualidad/nota-de-prensa-interconexiones/2026/10/red-electrica-inicia-tendido-cable-subterraneo-interconexion-francia-golfo-bizkaia
+- label: NKT Victoria first laying campaign
+  url: https://www.ree.es/es/sala-de-prensa/actualidad/nota-de-prensa/2026/08/red-electrica-inicia-tendido-del-cable-submarino-interconexion-con-francia-golfo-de-bizkaia
+- label: EIB project cost
+  url: https://www.eib.org/en/projects/all/20230373
+- label: EIB route and financing
+  url: https://www.eib.org/en/press/all/2025-241-eib-supports-with-eur1-6-bn-the-strategic-bay-of-biscay-electricity-interconnection-between-spain-and-france?pk_campaign=ENER+Newsletter+June+2025
+specs:
+  length_km: 400
+  capacity_mw: 2000
+  key_metrics:
+  - label: Cable layout
+    value: Four power cables on a 400 km route
+  - label: Subsea distance
+    value: About 300 km
+  - label: Spanish land section
+    value: 13 km from Gatika to Lemoiz
+milestones:
+- date: 2023-10
+  label: Construction begins
+  status: completed
+- date: '2026-08-03'
+  label: Red Eléctrica reports the first marine cable campaign
+  status: completed
+- date: '2026-10-29'
+  label: Marine cables laid off Bizkaia and land cable installation begins
+  status: completed
+- date: '2027'
+  label: Final marine laying in French waters planned for summer
+  status: upcoming
+- date: '2028'
+  label: Commercial commissioning target
+  status: upcoming
+description: >
+  <p>The first two marine campaigns used the vessels NKT Victoria and Prysmian Monna Lisa. Laying the
+  cables off Bizkaia completes one stretch of the route. Further campaigns extend along Gipuzkoa and the
+  French Atlantic coast.</p>
+tags:
+- grid
+- hvdc
+- interconnector
+- subsea
+- spain
+- france
+related:
+- biscay-gatika-cubnezais-converters

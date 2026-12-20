@@ -1,0 +1,59 @@
+name: Nässe–Mehedeby twin 400 kV transmission lines
+slug: nordsyd-nasse-mehedeby
+programme: nordsyd
+country: sweden
+type: substation-ohl
+status: planned
+location: Sollefteå via Vattjom and Njutånger to Mehedeby, Sweden
+contractor: Svenska kraftnät
+date: '2026-02-05'
+target_window: 2032–2035 by section
+flagship: true
+rank: 2
+sources:
+- label: Nässe–Vattjom engineering scope and schedule
+  url: https://www.svk.se/utveckling-av-kraftsystemet/transmissionsnatet/transmissionsnatsprojekt/nasse-vattjom/
+- label: Vattjom–Njutånger application
+  url: https://www.svk.se/utveckling-av-kraftsystemet/transmissionsnatet/transmissionsnatsprojekt/vattjomnjutanger/aktuellt/svenska-kraftnat-ansoker-om-natkoncession-for-nya-kraftledningar-mellan-vattjom-och-njutanger/
+- label: Njutånger–Mehedeby application and timetable
+  url: https://www.svk.se/utveckling-av-kraftsystemet/transmissionsnatet/transmissionsnatsprojekt/njutanger-mehedeby/aktuellt/svenska-kraftnat-ansoker-om-natkoncession-for-nya-kraftledningar-mellan-njutanger-och-mehedeby/
+- label: Svenska kraftnät on the existing Nässe substation
+  url: https://www.svk.se/utveckling-av-kraftsystemet/transmissionsnatet/transmissionsnatsprojekt/betasen-nasse/
+- label: Programme and route overview
+  url: https://www.svk.se/nordsyd
+specs:
+  key_metrics:
+  - label: Nässe–Vattjom
+    value: 95 km
+  - label: Vattjom–Njutånger
+    value: About 100 km
+  - label: Njutånger–Mehedeby
+    value: About 150 km
+milestones:
+- date: 2025-11
+  label: Nässe substation enters operation
+  status: completed
+- date: 2026-02
+  label: Operator submits applications for three sections
+  status: completed
+- date: '2032'
+  label: Nässe–Vattjom target
+  status: upcoming
+- date: '2033'
+  label: Vattjom–Njutånger target
+  status: upcoming
+- date: 2034–2035
+  label: Njutånger–Mehedeby target
+  status: upcoming
+description: >
+  <p>Pairs of overhead lines will connect new or expanded substations along Sweden’s east coast. The Nässe
+  substation can already take power from local wind farms. The onward 400 kV circuits still require construction
+  and commissioning.</p>
+tags:
+- grid
+- sweden
+- nordsyd
+- transmission
+- 400kv
+related:
+- nordsyd-uppsala-lines

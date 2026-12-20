@@ -1,0 +1,48 @@
+name: Ems crossing for A-Nord, DolWin4 and BorWin4
+slug: a-nord-ems-crossing
+programme: a-nord
+country: germany
+type: power
+status: under-construction
+location: Petkum to Pogum beneath the Ems estuary, Lower Saxony
+contractor: Amprion’s integrated civil works team
+date: '2026-07-08'
+target_window: 2027 (A-Nord)
+flagship: false
+rank: 2
+sources:
+- label: Amprion drilling completion and duct installation
+  url: https://www.amprion.net/Presse/Presse-Detailseite_96577.html
+- label: Amprion civil works alliance
+  url: https://www.amprion.net/Presse/Presse-Detailseite_80640.html
+- label: A-Nord commissioning target
+  url: https://www.amprion.net/Netzausbau/Unsere-Projekte/A-Nord/Projektfortschritt.html
+specs:
+  length_km: 1.685
+  key_metrics:
+  - label: Directional drilling
+    value: 14 bores, 21 m below the riverbed
+  - label: Rig capacity
+    value: 250 tonnes of push and pull force
+milestones:
+- date: 2024-12
+  label: Directional drilling starts under the Ems
+  status: completed
+- date: '2026-07-08'
+  label: Drilling complete and final duct pull begins
+  status: completed
+- date: '2027'
+  label: A-Nord due to begin transmitting power
+  status: upcoming
+description: >
+  <p>Each bore required a pilot hole, enlargement and a pull to install the protective pipe. Drilling
+  took around four weeks per bore. The three links share the crossing works, but each has its own power
+  cables and commissioning schedule.</p>
+tags:
+- grid
+- hvdc
+- germany
+- corridor-a
+- a-nord
+related:
+- a-nord-underground-link

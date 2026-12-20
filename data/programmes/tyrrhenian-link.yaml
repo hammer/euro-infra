@@ -1,0 +1,96 @@
+name: Tyrrhenian Link (Campania–Sicily–Sardinia)
+slug: tyrrhenian-link
+url: https://www.terna.it/en/projects/tyrrhenian-link/details
+country: italy
+region: southern-europe
+sector: grid
+status: under-construction
+sponsor: Terna
+operator: Terna
+construction_start: 2023-10
+target_opening: 2028 (both branches)
+length_km: 970
+capacity_mw: 2000
+capacity_label: Two 1 GW branches via Sicily
+budget:
+  amount: ~€3.7B
+  currency: EUR
+  price_base: Terna investment estimate, price year unspecified
+  date: 2026-04
+  note: Both 500 kV branches, including their onshore works. Each branch has its own 1 GW rating.
+funding:
+- source: European Investment Bank
+  amount: €1.9B
+  note: Loan for the Tyrrhenian Link.
+  url: https://www.terna.it/en/projects/tyrrhenian-link/timeline
+- source: REPowerEU
+  amount: €500M
+  note: Funding for the eastern section.
+  url: https://www.terna.it/en/projects/tyrrhenian-link/details
+map:
+  lon: 13.09
+  lat: 38.94
+  short_name: Tyrrhenian Link
+  subtitle: Two 1 GW branches · 970 km
+  accent: '#075d94'
+  label_side: bottom
+  illustration: hvdc-subsea
+  corridors:
+  - points:
+    - [15.06, 40.59]
+    - [14.92, 40.53]
+    - [14.36, 39.89]
+    - [14.03, 38.93]
+    - [13.79, 37.99]
+    tunnel: true
+  - points:
+    - [13.79, 37.99]
+    - [13.15, 38.44]
+    - [11.34, 38.61]
+    - [9.36, 39.21]
+    tunnel: true
+description: >
+  <p><strong>Terna</strong> is connecting Sicily to mainland Italy and Sardinia with two separate 1 GW
+  links. Together the subsea routes cover roughly 970 km. Both come ashore at Fiumetorto in Sicily, where
+  separate converters will let the island exchange electricity with each neighbour.</p>
+
+  <p>Prysmian finished laying the two eastern cables in April 2026. Nexans laid the first western cable
+  at depths reaching 2,150 m. Terna’s November update still listed land cables and converter works on
+  both branches. Completion of the whole system is due in 2028.</p>
+contractors:
+- name: Prysmian
+  role: Eastern submarine cables
+  url: https://download.terna.it/terna/Terna_Tyrrhenian_Link_submarine_works_eastern_section_completed_8de9620e442b741.pdf#page=1
+- name: Nexans
+  role: Western submarine cables
+  url: https://download.terna.it/terna/Terna_completes_installation_first_submarine_cable_western_branch_Tyrrhenian_Link_Sicily_Sardinia_8de4dd4f789d7f0.pdf#page=1
+- name: Siemens Energy
+  role: Converter equipment for four stations
+  url: https://assets.siemens-energy.com/dam/728787d5-5252-4df5-8a53-b046016795f5/2023-03-28-Siemens-Energy-Press-Release-Tyrrhenian-Link-2-pdf_Original%20file.pdf#page=2
+news:
+- title: Terna reports continuing onshore and converter works on both branches
+  url: https://www.terna.it/en/media/press-releases/detail/results-30-september-2026
+  source: Terna
+  date: '2026-11-12'
+- title: Terna completes the marine works between Campania and Sicily
+  url: https://download.terna.it/terna/Terna_Tyrrhenian_Link_submarine_works_eastern_section_completed_8de9620e442b741.pdf#page=1
+  source: Terna
+  date: '2026-04-09'
+- title: Nexans completes the first Sicily–Sardinia cable at depths up to 2,150 metres
+  url: https://download.terna.it/terna/Terna_completes_installation_first_submarine_cable_western_branch_Tyrrhenian_Link_Sicily_Sardinia_8de4dd4f789d7f0.pdf#page=1
+  source: Terna
+  date: '2026-01-07'
+- title: First 490 km cable between Sicily and Campania laid
+  url: https://download.terna.it/terna/Terna_completed_laying_east_section_Tyrrhenian_Link_8dd8e1b6168857c.pdf#page=1
+  source: Terna
+  date: '2025-05-08'
+- title: Terna starts the first subsea installation campaign at Fiumetorto
+  url: https://download.terna.it/terna/Terna_Tyrrhenian_Link_submarine_cable_laying_started_Sicily_8dd47702c02b78f.pdf#page=1
+  source: Terna
+  date: '2025-02-07'
+tags:
+- grid
+- hvdc
+- subsea
+- italy
+- tyrrhenian-link

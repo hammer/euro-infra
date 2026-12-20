@@ -1,0 +1,71 @@
+name: A-Nord underground cable and Rhine crossing
+slug: a-nord-underground-link
+programme: a-nord
+country: germany
+type: hvdc-link
+status: under-construction
+location: Emden-Petkum to Meerbusch-Osterath via Meppen, Rees and Xanten
+contractor: Amprion’s civil works alliance with Fischer Teamplan
+date: '2026-12-04'
+target_window: 2027 (Emden converter targeted for December)
+flagship: true
+rank: 1
+sources:
+- label: Amprion route and delivery milestones
+  url: https://www.amprion.net/Netzausbau/Unsere-Projekte/A-Nord/Projektfortschritt.html
+- label: Construction partners and investment
+  url: https://www.amprion.net/Presse/Presse-Detailseite_80640.html
+- label: Lower Saxony duct completion
+  url: https://www.amprion.net/Presse/Presse-Detailseite_93057.html
+- label: Amprion dated construction updates
+  url: https://www.amprion.net/Netzausbau/Unsere-Projekte/A-Nord/Presse.html
+- label: Rhine cable installation
+  url: https://www.amprion.net/Netzausbau/Unsere-Projekte/A-Nord/Aktuelles/A-Nord-Energiekabel-unter-dem-Rhein-eingezogen.html
+- label: Emden converter programme
+  url: https://www.amprion.net/Netzausbau/Unsere-Projekte/A-Nord/Aktuelles/Amprion-legt-Grundstein-fuer-Konverterstation-in-Emden-Petkum/
+- label: Osterath multi-terminal operation
+  url: https://www.transnetbw.de/de/newsroom/news/erster-Gleichstromfluss-bei-ULTRANET
+specs:
+  length_km: 300
+  capacity_mw: 2000
+  key_metrics:
+  - label: Rhine crossing
+    value: Eight ducts in a trench about 5 m deep
+  - label: Longest cable section
+    value: 2,100 m at the Rhine
+milestones:
+- date: '2023-10-23'
+  label: Construction starts at Meppen
+  status: completed
+- date: '2025-04-11'
+  label: Groundbreaking at Rhede
+  status: completed
+- date: 2025-08
+  label: Crews install the Rhine cable ducts
+  status: completed
+- date: '2026-04-07'
+  label: Amprion reports civil works complete on the 77 km NDS2 section
+  status: completed
+- date: '2026-06-24'
+  label: Amprion reports the first power cable pulled beneath the Rhine
+  status: completed
+- date: '2026-12-04'
+  label: Osterath converter inaugurated at the junction with ULTRANET
+  status: completed
+- date: 2027-12
+  label: Emden converter due to enter service
+  status: upcoming
+description: >
+  <p>Between Rees and Xanten the construction team dug a trench in the Rhine bed and used a sled to pull
+  in eight empty ducts. That let the cable crew install the conductors later without excavating the riverbed
+  a second time.</p>
+tags:
+- grid
+- hvdc
+- germany
+- corridor-a
+- a-nord
+related:
+- a-nord-ems-crossing
+- ultranet-converters
+- ultranet-hybrid-line

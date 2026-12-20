@@ -1,0 +1,119 @@
+name: TenneT Dutch North Sea 2GW Programme (IJmuiden Ver and Nederwiek)
+slug: dutch-north-sea-2gw
+url: https://www.bam.com/en/press/press-releases/2026/12/bam-to-build-third-converter-station-for-tennet-at-the-maasvlakte
+country: netherlands
+region: western-europe
+sector: grid
+status: under-construction
+sponsor: TenneT Netherlands
+operator: TenneT Netherlands
+construction_start: 2024-06
+target_opening: 2029–2033 in stages (Zeeland dates vary by supplier)
+capacity_mw: 10000
+capacity_label: 10 GW · five 2 GW connections
+budget:
+  amount: ~€3.8B (five cable packages only)
+  currency: EUR
+  price_base: Sum of NKT and Prysmian cable orders, no common price year published
+  date: 2026-07
+  note: NKT reports about €2B across three projects and Prysmian about €1.8B across two. The July 2026
+    Prysmian update confirms its 2023 award. This subtotal excludes converter contracts and other works.
+map:
+  lon: 3.55
+  lat: 52.19
+  short_name: Dutch North Sea
+  subtitle: Five 2 GW connections
+  accent: '#0e6693'
+  label_side: top
+  illustration: hvdc-subsea
+  corridors:
+  - points:
+    - [3.52, 52.91]
+    - [3.47, 52.2]
+    - [3.5, 51.6]
+    - [3.73, 51.45]
+    tunnel: true
+  - points:
+    - [3.13, 52.74]
+    - [3.27, 52.18]
+    - [3.55, 51.55]
+    - [3.7, 51.45]
+    tunnel: true
+  - points:
+    - [3.63, 52.91]
+    - [3.7, 52.32]
+    - [4.03, 51.96]
+    tunnel: true
+  - points:
+    - [3.75, 53.08]
+    - [3.83, 52.25]
+    - [4.03, 51.96]
+    tunnel: true
+  - points:
+    - [3.24, 52.95]
+    - [3.61, 52.25]
+    - [4.03, 51.96]
+    tunnel: true
+description: >
+  <p>TenneT is building standardised 2 GW direct current connections to bring offshore wind power ashore
+  in the Netherlands. This group covers five separately contracted systems. Three feed the Maasvlakte
+  industrial area at Rotterdam and two feed the Sloe area in Zeeland. Together they have 10 GW of transmission
+  capacity.</p>
+
+  <p>Each system pairs an offshore converter with a station on land. Standardising the buildings lets
+  teams reuse designs across different sites. Construction at Maasvlakte began with IJmuiden Ver Beta
+  and Gamma. BAM secured the third station, Nederwiek 2, in December 2026.</p>
+
+  <p>The Zeeland suppliers give different dates. Prysmian targets 2029 and 2030 for the two connections,
+  while Hitachi Energy lists 2031 and 2032 for its converter systems. The tracker keeps both sets of dates
+  visible.</p>
+contractors:
+- name: NKT
+  role: Cable systems for IJmuiden Ver Beta, Gamma and Nederwiek 2
+  contract_value: ~€2B across three systems
+  url: https://investors.nkt.com/company-announcements/2023/nkt-awarded-record-orders-for-worlds-first-525-kv-xlpe-hvdc-submarine-cable-projects-for-offshore-wind/
+- name: GE Vernova and Seatrium
+  role: HVDC systems for the three Maasvlakte connections
+  contract_value: ~€2B each
+  url: https://www.gevernova.com/electrification/news-press/ge-vernova-and-seatrium-consortium-awarded-third-contract-build-hvdc-system-tennets
+- name: BAM
+  role: Maasvlakte onshore converter buildings
+  url: https://www.bam.com/en/press/press-releases/2026/12/bam-to-build-third-converter-station-for-tennet-at-the-maasvlakte
+- name: Prysmian
+  role: IJmuiden Ver Alpha and Nederwiek 1 cables
+  contract_value: ~€1.8B across two systems
+  url: https://nl.prysmian.com/nieuws/offshore-energy-transmission-nederland-hvdc
+- name: Hitachi Energy
+  role: Converter systems on both Zeeland links
+  url: https://www.hitachienergy.com/uk-ie/en/news-and-events/customer-stories/nederwiek-1
+- name: Dura Vermeer
+  role: Onshore converter buildings in Zeeland
+  url: https://debouw.app/projects/net-op-zee-ijmuiden-ver-alpha-en-nederwiek-1
+news:
+- title: BAM wins the third Maasvlakte converter station for Nederwiek 2
+  url: https://www.bam.com/en/press/press-releases/2026/12/bam-to-build-third-converter-station-for-tennet-at-the-maasvlakte
+  source: BAM
+  date: '2026-12-18'
+- title: Dura Vermeer reports on the IJmuiden Ver Alpha converter building
+  url: https://www.duravermeer.nl/nieuws/converterstation-ijmuiden-ver-alpha
+  source: Dura Vermeer
+  date: '2026-09-29'
+- title: Prysmian sets out cable routes for the two Zeeland connections
+  url: https://nl.prysmian.com/nieuws/offshore-energy-transmission-nederland-hvdc
+  source: Prysmian
+  date: '2026-07-01'
+- title: GE Vernova and Seatrium secure their third Dutch 2 GW system
+  url: https://www.gevernova.com/news/print/pdf/node/143491#page=1
+  source: GE Vernova
+  date: '2024-06-10'
+- title: NKT wins three 525 kV cable contracts with a combined rating of 6 GW
+  url: https://investors.nkt.com/company-announcements/2023/nkt-awarded-record-orders-for-worlds-first-525-kv-xlpe-hvdc-submarine-cable-projects-for-offshore-wind/
+  source: NKT
+  date: '2023-03-03'
+tags:
+- grid
+- hvdc
+- subsea
+- offshore-wind
+- netherlands
+- tennet

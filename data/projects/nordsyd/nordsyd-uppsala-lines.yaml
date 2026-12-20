@@ -1,0 +1,58 @@
+name: Uppsala line replacements and grid substations
+slug: nordsyd-uppsala-lines
+programme: nordsyd
+country: sweden
+type: substation-ohl
+status: under-construction
+location: Mehedeby through Jälla and Plenninge to Odensala, Sweden
+contractor: Dalekovod for the overhead lines
+date: '2026-12-10'
+target_window: 2029–2031 (lines in stages)
+flagship: true
+rank: 1
+sources:
+- label: Svenska kraftnät contract and four sections
+  url: https://www.svk.se/press-och-nyheter/nyheter/allmanna-nyheter/2026/affarspaket-uppsala--en-miljardupphandling-for-att-sakra-elnatsutbyggnaden/
+- label: Investment decision for two substations
+  url: https://www.svk.se/press-och-nyheter/nyheter/allmanna-nyheter/2026/svenska-kraftnat-miljardsatsar-for-ett-vaxande-uppsala/
+- label: Plenninge station programme
+  url: https://www.svk.se/utveckling-av-kraftsystemet/transmissionsnatet/transmissionsnatsprojekt/jalla-plenninge/station-plenninge/
+- label: Operator confirmation following appeals
+  url: https://www.svk.se/utveckling-av-kraftsystemet/transmissionsnatet/transmissionsnatsprojekt/mehedeby---jalla/aktuellt/vi-har-fatt-tillstand-att-bygga-kraftledningarna-i-uppsalaomradet/
+- label: Mehedeby–Jälla schedule and news dates
+  url: https://www.svk.se/utveckling-av-kraftsystemet/transmissionsnatet/transmissionsnatsprojekt/mehedeby---jalla/
+specs:
+  cost: ~SEK 3.38B line contract
+  key_metrics:
+  - label: New construction
+    value: Twin 400 kV overhead lines and a shorter 220 kV section
+  - label: Removals
+    value: About 160 km of older lines
+milestones:
+- date: '2026-06-02'
+  label: Operator announces funding for Plenninge and Jälla
+  status: completed
+- date: '2026-10-07'
+  label: Svenska kraftnät announces Dalekovod award
+  status: completed
+- date: '2026-11-26'
+  label: Government rejects appeals against Mehedeby–Jälla
+  status: completed
+- date: '2027'
+  label: Main overhead line works due to begin
+  status: upcoming
+- date: 2029–2031
+  label: Lines expected to enter service in stages
+  status: upcoming
+description: >
+  <p>The four line sections connect Tierp and Sigtuna through the Uppsala area. The station renewal at
+  Plenninge has its own autumn 2026 to 2029 construction window. The approval of Mehedeby–Jälla cleared
+  the last outstanding appeal on the overhead route.</p>
+tags:
+- grid
+- sweden
+- nordsyd
+- transmission
+- 400kv
+related:
+- nordsyd-nasse-mehedeby

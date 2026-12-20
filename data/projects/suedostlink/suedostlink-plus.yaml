@@ -1,0 +1,49 @@
+name: SuedOstLink+ and second circuit to Isar (project 5a)
+slug: suedostlink-plus
+programme: suedostlink
+country: germany
+type: hvdc-link
+status: planned
+location: Mühlenbeck near Schwerin to Börde and onward to Isar
+contractor: 50Hertz and TenneT Germany
+date: '2026-12-04'
+target_window: '2032'
+flagship: true
+rank: 2
+sources:
+- label: Regulator’s December 2026 scope and schedule for project 5a
+  url: https://www.netzausbau.de/355680
+- label: 50Hertz on the northern extension
+  url: https://www.50hertz.com/Netz/Netzausbau/ProjekteanLand/SuedOstLinkPlus
+- label: Shared corridor south of Hohe Börde
+  url: https://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2025/20250331_SOL_A1.html
+specs:
+  length_km: 713
+  capacity_mw: 2000
+  key_metrics:
+  - label: Length basis
+    value: About 713 km for the entire circuit including the shared southern route
+milestones:
+- date: '2022-12-16'
+  label: 50Hertz applies for federal corridor planning
+  status: completed
+- date: 2025-05
+  label: Regulator fixes the northern corridor
+  status: completed
+- date: '2026-12-04'
+  label: Regulator lists the revised commissioning year
+  status: completed
+- date: '2032'
+  label: Second 2 GW connection due in service
+  status: upcoming
+description: >
+  <p>The new northern route starts south-west of Schwerin. From Börde the second circuit shares a corridor
+  with the line from Wolmirstedt. Adding the reported lengths of both circuits would count much of the
+  route through central Germany twice.</p>
+tags:
+- grid
+- hvdc
+- germany
+- suedostlink
+related:
+- suedostlink-wolmirstedt-isar

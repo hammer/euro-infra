@@ -1,0 +1,55 @@
+name: Western link from Sicily to Sardinia
+slug: tyrrhenian-link-west
+programme: tyrrhenian-link
+country: italy
+type: hvdc-link
+status: under-construction
+location: Fiumetorto near Termini Imerese to Terra Mala at Quartu Sant’Elena
+contractor: Nexans for the marine cables and Siemens Energy for converter equipment
+date: '2026-11-12'
+target_window: 2028 (both branches)
+flagship: true
+rank: 2
+sources:
+- label: Terna on the record-depth installation and schedule
+  url: https://download.terna.it/terna/Terna_completes_installation_first_submarine_cable_western_branch_Tyrrhenian_Link_Sicily_Sardinia_8de4dd4f789d7f0.pdf#page=1
+- label: Terna approval and installation history
+  url: https://www.terna.it/en/projects/tyrrhenian-link/timeline
+- label: Terna on remaining western marine scope
+  url: https://download.terna.it/terna/Terna_Tyrrhenian_Link_submarine_works_eastern_section_completed_8de9620e442b741.pdf#page=1
+- label: Terna November works update
+  url: https://www.terna.it/en/media/press-releases/detail/results-30-september-2026
+- label: Siemens Energy converter scope
+  url: https://assets.siemens-energy.com/dam/728787d5-5252-4df5-8a53-b046016795f5/2023-03-28-Siemens-Energy-Press-Release-Tyrrhenian-Link-2-pdf_Original%20file.pdf#page=2
+specs:
+  length_km: 480
+  capacity_mw: 1000
+  key_metrics:
+  - label: Maximum water depth
+    value: 2,150 m
+  - label: First cable
+    value: Two installation campaigns of about 200 km and 280 km
+milestones:
+- date: 2023-09
+  label: Western branch authorised
+  status: completed
+- date: '2026-01-07'
+  label: Terna confirms installation of the first western cable
+  status: completed
+- date: '2026'
+  label: Civil works, onshore cables and converter stations under construction
+  status: in-progress
+- date: '2028'
+  label: Completion target
+  status: upcoming
+description: >
+  <p>Nexans installed the first 480 km cable in two campaigns. Its vessel Aurora brought the cable ashore
+  at Terra Mala. At the deepest point the cable lies more than two kilometres below the sea surface.</p>
+tags:
+- grid
+- hvdc
+- subsea
+- italy
+- tyrrhenian-link
+related:
+- tyrrhenian-link-east

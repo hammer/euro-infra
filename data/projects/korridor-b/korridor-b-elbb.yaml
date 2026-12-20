@@ -1,0 +1,62 @@
+name: ElbB tunnel and Heide West–Polsum cable route
+slug: korridor-b-elbb
+programme: korridor-b
+country: germany
+type: hvdc-link
+status: under-construction
+location: Wewelsfleth to Wischhafen on the route from Heide West to Marl-Polsum
+contractor: BEMO Tunnelling and ÖSTU-STETTIN for the crossing, NKT for cables
+date: '2026-12-18'
+target_window: 2032 (tunnel) and 2033 (line)
+flagship: true
+rank: 1
+sources:
+- label: Amprion crossing approval and site preparation
+  url: https://www.amprion.net/Presse/Presse-Detailseite_103616.html
+- label: ElbB construction contract
+  url: https://www.amprion.net/Netzausbau/Unsere-Projekte/Korridor-B/Aktuelles/Pressemitteilungen/06.03.2026-BEMO-Tunnelling-und-OeSTU-STETTIN-bauen-Elbquerung-von-Korridor-B/
+- label: NKT cable award
+  url: https://www.amprion.net/Presse/Presse-Detailseite_63936.html
+- label: Federal regulator project 48 schedule
+  url: https://plus.netzausbau.de/Vorhaben/vorhabendaten/bbplg/48/config.html
+- label: Operator route figures
+  url: https://www.amprion.net/Netzausbau/Unsere-Projekte/Korridor-B/Aktuelles/Pressemitteilungen/31.03.2026-Energiekorridor-B-integriert-Offshore-Netzanbindungssystem/
+specs:
+  capacity_mw: 2000
+  cost: ~€300M for the tunnel
+  key_metrics:
+  - label: ElbB tunnel
+    value: Over 5 km between shafts on opposite riverbanks
+  - label: Route estimates
+    value: Amprion quotes roughly 440 km and the regulator currently lists about 388 km
+milestones:
+- date: '2024-03-05'
+  label: Amprion announces the NKT cable award
+  status: completed
+- date: '2026-03-06'
+  label: Amprion announces tunnel construction partners
+  status: completed
+- date: 2026-06
+  label: Preparation begins on both banks
+  status: completed
+- date: '2026-12-18'
+  label: Amprion confirms ElbB planning approval
+  status: completed
+- date: '2032'
+  label: Tunnel completion due before the cable pull
+  status: upcoming
+- date: '2033'
+  label: Heide West–Polsum commissioning target
+  status: upcoming
+description: >
+  <p>The tunnel takes the line under the tidal Elbe. Access shafts at Wewelsfleth and Wischhafen will
+  allow crews to install the power cables once the tunnel is complete. Further south the line continues
+  towards the Ruhr.</p>
+tags:
+- grid
+- hvdc
+- germany
+- korridor-b
+related:
+- korridor-b-wilhelmshaven-hamm
+- suedlink-elbx-tunnel

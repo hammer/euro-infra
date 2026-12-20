@@ -1,0 +1,47 @@
+name: Nederwiek 2 and the third Maasvlakte converter
+slug: maasvlakte-nederwiek-2
+programme: dutch-north-sea-2gw
+country: netherlands
+type: hvdc-link
+status: planned
+location: Nederwiek zone to Maasvlakte, Port of Rotterdam
+contractor: GE Vernova and Seatrium, NKT and BAM
+date: '2026-12-18'
+target_window: '2033'
+flagship: true
+rank: 2
+sources:
+- label: BAM award, site works and current timetable
+  url: https://www.bam.com/en/press/press-releases/2026/12/bam-to-build-third-converter-station-for-tennet-at-the-maasvlakte
+- label: GE Vernova and Seatrium offshore HVDC contract
+  url: https://www.gevernova.com/electrification/news-press/ge-vernova-and-seatrium-consortium-awarded-third-contract-build-hvdc-system-tennets
+- label: NKT cable order
+  url: https://investors.nkt.com/company-announcements/2023/nkt-awarded-record-orders-for-worlds-first-525-kv-xlpe-hvdc-submarine-cable-projects-for-offshore-wind/
+specs:
+  capacity_mw: 2000
+milestones:
+- date: '2024-06-10'
+  label: Converter system award announced
+  status: completed
+- date: '2026-12-18'
+  label: BAM secures the onshore station and site development
+  status: completed
+- date: '2027'
+  label: Station construction due to begin
+  status: upcoming
+- date: '2033'
+  label: Commissioning expected
+  status: upcoming
+description: >
+  <p>Nederwiek 2 adds the third 2 GW system at Maasvlakte. The December 2026 building contract puts construction
+  in 2027 and commissioning in 2033. The earlier equipment award had anticipated commissioning in 2031.</p>
+tags:
+- grid
+- hvdc
+- subsea
+- offshore-wind
+- netherlands
+- tennet
+related:
+- maasvlakte-ijmuiden-beta-gamma
+- zeeland-ijmuiden-alpha-nederwiek-1

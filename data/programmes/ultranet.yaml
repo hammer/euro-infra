@@ -1,0 +1,91 @@
+name: ULTRANET (Osterath–Philippsburg)
+slug: ultranet
+url: https://www.transnetbw.de/de/3239plus/netzbau/ultranet
+country: germany
+region: central-europe
+sector: grid
+status: under-construction
+sponsor: German Federal Requirements Plan, project 2
+operator: Amprion and TransnetBW
+construction_start: 2019-03
+target_opening: 2027 (Amprion expects spring, TransnetBW the end of Q3)
+length_km: 342
+capacity_mw: 2000
+capacity_label: 2 GW hybrid overhead line
+budget:
+  amount: ~€2.4B
+  currency: EUR
+  price_base: Operator investment estimate, price year unspecified
+  date: 2026-12
+  note: Amprion and TransnetBW reported the investment in ULTRANET at first power. The separate A-Nord
+    line connects at Osterath.
+map:
+  lon: 7.55
+  lat: 50.19
+  short_name: ULTRANET
+  subtitle: 2 GW · First power Dec 2026
+  accent: '#9d4c12'
+  label_side: left
+  illustration: grid-400kv
+  corridors:
+  - points:
+    - [6.62, 51.25]
+    - [6.85, 50.93]
+    - [7.38, 50.4]
+    - [8.25, 49.98]
+    - [8.55, 49.5]
+    - [8.44, 49.25]
+description: >
+  <p><strong>ULTRANET</strong> gives grid operators direct control over how much power moves between the
+  Rhineland and south-west Germany. When wind generation is high in the north, some power bound for southern
+  Germany takes longer paths through neighbouring countries. Sending more of it down this line can ease
+  congestion on those networks.</p>
+
+  <p>Along much of the route, the new direct current circuit shares pylons with a 380 kV alternating current
+  circuit. Amprion is responsible for 300 km to Mannheim-Wallstadt and TransnetBW for the final 42 km
+  to Philippsburg. At Osterath a converter will also connect <a href="/programmes/a-nord">A-Nord</a> from
+  the North Sea. The two links run in series along Corridor A. The operators estimate that together they
+  could save up to €700 million a year in payments to generators to relieve congestion.</p>
+
+  <p>First direct current flowed on <strong>4 December 2026</strong>, starting trials. The operators give
+  different dates for regular service in 2027. Amprion expects spring and TransnetBW expects the end of
+  September. The southern converter has already provided local voltage support since 2024.</p>
+contractors:
+- name: Siemens Energy
+  role: Converter construction at Philippsburg
+  url: https://www.transnetbw.de/de/newsroom/news/Inbetriebnahme-ULTRANET-Konverter
+- name: LTB Leitungsbau and EQOS Energie
+  role: Pylons and conductors on the southern 42 km
+  url: https://www.transnetbw.de/de/newsroom/news/wichtiger-meilenstein-fuer-die-energiewende-transnetbw-schliesst-leitungsbau-fuer-ultranet-im-abschnitt-b1-ab
+people:
+- name: Norman Weber
+  role: ULTRANET project manager, TransnetBW
+  description: Weber previously led design and construction work on the converter at Philippsburg.
+  url: https://www.transnetbw.de/de/netzentwicklung/projekte/ultranet/konverter
+news:
+- title: How Germany’s new controllable power route could ease congestion on neighbouring grids
+  url: https://www.euronews.com/2026/12/11/why-germanys-new-power-line-matters-for-its-neighbours
+  source: Euronews
+  date: '2026-12-11'
+- title: First direct current flows on ULTRANET as the operators start commissioning
+  url: https://www.transnetbw.de/de/newsroom/news/erster-Gleichstromfluss-bei-ULTRANET
+  source: Amprion and TransnetBW
+  date: '2026-12-04'
+- title: TransnetBW completes the 42 km overhead line from Mannheim-Wallstadt to Philippsburg
+  url: https://www.transnetbw.de/de/newsroom/news/wichtiger-meilenstein-fuer-die-energiewende-transnetbw-schliesst-leitungsbau-fuer-ultranet-im-abschnitt-b1-ab
+  source: TransnetBW
+  date: '2026-10-21'
+- title: Philippsburg converter begins providing voltage support to the AC network
+  url: https://www.transnetbw.de/de/newsroom/news/Inbetriebnahme-ULTRANET-Konverter
+  source: TransnetBW
+  date: '2024-11-29'
+- title: Amprion lays the foundation stone for the Osterath converter
+  url: https://www.amprion.net/Presse/Presse-Detailseite_53056.html
+  source: Amprion
+  date: '2023-05-31'
+tags:
+- grid
+- hvdc
+- germany
+- corridor-a
+- ultranet

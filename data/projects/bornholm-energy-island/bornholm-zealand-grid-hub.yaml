@@ -1,0 +1,60 @@
+name: Bornholm converter hub and Zealand link
+slug: bornholm-zealand-grid-hub
+programme: bornholm-energy-island
+country: denmark
+type: hvdc-link
+status: planned
+location: Bornholm to the Solhøj area on Zealand, Denmark
+contractor: Per Aarsleff, Siemens Energy and NKT
+date: '2026-07-30'
+target_window: Construction expected from 2027, full project in 2036
+flagship: true
+rank: 1
+sources:
+- label: Energinet’s Danish construction package
+  url: https://bornholmenergyisland.eu/en/index/bornholm-energy-island-takes-next-step-with-construction-contract-award
+- label: Environmental permit and project timetable
+  url: https://bornholmenergyisland.eu/en/index/environmental-permit-granted-for-bornholm-energy-island-s-onshore-facilities-in-denmark
+- label: Energinet technical configuration
+  url: https://en.energinet.dk/media/2rqlqctd/eib-business-case-uk.pdf#page=37
+- label: Cable and station procurement
+  url: https://bornholmenergyisland.eu/en/
+- label: 50Hertz breakdown of transmission ratings
+  url: https://www.50hertz.com/en/Grid/Griddevelopement/Offshoreprojects/BornholmEnergyIsland
+- label: Siemens Energy converter order
+  url: https://www.50hertz.com/Portals/1/Dokumente/Medien/Pressemitteilungen/2025/20250905_BEI_Siemens-Energy_EN.pdf?ver=w7N3pcoA1NdW6yBIQ8GtOQ%3D%3D#page=1
+specs:
+  capacity_mw: 1200
+  key_metrics:
+  - label: Building scope
+    value: Two converters on Bornholm, one on Zealand and a 400 kV substation on Bornholm
+milestones:
+- date: '2025-09-04'
+  label: Joint converter order announced
+  status: completed
+- date: '2026-03-04'
+  label: Operators confirm the Danish environmental permit
+  status: completed
+- date: '2026-07-30'
+  label: Aarsleff building contract announced
+  status: completed
+- date: '2027'
+  label: Main building works due to begin
+  status: upcoming
+- date: '2036'
+  label: Full wind and grid project target
+  status: upcoming
+description: >
+  <p>Bornholm will house the equipment for both export routes. The smaller circuit runs west to Zealand.
+  Its 1.2 GW rating refers to the Danish cable alone, even though the construction contract also covers
+  the island buildings for the German connection.</p>
+tags:
+- grid
+- hvdc
+- interconnector
+- offshore-wind
+- denmark
+- germany
+- baltic-sea
+related:
+- bornholm-germany-interconnector

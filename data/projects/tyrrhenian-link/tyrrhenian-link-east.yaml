@@ -1,0 +1,64 @@
+name: Eastern link from Campania to Sicily
+slug: tyrrhenian-link-east
+programme: tyrrhenian-link
+country: italy
+type: hvdc-link
+status: under-construction
+location: Eboli and Battipaglia to Termini Imerese, Italy
+contractor: Prysmian for the marine cables and Siemens Energy for converter equipment
+date: '2026-11-12'
+target_window: 2028 (both branches)
+flagship: true
+rank: 1
+sources:
+- label: Terna 2023 report on site preparation
+  url: https://download.terna.it/terna/Terna_2023_Integrated_Report_8dc5f14f587b168.pdf#page=129
+- label: First eastern cable
+  url: https://download.terna.it/terna/Terna_completed_laying_east_section_Tyrrhenian_Link_8dd8e1b6168857c.pdf#page=1
+- label: Second cable, landfalls and inland connections
+  url: https://download.terna.it/terna/Terna_Tyrrhenian_Link_submarine_works_eastern_section_completed_8de9620e442b741.pdf#page=1
+- label: Terna third-quarter construction update
+  url: https://www.terna.it/en/media/press-releases/detail/results-30-september-2026
+- label: Siemens Energy converter systems
+  url: https://assets.siemens-energy.com/dam/728787d5-5252-4df5-8a53-b046016795f5/2023-03-28-Siemens-Energy-Press-Release-Tyrrhenian-Link-2-pdf_Original%20file.pdf#page=2
+- label: Terna approval and delivery milestones
+  url: https://www.terna.it/en/projects/tyrrhenian-link/timeline
+specs:
+  length_km: 490
+  capacity_mw: 1000
+  key_metrics:
+  - label: Subsea scope
+    value: Two parallel cables of about 490 km each
+  - label: Land routes
+    value: About 15 km in Campania and 10 km in Sicily
+milestones:
+- date: 2022-10
+  label: Italian ministry authorises the eastern link
+  status: completed
+- date: 2023-10
+  label: Site preparation begins at Termini Imerese
+  status: completed
+- date: '2025-05-08'
+  label: Terna reports first eastern cable laid
+  status: completed
+- date: '2026-04-09'
+  label: Second cable completes the marine installation
+  status: completed
+- date: '2026'
+  label: Land cable and converter equipment installation
+  status: in-progress
+- date: '2028'
+  label: Whole system due for completion
+  status: upcoming
+description: >
+  <p>The Leonardo da Vinci laid the first cable from Sicily towards Campania. The Monna Lisa laid the
+  return cable in the opposite direction. Underground cables carry the connection on to the converter
+  stations at Eboli and Termini Imerese.</p>
+tags:
+- grid
+- hvdc
+- subsea
+- italy
+- tyrrhenian-link
+related:
+- tyrrhenian-link-west
