@@ -10,7 +10,7 @@ sponsor: Italian Ministry of Infrastructure and Transport (MIT) & EU NextGenerat
 operator: Rete Ferroviaria Italiana (RFI — FS Italiane Group)
 announced: "2021-04"
 construction_start: "2013"
-target_opening: "2026–2029 (Naples–Cancello Jul 2026 · Brescia–Verona Q1 2027 · Terzo Valico 2028–2029 · Sicily 2027–2030)"
+target_opening: "2026–2033 (Brescia–Verona first half 2027 · Terzo Valico 2028–2029 · Sicily 2027–2030 · Vicenza crossing 2033)"
 length_km: 470
 budget:
   amount: "€30B+ (Terzo Valico €8.4B–€10.6B · Milan–Venice €11B+ · Naples–Bari €6.2B · Sicily €11B)"
@@ -33,7 +33,7 @@ journey_times:
     before: "~2h 25m"
     after: "~1h 50m (full buildout)"
     savings: "−35 min"
-    note: "Brescia–Verona section began dynamic test runs mid-2026 ahead of Q1 2027 passenger opening."
+    note: "RFI targets the first half of 2027 for Brescia East–Verona and the second half for Verona–Bivio Vicenza."
   - route: Palermo – Catania (Sicily High-Speed Upgrade)
     before: "~3h 00m"
     after: "~2h 00m"
@@ -55,8 +55,9 @@ description: >
 
   <p>In the North, two strategic TEN-T links are nearing commissioning:
   <a href="/projects/italy-pnrr-hsl/milan-venice-brescia-verona-padua">Brescia&ndash;Verona</a>
-  on the Milan&ndash;Venice Mediterranean Corridor enters service in
-  <strong>Q1 2027</strong> after mid-2026 test runs, while the
+  on the Milan&ndash;Venice corridor is scheduled for the
+  <strong>first half of 2027</strong>. RFI plans to open the line through Vicenza
+  in 2033. The
   <strong>€8.4&ndash;€10.6B</strong>
   <a href="/projects/italy-pnrr-hsl/terzo-valico-dei-giovi-genoa-milan">Terzo
   Valico dei Giovi</a> (featuring Italy's longest railway tunnel, the 27 km
@@ -91,6 +92,10 @@ people:
       leading COCIV on Terzo Valico dei Giovi, Cepav Due on Brescia&ndash;Verona,
       and major tunnelling lots across Naples&ndash;Bari and Palermo&ndash;Catania.</p>
 news:
+  - title: "FS plans a 2027 start for Brescia East–Verona services and a second-half opening to Bivio Vicenza"
+    url: https://www.fsnews.it/it/focus-on/infrastrutture/2026/12/17/650-attivazioni-rete-ferroviaria.html
+    source: FS Italiane
+    date: 2026-12-17
   - title: "Brescia–Verona High-Speed Line Advances Dynamic Test Runs Ahead of Q1 2027 Opening"
     url: https://www.fsitaliane.it/en.html
     source: FS Italiane / RFI

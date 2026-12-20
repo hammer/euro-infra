@@ -9,8 +9,8 @@ status: planned
 sponsor: Swiss Federal Office of Transport (FOT / BAV), Canton of Geneva & City of Geneva
 operator: Swiss Federal Railways (SBB CFF FFS)
 announced: 2018-06
-construction_start: 2027-01
-target_opening: '2038'
+construction_start: "2031"
+target_opening: "Under review (previously 2038)"
 length_km: 4
 budget:
   amount: ~CHF 2.0B (~€2.1B)
@@ -42,10 +42,14 @@ description: <p><strong>Geneva Cornavin</strong> is Switzerland's busiest statio
   inside dense urban blocks with zero room to widen, <strong>SBB CFF FFS</strong>, the Swiss Confederation,
   and the Canton of Geneva are advancing a <strong>~CHF 2.0 billion underground station expansion</strong>.</p><p>The
   project excavates a new deep subterranean through-station (with underground tracks and long access tunnels
-  toward Geneva Airport and Lausanne) directly beneath the existing Cornavin concourse, targeting full
-  commissioning around <strong>2038</strong> to unlock quarter-hourly Lausanne&ndash;Geneva intercity
-  frequencies and higher-capacity cross-border services.</p>
+  toward Geneva Airport and Lausanne) beneath the existing concourse. Additional studies of the
+  bridge carrying tracks 6 and 7 have pushed the expected construction start to
+  <strong>spring 2031</strong>. SBB will firm up the schedule after construction approval.</p>
 news:
+- title: "Geneva moves the start of Cornavin underground station works from December 2029 to spring 2031"
+  url: https://www.ge.ch/document/rail-2025-2050-geneve-poursuit-ses-ambitions-ferroviaires-avenir-du-canton
+  source: Canton of Geneva
+  date: 2026-12-04
 - title: SBB, Swiss Confederation & Canton of Geneva Advance ~CHF 2B Geneva Cornavin Underground Station
     Design Toward 2038 Commissioning
   url: https://en.wikipedia.org/wiki/Geneva_Cornavin_railway_station

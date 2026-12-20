@@ -5,12 +5,14 @@ country: france
 type: mainline
 status: planned
 location: Lattes / Montpellier Sud-de-France – Sète Bypass – Agde – Béziers (Hérault, Occitanie), France
-contractor: "SNCF Réseau (€1.634B Design-Build competitive dialogue closing Oct 2026; up to 4 consortia)"
-date: 2026-10-15
+contractor: "SNCF Réseau (€1.634B Design-Build competitive dialogue with three shortlisted consortia)"
+date: 2026-12-16
 target_window: "2029–2034 (Construction 2029; Opening 2034)"
 flagship: true
 rank: 1
 sources:
+  - label: "Région Occitanie — 2027 local funding and phase one procurement"
+    url: https://www.laregion.fr/Ligne-Nouvelle-Montpellier-Perpignan-arbitrages-du-budget-pour-2027-et-renforcement
   - label: LNMP Official Portal — Project Overview & Phase 1 Scope
     url: https://www.ligne-montpellier-perpignan.com/
   - label: LNMP — Cost & Tripartite Financing (40% State / 40% SLNMP / 20% EU)
@@ -41,6 +43,9 @@ milestones:
   - date: "2026-10"
     label: SNCF Réseau closes applications for €1.634B Design-Build (Conception-Réalisation) competitive dialogue
     status: completed
+  - date: "2026-12-15"
+    label: "SLNMP board confirms €20.2 million from local authorities for 2027 within the €66.7 million contribution for 2025–2028"
+    status: completed
   - date: "2027–2028"
     label: Competitive dialogue award, detailed engineering, environmental authorisations, and land acquisition
     status: in-progress
@@ -66,11 +71,11 @@ description: >
   February 2023 and tripartite funding (40% French State, 40% Occitanie local
   authorities via <a href="/people/carole-delga">Carole Delga's</a> SLNMP, and
   20% EU CEF) on a <strong>€2.04 billion</strong> (Jan 2020 prices) baseline,
-  the project reached a decisive procurement milestone in 2026: SNCF Réseau
-  launched a <strong>€1.634 billion (excl. tax) Design-Build
-  (<em>Conception-Réalisation</em>)</strong> competitive dialogue (closing
-  applications in October 2026) to select consortia ahead of heavy construction
-  in <strong>2029</strong> and commissioning in <strong>2034</strong>.</p>
+  SNCF Réseau is in competitive dialogue with three consortia for the
+  <strong>€1.634 billion design-build contract</strong> (excluding tax).
+  The December 2026 funding decision keeps the project on its planned
+  timetable for construction in <strong>2029</strong> and commissioning in
+  <strong>2034</strong>.</p>
 tags:
   - flagship
   - high-speed-rail

@@ -6,22 +6,26 @@ type: pumped-hydro
 status: planned
 location: Loch Ness & Loch Kemp (Inverness-shire, Highlands), Scotland, UK
 contractor: Statera Energy
-date: '2026-12-01'
+date: 2026-12-04
 target_window: 2031–2034
 rank: 3
 sources:
+- label: "Statera Energy — Loch Kemp selection for long-duration storage support"
+  url: https://stateraenergy.co.uk/news/statera-energy-secures-16gw-in-ofgems-ldes-cap-and-floor-scheme-december-2026
+- label: "Ofgem — First long-duration storage awards, table 1"
+  url: https://consult.ofgem.gov.uk/energy-generation/ldes-window-1-minded-to-decision/results/window1ldesfinaldecision.pdf#page=1
 - label: Loch Kemp Storage Official Portal (Statera Energy)
   url: https://lochkempstorage.co.uk/
 - label: Statera Energy
   url: https://stateraenergy.co.uk/
 specs:
   capacity_mw: 660
-  storage_mwh: 9000
+  storage_mwh: 14700
   key_metrics:
-  - label: Regulatory Approval
-    value: Approved in Ofgem LDES Cap & Floor Window 1 Final Determinations (Dec 2026)
+  - label: Ofgem assessment
+    value: 22.3 hours at 660 MW, equivalent to about 14.7 GWh in the December 2026 decision
 milestones:
-- date: 2026-12
+- date: 2026-12-04
   label: Cleared in Ofgem LDES Cap & Floor Final Determinations
   status: completed
 - date: 2027–2034

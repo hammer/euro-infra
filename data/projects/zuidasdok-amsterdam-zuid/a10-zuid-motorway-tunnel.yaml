@@ -6,11 +6,13 @@ type: tunnel
 status: planned
 location: A10 South Corridor flanking Amsterdam Zuid Station, Netherlands
 contractor: Van Hattum en Blankevoort (VolkerWessels) for Rijkswaterstaat
-date: '2026-10-15'
+date: 2026-12-14
 target_window: 2027–2035
 flagship: true
 rank: 2
 sources:
+- label: "Zuidasdok — Southern worksite and excavation timetable"
+  url: https://zuidas.nl/blog/2026/12/14/start-aanleg-werkterrein-tunnel-haal-je-fiets-weg/
 - label: Zuidasdok Official Portal
   url: https://zuidas.nl/en/zuidasdok/
 - label: Zuidasdok (NL Wikipedia)
@@ -31,6 +33,9 @@ milestones:
 - date: 2026-10
   label: Dutch government allocates additional €400M securing southern A10 tunnel execution
   status: completed
+- date: "2027-01"
+  label: "Prepare the site between Parnassusweg and Amstelveenseweg for tunnel excavation starting in late 2027"
+  status: upcoming
 - date: 2027–2035
   label: Staged excavation, immersed/cut-and-cover tunnel boxes, and motorway migration underground
   status: upcoming

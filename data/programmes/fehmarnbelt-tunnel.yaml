@@ -24,7 +24,7 @@ country_segments:
   - country: denmark
     length_km: 115
     implementer: Femern A/S (tunnel) · Banedanmark & Vejdirektoratet (Ringsted–Femern rail & Storstrøm Bridge)
-    status: "1st tunnel element immersed May 7, 2026; New Storstrøm Bridge opens for rail Feb 1, 2027; Ringsted–Rødby 200 km/h electrification advancing"
+    status: "First special element connected off Lolland on 18 Dec 2026; New Storstrøm Bridge opens for rail Feb 1, 2027; Ringsted–Rødby 200 km/h electrification advancing"
     target_opening: "2027 (Storstrøm rail) · 2031–2032 (tunnel stage 1)"
     note: "Denmark finances the entire 18 km coast-to-coast tunnel (user-financed loans + EU CEF) and upgrades the 115 km Ringsted–Rødbyhavn double-track 25 kV AC ERTMS rail approach."
     url: https://femern.com/
@@ -241,6 +241,10 @@ people:
       restructuring, managing the DKK 55.1B (2015 prices) user-financed capital
       structure and EU CEF grant alignment.</p>
 news:
+  - title: "Fehmarnbelt crews immerse the first special tunnel element and connect it to the standard section off Lolland"
+    url: https://femern.com/press/news/first-special-element/
+    source: Femern A/S
+    date: 2026-12-18
   - title: "Final Train Crosses 1937 Storstrøm Bridge; New Queen Margrethe II's Bridge Set to Open for Rail Traffic on February 1, 2027"
     url: https://via.ritzau.dk/pressemeddelelse/15305292/abning-for-jernbanetrafik-pa-dronning-margrethe-iis-bro?publisherId=13559844&lang=da
     source: Vejdirektoratet / Banedanmark (Ritzau)

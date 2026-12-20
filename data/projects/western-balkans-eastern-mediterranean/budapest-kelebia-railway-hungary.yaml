@@ -6,11 +6,13 @@ type: mainline
 status: testing
 location: Budapest Ferencváros / Soroksár – Kiskunhalas – Kelebia (Serbian border), Hungary
 contractor: CRE Consortium (RM International, China Tiejiuju Engineering & China Railway Electrification)
-date: 2026-11-18
-target_window: "2027 (passenger launch subject to ETCS certification; freight active Feb 2026)"
+date: 2026-12-16
+target_window: "Passenger opening unconfirmed pending ETCS certification · freight operating since February 2026"
 flagship: true
 rank: 2
 sources:
+  - label: "Transitzóna — Week-long timetable trials on the Hungarian section"
+    url: https://transitzona.hu/2026/12/16/egyhetes-menetrend-szerinti-probauzem-indult-a-budapest-belgrad-vasutvonalon-mar-szerb-motorvonat-is-reszt-vesz-a-teszten/
   - label: The Rail Agenda — Budapest–Belgrade Passenger Trains Miss December 2026 Timetable
     url: https://www.therailagenda.com/p/budapestbelgrade-trains-miss-december
   - label: Vreme — Belgrade–Budapest High-Speed Train Deadline Postponed Again Over ETCS
@@ -41,10 +43,10 @@ milestones:
     status: completed
   - date: "2026-11"
     label: Hungarian Ministry of Transport postpones December 13 passenger launch indefinitely after ETCS software glitches surface during TÜV-audited safety certification
-    status: in-progress
-  - date: "2027"
-    label: Completion of error-free ETCS certification enabling direct Budapest–Belgrade (~3h) and ÖBB Vienna–Belgrade (~6h 30m) passenger trains
-    status: upcoming
+    status: deferred
+  - date: "2026-12-14"
+    label: Week-long trial of the planned passenger timetable begins without passengers, including a train from Serbia
+    status: completed
 description: >
   <p>The <strong>Hungarian section of the Budapest&ndash;Belgrade railway</strong>
   rebuilds and double-tracks roughly <strong>152 km</strong> between Soroksár
@@ -63,14 +65,13 @@ description: >
   signalling certification: because this is Hungary's first mainline fitted
   with Chinese-supplied <strong>ETCS</strong> train-control software to EU
   interoperability standards, authorities mandated independent
-  <strong>TÜV</strong> safety audits. After minor software bugs forced repeated
+  <strong>TÜV</strong> safety audits. After software faults forced repeated
   test cycles in autumn 2026, Hungarian Transport Minister
   <a href="/people/david-vitezy">Dávid Vitézy</a> confirmed in November 2026
   that passenger trains would miss the <strong>December 13, 2026</strong>
-  European timetable change with no firm restart date — keeping passengers on
-  temporary Szeged&ndash;Subotica transfers and holding back ÖBB's planned
-  twice-daily 2027 direct <strong>Vienna&ndash;Belgrade</strong> trains (~6.5
-  hours) until final Hungarian certification is granted.</p>
+  European timetable change. A week of timetable trials without passengers
+  began on <strong>14 December</strong>. The start of commercial passenger
+  service still depends on certification and has no confirmed date.</p>
 tags:
   - flagship
   - mainline

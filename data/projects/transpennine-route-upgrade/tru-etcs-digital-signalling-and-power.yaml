@@ -11,6 +11,8 @@ target_window: "2026–2028 (ETCS development) · 2029–2036+ (ETCS rollout & f
 flagship: true
 rank: 7
 sources:
+  - label: "Transpennine Route Upgrade — Cross Gates to Church Fenton energisation notice"
+    url: https://thetrupgrade.co.uk/energisation/
   - label: Transpennine Route Upgrade — Benefits & Digital Signalling Overview
     url: https://thetrupgrade.co.uk/benefits/
   - label: SYSTRA — TRU East Signalling & Electrification Engineering
@@ -27,7 +29,7 @@ specs:
     - label: Traction Power Substations
       value: "Heyrod grid feeder (Stalybridge) + Ravensthorpe Static Frequency Converter (SFC) + East Coast Main Line tie-in"
     - label: Electrification Progress
-      value: "25%+ route electrified by Aug 2025; Cross Gates–Church Fenton energised Dec 26, 2026; 1,000+ OLE foundations built in 2025"
+      value: "25%+ route electrified by Aug 2025; Cross Gates–Church Fenton scheduled for 26 Dec 2026; 1,000+ OLE foundations built in 2025"
 milestones:
   - date: "2024-12"
     label: Heyrod grid feeder energises Manchester Victoria–Stalybridge 25 kV AC overhead lines
@@ -36,7 +38,7 @@ milestones:
     label: York–Church Fenton 25 kV AC energisation completes (25% of TRU route electrified); 1,000+ OLE foundations & 30 miles of signalling troughing installed in 2025
     status: completed
   - date: "2026-12-26"
-    label: Cross Gates–Church Fenton 25 kV AC overhead wires energised live
+    label: Scheduled energisation of the Cross Gates–Church Fenton overhead wires at 19:00
     status: upcoming
   - date: "2026–2028"
     label: Core ETCS Level 2 digital signalling development, fleet fitment coordination, and Ravensthorpe Static Frequency Converter delivery

@@ -70,6 +70,13 @@ description: >
   including London Euston and the Handsacre Junction tie-in to the West Coast
   Main Line.</p>
 
+  <p>On 16 December 2026, the Department for Transport confirmed both
+  opening windows and the cost range. HS2 Ltd had agreed revised terms with
+  SCS following deals with EKFB and Align, covering three of the four main
+  civil works contracts. The department reported £47.7 billion spent on HS2
+  in nominal prices, or £50.4 billion including the former Phase 2. It expects
+  to complete the programme reset in 2027.</p>
+
   <p>With all deep-bore tunnelling between West London and Birmingham finished
   and anchor megastructures such as the
   <a href="/projects/hs2/chiltern-tunnel">Chiltern Tunnel</a> and
@@ -170,7 +177,21 @@ people:
     urls:
       - label: HS2 Leadership Team
         url: https://www.hs2.org.uk/about-us/leadership-team/
+  - name: Natalie Forrest
+    role: CEO-designate, Euston Delivery Company (starts 1 February 2027)
+    formerly: New Hospital Programme and NHS Nightingale London
+    urls:
+      - label: Department for Transport appointment announcement
+        url: https://www.gov.uk/government/speeches/hs2-6-monthly-report-to-parliament-december-2026
+    description: >
+      <p>On 16 December 2026, the Department for Transport announced Forrest
+      as the first permanent chief executive of the Euston Delivery Company,
+      which coordinates the redevelopment of the Euston station site.</p>
 news:
+  - title: "HS2 renegotiates its third main civil works contract and DfT confirms unchanged cost and opening ranges"
+    url: https://www.gov.uk/government/speeches/hs2-6-monthly-report-to-parliament-december-2026
+    source: UK Department for Transport
+    date: 2026-12-16
   - title: "Euston Tunnel TBMs Karen and Madeleine Pass Halfway Mark Beneath London; Mined Tunnels Break Through Into Old Oak Common Box and 125-Tonne Gantry Crane Lifted at Lawley Middleway"
     url: https://mediacentre.hs2.org.uk/
     source: HS2 Media Centre

@@ -53,8 +53,8 @@ description: '<p><strong>Zuidasdok</strong> is one of the Netherlands'' largest 
   complete with daylight atria, retail, and 2,000 indoor bike spaces), allowing the original <strong>Minervapassage</strong>
   to close simultaneously for a multi-year widening from 12 m to <strong>40 m</strong> (reopening ~2031).
   With total projected costs reaching <strong>~€5.4 billion</strong>, the Dutch Cabinet injected an additional
-  <strong>€400 million</strong> in October 2026 to lock in the southern A10 tunnel (starting major tunnel
-  works in 2027, contracted to Van Hattum en Blankevoort), while overall station and Vivaldipassage completion
+  <strong>€400 million</strong> in October 2026 to lock in the southern A10 tunnel (site preparation in January 2027 and excavation
+  from late 2027, contracted to Van Hattum en Blankevoort), while overall station and Vivaldipassage completion
   extends to <strong>2035&ndash;2036</strong>.</p>'
 contractors:
 - name: Nieuw-Zuid Consortium (Station & Passages)
@@ -77,6 +77,14 @@ contractors:
   - Heijmans
   url: https://zuidas.nl/en/zuidasdok/
 news:
+- title: "A10 Zuid tunnel site preparation to start in January 2027 ahead of excavation in late 2027"
+  url: https://zuidas.nl/blog/2026/12/14/start-aanleg-werkterrein-tunnel-haal-je-fiets-weg/
+  source: Zuidasdok
+  date: 2026-12-14
+- title: "Zuidasdok schedules concrete girder lifts for the new Parnassusweg metro viaduct on 18–21 December"
+  url: https://zuidas.nl/en/blog/2026/12/11/weekend-of-18-21-december-closures-of-a10-zuid-and-parnassusweg/
+  source: Zuidasdok
+  date: 2026-12-11
 - title: Brand-New Brittenpassage Opens at Amsterdam Zuid Station as Original Minervapassage Closes for
     Widening to 40 m
   url: https://zuidas.nl/en/zuidasdok/

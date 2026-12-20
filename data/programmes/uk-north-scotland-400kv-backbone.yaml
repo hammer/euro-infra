@@ -69,7 +69,32 @@ description: <p>The <strong>North of Scotland 400 kV &amp; Island HVDC Backbone<
   Isles (Arnish&ndash;Beauly) HVDC link</strong>, and new 400 kV overhead corridors across <strong>Beauly&ndash;Peterhead</strong>,
   <strong>Spittal&ndash;Loch Buidhe&ndash;Beauly</strong>, and <strong>Kintore&ndash;Tealing</strong>
   &mdash; all backed by Ofgem Early Construction Funding by May 2026.</p>
+contractors:
+- name: Balfour Beatty
+  role: Design and construction of Netherton’s 400 kV and 132 kV substations
+  contract_value: ~£400M
+  url: https://www.ssen-transmission.co.uk/news/news--views/2026/construction-progresses-at-pace-at-netherton-hub-as-steel-structures-take-shape/
+- name: Murphy
+  role: Banniskirk earthworks and Western Isles enabling works
+  contract_value: Over £90M across two contracts
+  url: https://www.ssen-transmission.co.uk/news/news--views/2026/12/ssen-transmission-awards-contracts-worth-over-90-million-to-murphy-for-major-electricity-infrastructure-projects/
+- name: RJ McLeod
+  role: Western Isles mainland cable ducts and access works between Dundonnell and Beauly
+  contract_value: ~£350M
+  url: https://www.ssen-transmission.co.uk/news/news--views/2026/12/ssen-transmission-awards-350-million-western-isles-hvdc-link-contract-to-highlands-based-rj-mcleod/
 news:
+- title: "Converter piling finishes at Netherton as Balfour Beatty wins a £400 million substation contract"
+  url: https://www.ssen-transmission.co.uk/news/news--views/2026/construction-progresses-at-pace-at-netherton-hub-as-steel-structures-take-shape/
+  source: SSEN Transmission
+  date: 2026-12-18
+- title: "Murphy wins two contracts worth over £90 million combined for Banniskirk and the Western Isles link"
+  url: https://www.ssen-transmission.co.uk/news/news--views/2026/12/ssen-transmission-awards-contracts-worth-over-90-million-to-murphy-for-major-electricity-infrastructure-projects/
+  source: SSEN Transmission
+  date: 2026-12-18
+- title: "RJ McLeod wins about £350 million of mainland civil works for the Western Isles link"
+  url: https://www.ssen-transmission.co.uk/news/news--views/2026/12/ssen-transmission-awards-350-million-western-isles-hvdc-link-contract-to-highlands-based-rj-mcleod/
+  source: SSEN Transmission
+  date: 2026-12-16
 - title: Ofgem Completes ASTI Early Construction Funding Approvals Across SSEN North of Scotland Portfolio
   url: https://www.ofgem.gov.uk/press-release/great-britain-gains-edge-race-secure-sought-after-components-ofgem-greenlight-early-construction-funding-key-energy-projects
   source: Ofgem

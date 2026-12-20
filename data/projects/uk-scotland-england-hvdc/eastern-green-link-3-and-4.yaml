@@ -6,11 +6,13 @@ type: hvdc-link
 status: planned
 location: Peterhead & Westfield (Scotland) to Lincolnshire & Norfolk (England), United Kingdom
 contractor: SSEN Transmission, SP Energy Networks & NGET (Galliford Try early contractor on EGL4)
-date: '2026-05-15'
+date: 2026-12-02
 target_window: By Aug 2034
 flagship: true
 rank: 3
 sources:
+- label: "SP Energy Networks — Eastern Green Link 4 construction partner"
+  url: https://www.spenergynetworks.co.uk/news/pages/egl4_reaches_major_milestone_with_appointment_of_construction_partner.aspx
 - label: Ofgem ASTI Early Construction Funding Press Release
   url: https://www.ofgem.gov.uk/press-release/great-britain-gains-edge-race-secure-sought-after-components-ofgem-greenlight-early-construction-funding-key-energy-projects
 specs:
@@ -25,6 +27,9 @@ milestones:
 - date: 2025–2026
   label: Redesigned lower-impact routing approved by Ofgem; Early Construction Funding unlocked to secure
     HVDC cables & converters
+  status: completed
+- date: "2026-12-02"
+  label: "Galliford Try appointed for early civil and engineering works in Fife and Walpole, Norfolk, under a contract worth nearly £100 million"
   status: completed
 - date: 2027–2033
   label: DCO consents, converter stations, and North Sea subsea cable installation

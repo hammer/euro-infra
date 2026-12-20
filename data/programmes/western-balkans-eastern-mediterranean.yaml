@@ -14,7 +14,7 @@ sponsor: European Commission (DG MOVE — TEN-T), Transport Community & Ministri
 operator: MÁV (Hungary) · Infrastruktura Železnice Srbije (Serbia) · MZ Infrastructure (North Macedonia) · Railways of Greece S.A. (Greece)
 announced: "2024-07"
 construction_start: "2017"
-target_opening: "2026–2040 (Budapest–Belgrade passenger 2027 · Belgrade–Niš 2029–2030 · North Macedonia Corridor X ~2031 · Full TEN-T 2040)"
+target_opening: "2026–2040 (Budapest–Belgrade passenger date unconfirmed · Belgrade–Niš 2029–2030 · North Macedonia Corridor X ~2031 · Full TEN-T 2040)"
 length_km: 1550
 budget:
   amount: "€10.5B+ core Budapest–Piraeus rail upgrades (€58.5B total WB-EM TEN-T rail pipeline)"
@@ -26,8 +26,8 @@ country_segments:
   - country: hungary
     length_km: 166
     implementer: MÁV / Ministry of Transport and Investment (ÉKM)
-    status: "Budapest–Kelebia freight opened Feb 27, 2026; passenger launch delayed past Dec 13, 2026 pending ETCS certification; Déli Körvasút (~42% built) halted Oct 9, 2026 for re-tender"
-    target_opening: "2027 (Budapest–Belgrade passenger) · post-2027 (Déli Körvasút)"
+    status: "Budapest–Kelebia freight opened Feb 27, 2026; passenger timetable trials began 14 Dec 2026 pending ETCS certification; Déli Körvasút (~42% built) halted Oct 9, 2026 for re-tender"
+    target_opening: "Budapest–Belgrade passenger date unconfirmed · post-2027 (Déli Körvasút)"
     note: "Links Austria's Vienna–Budapest Railjet corridor via Kelenföld–Ferencváros (Déli Körvasút) south to the Serbian border at Kelebia."
     url: https://delikorvasut.hu/
   - country: serbia
@@ -295,6 +295,10 @@ people:
       ETCS rollout on Athens&ndash;Thessaloniki, and led Greece's May 2025
       talks with Serbia on Budapest&ndash;Skopje&ndash;Piraeus rail links.</p>
 news:
+  - title: "Hungary begins a week of timetable trials without passengers on the Budapest–Belgrade line"
+    url: https://transitzona.hu/2026/12/16/egyhetes-menetrend-szerinti-probauzem-indult-a-budapest-belgrad-vasutvonalon-mar-szerb-motorvonat-is-reszt-vesz-a-teszten/
+    source: Transitzóna
+    date: 2026-12-16
   - title: "Budapest–Belgrade International Passenger Launch Postponed Past December 13, 2026 Timetable Over Hungarian ETCS Software Bugs"
     url: https://www.therailagenda.com/p/budapestbelgrade-trains-miss-december
     source: The Rail Agenda / Vreme

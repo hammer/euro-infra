@@ -6,11 +6,13 @@ type: station
 status: under-construction
 location: Tallinn (Ülemiste / Lasnamäe), Estonia
 contractor: AS Merko Ehitus Eesti & KMG Infra (building); Atemo (south areas); Leonhard Weiss (Kantsi tunnel)
-date: 2026-08-31
+date: 2026-12-14
 target_window: "2027–2028"
 flagship: true
 rank: 1
 sources:
+  - label: "RB Rail AS — Ülemiste tram stop and tunnel opening"
+    url: https://www.railbaltica.org/news/new-tram-stop-and-pedestrian-and-cycling-tunnel-open-in-ulemiste/
   - label: Rail Baltic Estonia — Southern Side of Ülemiste Linda Terminal Contracted (Aug 2026)
     url: https://www.rbestonia.ee/en/ulemiste-linda-terminali-lounakulg-laheb-ehitusse/
   - label: Rail Baltica — Progress Today
@@ -40,6 +42,9 @@ milestones:
     status: completed
   - date: "2026-08"
     label: €21.87M south outdoor areas contract signed with Atemo — all major parts of Linda Terminal now under contract
+    status: completed
+  - date: "2026-12-14"
+    label: "Ülemiste tram stop opens alongside the pedestrian and cycle tunnel between T1 and Ülemiste City while terminal construction continues"
     status: completed
   - date: "2027–2028"
     label: Main bridge-terminal superstructure, Suur-Sõjamäe street tunnel, platforms, and public squares built

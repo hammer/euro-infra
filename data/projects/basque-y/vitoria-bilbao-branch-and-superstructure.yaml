@@ -5,11 +5,15 @@ type: mainline
 status: under-construction
 location: Álava, Bizkaia & Gipuzkoa (Vitoria–Bilbao & Bergara–Astigarraga), Spain
 contractor: Adif Alta Velocidad (Vitoria–Bilbao platforms & full-network track/OLE/ERTMS) & ETS (Gipuzkoa platforms)
-date: 2026-05-11
+date: 2026-12-11
 target_window: "2026–2032"
 flagship: true
 rank: 2
 sources:
+  - label: "Diario del Puerto — Basque Y track design and logistics"
+    url: https://www.ace-cargadores.com/2026/12/11/adif-impulsa-la-fase-de-superestructura-de-la-y-vasca/
+  - label: "Adif Alta Velocidad — Martutene assembly base contract"
+    url: https://www.adifaltavelocidad.es/o/pdf/prensa-av?pdf=a20a74ac-fb79-b4c3-2f85-f8120491207c#page=1
   - label: EIB — €430M Loan for Basque Y High-Speed Rail Construction
     url: https://www.eib.org/en/press/all/2024-301-eib-and-adif-av-agree-eur430-million-loan-for-the-construction-of-the-y-vasca-high-speed-rail-line-in-spain
   - label: Euskal Trenbide Sarea (ETS) — Basque Rail Infrastructure Portal
@@ -26,7 +30,7 @@ specs:
     - label: Gipuzkoa Platform Status
       value: "Vast majority of ETS Bergara–Astigarraga civil platforms completed & handed over to Adif AV"
     - label: Superstructure Phase (2025–2026)
-      value: "Track-laying blueprints, switch procurement & assembly bases tendered across Bilbao & Gipuzkoa arms"
+      value: "Martutene base awarded, Gipuzkoa track design and Álava/Bizkaia base design in progress"
 milestones:
   - date: "2006–2024"
     label: Civil platform construction completed across almost all Vitoria–Bilbao (Adif AV) and Gipuzkoa Bergara–Astigarraga (ETS) subsections
@@ -37,6 +41,9 @@ milestones:
   - date: "2025–2026"
     label: ETS wraps up auxiliary tunnel exits & Astigarraga works; Adif AV drafts track-laying projects, procures high-speed switches & tenders track assembly bases
     status: in-progress
+  - date: "2026-03-04"
+    label: "Adif AV announces the €18 million contract for the Martutene track assembly base and associated storage sites"
+    status: completed
   - date: "2027–2031"
     label: Full-corridor track installation (slab track inside long tunnels), 25 kV AC electrification, and ERTMS Level 2 signalling
     status: upcoming
@@ -57,10 +64,10 @@ description: >
   now completed and handed over, 2025&ndash;2026 marks the decisive pivot from
   heavy civils to <strong>rail superstructure</strong>: Adif AV (under
   President <a href="/people/luis-pedro-marco-de-la-pena">Luis Pedro Marco de
-  la Peña</a>) is advancing track-laying engineering blueprints for both the
-  Bilbao and Gipuzkoa branches, procuring high-speed turnouts, and establishing
-  track-assembly logistics bases ahead of 25 kV AC electrification and ERTMS
-  Level 2 installation.</p>
+  la Peña</a>) is designing the track installation for Gipuzkoa and preparing
+  plans for the assembly base serving Álava and Bizkaia. The separate €18 million
+  contract at Martutene includes ballast storage at Ezkio-Itsaso and 35 sleeper
+  storage points between Bergara and Astigarraga.</p>
 tags:
   - flagship
   - mainline

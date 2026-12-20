@@ -42,7 +42,7 @@ journey_times:
     before: "~1h 40m (2-track bottlenecks)"
     after: "~1h 10m (full buildout)"
     savings: "−30 min"
-    note: "4.3 km 250 km/h Rastatt Tunnel opens Dec 13, 2026 as key milestone toward full 4-track Swiss/Gotthard corridor separation."
+    note: "4.3 km 250 km/h Rastatt Tunnel opened Dec 13, 2026 as key milestone toward full 4-track Swiss/Gotthard corridor separation."
   - route: Munich – Innsbruck / Brenner (via Brenner North Approach)
     before: "~1h 45m (mixed Inntal tracks)"
     after: "~1h 05m – 1h 10m"
@@ -108,7 +108,7 @@ description: >
   <a href="/projects/germany-rail-svik/stuttgart-21">Stuttgart 21</a> (~€14.5B,
   revised to Dec 2031), the
   <a href="/projects/germany-rail-svik/rhine-valley-karlsruhe-basel">Karlsruhe&ndash;Basel
-  Rhine Valley Railway</a> (~€14.2B, with the 4.3 km Rastatt Tunnel opening
+  Rhine Valley Railway</a> (~€14.2B, with the 4.3 km Rastatt Tunnel in service since
   December 13, 2026), and
   <a href="/projects/germany-rail-svik/munich-second-sbahn-trunk-line">Munich's
   2nd S-Bahn Trunk Line</a> (~€10.9B, 2035&ndash;2037), to critical European
@@ -200,10 +200,18 @@ people:
       (Hamburg&ndash;Berlin, Lehrte&ndash;Berlin, and 13 LV InfraGO corridors),
       Digital Rail Germany, and major federal rail expansion megaprojects.</p>
 news:
-  - title: "4.3 km Rastatt Tunnel on Karlsruhe–Basel Rhine Valley Corridor Celebrates Inauguration Ahead of December 13, 2026 Timetable Opening"
-    url: https://www.karlsruhe-basel.de/
-    source: DB InfraGO (Karlsruhe–Basel)
-    date: 2026-12-03
+  - title: "Long-distance trains start using the Rastatt Tunnel at the December timetable change"
+    url: https://www.deutschebahn.com/de/presse/Newsblog-12829716
+    source: Deutsche Bahn
+    date: 2026-12-13
+  - title: "Transport Committee hears evidence on the proposed Frankfurt–Mannheim high-speed line"
+    url: https://www.bundestag.de/presse/hib/kurzmeldungen-1243566
+    source: Deutscher Bundestag
+    date: 2026-12-07
+  - title: "Deutsche Bahn inaugurates the Rastatt Tunnel ahead of the 13 December timetable change"
+    url: https://www1.deutschebahn.com/de/presse/pressestart_zentrales_uebersicht/Mit-250-km-h-unter-der-Erde-Ab-dem-13-Dezember-rollen-Zuege-durch-den-neuen-Tunnel-Rastatt-14108448
+    source: Deutsche Bahn
+    date: 2026-12-04
   - title: "Federal Transport Minister Steffen Bilger Unveils €83B Leistungsvereinbarung InfraGO (2027–2031) From SVIK With Swiss-Style Performance KPIs"
     url: https://www.tagesspiegel.de/politik/83-milliarden-euro-bis-2031-so-will-verkehrsminister-bilger-die-bahn-sanieren-16299569.html
     source: Der Tagesspiegel

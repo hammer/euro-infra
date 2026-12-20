@@ -10,7 +10,7 @@ sponsor: French State & Île-de-France Region (Île-de-France Mobilités)
 operator: Société des grands projets (SGP) · RATP / Keolis / Transdev (Line Operators)
 announced: "2010"
 construction_start: "2015"
-target_opening: "2026–2031 (Line 18 Dec 2026/2027 · Line 15S Autumn 2027 · Lines 16 & 17 2028–2030 · Line 15E/W ~2031)"
+target_opening: "2027–2031 (Line 18 early 2027, unconfirmed · Line 15S Autumn 2027 · Lines 16 & 17 2028–2030 · Line 15E/W ~2031)"
 length_km: 200
 budget:
   amount: "€36.1B–€36.8B+"
@@ -28,7 +28,7 @@ journey_times:
     before: "~40–50 min (bus / RER transfer)"
     after: "15 min (direct automated metro)"
     savings: "−30 min"
-    note: "Saclay–Massy opens late 2026 / early 2027, reaching Orly Airport in Autumn 2027."
+    note: "Saclay–Massy is expected in early 2027, with the Orly extension targeted for autumn 2027."
   - route: Saint-Denis Pleyel – Noisy-Champs (Line 16)
     before: "~55–65 min (via Châtelet)"
     after: "26 min"
@@ -63,11 +63,11 @@ description: >
   stations</strong> encircling Paris — transforming a historically radial rail
   network into a true metropolitan ring.</p>
 
-  <p>After Line 14's Olympic extensions opened in 2024, the core wave of four
-  brand-new automated lines delivers across <strong>2026&ndash;2031</strong>:
+  <p>Following Line 14's Olympic extensions in 2024, four new automated
+  lines are expected to open in stages from <strong>2027 to 2031</strong>.
   <a href="/projects/grand-paris-express/gpe-line-18-saclay-orly">Line 18</a>
-  opens first between Massy-Palaiseau and Christ de Saclay (late 2026 / early
-  2027) before reaching Orly Airport in Autumn 2027;
+  is expected to open first between Massy-Palaiseau and Christ de Saclay in
+  early 2027. The extension to Orly Airport is planned for autumn 2027.
   <a href="/projects/grand-paris-express/gpe-line-15-south-orbital">Line 15
   South</a> (33 km, 16 stations) launches in <strong>Autumn 2027</strong>;
   <a href="/projects/grand-paris-express/gpe-line-16-northeast">Line 16</a> and
@@ -109,6 +109,10 @@ people:
       renewed by French government decree in March 2026 alongside board members
       Bernard Cathelain and Frédéric Brédillot.</p>
 news:
+  - title: "Île-de-France Mobilités chair warns that a December opening of Line 18 is unlikely"
+    url: https://www.leparisien.fr/info-paris-ile-de-france-oise/transports/grand-paris-express-la-mise-en-service-de-la-ligne-18-en-decembre-tres-compromise-annonce-valerie-pecresse-23-11-2026-MYKH67BHEZHA7GYE3ZNGKNIZYQ.php
+    source: Le Parisien
+    date: 2026-11-23
   - title: "SGP Secures €3 Billion European Investment Bank Loan Supporting Grand Paris Express Line 15 West"
     url: https://www.grandparisexpress.fr/
     source: Société des grands projets

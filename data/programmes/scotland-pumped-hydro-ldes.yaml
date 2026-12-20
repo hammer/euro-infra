@@ -11,40 +11,42 @@ announced: 2024-10
 construction_start: 2027-06
 target_opening: 2031–2035
 capacity_mw: 3900
-storage_mwh: 75000
-capacity_label: 3.9 GW / ~75+ GWh Pumped Hydro
+storage_mwh: 87800
+capacity_label: 3.9 GW / ~87.8 GWh (Ofgem portfolio)
 budget:
   amount: £6B+ (combined; Coire Glas £2B+, Earba £2.5B+, Loch Kemp £1B+)
   currency: GBP
   price_base: Nominal civil & hydro-mechanical capex estimates
   date: 2026-12
-  note: In December 2026, Ofgem and DESNZ issued Final Determinations under LDES Cap & Floor Window 1
-    approving all three Scottish pumped hydro flagships (3.9 GW total), unlocking Britain's first new
-    pumped hydro construction in 40 years.
+  note: The combined construction estimate covers all three projects. Ofgem’s December 2026
+    decision provides conditional revenue support for 3.9 GW. Investment decisions are pending.
 map:
   lon: -5.15
   lat: 56.92
   short_name: Scotland Pumped Hydro
-  subtitle: 3.9 GW / 75+ GWh Ofgem LDES
+  subtitle: 3.9 GW / ~87.8 GWh Ofgem LDES
   accent: '#0f766e'
   label_side: left
   illustration: pumped-hydro
   corridors: []
-description: <p>In <strong>December 2026</strong>, Ofgem and DESNZ announced the <strong>Final Determinations
-  for Window 1 of the Long-Duration Electricity Storage (LDES) Cap &amp; Floor scheme</strong>, clearing
-  Britain's first new pumped hydro plants since Dinorwig opened in 1984. Three Highland megaprojects dominate
-  the 3.9 GW pumped hydro allocation:</p><ul><li><strong>Earba Storage Project (Gilkes Energy):</strong>
-  1,800 MW / up to 40 GWh in the Grampian Mountains.</li><li><strong>Coire Glas (SSE Renewables):</strong>
-  1,440 MW / 30&ndash;32 GWh above Loch Lochy in the Great Glen.</li><li><strong>Loch Kemp Storage (Statera
-  Energy):</strong> 660 MW on the shores of Loch Ness.</li></ul><p>Providing 15&ndash;24+ hours of bulk
-  wind shifting, synchronous inertia, and black-start resilience, these caverns and dams represent the
-  heavy-civil backbone of Britain's 2030s clean grid.</p>
+description: >
+  <p>On <strong>4 December 2026</strong>, Ofgem selected three Scottish pumped hydro projects
+  for the first round of its long-duration storage cap and floor scheme. The projects still
+  need final investment decisions. Earba’s investor Foresight expects a decision in mid-2028.</p>
+
+  <p>Ofgem lists <strong>Earba</strong> at 1,800 MW for 15 hours, <strong>Coire Glas</strong>
+  at 1,440 MW for 32 hours and <strong>Loch Kemp</strong> at 660 MW for 22.3 hours.
+  Multiplying each power rating by its assessed duration gives about <strong>87.8 GWh</strong>
+  across the portfolio. Developers may design for longer storage, including up to 40 GWh at Earba.</p>
 news:
-- title: Ofgem & DESNZ Approve Earba, Coire Glas & Loch Kemp (3.9 GW Pumped Hydro) in LDES Cap & Floor
-    Final Determinations
-  url: https://www.coireglas.com/
-  source: Ofgem / SSE / Gilkes / Statera
-  date: '2026-12-01'
+- title: "Earba targets a final investment decision in mid-2028 following Ofgem selection"
+  url: https://www.foresight.group/news-insights/news/2026/foresight-welcomes-government-backing-of-earba-the-uk-s-largest-consented-pumped-storage-hydro-project/
+  source: Foresight Group
+  date: 2026-12-09
+- title: "Ofgem selects Earba, Coire Glas and Loch Kemp for 3.9 GW of pumped storage support"
+  url: https://consult.ofgem.gov.uk/energy-generation/ldes-window-1-minded-to-decision/results/window1ldesfinaldecision.pdf#page=1
+  source: Ofgem
+  date: 2026-12-04
 tags:
 - energy
 - pumped-hydro

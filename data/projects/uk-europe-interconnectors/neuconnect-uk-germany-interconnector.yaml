@@ -8,11 +8,13 @@ type: interconnector
 status: under-construction
 location: Isle of Grain (Kent, UK) to Wilhelmshaven (Lower Saxony, Germany)
 contractor: Prysmian (725 km 525 kV HVDC cables) & Siemens Energy (converter stations)
-date: '2026-06-01'
+date: 2026-12-15
 target_window: '2028'
 flagship: true
 rank: 1
 sources:
+- label: "NeuConnect — Draft access rules and charging methodology"
+  url: https://neuconnect-interconnector.com/consultation-on-draft-access-rules/
 - label: NeuConnect Official Project Website
   url: https://neuconnect-interconnector.com/
 - label: NeuConnect Overview (Wikipedia)
@@ -33,6 +35,12 @@ milestones:
 - date: 2023–2026
   label: Converter stations under construction in Kent & Wilhelmshaven; subsea cable lay underway
   status: in-progress
+- date: "2026-12-15"
+  label: "Consultation opens on the proposed access rules and charges for the interconnector"
+  status: completed
+- date: "2027-01-22"
+  label: "Scheduled close of the market consultation ahead of regulatory submissions"
+  status: upcoming
 - date: '2028'
   label: Commercial operation (1.4 GW bidirectional flow)
   status: upcoming

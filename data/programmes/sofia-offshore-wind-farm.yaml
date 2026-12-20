@@ -5,7 +5,7 @@ wikipedia: https://en.wikipedia.org/wiki/Sofia_Offshore_Wind_Farm
 country: uk
 region: uk-ireland
 sector: energy
-status: under-construction
+status: partial-operation
 sponsor: UK DESNZ (CfD AR3)
 operator: RWE Renewables
 announced: 2010-01
@@ -42,9 +42,13 @@ description: <p><strong>Sofia Offshore Wind Farm</strong> (100% owned by RWE) si
   km from the UK coast</strong> &mdash; one of the farthest-from-shore offshore wind farms in the world.
   Featuring <strong>100 × Siemens Gamesa SG 14-222 DD (14 MW)</strong> turbines (half fitted with recyclable
   blades) and a <strong>220 km ±320 kV HVDC export system</strong> landing at Redcar and connecting into
-  Lackenby substation on Teesside, Sofia is in its advanced offshore installation and commissioning phase
-  targeting full operation in <strong>2026&ndash;2027</strong>.</p>
+  Lackenby substation on Teesside, Sofia began generating in stages. On 11 November 2026, RWE reported
+  that all 100 turbines were installed and 88 were generating.</p>
 news:
+- title: "RWE reports 88 of Sofia’s 100 turbines generating electricity"
+  url: https://www.rwe.com/-/media/RWE/documents/05-investor-relations/finanzkalendar-und-veroeffentlichungen/2026-Q3/RWE-Presentation-Q3-2026.pdf#page=7
+  source: RWE
+  date: 2026-11-11
 - title: Sofia Offshore Wind Farm Advances Offshore Turbine & HVDC Commissioning 195 km Off Teesside
   url: https://sofiawindfarm.com/
   source: RWE (Sofia Offshore Wind Farm)

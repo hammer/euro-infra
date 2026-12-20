@@ -8,11 +8,15 @@ type: tunnel
 status: under-construction
 location: Innsbruck (Tyrol, Austria) – Brenner Pass – Fortezza / Franzensfeste (South Tyrol, Italy)
 contractor: "BBT SE with Webuild, Implenia, STRABAG, PORR, Ghella & Swietelsky"
-date: 2026-10-15
+date: 2026-12-04
 target_window: "2033 (Civils complete) · 2034 (Commercial Opening)"
 flagship: true
 rank: 1
 sources:
+  - label: "BBT SE — Final mechanised breakthrough by Olga"
+    url: https://www.bbt-se.com/en/newsroom/detail/olga-am-ziel/
+  - label: "BBT SE — Completion of railway tube excavation"
+    url: https://www.bbt-se.com/en/newsroom/detail/alle-eisenbahntunnelroehren-vollstaendig-ausgebrochen-brenner-basistunnel-erreicht-wichtige-etappe-ein-fuehrungswechsel-fuer-die-finale-projektphase-wird-eingeleitet/
   - label: BBT SE — Brenner Base Tunnel Official Portal
     url: https://www.bbt-se.com/en/
   - label: Wikipedia — Brenner Base Tunnel
@@ -36,8 +40,14 @@ milestones:
   - date: "2026-10"
     label: BBT SE revises cost to €11.7B and opening to 2034 to cover modernised rail-systems & exploratory-to-service-tunnel upgrades
     status: completed
+  - date: "2026-11-24"
+    label: "Olga completes the last mechanised drive in the eastern railway tube on the Pfons–Brenner lot"
+    status: completed
+  - date: "2026-12-04"
+    label: "BBT SE confirms completion of excavation across approximately 117 km of railway tubes"
+    status: completed
   - date: "2026–2033"
-    label: Final main-tube breakthroughs, concrete lining, slab track, 25 kV / 15 kV power systems, and ETCS Level 2 installation
+    label: Remaining ancillary excavation, concrete lining, slab track, 25 kV / 15 kV power systems, and ETCS Level 2 installation
     status: in-progress
   - date: "2034"
     label: Target dynamic testing and commercial entry into service between Innsbruck and Fortezza
@@ -52,6 +62,11 @@ description: >
   and revised commercial opening from 2032 to <strong>2034</strong> (civils
   finishing 2033) to incorporate modernised safety/rail systems and full
   conversion of the exploratory bore into a permanent service tunnel.</p>
+
+  <p>BBT SE confirmed on <strong>4 December 2026</strong> that crews had
+  excavated all 117 km of railway tubes. Olga, the last tunnel boring
+  machine, broke through on 24 November. Crews are completing the remaining
+  excavation and installing the concrete lining ahead of railway fit-out.</p>
 tags:
   - flagship
   - tunnel

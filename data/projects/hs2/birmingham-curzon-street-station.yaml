@@ -5,11 +5,13 @@ type: station
 status: under-construction
 location: Central Birmingham (Eastside)
 contractor: Mace Dragados JV (with Keltbray piling)
-date: 2026-06-25
+date: 2026-12-16
 target_window: "2027–2030"
 flagship: true
 rank: 2
 sources:
+  - label: "DfT — HS2 report to Parliament, December 2026"
+    url: https://www.gov.uk/government/speeches/hs2-6-monthly-report-to-parliament-december-2026
   - label: HS2 Birmingham Curzon Street Station
     url: https://www.hs2.org.uk/stations/birmingham-curzon-street/
   - label: Wikipedia — Birmingham Curzon Street Station
@@ -35,6 +37,9 @@ milestones:
     status: completed
   - date: "2026-06"
     label: Transition to superstructure; lifting of 58-tonne precast U-beams and L-beams begins
+    status: completed
+  - date: "2026-12-16"
+    label: "DfT confirms that HS2 has given the West Midlands Combined Authority site access for section 3 of the Birmingham Eastside Metro extension"
     status: completed
   - date: "2027–2030"
     label: Main concourse construction, elevated viaduct deck completion, and arched timber-and-steel roof superstructure

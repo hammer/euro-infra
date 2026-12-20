@@ -6,11 +6,13 @@ type: mainline
 status: planned
 location: Frankfurt Stadion/Zeppelinheim – Darmstadt Bypass – Lorsch – Mannheim-Waldhof (Hesse & Baden-Württemberg), Germany
 contractor: "DB InfraGO AG (parliamentary approval phase; construction tenders pending)"
-date: 2026-12-02
+date: 2026-12-07
 target_window: "2030s"
 flagship: true
 rank: 9
 sources:
+  - label: "Bundestag — Transport Committee hearing on Frankfurt–Mannheim"
+    url: https://www.bundestag.de/presse/hib/kurzmeldungen-1243566
   - label: DB InfraGO — Neubaustrecke Frankfurt–Mannheim (Bundestag Milestone, 2026)
     url: https://www.frankfurt-mannheim.de/neuigkeiten-reader/naechster-schritt-fuer-die-neubaustrecke-im-deutschen-bundestag.html
   - label: Deutscher Bundestag — Transport Committee Hearings on Frankfurt–Mannheim NBS (Dec 2026)
@@ -34,9 +36,9 @@ milestones:
   - date: "2026-07"
     label: Federal Transport Ministry (BMDV) submits preliminary planning report and updated €6.61B (2022 prices) costings to German Bundestag
     status: completed
-  - date: "2026-12"
-    label: Bundestag Transport Committee holds public expert hearings on routing, tunnel noise protection, and parliamentary funding authorisation
-    status: in-progress
+  - date: "2026-12-07"
+    label: Bundestag Transport Committee hears expert evidence on the preferred route and capacity on the existing lines
+    status: completed
   - date: "2027–2029"
     label: Formal Bundestag decision, Planfeststellung (plan-approval) filings, and construction procurement
     status: upcoming

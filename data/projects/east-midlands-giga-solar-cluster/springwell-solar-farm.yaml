@@ -6,24 +6,40 @@ type: solar
 status: planned
 location: Between Lincoln & Sleaford (Lincolnshire), UK
 contractor: EDF Power Solutions & Luminous Energy
-date: '2026-11-18'
+date: 2026-12-04
 target_window: 2027–2029
 flagship: true
 rank: 2
 sources:
+- label: "UK government — Springwell battery power and duration"
+  url: https://www.gov.uk/government/news/britain-backs-super-batteries-and-first-pumped-hydro-in-40-years
+- label: "EDF power solutions — Springwell solar and storage development consent"
+  url: https://www.edf-powersolutions.uk/news-and-views/major-milestone-as-government-grants-development-consent-order-for-springwell-solar-farm/
 - label: Springwell Solar Farm Official Site
   url: https://www.springwellsolarfarm.co.uk/
 specs:
   capacity_mw: 800
+  storage_mwh: 4440
+  key_metrics:
+  - label: Co-located battery
+    value: 400 MW for 11.1 hours in Ofgem’s December 2026 assessment
 milestones:
+- date: 2026-04-08
+  label: Government grants development consent for the solar and battery project
+  status: completed
 - date: 2026-11
-  label: Development Consent Order (DCO) granted / key post-consent milestone
+  label: High Court refuses permission for a judicial review of the consent
+  status: completed
+- date: "2026-12-04"
+  label: "Ofgem selects the 400 MW Springwell battery for its first long-duration storage cap and floor scheme"
   status: completed
 - date: 2027–2029
   label: Construction mobilization, 400 kV substation tie-in & commissioning
   status: upcoming
 description: '<p><strong>Springwell Solar Farm (800 MW — EDF / Luminous)</strong>: Granted DCO on 8 April
-  2026 (High Court judicial review permission refused Nov 2026); connects into new Navenby 400 kV substation.</p>'
+  2026 (High Court judicial review permission refused Nov 2026); connects into
+  the new Navenby 400 kV substation. The 400 MW battery was selected for long-duration storage
+  support in December 2026.</p>'
 tags:
 - solar
 - nsip

@@ -6,11 +6,15 @@ type: hyperscale-dc
 status: operational
 location: Saint-Ghislain & Farciennes (Wallonia), Belgium
 contractor: Google LLC
-date: '2026-06-15'
-target_window: Operational & Expanding (€5B 2-year Belgian expansion through 2027–2028)
+date: 2026-12-03
+target_window: Saint-Ghislain operational · Aiseau-Presles works paused
 flagship: true
 rank: 1
 sources:
+  - label: "Télésambre — Walloon minister explains the Aiseau-Presles order"
+    url: https://www.telesambre.be/info/societe/chantier-google-la-wallonie-ce-nest-pas-le-far-west-rappelle-le-ministre-desquesnes/84436
+  - label: "Télésambre / Belga — Stop-work order at Aiseau-Presles"
+    url: https://www.telesambre.be/info/chantier-google-la-wallonie-impose-larret-du-chantier-du-data-center-aiseau-presles/84288
   - label: Google Data Centers — Belgium & Global Locations
     url: https://datacenters.google/
   - label: Google Cloud — European Regions
@@ -30,9 +34,14 @@ milestones:
   - date: '2026-06'
     label: €5B two-year Belgian AI & cloud expansion advancing across Wallonia
     status: in-progress
+  - date: "2026-11-26"
+    label: "Walloon authorities order a halt to construction at Aiseau-Presles after a dispute over the scope of the permit"
+    status: deferred
 description: >-
   <p><strong>Google's Saint-Ghislain campus</strong> in Wallonia is Google's pioneering European data centre complex, operating past <strong>280–365 MW</strong> of renewable-backed grid capacity and undergoing an additional <strong>€5 billion two-year expansion</strong> extending to a new Wallonia site in <strong>Farciennes</strong>.</p>
-  <p>Backed by offshore wind and solar PPAs across Belgium, the expansion anchors Google's Western European AI and Vertex AI cloud footprint while navigating tighter regional environmental and air-cooling permitting reviews.</p>
+  <p>In November 2026 Wallonia halted construction at Aiseau-Presles, part of the Farciennes expansion.
+  The regional planning minister said the works exceeded the original permit after a proposed change
+  to water cooling was refused. The existing Saint-Ghislain campus remains operational.</p>
 tags:
   - flagship
   - hyperscale-dc

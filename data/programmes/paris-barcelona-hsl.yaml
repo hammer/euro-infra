@@ -66,7 +66,7 @@ funding:
     amount: "€6.12B (Jan 2020 prices: €2.04B Ph. 1 + €4.08B Ph. 2)"
     share: "40% State · 40% Local (SLNMP) · 20% EU"
     period: "2023–2045"
-    note: "SLNMP unites 11 Occitanie local authorities (chaired by Carole Delga); adopted 2026 budget affirming €66.7M local studies through 2028."
+    note: "SLNMP unites 11 Occitanie local authorities (chaired by Carole Delga); its €66.7M local contribution for 2025–2028 includes €20.2M for 2027."
     url: https://www.ligne-montpellier-perpignan.com/le-cout-et-le-financement
   - source: LGV+ Paris–Lyon ERTMS Level 2 Co-Financing
     amount: "€820M (€700M SNCF Réseau + €120M EU CEF)"
@@ -121,7 +121,7 @@ contractors:
   - name: LNMP Phase 1 Design-Build Consortia (Competitive Dialogue)
     role: Montpellier–Béziers 52.3 km Mixed High-Speed Line (Conception-Réalisation)
     country: france
-    section: 52.3 km new line + 7 km classic tie-ins (up to 4 consortia shortlisted; award ahead of 2029 civils)
+    section: 52.3 km new line + 7 km classic tie-ins (3 consortia shortlisted; award ahead of 2029 civils)
     contract_value: "€1.634B (excl. tax)"
     url: https://www.montpellierimmo9.com/actualites/transports/lgv-montpellier-perpignan-marche-sncf-reseau-montpellier-beziers
   - name: SNCF Réseau / Hitachi Rail / SYSTRA (LGV+ ERTMS)
@@ -176,6 +176,10 @@ people:
       Mediterranean Corridor advocacy, securing European Commission backing and
       coordinating local authority co-financing across the LNMP route.</p>
 news:
+  - title: "Local authorities commit €20.2 million to Montpellier–Béziers for 2027 as talks continue with three bidders"
+    url: https://www.laregion.fr/Ligne-Nouvelle-Montpellier-Perpignan-arbitrages-du-budget-pour-2027-et-renforcement
+    source: Région Occitanie
+    date: 2026-12-16
   - title: "LNMP Steering Committee (COPIL) Confirms Phase 2 Béziers–Perpignan Roadmap & Validates Two New TGV Stations (Béziers & Narbonne)"
     url: https://infoccitanie.fr/beziers-emplacement-cout-calendrier-ce-que-l-on-sait-sur-la-future-gare-lnmp/
     source: Info Occitanie / LNMP COPIL

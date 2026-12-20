@@ -1,4 +1,4 @@
-name: Berwick Bank Offshore Wind Farm (4.1 GW — Phase B 1.38 GW AR7)
+name: Berwick Bank Offshore Wind Farm (up to 4.3 GW — Phase B 1.38 GW AR7)
 slug: berwick-bank-offshore-wind
 programme: berwick-bank-firth-of-forth-wind
 country: uk
@@ -6,20 +6,22 @@ type: offshore-wind
 status: planned
 location: Outer Firth of Forth (~38 km off East Lothian coast), Scotland, UK
 contractor: SSE Renewables
-date: '2026-01-14'
+date: 2026-12-14
 target_window: Early 2030s
 flagship: true
 rank: 1
 sources:
+- label: "SSE — Conditional vessel reservation and Berwick Bank B timetable"
+  url: https://www.sse.com/news-and-views/2026/12/sse-signs-vessel-reservation-agreement-with-cadeler-for-berwick-bank-b/
 - label: Berwick Bank Official Website (SSE Renewables)
   url: https://www.berwickbank.com/
 specs:
-  capacity_mw: 4100
+  capacity_mw: 4300
   key_metrics:
   - label: AR7 Award
     value: Berwick Bank Phase B won 1,380 MW CfD (Jan 2026) at £89.49/MWh (2024 prices)
   - label: Scale
-    value: Up to 4.1 GW total consented capacity (~6 million UK homes equivalent)
+    value: Up to 4.3 GW across all phases in SSE’s December 2026 projection
 milestones:
 - date: '2025'
   label: Scottish Government planning consent approved for 4.1 GW array
@@ -27,12 +29,21 @@ milestones:
 - date: '2026-01-14'
   label: Berwick Bank Phase B (1.38 GW) awarded CfD in AR7 auction
   status: completed
-- date: 2027–2033
-  label: FID, offshore construction and phased commissioning into Torness/Blyth grid hubs
+- date: "2026-12-14"
+  label: "SSE announces a conditional reservation for a Cadeler P-class vessel to install Phase B turbines"
+  status: completed
+- date: '2027'
+  label: SSE expects a final investment decision for Phase B in the second half of 2027
   status: upcoming
-description: <p><strong>Berwick Bank</strong> (SSE Renewables) is Scotland's flagship 4.1 GW offshore
-  wind megaproject in the outer Firth of Forth. Securing 1.38 GW for Phase B in the January 2026 AR7 auction
-  anchors its early-2030s delivery alongside Eastern Green Link 1 and 4.</p>
+- date: '2028'
+  label: Offshore preparation could begin, subject to investment approval
+  status: upcoming
+- date: '2030'
+  label: Turbine installation expected from the first half of 2030, subject to the final contract
+  status: upcoming
+description: <p>SSE projects up to 4.3 GW across <strong>Berwick Bank</strong> in the outer Firth of Forth,
+  up from the earlier 4.1 GW design. Phase B secured a 1.38 GW contract for difference in January
+  2026. Its vessel reservation with Cadeler depends on a final investment decision and contract award.</p>
 tags:
 - flagship
 - offshore-wind

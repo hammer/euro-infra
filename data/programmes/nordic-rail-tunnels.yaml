@@ -7,7 +7,7 @@ countries:
   - norway
 region: nordics
 sector: transit
-status: under-construction
+status: partial-operation
 sponsor: Trafikverket (Sweden), Region Stockholm, Oslo Municipality & Akershus County Council (Norway)
 operator: Västtrafik · SL (Stockholm) · Ruter / Sporveien (Oslo)
 announced: "2012"
@@ -24,7 +24,7 @@ country_segments:
   - country: sweden
     length_km: 38
     implementer: Trafikverket (Västlänken) & Region Stockholm (Nya Tunnelbanan)
-    status: "Västlänken Centralen underground platforms open Dec 13, 2026 (full tunnel 2030); Stockholm Barkarby 2028 & Arenastaden 2029"
+    status: "Västlänken Centralen underground tracks opened Dec 13, 2026 (full tunnel 2030); Stockholm Barkarby 2028 & Arenastaden 2029"
     target_opening: "Dec 2026 – 2030 (Core) · 2032–2037 (Nacka / Yellow Line)"
     note: "Converts Gothenburg from a dead-end terminus into a through-running regional rail hub while adding 30 km / 18 stations to Stockholm Metro."
     url: https://nyatunnelbanan.se/en/
@@ -40,7 +40,7 @@ journey_times:
     before: "Terminus reversal at Gothenburg C"
     after: "Direct through-running (Centralen–Haga–Korsvägen)"
     savings: "−10 to 15 min (+2x station capacity)"
-    note: "Centralen underground platforms 21–24 open December 13, 2026; full 8 km through-tunnel opens 2030."
+    note: "Centralen underground tracks 21–24 opened December 13, 2026; full 8 km through-tunnel opens 2030."
   - route: Majorstuen – Fornebu (Oslo Fornebubanen)
     before: "~25–35 min (congested E18 bus)"
     after: "12 min (automated-ready underground metro)"
@@ -78,9 +78,10 @@ description: >
 
   <p>In Gothenburg, Trafikverket's 8 km
   <a href="/projects/nordic-rail-tunnels/vastlanken-gothenburg-west-link">Västlänken
-  (West Link)</a> hits a landmark opening on <strong>December 13, 2026</strong>
-  as four underground platforms open beneath Gothenburg Central Station ahead
-  of full through-running to Haga and Korsvägen in <strong>2030</strong>. In
+  (West Link)</a> opened its first section on <strong>13 December 2026</strong>.
+  Trains serving Alingsås and Älvängen now use the four underground tracks at
+  Gothenburg Central. Through services via Haga and Korsvägen are still
+  targeted for <strong>2030</strong>. In
   Stockholm, <a href="/projects/nordic-rail-tunnels/stockholm-nya-tunnelbanan-barkarby-arenastaden">Nya
   Tunnelbanan</a> opens the Blue Line to Barkarby (end-2028) and Green Line to
   Arenastaden (end-2029), followed by
@@ -104,10 +105,10 @@ contractors:
     section: Gothenburg Centralen/Korsvägen/Haga, Stockholm bedrock metro stations & Oslo Fornebubanen (K5B awarded to HENT late 2026)
     url: https://nyatunnelbanan.se/en/
 news:
-  - title: "Gothenburg West Link (Västlänken) Opens First Underground Platforms (Tracks 21–24) at Centralen on December 13, 2026"
-    url: https://www.trafikverket.se/vara-projekt/projekt-i-vastra-gotalands-lan/vastlanken/
-    source: Trafikverket / Västtrafik
-    date: 2026-12-01
+  - title: "Gothenburg Central starts regional and commuter services on the first section of Västlänken"
+    url: https://www.trafikverket.se/om-oss/nyheter/lansnyheter/vastra-gotaland/2026/nu-rullar-tagen-genom-forsta-delen-av-vastlanken/
+    source: Trafikverket
+    date: 2026-12-14
   - title: "Oslo Fornebubanen Awards Major K5B Fornebu Station Construction Contract to HENT Ahead of 2029–2030 Opening"
     url: https://www.oslo.kommune.no/slik-bygger-vi-oslo/fornebubanen/
     source: Oslo Kommune (Fornebubanen)

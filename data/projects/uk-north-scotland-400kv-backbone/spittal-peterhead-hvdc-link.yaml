@@ -3,14 +3,20 @@ slug: spittal-peterhead-hvdc-link
 programme: uk-north-scotland-400kv-backbone
 country: uk
 type: hvdc-link
-status: planned
+status: under-construction
 location: Spittal (Caithness) to Peterhead (Aberdeenshire), Scotland, United Kingdom
-contractor: SSEN Transmission (NKT / Hitachi Energy supply chain)
-date: '2026-05-15'
+contractor: SSEN Transmission (NKT / Hitachi Energy supply chain, Murphy at Banniskirk)
+date: 2026-12-18
 target_window: '2030'
 flagship: true
 rank: 1
 sources:
+- label: "SSEN Transmission — Rattray Head cable landfall drilling"
+  url: https://www.ssen-transmission.co.uk/news/news--views/2026/7/ssen-transmission-begins-landmark-drilling-works-at-rattray-head-for-spittal-to-peterhead-project/
+- label: "SSEN Transmission — Spittal converter foundations at Netherton"
+  url: https://www.ssen-transmission.co.uk/news/news--views/2026/construction-progresses-at-pace-at-netherton-hub-as-steel-structures-take-shape/
+- label: "SSEN Transmission — Banniskirk earthworks contract"
+  url: https://www.ssen-transmission.co.uk/news/news--views/2026/12/ssen-transmission-awards-contracts-worth-over-90-million-to-murphy-for-major-electricity-infrastructure-projects/
 - label: SSEN Transmission — Spittal to Peterhead Subsea Cable Link
   url: https://www.ssen-transmission.co.uk/projects/project-map/spittal--peterhead-subsea-cable-link/
 - label: Ofgem ASTI ECF Press Release
@@ -27,12 +33,23 @@ milestones:
 - date: 2026-05
   label: Ofgem Early Construction Funding approved for subsea cable & converter procurement
   status: completed
+- date: 2026-07
+  label: Horizontal directional drilling begins at Rattray Head for the 1.7 km cable landfall
+  status: completed
+- date: "2026-12-18"
+  label: "SSEN reports piling complete and foundations in progress for the Spittal–Peterhead converter at Netherton"
+  status: completed
+- date: "2026-12-18"
+  label: "Murphy wins the first major Banniskirk contract, including earthworks for the converter platform"
+  status: completed
 - date: 2027–2030
-  label: Converter station buildout at Banniskirk/Spittal & Peterhead and Moray Firth lay
+  label: Completion of the Banniskirk and Netherton converter stations and cable installation across the Moray Firth
   status: upcoming
 description: <p>The <strong>Spittal to Peterhead 2 GW HVDC Link</strong> bypasses onshore Highland pinch
   points via a ~164 km subsea Moray Firth crossing, transferring Caithness, Pentland, and northern ScotWind
-  generation directly into Peterhead's national HVDC hub.</p>
+  generation directly into Peterhead's national HVDC hub. By December 2026, crews had finished
+  piling at the Netherton converter site and started the foundations. At the Caithness end, Murphy
+  will prepare the converter platform at Banniskirk, subject to approvals.</p>
 tags:
 - flagship
 - hvdc

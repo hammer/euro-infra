@@ -6,11 +6,15 @@ type: mainline
 status: under-construction
 location: Harju, Rapla & Pärnu Counties, Estonia
 contractor: OnEST Track Alliance (GRK, Merko, NGE, Sweco, TSO) & Bouygues–Budimex–KMG Alliance
-date: 2026-10-27
+date: 2026-12-17
 target_window: "2026–2034"
 flagship: true
 rank: 2
 sources:
+  - label: "RB Rail AS — Sustainability report for 2025"
+    url: https://www.railbaltica.org/news/rail-baltica-publishes-global-project-sustainability-report/
+  - label: "RB Rail AS — Estonian ballast supply framework"
+    url: https://www.railbaltica.org/news/rail-baltica-advances-consolidated-materials-procurement-with-new-ballast-supply-contract-in-estonia/
   - label: Rail Baltic Estonia — Tallinn to Pärnu by 2032 Phased Plan (Oct 2026)
     url: https://www.rbestonia.ee/en/rail-baltica-ehitus-jatkub-tallinnast-parnusse-peab-hiljemalt-2032-aastal-saama-rongiga-54-minutiga/
   - label: RB Rail AS — Estonia Signs Two International Mainline Alliance Contracts (May 2025)
@@ -36,11 +40,17 @@ milestones:
   - date: "2025-05"
     label: Two landmark international alliance contracts signed (€726M base, up to €932M with strategic materials)
     status: completed
+  - date: "2025"
+    label: "Seven wildlife crossings completed between Tallinn and Pärnu, as reported in December 2026"
+    status: completed
   - date: "2025–2026"
     label: One-year collaborative alliance development phase completed; heavy mainline rollout ramps up across >100 km
     status: completed
   - date: "2026-10"
     label: Rail Baltic Estonia confirms ~200 km under contract (~€1.9B obligations) and unveils phased 2030/2032/2034 schedule
+    status: completed
+  - date: "2026-12-15"
+    label: "Rail Baltic Estonia, RB Rail and Ballast Supply TÜ sign a supply contract covering about 1.1 million tonnes of ballast, with deliveries planned from mid-2027 to 2032"
     status: completed
   - date: "2027–2030"
     label: Substructure completion, ballast/track superstructure laying, and traction/CCS integration along Tallinn–Pärnu

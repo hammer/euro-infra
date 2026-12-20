@@ -6,11 +6,15 @@ type: offshore-wind
 status: under-construction
 location: Southern North Sea (~69 km off Suffolk coast; grid at Bramford), UK
 contractor: ScottishPower Renewables (Siemens Gamesa 14.7 MW turbines, Siemens Energy / Aker HVDC, Seaway7)
-date: '2026-03-01'
+date: 2026-12-15
 target_window: 2026–2028
 flagship: true
 rank: 1
 sources:
+- label: "ScottishPower — All 95 foundations installed"
+  url: https://www.scottishpower.com/w/major-offshore-engineering-milestone
+- label: "ScottishPower — First power from East Anglia Three"
+  url: https://www.scottishpower.com/w/scottishpower-renewables-and-masdar-s-east-anglia-three-offshore-windfarm-delivers-first-power-to-uk-grid
 - label: ScottishPower Renewables — East Anglia Three
   url: https://www.scottishpowerrenewables.com/pages/east_anglia_three.aspx
 specs:
@@ -22,15 +26,18 @@ specs:
   - label: Transmission
     value: 147 km subsea + 37 km onshore HVDC cable to Bramford substation
 milestones:
-- date: 2025–2026
-  label: Offshore monopile foundation installation & HVDC converter station buildout
-  status: in-progress
+- date: 2026-08-17
+  label: ScottishPower and Masdar confirm installation of all 95 offshore foundations
+  status: completed
+- date: "2026-12-15"
+  label: "ScottishPower and Masdar report first electricity exports through the HVDC link to Bramford with 85 turbines installed"
+  status: completed
 - date: 2027–2028
-  label: Turbine commissioning & full 1.4 GW operation
+  label: Target for full 1.4 GW operation
   status: upcoming
 description: <p><strong>East Anglia Three</strong> (1.4 GW) is Iberdrola's largest UK offshore wind build,
-  installing 95 Siemens Gamesa 14.7 MW turbines and an HVDC export link into Suffolk's Bramford 400 kV
-  node.</p>
+  with an HVDC export link to Bramford in Suffolk. When ScottishPower and Masdar reported first power,
+  crews had installed 85 of 95 turbines, representing over 1.2 GW of installed capacity.</p>
 tags:
 - flagship
 - offshore-wind

@@ -6,11 +6,13 @@ type: station
 status: under-construction
 location: Huddersfield Town Centre (West Yorkshire), United Kingdom
 contractor: "TRU West Alliance (Network Rail, BAM Nuttall, Amey, Arup, Siemens Mobility)"
-date: 2026-10-05
+date: 2026-12-18
 target_window: "2024–2028"
 flagship: true
 rank: 1
 sources:
+  - label: "Network Rail — Huddersfield closure and reopening plans"
+    url: https://www.networkrailmediacentre.co.uk/news/new-platforms-and-improved-facilities-just-weeks-away-at-huddersfield-station
   - label: Network Rail Media Centre — 16 Days of TRU Improvement Works Completed in Huddersfield (Oct 2026)
     url: https://www.networkrailmediacentre.co.uk/news/16-days-of-tru-improvement-works-completed-in-huddersfield
   - label: Transpennine Route Upgrade — 2025 Progress Review (30-Day Closure & Viaduct Span 1)
@@ -41,6 +43,12 @@ milestones:
   - date: "2026–2028"
     label: Completion of Grade I roof canopy restoration, final platform extensions, accessible footbridge with lifts, bespoke 25 kV OLE wiring, and four-track eastern throat tie-in
     status: in-progress
+  - date: "2026-12-24"
+    label: "Station to close after the last train for platform extensions, waiting area upgrades and roof restoration"
+    status: upcoming
+  - date: "2027-02-01"
+    label: "Scheduled reopening with six platforms and restored direct services to Bradford Interchange and other West Yorkshire stations"
+    status: upcoming
 description: >
   <p>The transformation of <strong>Grade I listed Huddersfield Station</strong>
   and the adjacent <strong>Huddersfield Viaduct</strong> is the architectural

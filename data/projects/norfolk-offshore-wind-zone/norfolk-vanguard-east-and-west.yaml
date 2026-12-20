@@ -1,20 +1,27 @@
-name: Norfolk Vanguard East & West (3.1 GW — AR7 CfD)
+name: Norfolk Vanguard East & West (2.8 GW)
 slug: norfolk-vanguard-east-and-west
 programme: norfolk-offshore-wind-zone
 country: uk
 type: offshore-wind
-status: planned
+status: under-construction
 location: North Sea (~47 km off Norfolk coast; grid connection at Necton), UK
 contractor: RWE & KKR (50/50 JV)
-date: '2026-01-14'
-target_window: 2029–2031
+date: 2026-12-03
+target_window: "2030"
 flagship: true
 rank: 1
 sources:
+- label: "Statkraft — Vanguard East power purchase agreement"
+  url: https://www.statkraft.co.uk/newsroom/2026/statkraft-signs-major-offshore-wind-ppa/
+- label: "RWE — Financial close, installed capacity and 2030 commissioning"
+  url: https://www.rwe.com/en/press/rwe-ag/2026-11-11-rwe-and-kkr-join-forces-to-deliver-2-8-gw-of-new-offshore-wind-capacity-in-the-uk/
+- label: "RWE — January auction awards for Vanguard"
+  url: https://www.rwe.com/en/press/rwe-ag/2026-01-14-rwe-secures-contracts-for-difference-for-6-9-gigawatts-of-offshore-wind-capacity/
 - label: Norfolk Vanguard Official Portal
   url: https://www.norfolkvanguard.com/
 specs:
-  capacity_mw: 3100
+  capacity_mw: 2800
+  cost: ~£12B including transmission (November 2026 financial close, constant-price year unspecified)
   key_metrics:
   - label: CfD Award
     value: 3.1 GW won in AR7 (Jan 2026) at £91.20/MWh (2024 prices)
@@ -24,12 +31,21 @@ milestones:
 - date: '2026-01-14'
   label: 3.1 GW AR7 CfD award and 50% KKR equity partnership announced
   status: completed
-- date: 2026–2031
-  label: FID, HVDC onshore/offshore buildout to Necton substation & commissioning
+- date: 2026-11-11
+  label: RWE confirms financial close and completion of KKR’s purchase of a 50% stake in each wind farm
+  status: completed
+- date: 2026-12-03
+  label: Statkraft announces a power purchase agreement covering about 345 MW of Vanguard East
+  status: completed
+- date: '2027'
+  label: Offshore construction expected to start early in the year
   status: upcoming
-description: <p><strong>Norfolk Vanguard East and West</strong> (3.1 GW combined) form the flagship tranche
-  of RWE's revived Norfolk Zone, fully contracted under Britain's January 2026 AR7 auction and backed
-  by KKR.</p>
+- date: '2030'
+  label: Full commissioning of both wind farms
+  status: upcoming
+description: <p>RWE and KKR are building <strong>Norfolk Vanguard East and West</strong> with
+  1.4 GW of installed capacity each. Onshore work was already under way when RWE announced
+  financial close in November 2026.</p>
 tags:
 - flagship
 - offshore-wind

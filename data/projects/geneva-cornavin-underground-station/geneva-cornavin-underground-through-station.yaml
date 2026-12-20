@@ -6,11 +6,15 @@ type: station
 status: planned
 location: Gare de Cornavin, Geneva, Switzerland
 contractor: SBB CFF FFS (Swiss Federal Railways)
-date: '2026-04-01'
-target_window: '2038'
+date: 2026-12-04
+target_window: "Spring 2031 construction start · opening under review"
 flagship: true
 rank: 1
 sources:
+- label: "SBB — Additional bridge studies and revised public inquiry timetable"
+  url: https://news.sbb.ch/fr/01a2411b-a01c-7ea3-9281-fde58182dc37/prolongation-de-la-duree-des-etudes-pour-la-gare-souterraine-de-geneve
+- label: "Canton of Geneva — Revised start of Cornavin rail works"
+  url: https://www.ge.ch/document/rail-2025-2050-geneve-poursuit-ses-ambitions-ferroviaires-avenir-du-canton
 - label: Geneva Cornavin Station Overview (Wikipedia)
   url: https://en.wikipedia.org/wiki/Geneva_Cornavin_railway_station
 specs:
@@ -22,18 +26,23 @@ specs:
   - label: Configuration
     value: Deep subterranean through-station beneath Cornavin + dual single/double-track approach tunnels
 milestones:
-- date: 2024–2026
-  label: Collaborative federal–cantonal design agreements and planning approval preparations finalized
+- date: 2024-06
+  label: SBB completes preliminary design of the underground station
   status: completed
-- date: 2027–2037
-  label: Deep cavern excavation beneath live Cornavin station, approach tunnels & railway fit-out
+- date: 2026-12-04
+  label: SBB announces further engineering studies on the bridge supporting tracks 6 and 7
+  status: completed
+- date: '2028'
+  label: Public inquiry can begin in late 2028 at the earliest, a year later than planned
   status: upcoming
-- date: '2038'
-  label: Target commissioning of Geneva Cornavin underground station
+- date: '2031'
+  label: Canton targets spring 2031 for construction to begin, subject to approvals
   status: upcoming
 description: <p>SBB's ~CHF 2 billion <strong>Geneva Cornavin underground through-station</strong> adds
   subterranean through-tracks directly beneath Switzerland's western rail gateway, expanding capacity
-  for both Lausanne&ndash;Geneva intercity trains and cross-border Léman Express/TGV services.</p>
+  for both Lausanne&ndash;Geneva intercity trains and cross-border Léman Express/TGV services. SBB is studying
+  how to keep trains running during work on the bridge carrying tracks 6 and 7. The revised schedule
+  leaves the opening date unconfirmed.</p>
 tags:
 - flagship
 - station

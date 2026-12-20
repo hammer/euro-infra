@@ -5,11 +5,13 @@ type: tunnel
 status: under-construction
 location: Central London (Old Oak Common to Euston)
 contractor: SCS Railways JV (Skanska UK, Costain, STRABAG)
-date: 2026-11-20
+date: 2026-12-16
 target_window: "2027–2030"
 flagship: true
 rank: 5
 sources:
+  - label: "DfT — HS2 report to Parliament, December 2026"
+    url: https://www.gov.uk/government/speeches/hs2-6-monthly-report-to-parliament-december-2026
   - label: HS2 London Euston Station & Tunnels
     url: https://www.hs2.org.uk/stations/london-euston/
   - label: DfT HS2 Six-Monthly Report (May 2026)
@@ -39,7 +41,7 @@ milestones:
     label: Madeleine and Karen pass halfway mark beneath West Hampstead / Kilburn High Road
     status: completed
   - date: "2027"
-    label: Completion of 4.5-mile twin-bore excavation into Euston underground cavern
+    label: DfT targets completion of both 4.5-mile Euston tunnel drives by summer 2027
     status: in-progress
   - date: "2027–2030"
     label: Cross-passages, ventilation shafts, tunnel lining, and Euston cavern/approach civils
@@ -59,7 +61,7 @@ description: >
 
   <p>By <strong>late November 2026</strong>, both machines passed the halfway
   mark beneath West Hampstead and Kilburn High Road. Excavation is scheduled to
-  complete in <strong>2027</strong>, after which crews spend
+  finish by <strong>summer 2027</strong>, after which crews spend
   <strong>2027&ndash;2030</strong> building cross-passages, ventilation shafts,
   and the Euston cavern and approaches. Meanwhile, the UK Department for
   Transport established the <strong>Euston Delivery Company (EDC)</strong> to

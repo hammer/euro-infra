@@ -6,24 +6,27 @@ type: station
 status: deferred
 location: London Borough of Camden (Central London), United Kingdom
 contractor: Euston Delivery Company (EDC) / Mace Dragados JV (retained enabling works) / Lendlease
-date: '2026-05-19'
+date: 2026-12-16
 target_window: May 2040 – Dec 2043 (Full Scheme)
 flagship: true
 rank: 4
 sources:
+- label: "House of Commons — Euston design, funding and site preparation update"
+  url: https://questions-statements.parliament.uk/written-statements/detail/2026-12-16/hcws598
+- label: "DfT — HS2 report to Parliament, December 2026"
+  url: https://www.gov.uk/government/speeches/hs2-6-monthly-report-to-parliament-december-2026
 - label: HS2 — London Euston Station Official Page
   url: https://www.hs2.org.uk/construction/stations/london-euston/
 - label: DfT HS2 Six-Monthly Report to Parliament (May 2026)
   url: https://www.gov.uk/government/speeches/hs2-6-monthly-report-to-parliament-may-2026
 specs:
   platforms: 6
-  cost: ~£4.8B–£6.5B (subject to EDC private-finance DBFM restructuring)
+  cost: Station budget pending design and funding decisions (December 2026)
   key_metrics:
   - label: Delivery Model
-    value: Euston Delivery Company (EDC) coordinating HS2 Ltd, Network Rail, TfL, Camden & private DBFM
-      finance
+    value: Euston Delivery Company coordinating the site, with funding and delivery decisions pending
   - label: Scope
-    value: Redesigned 6-platform HS2 terminus integrated with upgraded Network Rail WCML concourse & London
+    value: Proposed 6-platform HS2 terminus integrated with upgraded Network Rail WCML concourse & London
       Underground
 milestones:
 - date: 2023-03
@@ -34,6 +37,9 @@ milestones:
   label: Euston Delivery Company (EDC) launches market engagement for privately financed DBFM terminal
     model while TBMs bore toward Euston cavern
   status: in-progress
+- date: "2026-12-16"
+  label: "DfT reports bulk excavation under way at Euston with 42,000 tonnes removed by rail and confirms the Euston Delivery Company as an arm’s-length body"
+  status: completed
 - date: 2040–2043
   label: Target full-scheme passenger opening into London Euston terminus (following 2036–2039 Old Oak
     Common start)
@@ -43,11 +49,14 @@ description: <p><strong>London Euston Station</strong> is HS2's Central London t
   design in 2023 following cost escalation, the Department for Transport established the <strong>Euston
   Delivery Company (EDC)</strong> to align HS2 Ltd, Network Rail, Transport for London, Camden Council,
   and over-site developer Lendlease around a leaner <strong>6-platform HS2 station</strong> integrated
-  with a modernised West Coast Main Line concourse.</p><p>While <a href='/projects/hs2/euston-tunnels-and-approaches'>TBMs
-  Madeleine and Karen</a> actively bore the 7.2 km twin approach tunnels eastward from Old Oak Common
-  (passing halfway in November 2026), the station superstructure itself is being procured via a privately
-  financed <strong>DBFM</strong> model targeted to enter service in the <strong>May 2040&ndash;December
-  2043</strong> full-scheme window.</p>
+  with a modernised West Coast Main Line concourse.</p><p>By December 2026, crews had removed 42,000 tonnes
+  of excavated material by rail during site preparation. EDC and its partners will develop
+  a new station design based on the spatial plan agreed in March 2026.
+  <a href="/people/natalie-forrest">Natalie Forrest</a> will take up the post of permanent chief
+  executive of EDC on 1 February 2027.</p><p>Work on the
+  <a href="/projects/hs2/euston-tunnels-and-approaches">twin approach tunnels</a> continues separately.
+  The station budget and delivery model depend on the new design. The full scheme still targets
+  <strong>May 2040&ndash;December 2043</strong> for passenger service.</p>
 tags:
 - flagship
 - station

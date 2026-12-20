@@ -6,11 +6,15 @@ type: offshore-wind
 status: under-construction
 location: Dogger Bank, Central North Sea (~130 km off Yorkshire/Teesside), UK
 contractor: SSE Renewables / Equinor / Vårgrønn (GE Vernova turbines, Hitachi Energy HVDC, NKT cables)
-date: '2026-06-01'
+date: 2026-12-15
 target_window: 2026–2027
 flagship: true
 rank: 1
 sources:
+- label: "Dogger Bank Wind Farm — Second installation vessel for phase C"
+  url: https://doggerbank.com/construction/dogger-bank-wind-farm-signs-cadeler-contract-for-second-turbine-installation-vessel/
+- label: "Dogger Bank Wind Farm — Completion of the Dogger Bank A transmission sale"
+  url: https://doggerbank.com/project-news/dogger-bank-a-completes-divestment-of-its-offshore-transmission-assets/
 - label: Dogger Bank Wind Farm Official Portal
   url: https://doggerbank.com/
 - label: Dogger Bank Wind Farm (Wikipedia)
@@ -30,6 +34,12 @@ milestones:
 - date: 2025–2027
   label: Turbine installation and phased commissioning across Dogger Bank A, B & C
   status: in-progress
+- date: "2026-11-04"
+  label: "Dogger Bank announces a contract for Cadeler’s Wind Apex to join the phase C installation campaign in the third quarter of 2027"
+  status: completed
+- date: "2026-12-15"
+  label: "Dogger Bank A reports transfer of the subsea transmission system and both converter stations to Equitix and Kyuden Group"
+  status: completed
 description: <p><strong>Dogger Bank A, B, and C</strong> (3 × 1.2 GW) pioneered HVDC transmission in UK
   offshore wind and will supply ~5% of total UK electricity demand upon full commissioning in 2026&ndash;2027.</p>
 tags:

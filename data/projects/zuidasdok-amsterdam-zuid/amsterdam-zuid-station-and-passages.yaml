@@ -6,11 +6,13 @@ type: station
 status: under-construction
 location: Zuidas Business District, Amsterdam, Netherlands
 contractor: Nieuw-Zuid Consortium (Boskalis, Mobilis, Van Gelder) for ProRail & Municipality of Amsterdam
-date: '2026-11-01'
+date: 2026-12-11
 target_window: Nov 2026 (Brittenpassage) · 2031 (Minervapassage) · 2036 (Full Hub)
 flagship: true
 rank: 1
 sources:
+- label: "Zuidasdok — New metro viaduct over Parnassusweg"
+  url: https://zuidas.nl/en/blog/2026/12/11/weekend-of-18-21-december-closures-of-a10-zuid-and-parnassusweg/
 - label: Zuidasdok Official English Portal
   url: https://zuidas.nl/en/zuidasdok/
 - label: Amsterdam Zuid Station (Wikipedia)
@@ -36,6 +38,9 @@ milestones:
 - date: '2026-11-01'
   label: 15 m wide Brittenpassage officially opens to passengers; original Minervapassage closes for multi-year
     rebuild
+  status: completed
+- date: "2026-12-11"
+  label: "Zuidasdok announces the 18–21 December work window for lifting concrete girders onto the new metro viaduct over Parnassusweg"
   status: completed
 - date: 2026–2031
   label: Heavy structural widening of Minervapassage from 12 m to 40 m beneath active rail & metro tracks

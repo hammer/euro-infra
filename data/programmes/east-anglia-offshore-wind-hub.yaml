@@ -4,7 +4,7 @@ url: https://www.scottishpowerrenewables.com/pages/east_anglia_three.aspx
 country: uk
 region: uk-ireland
 sector: energy
-status: under-construction
+status: partial-operation
 sponsor: UK DESNZ (CfD AR4 & AR6)
 operator: ScottishPower Renewables (Iberdrola)
 announced: 2015-01
@@ -17,7 +17,7 @@ budget:
   currency: GBP
   price_base: Nominal capex (Iberdrola / ScottishPower Renewables)
   date: 2026-03
-  note: East Anglia Three (1.4 GW) is in full offshore construction with monopile/converter installation;
+  note: East Anglia Three (1.4 GW) began exporting power in December 2026;
     East Anglia Two (960 MW) won an AR6 CfD in 2024.
 map:
   lon: 2.85
@@ -37,10 +37,15 @@ map:
       - 52.05
     tunnel: true
 description: '<p>ScottishPower Renewables (Iberdrola) is expanding its operational East Anglia ONE array
-  with two gigawatt-scale southern North Sea projects: <strong>East Anglia Three (1.4 GW)</strong>, actively
-  under offshore construction with record-sized monopile foundations and HVDC export into Bramford (Suffolk),
-  and <strong>East Anglia Two (~960 MW)</strong>, contracted under AR6 for 2029&ndash;2030 commissioning.</p>'
+  with two gigawatt-scale southern North Sea projects: <strong>East Anglia Three (1.4 GW)</strong>
+  and <strong>East Anglia Two (~960 MW)</strong>. In December 2026 ScottishPower and Masdar reported
+  first power from East Anglia Three via the HVDC link to Bramford in Suffolk. Turbine installation
+  continues. East Anglia Two targets commissioning in 2029&ndash;2030.</p>'
 news:
+- title: "East Anglia Three delivers first power to the UK grid with 85 of 95 turbines installed"
+  url: https://www.scottishpower.com/w/scottishpower-renewables-and-masdar-s-east-anglia-three-offshore-windfarm-delivers-first-power-to-uk-grid
+  source: ScottishPower
+  date: 2026-12-15
 - title: East Anglia Three (1.4 GW) Advances Full Offshore Monopile & HVDC Converter Construction
   url: https://www.scottishpowerrenewables.com/pages/east_anglia_three.aspx
   source: ScottishPower Renewables

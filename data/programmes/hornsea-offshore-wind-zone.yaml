@@ -5,7 +5,7 @@ wikipedia: https://en.wikipedia.org/wiki/Hornsea_Wind_Farm
 country: uk
 region: uk-ireland
 sector: energy
-status: under-construction
+status: partial-operation
 sponsor: UK DESNZ (CfD AR4 / AR6)
 operator: Ørsted
 announced: 2016-01
@@ -18,9 +18,8 @@ budget:
   currency: GBP
   price_base: Nominal capex (FID Dec 2023)
   date: 2026-10
-  note: Hornsea 3 (2.9 GW) is in full construction with a record £3.5B Ofgem OFTO transmission tender
-    launched in late 2026; Hornsea 4 (2.4 GW) was discontinued in its AR6 configuration by Ørsted in May
-    2025 while retaining seabed/DCO rights.
+  note: Hornsea 3 (2.9 GW) began generating in December 2026. Ofgem launched a £3.5B transmission
+    tender in October. Ørsted discontinued the original Hornsea 4 design in May 2025.
 map:
   lon: 2.15
   lat: 53.75
@@ -39,14 +38,15 @@ map:
       - 52.63
     tunnel: true
 description: '<p>Ørsted''s <strong>Hornsea Zone</strong> in the southern North Sea already hosts the operational
-  Hornsea 1 and 2 arrays (~2.5 GW) and is now delivering <strong>Hornsea 3 (2.9 GW)</strong> &mdash; the
-  world''s largest single-phase offshore wind farm under active construction, using Siemens Gamesa 14
-  MW+ turbines and an HVDC export cable into Norwich Main (supported by a record £3.5B Ofgem OFTO tender
-  in late 2026).</p><p>By contrast, <strong>Hornsea 4 (2.4&ndash;2.6 GW)</strong> highlights offshore
-  wind''s mid-2020s supply-chain squeeze: despite winning an AR6 CfD in 2024, Ørsted discontinued Hornsea
-  4 in its original form in <strong>May 2025</strong>, retaining its DCO and seabed rights for potential
-  future reconfiguration.</p>'
+  Hornsea 1 and 2 arrays (~2.5 GW). <strong>Hornsea 3 (2.9 GW)</strong> began exporting electricity
+  in December 2026. Output will increase as Ørsted brings more of the 197 turbines online.</p><p>Ørsted
+  discontinued the original <strong>Hornsea 4</strong> design in May 2025 and retained the development
+  consent and seabed rights.</p>'
 news:
+- title: "Hornsea 3 starts feeding electricity into the UK grid as turbine commissioning continues"
+  url: https://orsted.com/en/media/news/2026/12/first-power-generated-at-hornsea-3-worlds-biggest-offshore-wind-farm
+  source: Ørsted
+  date: 2026-12-17
 - title: Ofgem Launches Record £3.5 Billion OFTO Transmission Tender for Hornsea 3 Offshore Wind Farm
   url: https://en.wikipedia.org/wiki/Hornsea_Wind_Farm
   source: Ofgem / Ørsted

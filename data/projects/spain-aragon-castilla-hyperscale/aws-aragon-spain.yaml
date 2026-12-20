@@ -6,11 +6,15 @@ type: hyperscale-dc
 status: under-construction
 location: Villanueva de Gállego, El Burgo de Ebro, Huesca & La Puebla de Híjar (Aragón), Spain
 contractor: Amazon Web Services (AWS)
-date: '2026-03-18'
+date: 2026-12-03
 target_window: 2026–2035 (€33.7B expanded multi-GW investment through 2035)
 flagship: true
 rank: 1
 sources:
+  - label: "Gobierno de Aragón — Initial approval of the third AWS development plan"
+    url: https://pro.aragonhoy.es/vivienda-fomento-logistica-y-cohesion-territorial/aprobado-inicialmente-piga-plan-consolidacion-region-aws-aragon-107292
+  - label: "Boletín Oficial de Aragón — Order VFL/1731/2026, published 3 December"
+    url: https://www.boa.aragon.es/cgi-bin/EBOA/BRSCGI?CMD=VEROBJ&MLKOB=1477761291111&type=pdf#page=1
   - label: Amazon News — AWS European Cloud & Spain Announcements
     url: https://www.aboutamazon.com/news/aws
   - label: About Amazon Europe — Spain Infrastructure
@@ -35,12 +39,18 @@ milestones:
   - date: '2026-03'
     label: AWS more than doubles long-term Spanish commitment to €33.7B through 2035, adding Teruel & server assembly
     status: completed
+  - date: "2026-11-30"
+    label: "Regional order grants initial approval for three AWS campuses in Huesca, Zaragoza and Teruel provinces, subject to consultation and environmental review"
+    status: completed
   - date: '2026–2035'
     label: Continuous multi-campus construction and energization across Zaragoza, Huesca, and Teruel
     status: in-progress
 description: >-
   <p>In March 2026, <strong>Amazon Web Services (AWS)</strong> expanded its long-term Spanish commitment to an unprecedented <strong>€33.7 billion through 2035</strong> (more than doubling its 2024 €15.7B plan), turning <strong>Aragón</strong> into continental Europe's largest single hyperscale and AI infrastructure cluster.</p>
   <p>Spanning campuses in Villanueva de Gállego, El Burgo de Ebro, Huesca, and La Puebla de Híjar (Teruel) alongside local European server-assembly and hardware-recycling facilities, the multi-gigawatt region taps Spain's massive utility solar and wind corridors.</p>
+  <p>On 3 December 2026 Aragón published the initial approval for a further 369.73 hectares at
+  San Mateo de Gállego, La Puebla de Híjar and Azaila, and Huesca. The plan covers 30 data centre
+  buildings and ten substations. Public consultation and environmental assessment precede final approval.</p>
 tags:
   - flagship
   - hyperscale-dc

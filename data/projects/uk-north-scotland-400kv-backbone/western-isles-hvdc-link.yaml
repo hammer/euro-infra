@@ -5,12 +5,18 @@ country: uk
 type: hvdc-link
 status: planned
 location: Isle of Lewis (Outer Hebrides) to Beauly (Highlands), Scotland, United Kingdom
-contractor: SSEN Transmission
-date: '2026-05-15'
+contractor: SSEN Transmission with NKT (subsea cable), RJ McLeod (mainland civils) and Murphy (enabling works)
+date: 2026-12-18
 target_window: 2030–2031
 flagship: true
 rank: 2
 sources:
+- label: "SSEN Transmission — NKT subsea cable contracts"
+  url: https://www.ssen-transmission.co.uk/news/news--views/2026/1/nkt-awarded-ssen-transmissions-biggest-ever-contract-for-the-western-isles-and-spittal-to-peterhead-subsea-cable-projects/
+- label: "SSEN Transmission — Western Isles enabling works contract"
+  url: https://www.ssen-transmission.co.uk/news/news--views/2026/12/ssen-transmission-awards-contracts-worth-over-90-million-to-murphy-for-major-electricity-infrastructure-projects/
+- label: "SSEN Transmission — Western Isles mainland works contract"
+  url: https://www.ssen-transmission.co.uk/news/news--views/2026/12/ssen-transmission-awards-350-million-western-isles-hvdc-link-contract-to-highlands-based-rj-mcleod/
 - label: SSEN Transmission — Western Isles HVDC Connection
   url: https://www.ssen-transmission.co.uk/projects/project-map/western-isles/
 - label: Ofgem ASTI ECF Press Release
@@ -25,12 +31,22 @@ milestones:
 - date: 2026-05
   label: Ofgem ASTI Early Construction Funding secured
   status: completed
+- date: "2026-12-16"
+  label: "SSEN announces a £350 million contract for RJ McLeod to install about 43 km of underground cable ducts and access infrastructure between Dundonnell and Beauly"
+  status: completed
+- date: "2026-12-18"
+  label: "SSEN selects Murphy to build access tracks and prepare the land cable route"
+  status: completed
 - date: 2027–2030
   label: Converter stations and Minch subsea cable installation
   status: upcoming
+- date: "2027–2031"
+  label: "Mainland civil works from early 2027 to mid-2031"
+  status: upcoming
 description: <p>The <strong>1.8 GW Western Isles HVDC Link</strong> connects the wind-rich Outer Hebrides
   (Isle of Lewis) across The Minch to mainland Scotland at Beauly, unlocking island onshore and Atlantic
-  offshore wind capacity long stranded without high-capacity grid export.</p>
+  offshore wind capacity. Preparations have begun along the mainland route. SSEN expects the main
+  civil works to run from early 2027 to mid-2031 and plans to award the main land cable contract in 2027.</p>
 tags:
 - hvdc
 - asti
