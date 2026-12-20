@@ -39,6 +39,7 @@ Static-first [Astro 5](https://astro.build/) site with TypeScript and [Zod](http
 ```text
 data/programmes/*.yaml              One file per megaproject programme (profile, budget, contractors, people, news)
 data/projects/<programme>/*.yaml    One file per civil structure, station, depot, or work package
+data/roundups/*.md                  Approved weekly, monthly and quarterly articles at /roundups
 src/schema.ts                       Zod schemas for programmes, projects, budgets, milestones, people, news
 src/data/loader.ts                  Typed YAML loader
 src/data/changelog.ts               Git-log structured diff engine powering /whats-new
@@ -47,6 +48,15 @@ scripts/                            Inventory and sweep-ledger tooling
 tests/                              Unit tests for changelog rendering and sweep-ledger checks
 .agents/skills/                     Reusable Agent Skills for adding/updating programmes, works, budgets, people, news, and sweeps
 ```
+
+## Infrastructure roundups
+
+The calendar uses London time. Monday covers the preceding Monday to Sunday. The first day of each month covers the previous calendar month. The first of January, April, July and October also covers the previous quarter. Scheduled tasks prepare drafts for review. The static build only publishes articles under `data/roundups/`.
+
+1. Run `npm run roundups -- weekly`, `monthly` or `quarterly` for the previous period. An optional second argument sets the London run date, for example `npm run roundups -- monthly 2027-01-01`. This gathers dated programme reports and work milestones. A month-only milestone needs a complete month. Forecasts need separate verification.
+2. Check the primary reporting, including dates, scope, costs and whether a project is in service. Search for developments missing from the index. Write an original introduction, sections with inline source links and a conclusion. Give longer editions their own perspective. Use the file name provided by the command and follow an existing article’s Markdown front matter. Set `through` to the last day covered and `prepared` to the actual London drafting date.
+3. Save the draft in the ignored `drafts/roundups/` folder. Run `npm run roundups -- check drafts/roundups/<slug>.md` to check its structure. A partial edition keeps its URL when completed. Review the changes against any existing edition before replacing it.
+4. After editorial approval, place the reviewed file in `data/roundups/`, run `npm run validate` and `npm run test:roundups`, then commit. Build after the commit and run `npm run test:smoke`. Pushing and deploying require explicit approval.
 
 ## Contributing & Agent Workflow
 

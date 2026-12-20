@@ -1,4 +1,5 @@
 ---
+import { getRoundups } from '../data/roundups';
 import Layout from '../components/Layout.astro';
 import StatusBadge from '../components/StatusBadge.astro';
 import TypeBadge from '../components/TypeBadge.astro';
@@ -15,6 +16,7 @@ import {
   parseBudgetBillions,
 } from '../utils';
 
+const latest = getRoundups().find(r => r.cadence === 'weekly');
 const programmes = getProgrammes();
 const projects = getProjects();
 const delivered = getDeliveredProjects();
@@ -84,6 +86,13 @@ const progNameMap = new Map(programmes.map((p) => [p.slug, p.name]));
       </div>
     </div>
   </section>
+
+  {latest && (
+    <aside class="new-issue">
+      <a href="/roundups">Weekly roundup{latest.partial && ' · ' + latest.coverage}</a>
+      <a href={latest.href}>{latest.title} <span aria-hidden="true">→</span></a>
+    </aside>
+  )}
 
   <EuropeInfraMap programmes={programmes} projects={projects} />
 
@@ -256,6 +265,25 @@ const progNameMap = new Map(programmes.map((p) => [p.slug, p.name]));
 </Layout>
 
 <style>
+  .new-issue {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: 0.2rem 0.85rem;
+    margin: -0.35rem 0 1.3rem;
+    padding-block: 0.6rem;
+    border-block: 1px solid var(--border);
+    font-size: 0.9rem;
+    font-weight: 600;
+  }
+  .new-issue a:first-child {
+    font-size: 0.72rem;
+    text-transform: uppercase;
+    letter-spacing: 0.07em;
+  }
+  .new-issue a:last-child { color: var(--text); }
+  .new-issue span { color: var(--accent); }
+
   .hero {
     display: flex;
     flex-wrap: wrap;
@@ -411,6 +439,7 @@ const progNameMap = new Map(programmes.map((p) => [p.slug, p.name]));
       padding: 0.42rem 0.65rem;
       justify-content: flex-start;
     }
+    .stat-lbl { white-space: normal; }
   }
 </style>
 

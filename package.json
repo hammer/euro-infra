@@ -8,6 +8,8 @@
     "build": "astro build",
     "preview": "astro preview",
     "validate": "tsx src/validate.ts",
+    "roundups": "tsx scripts/roundups.ts",
+    "test:roundups": "tsx tests/roundups.ts",
     "inventory": "tsx scripts/status-inventory.ts",
     "sweep-ledger": "tsx scripts/sweep-ledger.ts",
     "test:changelog": "tsx tests/changelog-unit.ts",

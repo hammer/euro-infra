@@ -5,7 +5,7 @@
       <input
         id="global-search-input"
         type="search"
-        placeholder="Search programmes, works, delivered benchmarks, people…"
+        placeholder="Search programmes, works, roundups, people…"
         autocomplete="off"
       />
       <kbd class="kbd-only">Esc</kbd>
@@ -118,7 +118,7 @@
 
 <script>
   interface RawSearchItem {
-    group?: 'programme' | 'delivered' | 'work' | 'person';
+    group?: 'programme' | 'delivered' | 'work' | 'person' | 'roundup';
     kind: string;
     name: string;
     sub: string;
@@ -128,19 +128,20 @@
   }
 
   interface IndexedItem extends RawSearchItem {
-    groupKey: 'programme' | 'delivered' | 'work' | 'person';
+    groupKey: 'programme' | 'delivered' | 'work' | 'person' | 'roundup';
     nameLc: string;
     hay: string;
   }
 
   const GROUP_ORDER: Array<{
-    key: 'programme' | 'delivered' | 'work' | 'person';
+    key: 'programme' | 'delivered' | 'work' | 'person' | 'roundup';
     label: string;
     cap: number;
     allHref?: string;
   }> = [
     { key: 'programme', label: 'Programmes', cap: 5, allHref: '/' },
     { key: 'delivered', label: 'Delivered Benchmarks', cap: 4, allHref: '/delivered' },
+    { key: 'roundup', label: 'Roundups', cap: 4, allHref: '/roundups' },
     { key: 'work', label: 'Tracked Works', cap: 6, allHref: '/projects' },
     { key: 'person', label: 'Leadership & People', cap: 3 },
   ];
@@ -195,7 +196,7 @@
     if (items.length === 0) {
       const li = document.createElement('li');
       li.className = 'sr-empty';
-      li.textContent = 'No matching programmes, works, delivered benchmarks, or people.';
+      li.textContent = 'No matching programmes, works, delivered benchmarks, roundups or people.';
       list.appendChild(li);
       return;
     }
@@ -218,7 +219,8 @@
 
       if (grp.allHref && groupHits.length > grp.cap && q) {
         const moreLink = document.createElement('a');
-        moreLink.href = grp.key === 'work' ? `/projects?q=${encodeURIComponent(query.trim())}` : grp.allHref;
+        const queryLink = `${grp.allHref}?q=${encodeURIComponent(query.trim())}`;
+        moreLink.href = grp.key === 'roundup' ? queryLink + '#archive-heading' : grp.key === 'work' ? queryLink : grp.allHref;
         moreLink.textContent = `View all ${groupHits.length} →`;
         headLi.appendChild(moreLink);
       }

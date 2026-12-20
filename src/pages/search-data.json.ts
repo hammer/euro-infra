@@ -1,4 +1,5 @@
 import type { APIRoute } from 'astro';
+import { getRoundups, names } from '../data/roundups';
 import { getProgrammes, getProjects, getPeople, getDeliveredProjects } from '../data/loader';
 import { SECTOR_LABELS, TYPE_LABELS, STATUS_LABELS, formatCountries } from '../utils';
 
@@ -11,6 +12,14 @@ export const GET: APIRoute = () => {
   const progMap = new Map(programmes.map((p) => [p.slug, p.name]));
 
   const items = [
+    ...getRoundups().map(r => ({
+      group: 'roundup',
+      kind: names[r.cadence],
+      name: r.title,
+      sub: `${names[r.cadence]} roundup · ${r.label}${r.partial ? ' · ' + r.coverage : ''}`,
+      href: r.href,
+      extra: `roundups ${r.range} ${r.intro} ${r.text}`.toLowerCase(),
+    })),
     ...programmes.map((p) => {
       const countryText = formatCountries(p.countries);
       return {

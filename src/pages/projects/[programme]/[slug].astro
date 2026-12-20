@@ -112,7 +112,7 @@ const relatedProjects = (project.related ?? [])
   {project.milestones && project.milestones.length > 0 && (
     <>
       <div class="section-header">
-        <h2>Delivery Milestones</h2>
+        <h2 id="milestones">Delivery Milestones</h2>
       </div>
       <ol class="milestones card">
         {project.milestones.map((m) => (
@@ -209,6 +209,7 @@ const relatedProjects = (project.related ?? [])
     color: var(--text-muted);
     overflow-wrap: anywhere;
   }
+  #milestones { scroll-margin-top: 4.5rem; }
   .milestones {
     list-style: none;
     padding: 0.75rem 1.25rem;

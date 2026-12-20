@@ -1,0 +1,77 @@
+import assert from 'node:assert/strict';
+import { mkdtempSync, writeFileSync, rmSync } from 'node:fs';
+import { tmpdir } from 'node:os';
+import { join } from 'node:path';
+import { test } from 'node:test';
+import {
+  collectUpdates, getRoundups, londonDay, periodFor, previousPeriod, readRoundup, withinEdition,
+} from '../src/data/roundups.js';
+import { getProgrammes, getProjects } from '../src/data/loader.js';
+
+test('London calendar handles clock changes, leap years and all three year boundaries', () => {
+  assert.equal(londonDay(new Date('2026-03-29T23:30Z')), '2026-03-30');
+  assert.equal(londonDay(new Date('2026-10-25T23:30Z')), '2026-10-25');
+  const week = previousPeriod('weekly', '2027-01-04');
+  assert.deepEqual([week.slug, week.end], ['weekly-2026-12-28', '2027-01-03']);
+  assert.equal(previousPeriod('monthly', '2028-03-01').end, '2028-02-29');
+  assert.equal(previousPeriod('monthly', '2027-01-01').slug, 'monthly-2026-12');
+  assert.equal(previousPeriod('quarterly', '2027-01-01').slug, 'quarterly-2026-q4');
+  assert.equal(previousPeriod('quarterly', '2027-04-01').start, '2027-01-01');
+  assert.throws(() => periodFor('weekly', '2026-02-29'));
+});
+
+test('coverage is inclusive, requires complete months for imprecise dates and excludes forecasts', () => {
+  const window = { start: '2026-10-01', through: '2026-12-20' };
+  for (const d of ['2026-10-01', '2026-11', '2026-12-20']) assert.ok(withinEdition(d, window));
+  for (const d of ['2026', '2026-09-30', '2026-12', '2026-12-21', '2027–2028']) {
+    assert.ok(!withinEdition(d, window));
+  }
+  assert.ok(!withinEdition('2026-11', { start: '2026-11-02', through: '2026-11-08' }));
+  const updates = collectUpdates(window, getProgrammes(), getProjects());
+  assert.ok(updates.reports.length && updates.milestones.length);
+  assert.ok(updates.milestones.every(m => m.status && m.status !== 'upcoming'));
+  const coverage = new Set(updates.related.map(r => r.slug));
+  for (const r of updates.reports) assert.ok(coverage.has(r.programme));
+  for (const m of updates.milestones) for (const slug of m.programmes) {
+    assert.ok(updates.related.find(r => r.slug === slug)?.works.some(w => w.href === m.href + '#milestones'));
+  }
+});
+
+test('completing a provisional issue preserves its URL and rejects bad dates and unsourced copy', () => {
+  const dir = mkdtempSync(join(tmpdir(), 'roundups-'));
+  const file = join(dir, 'monthly-2026-12.md');
+  const read = (through: string, prepared: string, body = '## Event\n[Evidence](https://www.bbt-se.com/)\n## Outlook\nNext') => {
+    writeFileSync(file, ['---', 'cadence: monthly', 'title: Title', 'intro: Intro',
+      'through: ' + through, 'prepared: ' + prepared, '---', body].join('\n'));
+    return readRoundup(file);
+  };
+  try {
+    const partial = read('2026-12-20', '2026-12-20');
+    assert.ok(partial.partial);
+    assert.equal(read('2026-12-31', '2026-12-31').coverage, 'Provisional');
+    const complete = read('2026-12-31', '2027-01-01');
+    assert.equal(complete.href, partial.href);
+    assert.ok(!complete.partial);
+    assert.throws(() => read('2026-12-31', '2026-12-29'));
+    assert.throws(() => read('2026-11-30', '2026-12-01'));
+    assert.throws(() => read('2026-12-20', '2026-12-20', '## News\n## Conclusion'));
+  } finally {
+    rmSync(dir, { recursive: true });
+  }
+});
+
+test('archive covers every calendar interval overlapping 20 September to 20 December 2026', () => {
+  const editions = getRoundups();
+  const seen = new Set(editions.map(r => r.slug));
+  assert.equal(seen.size, editions.length);
+  const backfill = new Set<string>();
+  for (let day = Date.UTC(2026, 8, 20); day <= Date.UTC(2026, 11, 20); day += 86400000) {
+    for (const cadence of ['weekly', 'monthly', 'quarterly'] as const) {
+      const slug = periodFor(cadence, new Date(day).toISOString().slice(0, 10)).slug;
+      assert.ok(seen.has(slug), slug);
+      backfill.add(slug);
+    }
+  }
+  assert.equal(backfill.size, 20);
+  assert.equal(new Set(editions.filter(r => backfill.has(r.slug)).map(r => r.title)).size, 20);
+});

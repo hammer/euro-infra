@@ -1,4 +1,5 @@
 import { readFileSync } from 'fs';
+import { getRoundups } from './data/roundups.js';
 import { glob } from 'glob';
 import { parse } from 'yaml';
 import { ProgrammeSchema, ProjectSchema, DeliveredSchema } from './schema.js';
@@ -154,7 +155,7 @@ async function main() {
     }
   }
 
-  console.log(`\n${programmes.size} programmes, ${projects.size} projects, ${delivered.size} delivered benchmarks validated`);
+  console.log(`\n${programmes.size} programmes, ${projects.size} projects, ${delivered.size} delivered benchmarks, ${getRoundups().length} roundups validated`);
   if (errors > 0) {
     console.error(`❌ ${errors} validation error(s)`);
     process.exit(1);

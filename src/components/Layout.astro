@@ -28,7 +28,7 @@ const containerClass = wide ? 'container container--wide' : 'container';
   <body>
     <header class="nav">
       <div class={`${containerClass} nav-inner`}>
-        <a href="/" class="nav-brand">
+        <a href="/" class="nav-brand" aria-label="Euro Infra Index home">
           <span class="brand-mark" aria-hidden="true">EU</span>
           <span>Euro Infra Index</span>
         </a>
@@ -37,6 +37,7 @@ const containerClass = wide ? 'container container--wide' : 'container';
           <a href="/projects" class={path.startsWith('/projects') ? 'active' : ''}>Works</a>
           <a href="/delivered" class={path.startsWith('/delivered') ? 'active' : ''}>Delivered</a>
           <a href="/timeline" class={path.startsWith('/timeline') ? 'active' : ''}>Timeline</a>
+          <a href="/roundups" class={path.startsWith('/roundups') ? 'active' : ''}>Roundups</a>
           <a href="/whats-new" class={path.startsWith('/whats-new') ? 'active' : ''}>What's New</a>
           <button id="nav-search-btn" class="nav-search-btn" type="button" title="Search (/)" aria-label="Search">
             <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"></circle><path d="m21 21-4.3-4.3"></path></svg>
@@ -55,6 +56,7 @@ const containerClass = wide ? 'container container--wide' : 'container';
       <a href="/projects">Works</a>
       <a href="/delivered">Delivered (2016–2026)</a>
       <a href="/timeline">Timeline</a>
+      <a href="/roundups">Roundups</a>
       <a href="/whats-new">What's New</a>
     </nav>
 
@@ -220,6 +222,11 @@ const containerClass = wide ? 'container container--wide' : 'container';
       display: none;
     }
   }
+  @media (min-width: 601px) and (max-width: 700px) {
+    .nav-brand span:last-child {
+      display: none;
+    }
+  }
   @media (max-width: 600px) {
     .nav-links a {
       display: none;
@@ -259,7 +266,7 @@ const containerClass = wide ? 'container container--wide' : 'container';
   menuBackdrop?.addEventListener('click', closeMenu);
   window.addEventListener('open-global-search', closeMenu);
 
-  // Keyboard chord navigation: g h (home), g w (works), g t (timeline), g n (whats-new)
+  // Keyboard chord navigation: g h (home), g w (works), g t (timeline), g r (roundups), g n (whats-new)
   let waitingG = false;
   let gTimer: ReturnType<typeof setTimeout> | null = null;
   document.addEventListener('keydown', (e) => {
@@ -278,6 +285,7 @@ const containerClass = wide ? 'container container--wide' : 'container';
       else if (e.key === 'w') window.location.href = '/projects';
       else if (e.key === 'd') window.location.href = '/delivered';
       else if (e.key === 't') window.location.href = '/timeline';
+      else if (e.key === 'r') window.location.href = '/roundups';
       else if (e.key === 'n') window.location.href = '/whats-new';
     }
   });

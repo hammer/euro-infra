@@ -1,0 +1,100 @@
+---
+import type { MarkdownInstance } from 'astro';
+import Layout from '../../components/Layout.astro';
+import { getProgrammes, getProjects } from '../../data/loader';
+import { collectUpdates, getRoundups, names } from '../../data/roundups';
+import { formatDate } from '../../utils';
+
+export function getStaticPaths() {
+  const editions = getRoundups();
+  const programmes = getProgrammes();
+  const works = getProjects();
+  return editions.map(edition => {
+    const series = editions.filter(r => r.cadence === edition.cadence);
+    const index = series.indexOf(edition);
+    const { related } = collectUpdates(edition, programmes, works);
+    return {
+      params: { slug: edition.slug },
+      props: { edition, related, older: series[index + 1], newer: series[index - 1] },
+    };
+  });
+}
+
+const { edition, related, older, newer } = Astro.props;
+const files = import.meta.glob<MarkdownInstance<Record<string, unknown>>>('/data/roundups/*.md');
+const { Content } = await files[`/data/roundups/${edition.slug}.md`]!();
+---
+
+<Layout title={edition.title} description={edition.intro}>
+  <article>
+    <header>
+      <nav aria-label="Breadcrumb">
+        <a href="/roundups">Roundups</a><span aria-hidden="true">/</span>
+        <a href={`/roundups?edition=${edition.cadence}#archive-heading`}>{names[edition.cadence]}</a>
+      </nav>
+      <p class="dates">{edition.label}{edition.partial && ` · ${edition.coverage}`}</p>
+      <h1>{edition.title}</h1>
+      <p class="intro">{edition.intro}</p>
+      <div class="meta">
+        <span>Euro Infra Index</span>
+        <span>Prepared <time datetime={edition.prepared}>{formatDate(edition.prepared)}</time></span>
+        <span>{edition.minutes} min read</span>
+      </div>
+    </header>
+    <div class="story"><Content /></div>
+    {related.length > 0 && (
+      <details>
+        <summary>Explore the {related.length} {related.length === 1 ? 'programme' : 'programmes'} with dated updates</summary>
+        <p>These links cover all reports and work milestones the index records for {edition.range}, including projects outside this story. Milestones dated only by month appear when the whole month is covered.</p>
+        <ul>
+          {related.map(item => (
+            <li>
+              <strong><a href={item.href}>{item.label}</a></strong>
+              {item.reports > 0 && <a href={item.href + '#news'}>{item.reports} {item.reports === 1 ? 'report' : 'reports'}</a>}
+              {item.works.map(work => <a href={work.href}>{work.name}</a>)}
+            </li>
+          ))}
+        </ul>
+      </details>
+    )}
+    <nav class="adjacent" aria-label="More editions">
+      {older && <a href={older.href}><span>← {older.label}</span>{older.title}</a>}
+      {newer && <a href={newer.href} class="newer"><span>{newer.label} →</span>{newer.title}</a>}
+    </nav>
+    <a href="/roundups">Browse all roundups</a>
+  </article>
+</Layout>
+
+<style>
+  article { max-width: 45rem; margin: 0.45rem auto 1rem; overflow-wrap: anywhere; }
+  header nav, .meta { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0.15rem 0.65rem; font-size: 0.85rem; color: #526175; }
+  .dates { margin: 2rem 0 0.65rem; font-weight: 700; color: #1e40af; font-size: 0.82rem; letter-spacing: 0.045em; text-transform: uppercase; }
+  h1 { font: bold clamp(2rem, 5.3vw, 3.25rem)/1.08 Georgia, serif; letter-spacing: -0.032em; text-wrap: balance; }
+  .intro { margin: 1.2rem 0; font-size: clamp(1.06rem, 2vw, 1.22rem); color: #334155; line-height: 1.57; }
+  .meta { padding: 0.76rem 0; border-block: 1px solid var(--border-strong); gap: 0.15rem 1rem; }
+  .meta span:first-child { color: var(--text); font-weight: 600; }
+  .story { margin: 1.7rem 0 2.5rem; font: 1.16rem/1.76 Georgia, serif; color: #1e293b; }
+  .story :global(h2) { margin: 1.75rem 0 0.6rem; font: 700 1.32rem/1.3 system-ui, sans-serif; color: var(--text); letter-spacing: -0.025em; scroll-margin-top: 4.5rem; }
+  .story :global(p + p) { margin-top: 1rem; }
+  .story :global(a) { text-decoration: underline; text-decoration-color: #93b3e9; text-underline-offset: 0.15em; }
+  .story :global(a:hover) { text-decoration-color: currentColor; }
+  details { border-block: 1px solid var(--border-strong); padding: 0.9rem 0; font-size: 0.92rem; }
+  summary { font-weight: 600; cursor: pointer; }
+  details p { margin-top: 0.55rem; font-size: 0.84rem; color: #475569; }
+  ul { list-style: none; padding: 0; columns: 2; margin-top: 0.7rem; }
+  li { break-inside: avoid; padding: 0.4rem 0; }
+  li strong a { color: inherit; }
+  li > a { display: block; padding-top: 0.13rem; font-size: 0.86rem; }
+  .adjacent { display: flex; gap: 1rem; margin: 1.6rem 0; }
+  .adjacent a { width: 50%; font-weight: 600; color: var(--text); line-height: 1.42; }
+  .newer { text-align: right; margin-left: auto; }
+  .adjacent span { display: block; font-size: 0.78rem; color: var(--accent); margin-bottom: 0.28rem; }
+  @media (max-width: 600px) {
+    .dates { margin-top: 1.3rem; }
+    .story { font-size: 1.08rem; line-height: 1.65; }
+    .story :global(h2) { font-size: 1.18rem; }
+    .adjacent { flex-direction: column; }
+    .adjacent a { width: 100%; text-align: left; }
+    ul { columns: 1; }
+  }
+</style>
