@@ -74,6 +74,7 @@ async function main() {
 
   // --- Validate projects ---
   const projectFiles = (await glob('data/projects/**/*.yaml')).sort();
+  const projectPaths = new Set<string>();
   const deferredRelated: Array<{ file: string; related: string[] }> = [];
 
   for (const file of projectFiles) {
@@ -101,6 +102,7 @@ async function main() {
 
       const refs = Array.isArray(result.data.programme) ? result.data.programme : [result.data.programme];
       for (const ref of refs) {
+        projectPaths.add(`/projects/${ref}/${result.data.slug}`);
         if (!programmes.has(ref)) {
           console.error(`❌ ${file}: references unknown programme "${ref}"`);
           errors++;
@@ -155,7 +157,7 @@ async function main() {
     }
   }
 
-  console.log(`\n${programmes.size} programmes, ${projects.size} projects, ${delivered.size} delivered benchmarks, ${getRoundups().length} roundups validated`);
+  console.log(`\n${programmes.size} programmes, ${projects.size} projects, ${delivered.size} delivered benchmarks, ${getRoundups(projectPaths).length} roundups validated`);
   if (errors > 0) {
     console.error(`❌ ${errors} validation error(s)`);
     process.exit(1);

@@ -3,7 +3,7 @@ import { basename } from 'node:path';
 import { globSync } from 'glob';
 import { parse } from 'yaml';
 import { z } from 'zod';
-import type { LoadedProgramme, LoadedProject } from './loader';
+import { getProjects, type LoadedProgramme, type LoadedProject } from './loader.js';
 
 export const cadences = ['weekly', 'monthly', 'quarterly'] as const;
 export type Cadence = (typeof cadences)[number];
@@ -54,7 +54,33 @@ const metadata = z.object({
   prepared: day,
 }).strict();
 
-export function readRoundup(file: string) {
+function projectPaths() {
+  return new Set(getProjects().flatMap(work =>
+    work.programmeSlugs.map(programme => `/projects/${programme}/${work.slug}`)));
+}
+
+function checkStoryLinks(file: string, body: string, paths: ReadonlySet<string>) {
+  const projectLink = /(?<!!)\[[^\]\n]+\]\((\/projects\/[^)\s]+)\)/g;
+  const sections = body.split(/^## /m).slice(1);
+  if (sections.length < 2) throw new Error(`${file} needs a sourced article and a conclusion`);
+  // The closing section can recap several projects without repeating every link.
+  for (const section of sections.slice(0, -1)) {
+    const [sector, ...stories] = section.split(/^### /m);
+    if (!stories.length) throw new Error(`${file} needs country stories under ${sector?.trim()}`);
+    for (const story of stories) {
+      const [heading, ...lines] = story.split('\n');
+      const copy = lines.join('\n');
+      if (!copy.match(projectLink)) throw new Error(`${file} needs a project link under ${heading}`);
+      if (!copy.includes('](https://')) throw new Error(`${file} needs a source under ${heading}`);
+    }
+  }
+  for (const [, href] of body.matchAll(projectLink)) {
+    const path = href!.split(/[?#]/)[0]!.replace(/\/$/, '');
+    if (!paths.has(path)) throw new Error(`${file} links to an unknown project ${href}`);
+  }
+}
+
+export function readRoundup(file: string, paths: ReadonlySet<string> = projectPaths()) {
   const source = readFileSync(file, 'utf8').replaceAll('\r\n', '\n');
   const parts = /^---\n([\s\S]+?)\n---\n([\s\S]*)$/.exec(source);
   if (!parts) throw new Error(`${file} needs Markdown front matter`);
@@ -63,9 +89,7 @@ export function readRoundup(file: string) {
   const body = parts[2]!.trim();
   if (basename(file, '.md') !== period.slug) throw new Error(`${file} should be ${period.slug}.md`);
   if (info.prepared < info.through) throw new Error(`${file} extends beyond its preparation date`);
-  if ((body.match(/^## /gm) ?? []).length < 2 || !body.includes('](https://')) {
-    throw new Error(`${file} needs a sourced article and a conclusion`);
-  }
+  checkStoryLinks(file, body, paths);
   const text = body.replace(/\]\([^)]+\)/g, '').replace(/[\[\]#*]/g, '').replace(/\s+/g, ' ');
   const minutes = Math.ceil((info.intro + ' ' + text).split(/\s+/).length / 210);
   const partial = info.through < period.end || info.prepared <= period.end;
@@ -80,8 +104,8 @@ export function readRoundup(file: string) {
 
 export type Roundup = ReturnType<typeof readRoundup>;
 
-export function getRoundups() {
-  return globSync('data/roundups/*.md').map(readRoundup).sort((a, b) =>
+export function getRoundups(paths: ReadonlySet<string> = projectPaths()) {
+  return globSync('data/roundups/*.md').map(file => readRoundup(file, paths)).sort((a, b) =>
     b.through.localeCompare(a.through) || cadences.indexOf(a.cadence) - cadences.indexOf(b.cadence));
 }
 

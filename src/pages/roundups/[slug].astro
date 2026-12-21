@@ -107,6 +107,7 @@ const prepared = new Date(edition.prepared).toLocaleDateString('en-GB', {
   .story :global(h2 + h3) { margin-top: 0; }
   .story :global(p + p) { margin-top: 1rem; }
   .story :global(a) { text-decoration: underline; text-decoration-color: #93b3e9; text-underline-offset: 0.15em; }
+  .story :global(a[href^="/projects/"]) { color: #1e3a8a; font-weight: bold; }
   .story :global(a:hover) { text-decoration-color: currentColor; }
   details { border-block: 1px solid var(--border-strong); padding: 0.9rem 0; font-size: 0.92rem; }
   summary { font-weight: 600; cursor: pointer; }

@@ -40,10 +40,13 @@ test('coverage is inclusive, requires complete months for imprecise dates and ex
 test('completing a provisional issue preserves its URL and rejects bad dates and unsourced copy', () => {
   const dir = mkdtempSync(join(tmpdir(), 'roundups-'));
   const file = join(dir, 'monthly-2026-12.md');
-  const read = (through: string, prepared: string, body = '## Event\n[Evidence](https://www.bbt-se.com/)\n## Outlook\nNext') => {
+  const path = '/projects/alpine-base-tunnels/brenner-base-tunnel-bbt';
+  const story = `### Austria and Italy · Excavation\n[Brenner](${path}/) [report](https://www.bbt-se.com/)`;
+  const article = `## Transport\n${story}\n## Outlook\nNext`;
+  const read = (through: string, prepared: string, body = article) => {
     writeFileSync(file, ['---', 'cadence: monthly', 'title: Title', 'intro: Intro',
       'through: ' + through, 'prepared: ' + prepared, '---', body].join('\n'));
-    return readRoundup(file);
+    return readRoundup(file, new Set([path]));
   };
   try {
     const partial = read('2026-12-20', '2026-12-20');
@@ -55,8 +58,30 @@ test('completing a provisional issue preserves its URL and rejects bad dates and
     assert.throws(() => read('2026-12-31', '2026-12-29'));
     assert.throws(() => read('2026-11-30', '2026-12-01'));
     assert.throws(() => read('2026-12-20', '2026-12-20', '## News\n## Conclusion'));
+    const draft = (body: string) => read('2026-12-20', '2026-12-20', body);
+    assert.throws(() => draft(article.replace(path, '/programmes/alpine-base-tunnels')), /needs a project link/);
+    assert.throws(() => draft(article.replace('## Outlook', '### Germany · Work\n[DB](https://www.bahn.de/)\n## Outlook')),
+      /needs a project link under Germany/);
+    assert.throws(() => draft(article.replace('https://www.bbt-se.com/', path)), /needs a source/);
+    assert.throws(() => draft(article + '\n[Another work](/projects/hs2/unknown)'), /unknown project/);
   } finally {
     rmSync(dir, { recursive: true });
+  }
+});
+
+test('shared stories link to each individual work alongside the original reporting', () => {
+  const story = (slug: string, countries: string) => {
+    const source = readFileSync(`data/roundups/${slug}.md`, 'utf8');
+    return source.split(/^#{2,3} /m).find(section => section.startsWith(countries + ' · '))!;
+  };
+  const rail = story('quarterly-2026-q4', 'Germany and Sweden');
+  assert.ok(rail.includes('[Rastatt Tunnel](/projects/germany-rail-svik/rhine-valley-karlsruhe-basel)'));
+  assert.ok(rail.includes('[Västlänken](/projects/nordic-rail-tunnels/vastlanken-gothenburg-west-link)'));
+  assert.match(rail, /\]\(https:\/\/www1\.deutschebahn\.com\//);
+  assert.match(rail, /\]\(https:\/\/www\.trafikverket\.se\//);
+  const computing = story('weekly-2026-11-16', 'Switzerland, Finland and Italy');
+  for (const slug of ['alps-cscs-lugano', 'lumi-csc-kajaani', 'leonardo-bologna-technopole']) {
+    assert.ok(computing.includes(`/${slug})`), slug);
   }
 });
 

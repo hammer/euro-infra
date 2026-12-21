@@ -18,8 +18,14 @@ for (const cadence of cadences) {
   const published = existsSync(file) ? readRoundup(file) : null;
   const state = !published ? 'new' : published.partial ? 'finish partial edition' : 'already covered';
   const { reports, milestones } = collectUpdates({ start: period.start, through: period.end }, programmes, works);
+  // Reports belong to programmes. Give the writer the individual works to choose from.
+  const reported = new Set(reports.map(report => report.programme));
+  const projects = works.filter(work => work.programmeSlugs.some(slug => reported.has(slug)))
+    .map(work => ({
+      name: work.name, programmes: work.programmeSlugs, href: `/projects/${work.primaryProgramme}/${work.slug}`,
+    }));
   console.log(JSON.stringify({
     ...period, state, publishedThrough: published?.through,
-    draft: `drafts/roundups/${period.slug}.md`, reports, milestones,
+    draft: `drafts/roundups/${period.slug}.md`, reports, projects, milestones,
   }, null, 2));
 }
