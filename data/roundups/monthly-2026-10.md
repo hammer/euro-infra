@@ -1,27 +1,51 @@
 ---
-title: "Why the Brenner railway needs a third tunnel"
-intro: "A railway through the Alps needs two running tunnels, one for each direction. This month the company building the Brenner Base Tunnel explained how a third, smaller tunnel could keep those two open when equipment needs attention. That decision helps explain the latest change to the cost and opening forecast."
+title: "The engineering decisions that will shape the next decade of rail travel"
+intro: "Brenner’s new opening forecast dominated October’s railway news. Less conspicuous choices in Oslo, Lithuania and Estonia will also shape the journeys people can make in the 2030s. They concern where to maintain trains, how to switch them between tracks and how to open a useful stretch of railway while the rest of the route is still under construction."
 cadence: monthly
 through: '2026-10-31'
-prepared: '2026-12-20'
+prepared: '2026-12-21'
 ---
 
-## What the exploration work left behind
+## Transport
 
-Engineers drove a smaller tunnel beneath the future tracks to find out more about the rocks they would encounter. Under [BBT SE’s October plan](https://www.bbt-se.com/en/newsroom/detail/vom-tunnel-zum-bahnsystem-neuplanung-staerkt-sicherheit-des-infrastrukturprojekts-und-bringt-anpassung-von-bauzeiten-und-kosten/), the same passage will become a permanent service route. Technicians will be able to drive to equipment that would otherwise be harder to reach, and less dust will reach sensitive systems.
+### Austria and Italy · Giving maintenance crews a road of their own
 
-Making that possible requires additional construction. The wider redesign also takes account of technical and safety requirements that have changed since the original railway systems planning. The developer now puts the project at about €11.7 billion and expects trains to start running in 2034. There will be a long interval between finishing the excavation and carrying passengers.
+Imagine a technician called to inspect equipment halfway under the Brenner Pass. Getting to it through a running tunnel might require waiting for a break in train services. Under [the plan BBT SE presented on 20 October](https://www.bbt-se.com/en/newsroom/detail/vom-tunnel-zum-bahnsystem-neuplanung-staerkt-sicherheit-des-infrastrukturprojekts-und-bringt-anpassung-von-bauzeiten-und-kosten/), crews could drive through the lower passage originally dug to investigate the mountain and approach the equipment from there. Less dust from passing trains would reach it, too.
 
-## The contracts that follow the diggers
+[Tunnelling Journal reports](https://tunnellingjournal.com/brenner-base-tunnel-opening-pushed-back-to-2034-as-costs-rise-to-e11-7bn/) that the expected opening has shifted from 2032 to 2034. The estimated cost rose by about €1.2 billion to €11.7 billion. Converting the passage requires additional construction, and the revised estimate also reflects an extended construction period and inflation. It would be misleading to put the entire increase down to the maintenance route.
 
-Near Oslo, [HENT was selected](https://www.hent.no/2026/10/20/hent-signerer-ny-milliardkontrakt-med-fornebubanen/) for a 2.22 billion Norwegian kroner package covering the interior and technical installations at Fornebu station and its depot. Site work is due to start in late summer 2027. The size of this single package gives some idea of the work that remains once builders have made space for a station.
+Equipment plans drawn up in 2008 had to be revisited as safety rules and technology changed. The exercise illustrates a difficulty for long tunnels. The civil engineers have to leave room today for systems that may be several generations newer by opening day. [A filmed visit inside the Brenner works](https://www.youtube.com/watch?v=aw3SGAwrWIo) shows the spaces in which those choices are being made.
 
-In Lithuania, [the first high-speed points](https://www.railbaltica.org/news/new-construction-phase-begins-first-high-speed-rail-turnouts-installed-on-rail-baltica/) went in on the Šveicarija–Žeimiai section of Rail Baltica. These are the moving sections of track that let a train change from one line to another. In Estonia, [the proposed first service](https://www.rbestonia.ee/en/rail-baltica-ehitus-jatkub-tallinnast-parnusse-peab-hiljemalt-2032-aastal-saama-rongiga-54-minutiga/) between Tallinn and Pärnu now has a target of 2032, with testing planned from 2030.
+### Norway · A depot follows the tunnelling crews
 
-## Two power lines reach different stages
+In Oslo, [HENT was selected for station and depot work at Fornebu](https://www.hent.no/2026/10/20/hent-signerer-ny-milliardkontrakt-med-fornebubanen/) worth 2.22 billion Norwegian kroner. The package includes interiors and technical installations. By putting the depot alongside the station, the operator will have somewhere to prepare trains for the morning service. The design period now leads towards a planned site start in late summer 2027, with the contract running into autumn 2030.
 
-[Svenska kraftnät selected Dalekovod](https://www.svk.se/press-och-nyheter/nyheter/allmanna-nyheter/2026/affarspaket-uppsala--en-miljardupphandling-for-att-sakra-elnatsutbyggnaden/) for a package worth about 3.38 billion Swedish kronor covering four new power lines around Uppsala. In Germany, [TransnetBW finished building its 42-kilometre section](https://www.transnetbw.de/de/newsroom/news/wichtiger-meilenstein-fuer-die-energiewende-transnetbw-schliesst-leitungsbau-fuer-ultranet-im-abschnitt-b1-ab) of ULTRANET between Mannheim-Wallstadt and Philippsburg. The next task on that route is to get the equipment at both ends working together.
+### Lithuania and Estonia · Two stages of Rail Baltica
 
-## A better question for the next site visit
+In Lithuania the [September completion of welding](https://www.railbaltica.org/news/rail-welding-completed-on-rail-baltica-section-paving-the-way-for-turnout-installation/) allowed crews to begin fitting [16 sets of high-speed points](https://www.railbaltica.org/news/new-construction-phase-begins-first-high-speed-rail-turnouts-installed-on-rail-baltica/) on a stretch of nearly nine kilometres between Šveicarija and Žeimiai. The moving rails have to line up precisely. Monitoring equipment will help maintainers spot changes in their condition.
 
-How will someone repair this equipment once trains are running? At Brenner the answer has changed the design of the railway. By putting a maintenance route into the mountain now, the operator hopes to avoid having to close a running tunnel each time a technician needs access.
+In Estonia the ambition is to run trains within the country while the international route is still taking shape. [The October plan](https://www.rbestonia.ee/en/rail-baltica-ehitus-jatkub-tallinnast-parnusse-peab-hiljemalt-2032-aastal-saama-rongiga-54-minutiga/) foresees tests from Ülemiste to Tootsi in 2030 and a 54-minute Tallinn–Pärnu journey by 2032. Estonia would have to provide the power, signalling and facilities for servicing trains even if those first services went no further.
+
+On 28 October [the three Baltic states requested about €357.5 million from the EU](https://www.railbaltica.org/news/rail-baltica-submits-new-eu-funding-applications-to-advance-railway-construction-across-the-baltic-states/) to support work in 2027–30. [Estonian public broadcaster ERR](https://news.err.ee/1610148076/government-sets-2032-target-for-rail-baltica-s-tallinn-parnu-section) had already explained why a longer construction schedule brings funding uncertainty. It extends the project into a period for which the terms of European funding were still under discussion.
+
+## Energy & Grid
+
+### Germany · The converter and the line meet at last
+
+Two events a week apart show the tasks that have to come together on [ULTRANET](/programmes/ultranet). In the north, [Amprion scheduled a fire protection exercise](https://www.amprion.net/Presse/Presse-Detailseite_101056.html) at Meerbusch-Osterath for 17 October. In the south, [TransnetBW finished the 42 kilometres](https://www.transnetbw.de/de/newsroom/news/wichtiger-meilenstein-fuer-die-energiewende-transnetbw-schliesst-leitungsbau-fuer-ultranet-im-abschnitt-b1-ab) from Mannheim-Wallstadt to Philippsburg. Only when crews have checked the stations and the overhead conductors can the operators start sending direct current over the whole route.
+
+### United Kingdom · A buyer for the cables
+
+[Ofgem’s tender for the Hornsea 3 transmission link](https://www.ofgem.gov.uk/press-release/ofgem-launches-biggest-ever-ofto-tender-round-ps35-billion-hornsea-3-offshore-transmission-link) puts an estimated £3.5 billion value on the assets carrying power away from the wind farm. The competition asks who will take on responsibility for the connection over its operating life. At another North Sea project, [Seaway7 finished the internal cable network at East Anglia THREE](https://www.offshorewind.biz/2026/10/27/seaway7-completes-inter-array-cable-installation-at-east-anglia-three-offshore-wind-farm). That leaves the farm a step closer to sending its first electricity ashore.
+
+## Data Centers
+
+### United Kingdom · A customer leaves Loughton
+
+[DatacenterDynamics reported Microsoft’s withdrawal](https://www.datacenterdynamics.com/en/news/microsoft-pulls-out-of-delayed-nscale-data-center-in-loughton-essex/) from Nscale’s planned Essex facility on 19 October. The original customer had been preparing for a deployment years before the grid connection now appears likely. National Grid told the publication it had never agreed to the initial 2026 date. [ITPro also reported the supply problem](https://www.itpro.com/infrastructure/data-centres/microsoft-pulls-plug-on-essex-data-center-development-over-power-supply). Nscale says it is examining alternatives.
+
+This matters far beyond Loughton. A company can order computers and move them to a different building much more quickly than a grid operator can provide a new high-capacity connection. Once the original customer leaves, the developer has to demonstrate both the availability of power and a new market for the building.
+
+## The commitments to revisit
+
+By winter we should know whether ULTRANET can carry its first current and East Anglia THREE can export electricity. Loughton faces a more fundamental question about the date at which power can be supplied. At Brenner the calculation extends beyond opening day, to how often a railway under a mountain will be able to stay open when equipment needs attention.

@@ -1,5 +1,5 @@
 import assert from 'node:assert/strict';
-import { mkdtempSync, writeFileSync, rmSync } from 'node:fs';
+import { mkdtempSync, readFileSync, writeFileSync, rmSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { test } from 'node:test';
@@ -74,4 +74,22 @@ test('archive covers every calendar interval overlapping 20 September to 20 Dece
   }
   assert.equal(backfill.size, 20);
   assert.equal(new Set(editions.filter(r => backfill.has(r.slug)).map(r => r.title)).size, 20);
+});
+
+test('sector sections contain sourced country stories followed by an outlook', () => {
+  for (const edition of getRoundups()) {
+    const source = readFileSync(`data/roundups/${edition.slug}.md`, 'utf8');
+    const sections = source.split(/^## /m).slice(1);
+    const closing = sections.pop()!;
+    assert.ok(!closing.includes('### ') && closing.includes('\n\n'), edition.slug);
+    for (const section of sections) {
+      const [sector, ...stories] = section.split(/^### /m);
+      assert.ok(stories.length, `${edition.slug} needs country headings in ${sector?.trim()}`);
+      for (const story of stories) {
+        const heading = story.split('\n')[0]!;
+        assert.match(heading, /^.+ · .+$/, edition.slug);
+        assert.match(story, /\]\(https:\/\/[^)]+\)/, `${edition.slug} has no source under ${heading}`);
+      }
+    }
+  }
 });

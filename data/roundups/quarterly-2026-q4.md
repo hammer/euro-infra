@@ -1,33 +1,67 @@
 ---
-title: "From the first current in Germany to the first trains in Gothenburg"
-intro: "A new electricity line in Germany and a new railway in Sweden both started carrying traffic in December. One was beginning a programme of tests. The other was already taking commuters to work. Looking back over the quarter so far, the most revealing question at each opening has been who can use it and under what conditions."
+title: "Europe’s autumn openings, from the Rhine Valley to the North Sea"
+intro: "In October a German construction crew finished its part of a power line near Mannheim. Six weeks later the operators sent the first direct current down the line. In the Alps another crew finished digging two railway tunnels on the same December day, with the first trains still years away. This quarter’s most useful stories follow what happened between a contractor finishing a job and somebody being able to use it."
 cadence: quarterly
 through: '2026-12-20'
-prepared: '2026-12-20'
+prepared: '2026-12-21'
 ---
 
-## Following one power line from October to December
+## Transport
 
-On 21 October, [TransnetBW finished its 42-kilometre section](https://www.transnetbw.de/de/newsroom/news/wichtiger-meilenstein-fuer-die-energiewende-transnetbw-schliesst-leitungsbau-fuer-ultranet-im-abschnitt-b1-ab) of ULTRANET from Mannheim-Wallstadt to Philippsburg. The German operators used existing power corridors to accommodate a new direct-current connection. On 4 December, [electricity began to flow](https://www.transnetbw.de/de/newsroom/news/erster-Gleichstromfluss-bei-ULTRANET) over the system.
+### Germany and Sweden · Two kinds of capacity in the December timetable
 
-That six-week interval took the project from a finished length of overhead line to the start of commissioning. The full route extends 342 kilometres and is designed for up to two gigawatts. How much power the operators can reliably send over it will matter to grids well beyond its two ends.
+In the Rhine Valley the dates were just nine days apart. [Deutsche Bahn inaugurated the Rastatt Tunnel on 4 December](https://www1.deutschebahn.com/de/presse/pressestart_zentrales_uebersicht/Mit-250-km-h-unter-der-Erde-Ab-dem-13-Dezember-rollen-Zuege-durch-den-neuen-Tunnel-Rastatt-14108448). On 13 December long-distance trains began using the two new tubes. The 4.27-kilometre route puts fast trains below the town and gives dispatchers another way to separate services running at different speeds. [The project’s construction footage](https://www.youtube.com/watch?v=6e-QKXh2Fwc) records how difficult it was to build under the existing railway after the damage in 2017.
 
-In the North Sea, [East Anglia THREE](https://www.scottishpower.com/w/scottishpower-renewables-and-masdar-s-east-anglia-three-offshore-windfarm-delivers-first-power-to-uk-grid) began supplying the British grid with 85 of its planned 95 turbines installed. [Hornsea 3](https://orsted.com/en/media/news/2026/12/first-power-generated-at-hornsea-3-worlds-biggest-offshore-wind-farm) followed with first power. Wind farms have an advantage at this stage. Once an export route is available, each additional group of turbines can begin contributing as engineers bring it into service.
+In Gothenburg the same Sunday brought the first regional trains into the underground part of Central station. [Trafikverket says the new platforms can handle some 300 trains a day](https://www.trafikverket.se/om-oss/nyheter/lansnyheter/vastra-gotaland/2026/nu-rullar-tagen-genom-forsta-delen-av-vastlanken/). On the Alingsås route the change takes the frequency from four to as many as seven departures an hour. That is one of the few benefits of a multiyear railway project that a commuter can measure with a watch.
 
-## The work between a breakthrough and a train
+[International Railway Journal’s account](https://www.railjournal.com/passenger/main-line/swedens-west-link-phase-1-opens/) puts the opening in the context of the rest of Västlänken. As the route takes shape through Gothenburg, the city will gain additional stations. The first phase already makes room at the surface terminal.
 
-Brenner’s autumn began with a change of plan. [The developer proposed turning the exploratory tunnel into a permanent service route](https://www.bbt-se.com/en/newsroom/detail/vom-tunnel-zum-bahnsystem-neuplanung-staerkt-sicherheit-des-infrastrukturprojekts-und-bringt-anpassung-von-bauzeiten-und-kosten/) and revised its forecast for opening to 2034. In November, [Olga finished a 7.6-kilometre drive](https://www.bbt-se.com/en/newsroom/detail/olga-am-ziel/) in Austria. By 4 December, [all 117 kilometres of railway tubes](https://www.bbt-se.com/en/newsroom/detail/alle-eisenbahntunnelroehren-vollstaendig-ausgebrochen-brenner-basistunnel-erreicht-wichtige-etappe-ein-fuehrungswechsel-fuer-die-finale-projektphase-wird-eingeleitet/) had been excavated. That total adds together two parallel passages, both of which still need to function as parts of a single railway.
+### Austria and Italy · Why the Brenner opening moved further away
 
-The [Fehmarnbelt Tunnel](/programmes/fehmarnbelt-tunnel) offers another example of planning for maintenance while construction is still under way. A damaged seal [held up an immersion in November](https://femern.com/press/news/immersion-of-special-element-postponed/). In December, crews [lowered the first section with a basement](https://femern.com/press/news/first-special-element/) into the trench off Lolland. The space below the traffic will house the equipment that keeps the tunnel working.
+In October [BBT SE revised its opening forecast to 2034](https://www.bbt-se.com/en/newsroom/detail/vom-tunnel-zum-bahnsystem-neuplanung-staerkt-sicherheit-des-infrastrukturprojekts-und-bringt-anpassung-von-bauzeiten-und-kosten/). [Tunnelling Journal compared the estimates](https://tunnellingjournal.com/brenner-base-tunnel-opening-pushed-back-to-2034-as-costs-rise-to-e11-7bn/), tracing a change from 2032 and a cost increase of about €1.2 billion to €11.7 billion. The plan now includes a permanent service route in the smaller exploratory tunnel. Equipment there will be easier to reach while the main tunnels are carrying trains.
 
-## The timetable change tells three stories
+Then the civil works delivered two important results. [Olga finished the last mechanised drive on 24 November](https://www.bbt-se.com/en/newsroom/detail/olga-am-ziel/). [On 4 December the company confirmed excavation of all 117 kilometres of running tubes](https://www.bbt-se.com/en/newsroom/detail/alle-eisenbahntunnelroehren-vollstaendig-ausgebrochen-brenner-basistunnel-erreicht-wichtige-etappe-ein-fuehrungswechsel-fuer-die-finale-projektphase-wird-eingeleitet/), counting both directions. The next signs of progress should come from completing the lining and fitting equipment. How that equipment will be maintained is already shaping the cost and timing of the railway.
 
-On 13 December trains began using [Germany’s Rastatt Tunnel](https://www1.deutschebahn.com/de/presse/pressestart_zentrales_uebersicht/Mit-250-km-h-unter-der-Erde-Ab-dem-13-Dezember-rollen-Zuege-durch-den-neuen-Tunnel-Rastatt-14108448). In Sweden, [Gothenburg opened the first section of Västlänken](https://www.trafikverket.se/om-oss/nyheter/lansnyheter/vastra-gotaland/2026/nu-rullar-tagen-genom-forsta-delen-av-vastlanken/). It can accommodate a group of existing services while construction continues on the through line.
+### Denmark and Germany · A repair before a more unusual immersion
 
-In Hungary, trains were also running, with one important difference. [A week of trials on the Budapest–Belgrade route](https://transitzona.hu/2026/12/16/egyhetes-menetrend-szerinti-probauzem-indult-a-budapest-belgrad-vasutvonalon-mar-szerb-motorvonat-is-reszt-vesz-a-teszten/) put the planned timetable to the test without passengers. Back in October [ÖBB had made the proposed Vienna–Belgrade service conditional](https://presse-oebb.at/news-oebb-timetable-2027-attractive-services-new-direct-connections-and-modern-trains?id=250179&menueid=29807&l=english) on approval in Hungary. The results of those trials will help determine when passengers can make the journey.
+On 13 November, [Femern postponed the next immersion](https://femern.com/press/news/immersion-of-special-element-postponed/) after damage to a rubber gasket on a section already in the trench off Lolland. [The first special section went into place on 18 December](https://femern.com/press/news/first-special-element/). It measures just 39 metres, against 217 for a standard section. Workers had to rearrange the two pontoons used to lower it.
 
-## What to follow into the new year
+The extra room is below the roadway. Technicians will reach electrical and mechanical installations in a basement from lay-bys. Compare [footage of the first standard section in May](https://www.youtube.com/watch?v=dyMvbVCnro8) with [December’s photographs of the special section](https://cewmagazine.com/fehmarnbelt-tunnel-special-element-brussels/). The change in shape is a useful illustration of how a maintenance decision affects construction at sea.
 
-Tallinn may offer the clearest way to keep track of a project with several opening dates. In October, [Estonia set out a plan for trains to Pärnu by 2032](https://www.rbestonia.ee/en/rail-baltica-ehitus-jatkub-tallinnast-parnusse-peab-hiljemalt-2032-aastal-saama-rongiga-54-minutiga/). In December, [the tram stop and walking and cycling route at Ülemiste opened](https://www.railbaltica.org/news/new-tram-stop-and-pedestrian-and-cycling-tunnel-open-in-ulemiste/), and [a ballast agreement](https://www.railbaltica.org/news/rail-baltica-advances-consolidated-materials-procurement-with-new-ballast-supply-contract-in-estonia/) secured access to the stone needed for the track.
+### Estonia and Lithuania · A railway starts to serve its neighbours
 
-Those three developments belong on different calendars. People can cross the site today. Deliveries of ballast are scheduled from mid-2027. The first passengers on the railway itself will have a longer wait. Keeping those dates separate lets us give credit for the journeys that have already improved while continuing to follow the promise of a railway across the Baltics.
+[Estonia’s October programme](https://www.rbestonia.ee/en/rail-baltica-ehitus-jatkub-tallinnast-parnusse-peab-hiljemalt-2032-aastal-saama-rongiga-54-minutiga/) puts tests from Ülemiste to Tootsi in 2030 and passenger services to Pärnu by 2032. At Ülemiste [the people using the new crossing from 14 December](https://www.railbaltica.org/news/new-tram-stop-and-pedestrian-and-cycling-tunnel-open-in-ulemiste/) could do so on foot or by bicycle. The station now has a tram stop too. For people travelling between the shopping centre and Ülemiste City, that part of the interchange is already useful.
+
+To the south, [Lithuania is seeking a contractor](https://ltg.lt/en/news/2026/ltg-infra-launches-new-tender-to-complete-construction-of-the-rail-baltica-bridge-over-the-neris-river/) to complete the bridge over the Neris. The first bids are due early in 2027. The bridge will eventually link sections of railway where work on the embankments is already under way.
+
+## Energy & Grid
+
+### Germany, Poland and Czechia · Following electricity across borders
+
+[TransnetBW finished its 42-kilometre section of ULTRANET](https://www.transnetbw.de/de/newsroom/news/wichtiger-meilenstein-fuer-die-energiewende-transnetbw-schliesst-leitungsbau-fuer-ultranet-im-abschnitt-b1-ab) in October. [Power began to flow on 4 December](https://www.transnetbw.de/de/newsroom/news/erster-Gleichstromfluss-bei-ULTRANET) over the 342-kilometre system. The attraction of direct current on [ULTRANET](/programmes/ultranet) is that an operator can choose the transfer over that line. The eventual rating is two gigawatts.
+
+As [Euronews explained on 11 December](https://www.euronews.com/2026/12/11/why-germanys-new-power-line-matters-for-its-neighbours), power sold from northern to southern Germany can travel via neighbouring systems when domestic routes are busy. Poland and Czechia already use special transformers to limit the detours. Once ULTRANET is in regular use, the interesting question is how often its operators can free up space on those neighbouring lines during periods of high wind output.
+
+### United Kingdom · Following electricity from the seabed to the customer
+
+On 27 October [OffshoreWIND.biz reported that Seaway7 had laid more than 240 kilometres of cable](https://www.offshorewind.biz/2026/10/27/seaway7-completes-inter-array-cable-installation-at-east-anglia-three-offshore-wind-farm) within East Anglia THREE. On 15 December [the wind farm delivered first power](https://www.scottishpower.com/w/scottishpower-renewables-and-masdar-s-east-anglia-three-offshore-windfarm-delivers-first-power-to-uk-grid) with 85 turbines installed. [Hornsea 3 began exporting two days later](https://orsted.com/en/media/news/2026/12/first-power-generated-at-hornsea-3-worlds-biggest-offshore-wind-farm). Its finished network will collect power from 197 turbines and send it ashore through two converter stations at sea.
+
+At Dogger Bank, [the sale of the A phase transmission assets](https://doggerbank.com/project-news/dogger-bank-a-completes-divestment-of-its-offshore-transmission-assets/) put a £896.5 million value on the offshore connection and converters. [On the C phase, a second turbine installation ship](https://doggerbank.com/construction/dogger-bank-wind-farm-signs-cadeler-contract-for-second-turbine-installation-vessel/) is now booked for the third quarter of 2027. One site can have a line changing hands while equipment for another part of the development is still on order.
+
+## Data Centers
+
+### United Kingdom and Germany · An electricity supply before a customer moves in
+
+In October [Microsoft withdrew from Nscale’s Loughton development](https://www.datacenterdynamics.com/en/news/microsoft-pulls-out-of-delayed-nscale-data-center-in-loughton-essex/) in Essex amid delays to the power connection. The date at which a building can offer a customer electricity matters particularly when the planned equipment will age quickly. Nscale said it was exploring alternatives.
+
+A month later, [Deutsche Telekom announced expansion at Munich’s Tucherpark](https://www.telekom.com/en/newsroom/latest-updates/media-information/2026/11/ai-demand-rises-deutsche-telekom-expands-ai-factory-in-munich) after selling out its first phase in seven months. It intends to take the site to 20 megawatts. The company also plans to supply heat to the surrounding district. A working heat connection would give the local community another way to benefit from the building.
+
+### Sweden, Spain and Belgium · How much can a site support?
+
+[Svenska kraftnät’s 15 December clarification](https://www.svk.se/press-och-nyheter/nyheter/elmarknad-allmant/2026/fortydliganden-om-vad-beslutet-om-restriktiv-hanteringen-av-stora-elanslutningar-innebar/) narrowed the scope of its temporary restrictions on connection decisions for customers seeking at least 50 megawatts. Engineering studies and existing projects can continue. The next date in the policy is 30 June 2027.
+
+In Aragón, [the initial plans for three AWS campuses](https://www.aragonhoy.es/vivienda-fomento-logistica-y-cohesion-territorial/aprobado-inicialmente-piga-plan-consolidacion-region-aws-aragon-107292) include ten substations. In Wallonia, [the minister’s account of the stop-work order at Aiseau-Presles](https://www.telesambre.be/info/societe/chantier-google-la-wallonie-ce-nest-pas-le-far-west-rappelle-le-ministre-desquesnes/84436) focused on water taken from and returned to the Sambre for cooling. The two cases explain why the date on a building permit alone tells us little about when a computing service can start.
+
+## What to watch in the first weeks of 2027
+
+This review covers the quarter through 20 December. Three decisions already stand out for the new year. Bids for the Neris bridge will tell us how soon Lithuania can restart construction. [NeuConnect’s consultation closes on 22 January](https://neuconnect-interconnector.com/consultation-on-draft-access-rules/), bringing the rules for trading power between Britain and Germany closer to agreement. On 1 February, [Denmark expects trains to begin using Queen Margrethe II’s Bridge](https://api.via.ritzau.dk/pressemeddelelse/15305292/abning-for-jernbanetrafik-pa-dronning-margrethe-iis-bro?publisherId=13559844). For people currently crossing by replacement bus, that last date is the one that matters.
