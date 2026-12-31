@@ -1,0 +1,74 @@
+name: Mälarbanan Four-Tracking (Tomteboda–Kallhäll) & Corridor Bottlenecks
+slug: malarbanan-tomteboda-kallhall-four-track
+programme: oslo-stockholm-255
+country: sweden
+type: mainline
+status: under-construction
+location: Tomteboda – Huvudsta – Sundbyberg – Spånga – Barkarby – Kallhäll (Stockholm County) & Örebro–Västerås–Stockholm Corridor, Sweden
+contractor: Trafikverket & civil/tunnel contractors
+date: 2026-12-12
+target_window: "2026–2042 (four tracks operational to Spånga; Barkarby hub opened Dec 2026; Spånga–Huvudsta through 2042)"
+flagship: true
+rank: 4
+sources:
+  - label: Trafikverket — Mälarbanan Tomteboda–Kallhäll Official Project Portal
+    url: https://www.trafikverket.se/vara-projekt/projekt-i-stockholms-lan/malarbanan-tomteboda-kallhall/
+  - label: Trafikverket — Project News (Mälarbanan)
+    url: https://www.trafikverket.se/vara-projekt/projekt-i-stockholms-lan/malarbanan-tomteboda-kallhall/nyheter-for-projekt-malarbanan/
+  - label: Oslo–Sthlm 2.55 — Business Case & Remaining Mälarbanan Double-Track Bottlenecks
+    url: https://www.oslo-sthlm.se/business-case/
+specs:
+  length_km: 20
+  cost: "SEK 33.8B (~€3.1B, 2025 prices, Tomteboda–Kallhäll four-tracking) + ~SEK 3B remaining Mälardalen bottlenecks"
+  key_metrics:
+    - label: Capacity Upgrade
+      value: "2 tracks expanded to 4 tracks (commuter trains on inner pair; fast regional/intercity on outer pair)"
+    - label: Operational Progress
+      value: "4 tracks operational Kallhäll–Spånga; new Barkarby regional station inaugurated 12 Dec 2026"
+    - label: Remaining Critical Path
+      value: "Spånga – Sundbyberg – Huvudsta tunnelled four-track section (completion targeted 2042)"
+milestones:
+  - date: "2012–2025"
+    label: Kallhäll–Barkarby–Spånga expanded from two to four tracks and placed into service
+    status: completed
+  - date: "2026-12-12"
+    label: New Barkarby regional/long-distance railway station and integrated public transport hub inaugurated on Mälarbanan
+    status: completed
+  - date: "2026–2042"
+    label: Underground and urban four-tracking through Sundbyberg and Solna (Spånga–Huvudsta) under Sweden's 2026–2037+ National Plan
+    status: in-progress
+  - date: "2030s"
+    label: Elimination of remaining two double-track bottlenecks further west on Mälarbanan (~SEK 3B) to unlock full Mälardalen commuter & Oslo–Stockholm capacity
+    status: upcoming
+description: >
+  <p><strong>Mälarbanan</strong> is the eastern gateway of the Oslo&ndash;Stockholm
+  2.55 corridor, carrying fast regional and long-distance trains between
+  <strong>Örebro, Västerås, and Stockholm Central</strong>. While most of Mälarbanan
+  is already modern double-track railway (with Oslo&ndash;Stockholm 2.55 AB estimating
+  just <strong>~SEK 3 billion</strong> to remove the two remaining western single-track
+  bottlenecks), its congested 20 km approach into Stockholm between
+  <strong>Tomteboda and Kallhäll</strong> is undergoing one of Sweden's largest active
+  rail rebuilds.</p>
+
+  <p>Budgeted at <strong>SEK 33.8 billion (2025 price level)</strong> under Sweden's
+  2026&ndash;2037 National Transport Plan, Trafikverket's Tomteboda&ndash;Kallhäll
+  programme doubles the corridor from two to <strong>four tracks</strong> so Stockholm
+  commuter trains (<em>pendeltåg</em>) run on dedicated inner tracks while fast
+  Mälardalen and Oslo&ndash;Stockholm trains overtake unimpeded on the outer pair.
+  Four tracks are already operational as far south as <strong>Spånga</strong>, and on
+  <strong>12 December 2026</strong> Trafikverket, Region Stockholm (SL), and Järfälla
+  Municipality inaugurated the brand-new <strong>Barkarby regional train station and
+  bus terminal</strong> (which will connect directly to Stockholm Metro's Blue Line
+  extension in late 2028). The complex tunnelled <strong>Spånga&ndash;Huvudsta</strong>
+  section through Sundbyberg and Solna forms the final construction phase through
+  <strong>2042</strong>.</p>
+tags:
+  - flagship
+  - mainline
+  - four-tracking
+  - station
+  - sweden
+  - stockholm
+related:
+  - nobelbanan-orebro-kristinehamn
+  - varmlandsbanan-karlstad-kil-double-track

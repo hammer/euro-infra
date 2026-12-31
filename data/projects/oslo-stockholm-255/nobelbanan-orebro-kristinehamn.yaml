@@ -1,0 +1,75 @@
+name: Nobelbanan (Örebro–Karlskoga–Kristinehamn New Fast Line)
+slug: nobelbanan-orebro-kristinehamn
+programme: oslo-stockholm-255
+country: sweden
+type: mainline
+status: planned
+location: Örebro – Karlskoga – Kristinehamn (Örebro & Värmland Counties, Sweden)
+contractor: Oslo–Stockholm 2.55 AB & Trafikverket Region Mellersta (localization study with WSP)
+date: 2026-09-21
+target_window: "2030s–2040s (pending national plan allocation & railway plan)"
+flagship: true
+rank: 1
+sources:
+  - label: Nobelbanan Official Localization Study Portal
+    url: https://nobelbanan.se/
+  - label: Oslo–Sthlm 2.55 — Nobelbanan Study Recommends Alternative Black via Karlskoga (16 Sep 2026)
+    url: https://www.mynewsdesk.com/se/oslo-sthlm/pressreleases/nobelbanan-foereslaas-gaa-via-karlskoga-snabbtaag-oerebro-karlstad-paa-drygt-en-halvtimme-3466414
+  - label: Oslo–Sthlm 2.55 — Swedish Government Backs EU CEF Application for Nobelbanan (21 Sep 2026)
+    url: https://www.mynewsdesk.com/se/oslo-sthlm/news/nobelbanan-tar-ytterligare-ett-steg-513089
+  - label: Oslo–Sthlm 2.55 — Business Case & Cost Breakdown
+    url: https://www.oslo-sthlm.se/business-case/
+specs:
+  length_km: 60
+  cost: "~SEK 10B (~€0.9B, Oslo–Sthlm 2.55 AB estimate)"
+  key_metrics:
+    - label: Recommended Corridor
+      value: "Alternative Black (Svart) following E18 via southern Karlskoga & Lake Möckeln crossing"
+    - label: Journey-Time Cut
+      value: "Örebro – Karlstad cut by 1 hour (from ~1h 33m to 33 min)"
+    - label: Design Speed
+      value: "Up to 250 km/h (connecting Mälarbanan to Värmlandsbanan north of Kristinehamn)"
+milestones:
+  - date: "2024-09-06"
+    label: Formal localization study (lokaliseringsutredning) launched by Oslo–Stockholm 2.55 AB with Trafikverket Region Mellersta and WSP
+    status: completed
+  - date: "2026-09-16"
+    label: Completed localization study presented, recommending Alternative Black via Karlskoga with a new station in southern Karlskoga
+    status: completed
+  - date: "2026-09-21"
+    label: Swedish government approves backing for an EU Connecting Europe Facility (CEF) co-funding application for Nobelbanan
+    status: completed
+  - date: "2027–2030"
+    label: Formal Trafikverket corridor adoption, railway plan (järnvägsplan), and national funding decision
+    status: upcoming
+description: >
+  <p><strong>Nobelbanan</strong> is a proposed <strong>~60 km new 250 km/h railway</strong>
+  linking <strong>Örebro</strong> (on Mälarbanan) directly west to
+  <strong>Kristinehamn</strong> (on Värmlandsbanan) via <strong>Karlskoga</strong> —
+  one of Sweden's largest towns without passenger rail service and a major defence
+  and industrial engineering hub. Today, trains between Örebro and Karlstad must detour
+  south through Hallsberg and Laxå, taking roughly 1h 33m; Nobelbanan eliminates that
+  detour and slashes <strong>Örebro&ndash;Karlstad</strong> travel time by a full hour
+  to <strong>33 minutes</strong>.</p>
+
+  <p>Initiated on <strong>6 September 2024</strong> by Oslo&ndash;Stockholm 2.55 AB
+  under a formal cooperation agreement with Trafikverket Region Mellersta, the
+  two-year localization study (<em>lokaliseringsutredning</em>) was completed and
+  presented on <strong>16 September 2026</strong>. It recommends
+  <strong>Alternative Black (<em>Svart</em>)</strong>, paralleling the E18 motorway
+  corridor, serving a new station in southern Karlskoga, crossing Lake Möckeln, and
+  tying into Värmlandsbanan north of Kristinehamn. Five days later, on
+  <strong>21 September 2026</strong>, the Swedish government backed an EU
+  <strong>Connecting Europe Facility (CEF)</strong> co-funding application for the
+  project as one of Sweden's priority TEN-T ScanMed submissions.</p>
+tags:
+  - flagship
+  - mainline
+  - nobelbanan
+  - high-speed-rail
+  - sweden
+  - scanmed
+related:
+  - gransbanan-oslo-arvika-cross-border
+  - varmlandsbanan-karlstad-kil-double-track
+  - malarbanan-tomteboda-kallhall-four-track

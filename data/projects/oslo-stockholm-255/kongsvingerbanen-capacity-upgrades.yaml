@@ -1,0 +1,69 @@
+name: Kongsvingerbanen Capacity Upgrades (740 m Freight Passing Loops & Crossings)
+slug: kongsvingerbanen-capacity-upgrades
+programme: oslo-stockholm-255
+country: norway
+type: mainline
+status: under-construction
+location: Lillestrøm – Rånåsfoss – Bodung – Seterstøa – Galterud – Kongsvinger – Border (Akershus & Innlandet, Norway)
+contractor: Bane NOR (with NIRAS Norge & Anlegg Øst Entreprenør)
+date: 2026-11-20
+target_window: "2026–2030 (Seterstøa & Galterud operational Aug 2026; Bodung & Rånåsfoss in planning)"
+rank: 5
+sources:
+  - label: Bane NOR — Kongsvingerbanen Upgrade Official Project Portal
+    url: https://www.banenor.no/prosjekter/alle-prosjekter/oppgradering-av-kongsvingerbanen/
+  - label: Bane NOR — Seterstøa & Galterud Entered Service, Boosting Kongsvingerbanen Capacity (20 Nov 2026)
+    url: https://www.banenor.no/prosjekter/alle-prosjekter/oppgradering-av-kongsvingerbanen/seterstoa-og-galterud-tatt-i-bruk:-gir-okt-kapasitet-pa-kongsvingerbanen/
+  - label: Bane NOR — Galterud & Seterstøa Construction Progress Update
+    url: https://www.banenor.no/prosjekter/alle-prosjekter/oppgradering-av-kongsvingerbanen/galterud-og-seterstoa-er-i-rute/
+specs:
+  length_km: 115
+  key_metrics:
+    - label: Galterud Passing Loop
+      value: "1,040 m loop built for 740 m freight trains (operational August 2026)"
+    - label: Seterstøa Grade Separation
+      value: "New road overbridge replacing level crossing & enabling loop extension (operational Aug 2026)"
+    - label: Next Pipeline Packages
+      value: "Bodung passing loop (zoning consultation) & Rånåsfoss station/track rebuild"
+milestones:
+  - date: "2025-05"
+    label: Civil construction launched on the 1,040 m Galterud passing loop and Seterstøa grade-separated crossing
+    status: completed
+  - date: "2026-08"
+    label: New 1,040 m Galterud freight passing loop and Seterstøa overbridge entered service, boosting cross-border freight & passenger punctuality
+    status: completed
+  - date: "2026-11-20"
+    label: Bane NOR confirms operational commissioning of Seterstøa and Galterud packages
+    status: completed
+  - date: "2027–2030"
+    label: Zoning approval and construction of Bodung passing loop and Rånåsfoss station track & footbridge upgrades
+    status: in-progress
+description: >
+  <p><strong>Kongsvingerbanen</strong> is Norway's existing 115 km single-track
+  electrified cross-border railway linking Lillestrøm (east of Oslo) via Kongsvinger
+  to the Swedish border at Magnor/Charlottenberg. Until a new high-speed
+  <a href="/projects/oslo-stockholm-255/gransbanan-oslo-arvika-cross-border">Gränsbanan</a>
+  alignment is built, Kongsvingerbanen carries all direct Oslo&ndash;Stockholm
+  passenger trains alongside critical intermodal freight between Oslo, Sweden, and
+  northern Norway (Oslo&ndash;Narvik).</p>
+
+  <p>To relieve severe single-track congestion and enable 740-metre European-standard
+  freight trains, <strong>Bane NOR</strong> is delivering a multi-package capacity
+  upgrade across four key bottlenecks (with engineering consultant NIRAS Norge and
+  civil contractor Anlegg Øst Entreprenør). The first two packages — a brand-new
+  <strong>1,040-metre passing loop at Galterud</strong> (with upgraded signalling and
+  catenary) and a <strong>grade-separated road overbridge at Seterstøa</strong>
+  eliminating an unguarded level crossing — entered operational service in
+  <strong>August 2026</strong> (formally reported by Bane NOR on 20 November 2026).
+  Follow-on packages for a new passing loop at <strong>Bodung</strong> (Nes) and
+  track/station reconstruction at <strong>Rånåsfoss</strong> are advancing through
+  municipal zoning and detailed design.</p>
+tags:
+  - mainline
+  - freight
+  - passing-loop
+  - norway
+  - cross-border
+related:
+  - gransbanan-oslo-arvika-cross-border
+  - varmlandsbanan-karlstad-kil-double-track

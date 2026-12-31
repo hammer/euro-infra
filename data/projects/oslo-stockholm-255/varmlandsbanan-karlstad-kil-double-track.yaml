@@ -1,0 +1,65 @@
+name: Värmlandsbanan Double-Tracking (Karlstad–Kil Priority & Corridor Upgrade)
+slug: varmlandsbanan-karlstad-kil-double-track
+programme: oslo-stockholm-255
+country: sweden
+type: mainline
+status: planned
+location: Kristinehamn – Karlstad – Kil – Arvika (Värmland County, Sweden)
+contractor: Trafikverket
+date: 2026-04-25
+target_window: "2026–2037 (Karlstad–Kil prioritized in Swedish National Transport Plan)"
+rank: 3
+sources:
+  - label: Region Värmland — Karlstad–Kil Double-Track Included in 2026–2037 National Plan (25 Apr 2026)
+    url: https://www.regionvarmland.se/regionvarmland/nyhetsarkiv/press/2026-04-25-efterlangtat-besked-om-dubbelspar
+  - label: Trafikverket — JVA2219 Värmlandsbanan Karlstad–Kil Double-Track Socioeconomic Appraisal (PDF)
+    url: https://bransch.trafikverket.se/TrvSeFiler/Samhallsekonomiskt_beslutsunderlag/Region_Vast/Region%20V%C3%A4st/3%20Investering/JVA2219%20V%C3%A4rmlandsbanan,%20Karlstad%20-%20Kil/jva2219_varmlandsbanan,_karlstad_-_kil,_dubbelspar.pdf
+  - label: Oslo–Sthlm 2.55 — Business Case & Värmlandsbanan Cost Estimate
+    url: https://www.oslo-sthlm.se/business-case/
+specs:
+  length_km: 120
+  cost: "SEK 13B–17B (~€1.2B–€1.5B) for full corridor double-tracking (Karlstad–Kil priority phase in 2026–2037 plan)"
+  key_metrics:
+    - label: Priority Bottleneck
+      value: "Karlstad – Kil (~20 km), one of Sweden's most congested single-track mixed-traffic sections"
+    - label: Trafikverket Project ID
+      value: "JVA2219 Värmlandsbanan, Karlstad–Kil, dubbelspår"
+    - label: Strategic Role
+      value: "Relieves heavy passenger + Oslo–Narvik/Swedish rail freight conflict across Värmland"
+milestones:
+  - date: "2024–2025"
+    label: Trafikverket JVA2219 appraisal and Region Värmland / Oslo–Sthlm 2.55 capacity studies completed for Karlstad–Kil
+    status: completed
+  - date: "2026-04-25"
+    label: Swedish government confirms inclusion of Karlstad–Kil double-tracking in the 2026–2037 National Transport Infrastructure Plan
+    status: completed
+  - date: "2027–2037"
+    label: Detailed railway planning, curve realignments, and staged double-track construction between Karlstad and Kil
+    status: upcoming
+description: >
+  <p><strong>Värmlandsbanan</strong> forms the central Swedish spine of the
+  Oslo&ndash;Stockholm corridor, running from Laxå and Kristinehamn along the northern
+  shore of Lake Vänern through <strong>Karlstad</strong>, <strong>Kil</strong>, and
+  <strong>Arvika</strong> to the Norwegian border at Charlottenberg. Although largely
+  electrified and suitable for high speeds along upgraded stretches, the line remains
+  overwhelmingly <strong>single-track</strong> and carries heavy mixed traffic —
+  combining Stockholm&ndash;Oslo intercity trains, Värmland regional services, and
+  strategic north&ndash;south / cross-border timber and intermodal freight.</p>
+
+  <p>Oslo&ndash;Stockholm 2.55 AB estimates full double-tracking along the corridor at
+  <strong>SEK 13B&ndash;17B</strong>. The single worst bottleneck — the ~20 km section
+  between <strong>Karlstad and Kil</strong> (Trafikverket object <em>JVA2219</em>),
+  where multiple regional and freight lines converge — secured a decisive breakthrough
+  on <strong>25 April 2026</strong> when the Swedish government confirmed its inclusion
+  in the <strong>2026&ndash;2037 National Transport Infrastructure Plan</strong>,
+  unlocking formal planning and staged construction to relieve delays across Värmland.</p>
+tags:
+  - mainline
+  - double-track
+  - freight
+  - sweden
+  - scanmed
+related:
+  - nobelbanan-orebro-kristinehamn
+  - gransbanan-oslo-arvika-cross-border
+  - kongsvingerbanen-capacity-upgrades

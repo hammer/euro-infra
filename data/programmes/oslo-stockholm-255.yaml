@@ -1,0 +1,228 @@
+name: Oslo–Stockholm 2.55
+slug: oslo-stockholm-255
+url: https://www.oslo-sthlm.se/
+countries:
+  - sweden
+  - norway
+region: nordics
+sector: rail
+status: planned
+sponsor: Oslo–Stockholm 2.55 AB (Region Stockholm, Region Örebro län, Region Västmanland, Region Värmland, Karlstad, Örebro & Västerås) with Trafikverket & Jernbanedirektoratet
+operator: Trafikverket (Sweden) · Bane NOR (Norway)
+target_opening: "2026–2037 (enabling corridor works); late 2030s–2040s (full 2h 55m corridor pending national funding decisions)"
+length_km: 430
+budget:
+  amount: "SEK 56B–60B (~€5.0B–€5.5B) core 2.55 package (+SEK 33.8B Mälarbanan Tomteboda–Kallhäll)"
+  currency: SEK
+  price_base: "Oslo–Sthlm 2.55 AB package estimate (~SEK 56B–60B); Mälarbanan four-tracking SEK 33.8B in 2025 prices"
+  date: "2026-11"
+  note: "Core Oslo–Stockholm 2.55 programme covers Gränsbanan (~SEK 30B, ~50% Norway / ~50% Sweden), Värmlandsbanan double-tracking (SEK 13B–17B), Nobelbanan (~SEK 10B), and remaining Mälarbanan double-track bottlenecks (~SEK 3B). Trafikverket's SEK 33.8B (2025 prices) Tomteboda–Kallhäll four-tracking is separately funded in Sweden's 2026–2037 National Transport Plan."
+country_segments:
+  - country: sweden
+    length_km: 330
+    implementer: Trafikverket & Oslo–Stockholm 2.55 AB (Nobelbanan study)
+    status: "Nobelbanan localization study completed Sep 2026 (EU CEF application backed); Karlstad–Kil double-track included in 2026–2037 National Plan (Apr 2026); Mälarbanan Tomteboda–Kallhäll four-tracking under construction through 2042"
+    target_opening: "2026–2042 (enabling works); late 2030s–2040s (Nobelbanan & Gränsbanan)"
+    note: "Encompasses Mälarbanan (Stockholm–Västerås–Örebro), the new ~60 km Nobelbanan (Örebro–Karlskoga–Kristinehamn), Värmlandsbanan double-tracking (Kristinehamn–Karlstad–Kil–Arvika), and the Swedish half of Gränsbanan."
+    url: https://www.oslo-sthlm.se/business-case/
+  - country: norway
+    length_km: 100
+    implementer: Jernbanedirektoratet & Bane NOR
+    status: "Stortinget budget deal (25 Nov 2026) mandated a formal Concept Evaluation Study (KVU) starting in 2027; Bane NOR Kongsvingerbanen passing loops at Seterstøa & Galterud entered service Aug 2026"
+    target_opening: "2026–2030 (Kongsvingerbanen loops); late 2030s–2040s (Gränsbanan)"
+    note: "Combines short-term 740 m freight capacity upgrades on the single-track Kongsvingerbanen with the proposed ~100 km Gränsbanan cross-border fast-rail link (~50% in Norway)."
+    url: https://www.banenor.no/prosjekter/alle-prosjekter/oppgradering-av-kongsvingerbanen/
+journey_times:
+  - route: Oslo – Stockholm
+    before: "4h 55m – 6h 00m"
+    after: "2h 55m (2h 40m non-stop)"
+    savings: "−2h 00m to 3h 05m"
+    note: "250 km/h fast trains with 4–5 intermediate stops; designed to shift the majority of ~1.4 million annual flights between the two capitals to rail."
+  - route: Oslo – Arvika
+    before: "1h 50m"
+    after: "0h 40m"
+    savings: "−1h 10m"
+    note: "Delivered via the proposed ~100 km Gränsbanan cross-border alignment replacing slow, curving single-track geometry."
+  - route: Oslo – Karlstad
+    before: "2h 40m"
+    after: "1h 15m"
+    savings: "−1h 25m"
+    note: "Combines Gränsbanan with Värmlandsbanan double-tracking and curve realignments."
+  - route: Oslo – Örebro
+    before: "4h 15m"
+    after: "1h 45m"
+    savings: "−2h 30m"
+    note: "Eliminates the current southward detour via Laxå and Hallsberg through the new 60 km Nobelbanan shortcut."
+  - route: Oslo – Västerås
+    before: "5h 05m"
+    after: "2h 15m"
+    savings: "−2h 50m"
+    note: "Connects Mälardalen's industrial and energy engineering hub directly to eastern Norway."
+  - route: Örebro – Karlstad (via Nobelbanan)
+    before: "~1h 33m"
+    after: "33 min"
+    savings: "−1h 00m"
+    note: "Recommended Alternative Black alignment via Karlskoga integrates Värmland and Örebro into a single commuter labour market."
+funding:
+  - source: Swedish National Transport Plan (2026–2037)
+    amount: "SEK 33.8B (Mälarbanan Tomteboda–Kallhäll, 2025 prices) + Karlstad–Kil double-track allocation"
+    share: "Swedish State"
+    period: "2026–2037"
+    note: "Prioritizes Mälarbanan four-tracking and Karlstad–Kil double-tracking on Värmlandsbanan; full Nobelbanan and Gränsbanan construction funding remains pending."
+    url: https://www.trafikverket.se/vara-projekt/projekt-i-stockholms-lan/malarbanan-tomteboda-kallhall/
+  - source: Norwegian National Transport Plan & Stortinget 2027 KVU Mandate
+    amount: "KVU study funded from 2027 + Bane NOR Kongsvingerbanen upgrades"
+    share: "Norwegian State"
+    period: "2025–2036"
+    note: "On 25 November 2026, Norway's parliamentary budget agreement instructed the government to launch a formal Concept Evaluation Study (KVU) in 2027 including high-speed alternatives in coordination with Sweden."
+    url: https://www.mynewsdesk.com/se/oslo-sthlm/pressreleases/norskt-genombrott-foer-jaernvaeg-oslo-stockholm-sverige-maaste-agera-3483935
+  - source: EU Connecting Europe Facility (CEF) — TEN-T ScanMed Corridor
+    amount: "Eligible for EU co-financing (Nobelbanan CEF application backed Sep 2026)"
+    share: "EU TEN-T Core Network"
+    period: "2024–2034+"
+    note: "Added to the EU Scandinavian–Mediterranean Core Network Corridor in 2024; highlighted for Nordic industrial resilience and NATO military mobility."
+    url: https://www.mynewsdesk.com/se/oslo-sthlm/news/nobelbanan-tar-ytterligare-ett-steg-513089
+  - source: Proposed Cross-Border User-Financed / PPP Model (Øresund Precedent)
+    amount: "~SEK 30B (~€2.7B) proposed for Gränsbanan"
+    share: "Proposed track-access & ticket-revenue co-financing"
+    period: "Proposed for cross-border construction phase"
+    note: "Oslo–Stockholm 2.55 AB proposes a state-backed user-financed company modelled on the Øresund Bridge to finance the ~100 km Gränsbanan link outside core state budgets."
+    url: https://www.oslo-sthlm.se/om/
+map:
+  lon: 14.3
+  lat: 59.45
+  short_name: Oslo–Sthlm 2.55
+  subtitle: 250 km/h Nordic Rail Corridor
+  accent: '#0369a1'
+  label_side: right
+  illustration: sector:rail
+  corridors:
+    - points:
+        - [10.75, 59.91]
+        - [11.05, 59.95]
+        - [12.26, 59.90]
+        - [12.59, 59.65]
+    - points:
+        - [12.59, 59.65]
+        - [13.31, 59.50]
+        - [13.50, 59.38]
+        - [14.11, 59.31]
+    - points:
+        - [14.11, 59.31]
+        - [14.52, 59.33]
+        - [15.21, 59.27]
+    - points:
+        - [15.21, 59.27]
+        - [16.54, 59.61]
+        - [17.86, 59.41]
+        - [18.07, 59.33]
+description: >
+  <p>The <strong>Oslo&ndash;Stockholm 2.55</strong> programme aims to transform the
+  congested, largely single-track cross-border railway between Norway's and Sweden's
+  capitals into a modern <strong>250 km/h fast-rail corridor</strong> capable of
+  cutting end-to-end journey times from <strong>4h 55m&ndash;6h 00m today down to
+  2 hours 55 minutes</strong> (or 2h 40m non-stop). Unlike greenfield high-speed lines
+  built entirely from scratch, the strategy combines upgraded existing lines on
+  <strong>Mälarbanan</strong> and <strong>Värmlandsbanan</strong> with two strategic
+  new missing links — the 60 km
+  <a href="/projects/oslo-stockholm-255/nobelbanan-orebro-kristinehamn">Nobelbanan</a>
+  (Örebro&ndash;Karlskoga&ndash;Kristinehamn) and the ~100 km cross-border
+  <a href="/projects/oslo-stockholm-255/gransbanan-oslo-arvika-cross-border">Gränsbanan</a>
+  (Oslo&ndash;Arvika) — at a core package estimate of roughly <strong>SEK 56B&ndash;60B
+  (~€5.0B&ndash;€5.5B)</strong>.</p>
+
+  <p>Added to the EU's <strong>TEN-T Scandinavian&ndash;Mediterranean (ScanMed) Core
+  Network Corridor</strong> in 2024 and backed by a seven-owner public company
+  (<strong>Oslo&ndash;Stockholm 2.55 AB</strong>, which <strong>Region Stockholm</strong>
+  joined as co-owner in February 2026), the corridor gained major strategic momentum
+  across 2026 as a dual-use industrial and NATO total-defence east&ndash;west spine.
+  On <strong>16 September 2026</strong>, Oslo&ndash;Stockholm 2.55 AB and Trafikverket
+  Region Mellersta presented the completed localization study for
+  <strong>Nobelbanan</strong>, recommending <em>Alternative Black</em> via Karlskoga
+  (cutting Örebro&ndash;Karlstad to 33 minutes), followed five days later by Swedish
+  government backing for an EU <strong>CEF</strong> funding application. On
+  <strong>25 November 2026</strong>, a Norwegian parliamentary budget agreement
+  mandated a formal <strong>Concept Evaluation Study (KVU)</strong> starting in
+  <strong>2027</strong> for Oslo&ndash;Stockholm rail including high-speed options.</p>
+
+  <p>While full national funding decisions for Nobelbanan and Gränsbanan remain
+  pending, enabling works along both ends of the corridor are already advancing:
+  Sweden's 2026&ndash;2037 National Transport Plan prioritized
+  <a href="/projects/oslo-stockholm-255/varmlandsbanan-karlstad-kil-double-track">Karlstad&ndash;Kil
+  double-tracking</a> in April 2026 alongside Trafikverket's active SEK 33.8B
+  (2025 prices)
+  <a href="/projects/oslo-stockholm-255/malarbanan-tomteboda-kallhall-four-track">Mälarbanan
+  Tomteboda&ndash;Kallhäll four-tracking</a> (where Barkarby's new regional station
+  opened in December 2026), and in Norway Bane NOR brought the upgraded Seterstøa
+  crossing and 1,040 m Galterud freight passing loop on
+  <a href="/projects/oslo-stockholm-255/kongsvingerbanen-capacity-upgrades">Kongsvingerbanen</a>
+  into service in August 2026.</p>
+contractors:
+  - name: WSP Sverige
+    role: Technical & Environmental Consultancy (Nobelbanan Localization Study)
+    country: sweden
+    section: 60 km Örebro–Karlskoga–Kristinehamn corridor evaluation (completed Sep 2026)
+    url: https://nobelbanan.se/
+  - name: NIRAS Norge & Anlegg Øst Entreprenør
+    role: Kongsvingerbanen Capacity Upgrade Engineering & Civil Works
+    country: norway
+    section: Seterstøa grade-separated crossing, Galterud 1,040 m passing loop, and Bodung / Rånåsfoss planning
+    url: https://www.banenor.no/prosjekter/alle-prosjekter/oppgradering-av-kongsvingerbanen/
+people:
+  - name: Jonas Karlsson
+    role: Chief Executive Officer (VD), Oslo–Stockholm 2.55 AB
+    urls:
+      - label: Oslo–Stockholm 2.55 Official Portal
+        url: https://www.oslo-sthlm.se/om/
+      - label: Oslo–Sthlm 2.55 Pressroom (Mynewsdesk)
+        url: https://www.mynewsdesk.com/se/oslo-sthlm/
+    description: >
+      <p>CEO of the seven-owner public company Oslo&ndash;Stockholm 2.55 AB, leading
+      bilateral political advocacy, user-financed PPP structuring proposals for
+      Gränsbanan, and the 2024&ndash;2026 Nobelbanan localization study in partnership
+      with Trafikverket Region Mellersta.</p>
+  - name: Pat Cox
+    role: EU TEN-T Scandinavian–Mediterranean (ScanMed) Corridor Coordinator
+    formerly: President of the European Parliament (2002–2004)
+    urls:
+      - label: ScanMed Coordinator Corridor Visit (May 2026)
+        url: https://www.mynewsdesk.com/se/oslo-sthlm/pressreleases/eu-s-scanmed-koordinator-besoekte-oslo-stockholm-straaket-morgondagens-industri-moeter-gaardagens-infrastruktur-3450152
+    description: >
+      <p>European Coordinator for the TEN-T ScanMed Corridor who toured the
+      Oslo&ndash;Stockholm rail axis in May 2026 following its inclusion in the EU Core
+      Network, emphasizing cross-border rail capacity for Nordic industry and
+      civil&ndash;military mobility.</p>
+news:
+  - title: "Norwegian parliamentary budget deal mandates 2027 Concept Evaluation Study (KVU) for Oslo–Stockholm railway"
+    url: https://www.mynewsdesk.com/se/oslo-sthlm/pressreleases/norskt-genombrott-foer-jaernvaeg-oslo-stockholm-sverige-maaste-agera-3483935
+    source: Oslo–Stockholm 2.55 AB
+    date: 2026-11-25
+  - title: "Bane NOR confirms Seterstøa grade-separated crossing and 1,040 m Galterud passing loop entered service on Kongsvingerbanen"
+    url: https://www.banenor.no/prosjekter/alle-prosjekter/oppgradering-av-kongsvingerbanen/seterstoa-og-galterud-tatt-i-bruk:-gir-okt-kapasitet-pa-kongsvingerbanen/
+    source: Bane NOR
+    date: 2026-11-20
+  - title: "Swedish government backs EU Connecting Europe Facility (CEF) co-funding application for Nobelbanan"
+    url: https://www.mynewsdesk.com/se/oslo-sthlm/news/nobelbanan-tar-ytterligare-ett-steg-513089
+    source: Oslo–Stockholm 2.55 AB
+    date: 2026-09-21
+  - title: "Nobelbanan localization study completed: Alternative Black via Karlskoga recommended to cut Örebro–Karlstad to 33 minutes"
+    url: https://www.mynewsdesk.com/se/oslo-sthlm/pressreleases/nobelbanan-foereslaas-gaa-via-karlskoga-snabbtaag-oerebro-karlstad-paa-drygt-en-halvtimme-3466414
+    source: Oslo–Stockholm 2.55 AB / Nobelbanan
+    date: 2026-09-16
+  - title: "EU ScanMed Coordinator Pat Cox visits Oslo–Stockholm corridor: 'Industry of tomorrow meeting infrastructure of yesterday'"
+    url: https://www.mynewsdesk.com/se/oslo-sthlm/pressreleases/eu-s-scanmed-koordinator-besoekte-oslo-stockholm-straaket-morgondagens-industri-moeter-gaardagens-infrastruktur-3450152
+    source: Oslo–Stockholm 2.55 AB
+    date: 2026-05-27
+  - title: "Karlstad–Kil double-tracking on Värmlandsbanan included in Sweden's 2026–2037 National Transport Plan"
+    url: https://www.regionvarmland.se/regionvarmland/nyhetsarkiv/press/2026-04-25-efterlangtat-besked-om-dubbelspar
+    source: Region Värmland
+    date: 2026-04-25
+tags:
+  - high-speed-rail
+  - cross-border
+  - sweden
+  - norway
+  - scanmed
+  - ten-t
+  - nobelbanan
+  - nordics

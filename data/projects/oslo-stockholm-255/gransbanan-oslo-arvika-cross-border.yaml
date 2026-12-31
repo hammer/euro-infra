@@ -1,0 +1,78 @@
+name: Gränsbanan (Oslo–Arvika Cross-Border Fast Rail Link)
+slug: gransbanan-oslo-arvika-cross-border
+programme: oslo-stockholm-255
+countries:
+  - norway
+  - sweden
+type: mainline
+status: planned
+location: Oslo / Lillestrøm (Akershus, Norway) – Cross-Border Tunnel & Alignment – Arvika (Värmland, Sweden)
+contractor: Jernbanedirektoratet & Trafikverket (2027 KVU / bilateral planning)
+date: 2026-11-25
+target_window: "2027–2029 (Norwegian KVU) · late 2030s–2040s (construction pending bilateral treaty)"
+flagship: true
+rank: 2
+sources:
+  - label: Oslo–Sthlm 2.55 — Norwegian Parliamentary Breakthrough Mandating 2027 KVU (25 Nov 2026)
+    url: https://www.mynewsdesk.com/se/oslo-sthlm/pressreleases/norskt-genombrott-foer-jaernvaeg-oslo-stockholm-sverige-maaste-agera-3483935
+  - label: Oslo–Sthlm 2.55 — Business Case & Gränsbanan Cost Breakdown
+    url: https://www.oslo-sthlm.se/business-case/
+  - label: Oslo–Sthlm 2.55 — Proposed Øresund-Model Financing Structure
+    url: https://www.oslo-sthlm.se/om/
+  - label: Jernbanedirektoratet Official Portal
+    url: https://www.jernbanedirektoratet.no/
+specs:
+  length_km: 100
+  cost: "~SEK 30B (~€2.7B; split roughly 50% Norway / 50% Sweden)"
+  key_metrics:
+    - label: Journey-Time Cut
+      value: "Cuts Oslo–Arvika & cross-border transit by >1h 15m (Oslo–Arvika down to 40 min)"
+    - label: Proposed Financing
+      value: "State-backed user-financed / PPP model patterned on the Øresund Bridge"
+    - label: Political Mandate
+      value: "Norwegian Stortinget budget agreement (25 Nov 2026) mandates KVU starting 2027"
+milestones:
+  - date: "2022"
+    label: Jernbanedirektoratet and Trafikverket publish joint Oslo–Stockholm Mulighetsstudie recommending further bilateral study
+    status: completed
+  - date: "2024"
+    label: Oslo–Stockholm corridor incorporated into the EU TEN-T Scandinavian–Mediterranean Core Network
+    status: completed
+  - date: "2026-11-25"
+    label: Norwegian parliamentary budget agreement instructs the government to launch a formal Concept Evaluation Study (KVU) in 2027 including high-speed options and Swedish coordination
+    status: completed
+  - date: "2027–2029"
+    label: Formal Norwegian KVU evaluation and bilateral Swedish–Norwegian corridor & financing negotiations
+    status: upcoming
+description: >
+  <p><strong>Gränsbanan</strong> is the centrepiece cross-border missing link of the
+  Oslo&ndash;Stockholm 2.55 programme: roughly <strong>100 km of new 250 km/h
+  railway</strong> (split approximately 50/50 between Norway and Sweden) connecting
+  eastern Oslo/Lillestrøm directly across the border to <strong>Arvika</strong>.
+  Today's historic Kongsvingerbanen and border approaches follow slow, curving
+  single-track alignments that take 1h 50m just to reach Arvika; Gränsbanan alone
+  cuts cross-border journey time by <strong>more than 1 hour 15 minutes</strong>,
+  bringing Oslo&ndash;Arvika down to <strong>40 minutes</strong> and Oslo&ndash;Karlstad
+  to <strong>1h 15m</strong>.</p>
+
+  <p>Estimated by Oslo&ndash;Stockholm 2.55 AB at roughly <strong>SEK 30 billion
+  (~€2.7B)</strong> — and proposed for off-budget user financing via track-access
+  charges and ticket revenues modelled on the <strong>Øresund Bridge</strong> — the
+  cross-border link achieved a major political breakthrough on
+  <strong>25 November 2026</strong>, when Norway's parliamentary budget agreement
+  mandated the Norwegian government to initiate a formal <strong>Concept Evaluation
+  Study (KVU, <em>konseptvalgutredning</em>)</strong> in <strong>2027</strong>
+  explicitly including high-speed alternatives and requiring formal coordination with
+  Swedish authorities.</p>
+tags:
+  - flagship
+  - mainline
+  - cross-border
+  - high-speed-rail
+  - norway
+  - sweden
+  - scanmed
+related:
+  - nobelbanan-orebro-kristinehamn
+  - kongsvingerbanen-capacity-upgrades
+  - varmlandsbanan-karlstad-kil-double-track
