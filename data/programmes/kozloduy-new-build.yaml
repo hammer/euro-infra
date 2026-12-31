@@ -1,0 +1,58 @@
+name: Kozloduy Units 7 and 8
+slug: kozloduy-new-build
+url: https://npp-nb.bg/en/?lang=en
+country: bulgaria
+region: south-eastern-europe
+sector: energy
+status: planned
+sponsor: Bulgarian Ministry of Energy
+operator: Kozloduy NPP – New Build EAD
+target_opening: Unit 7 by end 2038, Unit 8 by end 2039
+capacity_mw: 2300
+capacity_label: 2.3 GW · two AP1000s
+map:
+  lon: 23.77
+  lat: 43.75
+  short_name: Kozloduy 7 & 8
+  subtitle: Bulgaria · 2.3 GW
+  accent: '#0f766e'
+  label_side: left
+  illustration: nuclear
+description: >
+  <p>Bulgaria plans two large reactors beside its existing Danube station. Westinghouse and Hyundai are adapting
+  the design for the site. The December 2026 agreement covers engineering, including a choice of turbine supplier,
+  ahead of the main construction contract.</p>
+
+  <p>The developer now aims to start construction in 2031 and bring the units into service in 2038 and 2039.
+  That moves the projected openings back from 2035 and 2037. A price for the full build depends on commercial
+  negotiations.</p>
+contractors:
+- name: Westinghouse Electric Company
+  role: Reactor technology and site design
+  url: https://npp-nb.bg/en/aets-kozloduy-novomoshtnoye-westinghouse-and-hyundai-ec-have-signed-a-supplementary-agreement-to-the-contract-for-engineering-services-for-blocks-7-and-8/
+- name: Hyundai Engineering & Construction
+  role: Engineering services partner
+  url: https://npp-nb.bg/en/aets-kozloduy-novomoshtnoye-westinghouse-and-hyundai-ec-have-signed-a-supplementary-agreement-to-the-contract-for-engineering-services-for-blocks-7-and-8/
+people:
+- name: Alexander Mihaylov
+  role: Executive Director, Kozloduy NPP – New Build
+  url: https://npp-nb.bg/en/aets-kozloduy-novomoshtnoye-westinghouse-and-hyundai-ec-have-signed-a-supplementary-agreement-to-the-contract-for-engineering-services-for-blocks-7-and-8/
+news:
+- title: Engineering agreement extended to turbine selection and site studies
+  url: https://npp-nb.bg/en/aets-kozloduy-novomoshtnoye-westinghouse-and-hyundai-ec-have-signed-a-supplementary-agreement-to-the-contract-for-engineering-services-for-blocks-7-and-8/
+  source: Kozloduy NPP – New Build
+  date: '2026-12-11'
+- title: Bulgaria and the US confirm continued work on both AP1000 units
+  url: https://www.world-nuclear-news.org/articles/bulgarias-planned-ap1000s-strategic-bilateral-priority
+  source: World Nuclear News
+  date: '2026-07-20'
+- title: Energy ministry seeks fixed prices for the new units
+  url: https://world-nuclear-news.org/articles/bulgarian-minister-wants-fixed-price-for-kozloduy-7-and-8
+  source: World Nuclear News
+  date: '2026-04-16'
+tags:
+- nuclear
+- ap1000
+- westinghouse
+- hyundai
+- bulgaria

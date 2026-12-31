@@ -45,6 +45,7 @@ export type IllustrationKey =
   | 'nordic-rail-tunnels'
   | 'rail-baltica'
   | 'western-balkans-eastern-mediterranean'
+  | 'nuclear'
   | 'offshore-wind'
   | 'solar'
   | 'battery-storage'
@@ -664,6 +665,11 @@ const COUNTRY_GEO_BOUNDS: Record<string, [number, number, number, number]> = {
   latvia: [19.5, 29.0, 55.0, 59.5],
   lithuania: [19.5, 28.0, 53.5, 58.0],
   hungary: [15.5, 23.8, 45.2, 49.2],
+  czechia: [11.7, 19.3, 48.2, 51.4],
+  slovakia: [16.5, 23.0, 47.4, 49.9],
+  slovenia: [13.2, 16.9, 45.2, 47.0],
+  bulgaria: [22.2, 29.0, 41.1, 44.5],
+  romania: [19.9, 30.1, 43.3, 48.5],
   serbia: [18.0, 24.5, 41.8, 46.8],
   'north-macedonia': [19.2, 24.2, 40.2, 43.2],
   greece: [19.0, 27.8, 35.4, 42.2],
@@ -707,6 +713,7 @@ function atlasFrame(code: string, pins: ProgrammeMapSpec[], fitEnergy: boolean):
       for (const point of segment.points) include(...projectLonLat(...point), 12);
     }
     for (const city of pin.cities) include(...projectLonLat(city.lon, city.lat), 32);
+    for (const site of pin.sites ?? []) include(...projectLonLat(site.lon, site.lat), 12);
   }
   if (fitEnergy) {
     left -= 105;

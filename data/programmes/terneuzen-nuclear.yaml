@@ -1,0 +1,53 @@
+name: Terneuzen nuclear new build
+slug: terneuzen-nuclear
+url: https://www.rijksoverheid.nl/actueel/nieuws/2026/12/11/kabinet-kiest-terneuzen-als-locatie-voor-nieuwe-kerncentrales
+country: netherlands
+region: western-europe
+sector: energy
+status: planned
+sponsor: Dutch Government
+operator: NEO NL
+target_opening: Pending site and investment decisions
+capacity_label: One or two large reactors under review
+map:
+  lon: 3.82
+  lat: 51.31
+  short_name: Terneuzen
+  subtitle: Zeeland · preferred site
+  accent: '#0f766e'
+  label_side: left
+  illustration: nuclear
+description: >
+  <p>The Dutch government selected <strong>Terneuzen</strong> in Zeeland as its preferred location for new
+  large reactors in December 2026. The cabinet is still considering whether industrial electricity demand justifies
+  building two units or starting with one.</p>
+
+  <p>EDF and Westinghouse are assessing their designs against Dutch requirements. Site-specific engineering
+  follows the draft location decision expected in the second half of 2027. The province and municipality will
+  also negotiate a package of local investments with the government.</p>
+contractors:
+- name: EDF
+  role: Preliminary reactor design study
+  url: https://www.nucleairnederland.nl/nl/nieuwsbericht/neo-nl-zet-volgende-stap-in-voorbereiding-nieuwe-kerncentrales/
+- name: Westinghouse
+  role: Preliminary reactor design study
+  url: https://www.nucleairnederland.nl/nl/nieuwsbericht/neo-nl-zet-volgende-stap-in-voorbereiding-nieuwe-kerncentrales/
+news:
+- title: Cabinet chooses Terneuzen for further study and sets out the 2027 decisions
+  url: https://www.rijksoverheid.nl/actueel/nieuws/2026/12/11/kabinet-kiest-terneuzen-als-locatie-voor-nieuwe-kerncentrales
+  source: Dutch Government
+  date: '2026-12-11'
+- title: NEO NL commissions parallel design studies from EDF and Westinghouse
+  url: https://www.nucleairnederland.nl/nl/nieuwsbericht/neo-nl-zet-volgende-stap-in-voorbereiding-nieuwe-kerncentrales/
+  source: Nucleair Nederland
+  date: '2026-08-25'
+- title: Three candidate locations remain in contention for large reactors
+  url: https://www.rijksoverheid.nl/actueel/nieuws/2026/06/19/kabinet-volgende-stap-in-onderzoek-naar-locaties-nieuwe-grote-kerncentrales-versterking-van-innovatie-voor-inzet-van-nieuwe-technologieen
+  source: Dutch Government
+  date: '2026-06-19'
+tags:
+- nuclear
+- zeeland
+- neo-nl
+- terneuzen
+- netherlands

@@ -171,6 +171,14 @@ function vignetteSvgInner(key: IllustrationKey): string {
         <path d="M-66,-1 L66,-1 L66,14 L48,14 A10,9 0 0,0 28,14 L6,14 A10,9 0 0,0 -14,14 L-36,14 A10,9 0 0,0 -56,14 L-66,14 Z" fill="#ffe4e6" stroke="#be123c" stroke-width="1.4"/>
         <path d="M-36,-2 L28,-2 Q38,-2 42,-6 L28,-9 L-36,-9 Z" fill="#ffffff" stroke="#be123c" stroke-width="1.5"/>
         <line x1="-30" y1="-5.5" x2="34" y2="-5.5" stroke="#be123c" stroke-width="2"/>`;
+    case 'nuclear':
+      return `<rect x="-66" y="-38" width="132" height="52" fill="#ecfeff"/>
+        <path d="M-66 0 Q-28 -16 16 -8 T66 -10 V14 H-66Z" fill="#a7f3d0"/>
+        <path d="M-38 8 V-14 A12 12 0 0 1 -14 -14 V8 M-9 8 V-14 A12 12 0 0 1 15 -14 V8" fill="#fff" stroke="#115e59" stroke-width="2"/>
+        <path d="M-37 -13 H-15 M-8 -13 H14" stroke="#14b8a6" stroke-width="3"/>
+        <path d="M-22 8 V-5 H20 V-10 H41 V8Z" fill="#99f6e4" stroke="#115e59" stroke-width="2"/>
+        <path d="M-16 1 H12 M25 -4 H36" stroke="#0f766e" stroke-width="3" stroke-dasharray="4 2"/>
+        <path d="M-66 8 H66 V14 H-66Z" fill="#38bdf8"/>`;
     case 'offshore-wind':
     case 'sector:energy':
       return `<rect x="-66" y="-38" width="132" height="52" fill="#e0f2fe"/>

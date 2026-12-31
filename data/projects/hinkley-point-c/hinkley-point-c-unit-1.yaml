@@ -1,0 +1,63 @@
+name: Hinkley Point C Unit 1
+slug: hinkley-point-c-unit-1
+programme: hinkley-point-c
+country: uk
+type: nuclear
+status: fit-out
+location: West Somerset, England
+contractor: BYLOR for main civil works
+date: '2026-12-08'
+target_window: 2030 first generation, subject to commissioning
+flagship: true
+rank: 1
+sources:
+- label: Year-end film follows the installation of cables and pipework in Unit 1
+  url: https://www.edfenergy.com/energy/nuclear-new-build-projects/hinkley-point-c/news-views/new-video-hinkley-point-c-update
+- label: EDF · 2025 annual results, slide 31, costs and schedule
+  url: https://www.edf.fr/sites/groupe/files/2026-02/annual-results-edf-2025-presentation-2026-02-20.pdf
+- label: EDF opens up the first reactor building for a tour of the fit-out
+  url: https://www.edfenergy.com/media-centre/under-lid-new-video-tour-takes-viewers-inside-hinkley-point-cs-first-reactor
+- label: EDF · first reactor vessel installation
+  url: https://www.edfenergy.com/media-centre/first-nuclear-reactor-for-a-generation-is-fitted-to-british-power-station
+- label: Laing O’Rourke · BYLOR civil works
+  url: https://www.laingorourke.com/projects-and-sectors/united-kingdom/hinkley-point-c/
+- label: World Nuclear News · unit capacities and construction dates
+  url: https://www.world-nuclear-news.org/articles/second-hinkley-point-c-reactor-vessel-installed
+- label: UK government · Hinkley Point C agreements
+  url: https://www.gov.uk/government/collections/hinkley-point-c
+specs:
+  capacity_mw: 1630
+  key_metrics:
+  - label: Design
+    value: EPR pressurised water reactor
+  - label: Schedule exposure
+    value: EDF identifies a possible additional 12 months
+milestones:
+- date: 2018-12
+  label: Construction of the first reactor begins
+  status: completed
+- date: '2024-12-04'
+  label: EDF reports the installation of the first reactor pressure vessel
+  status: completed
+- date: '2026-02-20'
+  label: EDF sets out its updated 2030 forecast
+  status: completed
+- date: '2026-12-08'
+  label: Mechanical and electrical fit-out continues inside Unit 1
+  status: in-progress
+- date: '2030'
+  label: EDF target for the first unit to start producing electricity
+  status: upcoming
+description: >
+  <p>The first unit sets the pace for the station. Installing the reactor vessel gave the teams a fixed point
+  for connecting pipework. The next measure of progress will be the handover of complete systems for testing.</p>
+tags:
+- nuclear
+- epr
+- hpc
+- somerset
+- edf
+- uk
+related:
+- hinkley-point-c-unit-2
+- hinkley-point-c-marine-tunnels

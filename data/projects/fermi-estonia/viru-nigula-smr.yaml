@@ -1,0 +1,52 @@
+name: Viru-Nigula twin reactor station
+slug: viru-nigula-smr
+programme: fermi-estonia
+country: estonia
+type: nuclear
+status: planned
+location: Viru-Nigula municipality, northern Estonia
+contractor: Fermi Energia with Aecon on construction planning
+date: '2026-11-09'
+target_window: 2036 developer target
+flagship: true
+rank: 1
+sources:
+- label: Fermi Energia · national planning timetable, alternatives and proposed capacity
+  url: https://fermi.ee/en/plant/site-planning/
+- label: Estonia narrows the site search to three alternatives in Viru-Nigula
+  url: https://www.world-nuclear-news.org/articles/estonia-narrows-search-for-nuclear-power-plant-location
+- label: Municipality and developer agree terms for a possible purchase of Madala land
+  url: https://fermi.ee/en/viru-nigula-vallavalitsus-ja-fermi-energia-solmisid-lepingu-madala-kinnistu-tingimuslikuks-voorandamiseks/
+- label: Ministry seeks consultants for site selection and environmental studies
+  url: https://www.world-nuclear-news.org/articles/estonia-moving-ahead-on-new-nuclear-planning
+specs:
+  capacity_mw: 630
+  key_metrics:
+  - label: Proposed units
+    value: 2 × 315 MW
+milestones:
+- date: '2025-05-22'
+  label: Government initiates national spatial planning
+  status: completed
+- date: '2026-05-13'
+  label: Conditional land agreement signed for Madala
+  status: completed
+- date: '2026-11-09'
+  label: Three candidate locations remain under study
+  status: in-progress
+- date: Late 2027 to early 2028
+  label: State expected to choose a location
+  status: upcoming
+- date: '2036'
+  label: Developer target for commercial operation
+  status: upcoming
+description: >
+  <p>The developer’s current plan allows 315 MW per reactor. The two units would share access and grid infrastructure.
+  The state will assess these connections in greater detail once it selects a location.</p>
+tags:
+- nuclear
+- smr
+- bwrx-300
+- viru-nigula
+- fermi-energia
+- estonia

@@ -1,0 +1,68 @@
+name: Mochovce Units 3 and 4
+slug: mochovce-3-4
+url: https://www.seas.sk/en/press-releases/mochovce-unit-4-starts-supplying-electricity-to-the-grid/
+country: slovakia
+region: central-europe
+sector: energy
+status: partial-operation
+sponsor: Slovenské elektrárne
+operator: Slovenské elektrárne
+construction_start: '1986'
+target_opening: Unit 3 in service, Unit 4 in commissioning
+capacity_mw: 942
+capacity_label: 2 × 471 MW · completion project
+budget:
+  amount: ~€6.7B
+  currency: EUR
+  price_base: Completion project, price year unspecified
+  date: 2026-10
+  note: Reported estimate covers Units 3 and 4 together.
+map:
+  lon: 18.46
+  lat: 48.26
+  short_name: Mochovce 3–4
+  subtitle: Unit 4 on test
+  accent: '#0f766e'
+  label_side: right
+  illustration: nuclear
+description: >
+  <p>Work on the second pair of reactors at <strong>Mochovce</strong> began in 1986, stopped in 1992 and resumed
+  in 2008. The completion project for the pair is estimated at €6.7 billion. Unit 3 entered commercial operation
+  in October 2023.</p>
+
+  <p>Unit 4 delivered its first electricity in October 2026. As the operator increases power, it checks performance
+  at each stage. A six-day run at full power is the final commissioning test. Electricity produced during those
+  tests already reaches customers.</p>
+people:
+- name: Branislav Strýček
+  role: Chairman and Chief Executive, Slovenské elektrárne
+  url: https://www.seas.sk/en/press-releases/mochovce-unit-4-starts-supplying-electricity-to-the-grid/
+- name: Martin Mráz
+  role: Project Director for Mochovce Units 3 and 4
+  url: https://www.seas.sk/en/press-releases/mochovce-unit-4-starts-supplying-electricity-to-the-grid/
+news:
+- title: Mochovce 4 reaches the 35% test stage
+  url: https://www.seas.sk/tlacove-spravy/stvrty-blok-mochoviec-dosiahol-35/
+  source: Slovenské elektrárne
+  date: '2026-11-12'
+- title: First electricity from Unit 4 reaches the Slovak grid
+  url: https://www.seas.sk/en/press-releases/mochovce-unit-4-starts-supplying-electricity-to-the-grid/
+  source: Slovenské elektrárne
+  date: '2026-10-15'
+- title: Operator begins the power start-up phase for Unit 4
+  url: https://www.seas.sk/en/press-releases/mochovce-4-recieves-regulatory-approval-slovenske-elektrarne-begins-power-start-up/
+  source: Slovenské elektrárne
+  date: '2026-09-21'
+- title: Regulator approves the next stage of commissioning
+  url: https://www.ujd.gov.sk/ujd-sr-vydal-suhlas-so-zacatim-energetickeho-spustania-4-bloku-je-mochovce/
+  source: Slovak Nuclear Regulatory Authority
+  date: '2026-09-18'
+- title: Fuel loading begins at the fourth unit
+  url: https://www.seas.sk/en/press-releases/mochovce-4-first-fuel-loading/
+  source: Slovenské elektrárne
+  date: '2026-06-29'
+tags:
+- nuclear
+- vver-440
+- mochovce
+- slovakia

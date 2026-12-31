@@ -1,0 +1,51 @@
+name: Doel 4 civil works and lifetime extension
+slug: doel-4-extension
+programme: belgium-nuclear-extension
+country: belgium
+type: nuclear
+status: under-construction
+location: Doel, East Flanders
+contractor: ENGIE Electrabel
+date: '2026-12-04'
+target_window: July 2028 regulatory deadline
+flagship: true
+rank: 1
+sources:
+- label: ENGIE · two remaining reactors and capacity retained
+  url: https://corporate.engie.be/en/energy/nuclear-energy
+- label: ENGIE and Belgium sign the agreement for ten additional years of operation
+  url: https://corporate.press.engie.be/fr/presse/engie-signe-un-accord-final-avec-le-gouvernement-belge-sur-la-prolongation-des
+- label: Regulator clears Doel 4 for restart and sets a July 2028 deadline for remaining measures
+  url: https://afcn.fgov.be/fr/system/files?file=2025-10-02-CP-approbation-plan-action-LTO-Doel4-FR.pdf
+- label: Belgian reactors return to service after major 2026 works with further upgrades to follow
+  url: https://www.sfeninenglish.org/belgium-doel-4-tihange-3-lifetime-extension/
+specs: {}
+milestones:
+- date: '2025-10-02'
+  label: Regulator announces first restart approval
+  status: completed
+- date: '2026-10-20'
+  label: Reconnected after civil works and testing
+  status: completed
+- date: '2026-10-30'
+  label: Full power restored
+  status: completed
+- date: '2027'
+  label: Next major work period
+  status: upcoming
+- date: 2028-07
+  label: Deadline for remaining measures
+  status: upcoming
+description: >
+  <p>The 2026 work required nearly 5,700 tonnes of concrete and 36 km of cabling. Reinforcement around the
+  cooling tower was a major part of the civil works. The team must also adapt shared facilities as the other
+  Doel units close.</p>
+tags:
+- nuclear
+- doel
+- tihange
+- refurbishment
+- engie
+- belgium
+related:
+- tihange-3-extension

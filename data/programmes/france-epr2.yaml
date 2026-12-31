@@ -1,0 +1,92 @@
+name: France’s EPR2 programme · Penly, Gravelines and Bugey
+slug: france-epr2
+url: https://www.edf.fr/en/the-edf-group/dedicated-sections/journalists/all-press-releases/the-edf-board-of-directors-authorises-the-final-investment-decision-for-the-first-6-reactors-of-the-epr2-programme-and-the-launch-of-studies-for-8-additional-reactors
+country: france
+region: western-europe
+sector: energy
+status: under-construction
+sponsor: French State
+operator: EDF
+announced: 2022-02
+target_opening: First Penly unit in 2038, then 12–18 months between units
+capacity_mw: 10020
+capacity_label: 6 × 1,670 MW · first three pairs
+budget:
+  amount: €72.8B
+  currency: EUR
+  price_base: 2020 prices, first six reactors
+  date: 2026-12
+  note: Includes the scope of the main civil works contract. Later phases are excluded.
+map:
+  lon: 1.21
+  lat: 49.98
+  short_name: France EPR2
+  subtitle: Six units · 10 GW
+  accent: '#0f766e'
+  label_side: right
+  illustration: nuclear
+  sites:
+  - label: Penly
+    lon: 1.21
+    lat: 49.98
+  - label: Gravelines
+    lon: 2.14
+    lat: 51.01
+  - label: Bugey
+    lon: 5.27
+    lat: 45.8
+description: >
+  <p>EDF plans to build pairs of reactors at <strong>Penly</strong> in Normandy, <strong>Gravelines</strong>
+  on the North Sea and <strong>Bugey</strong> on the Rhône. Each site has a different civil engineering lead
+  within the same consortium. The idea is to repeat the design and move lessons from one site to the next.</p>
+
+  <p>The EDF board authorised the first six units in December 2026, subject to European approval of the state
+  support package. The <strong>€72.8 billion</strong> estimate includes around €12 billion of main civil works,
+  both at 2020 prices. Site preparation is under way. The first concrete for the reactor buildings and the
+  first electricity from Penly are separate milestones.</p>
+
+  <p>The commissioning sequence starts with a 2038 target for Penly. EDF has also started studies for eight
+  further reactors. Their costs and capacity sit outside this first phase.</p>
+contractors:
+- name: NEXEN-EPR2
+  role: Main civil works across all three pairs
+  members:
+  - Eiffage Génie Civil
+  - Bouygues Travaux Publics
+  - VINCI Construction Grands Projets
+  - NGE Génie Civil
+  - Razel-Bec
+  url: https://www.edf.fr/groupe-edf/espaces-dedies/journalistes/tous-les-communiques-de-presse/edf-confie-au-groupement-nexen-epr2-le-contrat-de-genie-civil-pour-la-construction-de-six-reacteurs-epr2-en-france
+people:
+- name: Bernard Fontana
+  role: Chairman and Chief Executive, EDF
+  url: https://www.edf.fr/groupe-edf/espaces-dedies/journalistes/tous-les-communiques-de-presse/edf-confie-au-groupement-nexen-epr2-le-contrat-de-genie-civil-pour-la-construction-de-six-reacteurs-epr2-en-france
+news:
+- title: Gravelines can continue ground improvement studies, with performance still to be demonstrated
+  url: https://concertation-epr2.edf.fr/blog/epr2-de-gravelines-lasnr-a-rendu-son-avis-sur-la-nouvelle-solution-de-renforcement-du-sol-proposee-par-edf
+  source: EDF
+  date: '2026-12-21'
+- title: NEXEN-EPR2 signs the main civil works contract for three pairs of reactors
+  url: https://www.edf.fr/groupe-edf/espaces-dedies/journalistes/tous-les-communiques-de-presse/edf-confie-au-groupement-nexen-epr2-le-contrat-de-genie-civil-pour-la-construction-de-six-reacteurs-epr2-en-france
+  source: EDF
+  date: '2026-12-18'
+- title: Board authorises the first six EPR2 units and separate studies for eight more
+  url: https://www.edf.fr/en/the-edf-group/dedicated-sections/journalists/all-press-releases/the-edf-board-of-directors-authorises-the-final-investment-decision-for-the-first-6-reactors-of-the-epr2-programme-and-the-launch-of-studies-for-8-additional-reactors
+  source: EDF
+  date: '2026-12-10'
+- title: Penly adds site facilities as the construction workforce grows
+  url: https://epr2-penly.edf.fr/actualites/32/la-preparation-du-site-du-futur-chantier-epr2-de-penly-se-poursuit
+  source: EDF
+  date: '2026-09-29'
+- title: Gravelines secures environmental authorisation for preparatory works
+  url: https://concertation-epr2.edf.fr/blog/obtention-du-decret-dautorisation-environnementale-pour-le-lancement-des-travaux-preparatoires
+  source: EDF
+  date: '2026-08-24'
+tags:
+- nuclear
+- epr2
+- edf
+- penly
+- gravelines
+- bugey
+- france

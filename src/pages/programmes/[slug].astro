@@ -23,6 +23,7 @@ export function getStaticPaths() {
 
 const { programme } = Astro.props;
 const works = getProjectsForProgramme(programme.slug);
+const isNuclear = works.some((work) => work.type === 'nuclear');
 
 const workCountries = [...new Set(works.flatMap((w) => w.countries))].sort((a, b) => {
   const ai = programme.countries.indexOf(a);
@@ -58,6 +59,7 @@ const hasJourneyTimes = Boolean(programme.journey_times && programme.journey_tim
         <StatusBadge status={programme.status} />
         <CountryBadges countries={programme.countries} showCrossBorder />
         <span class="tag">{SECTOR_LABELS[programme.sector] ?? programme.sector}</span>
+        {isNuclear && <a href="/projects?type=nuclear">All nuclear power projects</a>}
         {programme.url && <a href={programme.url} target="_blank" rel="noopener">Official site ↗</a>}
         {programme.wikipedia && <a href={programme.wikipedia} target="_blank" rel="noopener">Wikipedia ↗</a>}
       </div>
@@ -67,9 +69,10 @@ const hasJourneyTimes = Boolean(programme.journey_times && programme.journey_tim
   <section class="facts-grid">
     {programme.budget && (
       <div class="fact card">
-        <span class="fact-k">Official Budget</span>
+        <span class="fact-k">{isNuclear ? 'Cost estimate' : 'Official Budget'}</span>
         <strong class="fact-v num">{programme.budget.amount}</strong>
         <span class="fact-sub">{programme.budget.price_base ?? ''} ({formatDate(programme.budget.date)})</span>
+        {isNuclear && programme.budget.note && <span class="fact-sub">{programme.budget.note}</span>}
       </div>
     )}
     {(programme.capacity_label || programme.capacity_mw || programme.length_km) && (
@@ -80,7 +83,7 @@ const hasJourneyTimes = Boolean(programme.journey_times && programme.journey_tim
               ? 'Compute / Facility Power'
               : isDataCenterSector
                 ? 'IT Power / Compute Scale'
-                : 'Power / Storage Scale'
+                : isNuclear ? 'Generating capacity' : 'Power / Storage Scale'
             : 'Corridor Length'}
         </span>
         <strong class="fact-v num">
@@ -99,23 +102,25 @@ const hasJourneyTimes = Boolean(programme.journey_times && programme.journey_tim
                 ? 'Exascale & sovereign HPC infrastructure'
                 : isDataCenterSector
                   ? 'Hyperscale & AI data center capacity'
-                  : 'Grid-scale clean infrastructure')
+                  : isNuclear ? 'Nuclear power' : 'Grid-scale clean infrastructure')
             : `~${Math.round((programme.length_km ?? 0) * 0.621371)} miles${programme.isMultiCountry ? ` · ${programme.countries.length} countries` : ''}`}
         </span>
       </div>
     )}
     {programme.target_opening && (
       <div class="fact card">
-        <span class="fact-k">Target Opening</span>
+        <span class="fact-k">{isNuclear ? 'Delivery timetable' : 'Target Opening'}</span>
         <strong class="fact-v">{programme.target_opening}</strong>
-        <span class="fact-sub">Construction started {programme.construction_start ?? '—'}</span>
+        {programme.construction_start && (
+          <span class="fact-sub">Construction started {formatDate(programme.construction_start)}</span>
+        )}
       </div>
     )}
     {(programme.operator || programme.sponsor) && (
       <div class="fact card">
         <span class="fact-k">Delivery &amp; Sponsor</span>
         <strong class="fact-v">{programme.operator ?? '—'}</strong>
-        <span class="fact-sub">{programme.sponsor ?? ''}</span>
+        {programme.sponsor !== programme.operator && <span class="fact-sub">{programme.sponsor}</span>}
       </div>
     )}
   </section>

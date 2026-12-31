@@ -1,0 +1,48 @@
+name: Värö peninsula · Ringhals three-unit extension
+slug: videberg-kraft-varo-smrs
+programme: ringhals-videberg
+country: sweden
+type: nuclear
+status: planned
+location: Värö peninsula, Halland
+contractor: Rolls-Royce SMR
+date: '2026-06-25'
+target_window: Mid-2030s at the earliest for the first unit
+flagship: true
+rank: 1
+sources:
+- label: Videberg Kraft · project stages and timing
+  url: https://videbergkraft.se/en/project
+- label: Vattenfall announces the sale of a 60% stake in Videberg Kraft to the Swedish state
+  url: https://group.vattenfall.com/press-and-media/pressreleases/2026/vattenfall-sells-majority-stake-in-videberg-kraft-to-the-swedish-state/
+- label: Rolls-Royce selected for three reactors near Ringhals
+  url: https://group.vattenfall.com/press-and-media/pressreleases/2026/videberg-kraft-selects-rolls-royce-smr-as-supplier-for-new-nuclear-power-in-sweden/
+- label: Project company takes the lead on developing the new station
+  url: https://videbergkraft.se/en/news/videberg-power-enters-new-phase-continues-advancing-nuclear-power-project
+specs:
+  capacity_mw: 1410
+  key_metrics:
+  - label: Expected annual output
+    value: About 12 TWh for the three units
+milestones:
+- date: 2026-04
+  label: Videberg Kraft assumes project responsibility
+  status: completed
+- date: '2026-06-15'
+  label: Developer selects a three-unit design
+  status: completed
+- date: '2026-06-25'
+  label: Vattenfall announces the ownership agreement
+  status: completed
+- date: Mid-2030s
+  label: Earliest ambition for the first reactor to enter service
+  status: upcoming
+description: >
+  <p>The three units would produce a combined 1,410 MW of electrical power. The next phase develops the layout
+  and environmental case for a station beside the existing plant.</p>
+tags:
+- nuclear
+- smr
+- rolls-royce
+- varo
+- sweden

@@ -1,0 +1,96 @@
+name: Sizewell C
+slug: sizewell-c
+url: https://www.gov.uk/government/news/sizewell-c-gets-green-light-with-final-investment-decision
+country: uk
+region: uk-ireland
+sector: energy
+status: under-construction
+sponsor: UK Government and private shareholders
+operator: Sizewell C Limited
+construction_start: 2024-01
+target_opening: July 2039 for both units, project baseline
+capacity_mw: 3200
+capacity_label: 3.2 GW · two EPRs
+budget:
+  amount: £38.2B
+  currency: GBP
+  price_base: 2024–25 prices, construction baseline
+  date: 2026-05
+  note: The National Audit Office reports the risk-adjusted company baseline. It excludes the £1.6B payment
+    to Hinkley Point C for design knowledge.
+map:
+  lon: 1.62
+  lat: 52.22
+  short_name: Sizewell C
+  subtitle: Suffolk · 3.2 GW
+  accent: '#0f766e'
+  label_side: right
+  illustration: nuclear
+description: >
+  <p><strong>Sizewell C</strong> will repeat the two-reactor design of <a href="/programmes/hinkley-point-c">Hinkley
+  Point C</a> on the Suffolk coast. Reusing the design helps contractors plan the buildings, but the foundations,
+  coastal works and transport links have to fit a different site.</p>
+
+  <p>The first commercial freight train reached the site in September 2026. Rail and sea deliveries reduce
+  the number of heavy lorries passing through nearby villages. The next big construction test is completing
+  the reinforced concrete foundation for the first nuclear buildings in 2029.</p>
+
+  <p>The National Audit Office puts the company’s construction baseline at <strong>£38.2 billion in 2024–25
+  prices</strong> for full operation by July 2039. This excludes the £1.6 billion payment for access to Hinkley’s
+  experience. The regulated asset base model allows the company to collect revenue from electricity customers
+  during construction.</p>
+contractors:
+- name: Civil Works Alliance
+  role: Main civil works, earthworks, marine structures and tunnels
+  members:
+  - Sizewell C
+  - Balfour Beatty
+  - Bouygues Travaux Publics
+  - Laing O’Rourke
+  url: https://www.sizewellc.com/news-views/sizewell-c-forms-civils-alliance-with-three-construction-giants/
+- name: Geotechnical Sub-Alliance
+  role: Piling, ground treatment and retaining walls
+  members:
+  - Balfour Beatty Ground Engineering
+  - VSL Systems (UK)
+  - Bachy Soletanche
+  url: https://www.sizewellc.com/news-views/groundbreaking-alliance-creating-the-foundations-for-construction-of-sizewell-c/
+people:
+- name: Nigel Cann
+  role: Chief Executive, Sizewell C
+  url: https://www.sizewellc.com/wp-content/uploads/2026/11/Sizewell-C-H1-2026-27-Financial-Statement.pdf
+- name: Tom Moore
+  role: Site Delivery Director designate, due to join in March 2027
+  description: Moore led the civils programme at Hinkley Point C.
+  url: https://www.sizewellc.com/news-views/sizewell-c-appoints-tom-moore-as-site-delivery-director/
+news:
+- title: Sizewell appoints Hinkley’s civils director to lead the next phase on site
+  url: https://www.sizewellc.com/news-views/sizewell-c-appoints-tom-moore-as-site-delivery-director/
+  source: Sizewell C
+  date: '2026-12-09'
+- title: First commercial freight train brings construction materials to Sizewell
+  url: https://www.sizewellc.com/news-views/sizewell-c-hits-major-milestone-as-first-commercial-freight-train-arrives-on-site/
+  source: Sizewell C
+  date: '2026-09-09'
+- title: Three ground engineering companies join forces on foundations and retaining walls
+  url: https://www.sizewellc.com/news-views/groundbreaking-alliance-creating-the-foundations-for-construction-of-sizewell-c/
+  source: Sizewell C
+  date: '2026-07-17'
+- title: Audit sets out the project baseline and the share of risk carried by consumers
+  url: https://www.nao.org.uk/wp-content/uploads/2026/05/sizewell-c.pdf
+  source: National Audit Office
+  date: '2026-05-20'
+- title: Government takes final investment decision for Sizewell C
+  url: https://www.gov.uk/government/news/sizewell-c-gets-green-light-with-final-investment-decision
+  source: UK Government
+  date: '2025-07-22'
+- title: Sizewell brings three main contractors into a single civil works alliance
+  url: https://www.sizewellc.com/news-views/sizewell-c-forms-civils-alliance-with-three-construction-giants/
+  source: Sizewell C
+  date: '2025-06-30'
+tags:
+- nuclear
+- epr
+- suffolk
+- szc
+- uk

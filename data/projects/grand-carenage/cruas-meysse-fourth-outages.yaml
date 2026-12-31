@@ -1,0 +1,42 @@
+name: Cruas-Meysse 40-year reactor upgrades
+slug: cruas-meysse-fourth-outages
+programme: grand-carenage
+country: france
+type: nuclear
+status: under-construction
+location: Cruas and Meysse, Ardèche
+contractor: EDF and site contractors
+date: '2026-12-30'
+target_window: Unit 2 inspection and steam generator replacement in 2027
+flagship: false
+rank: 2
+sources:
+- label: Cruas-Meysse reports completion of its third major 40-year overhaul and plans for Unit 2
+  url: https://www.edf.fr/et-de-3-cruas-meysse-acheve-avec-succes-la-quatrieme-visite-decennale-de-son-unite-de-production-ndeg4
+- label: EDF · 2025 Universal Registration Document, Grand Carénage phase two costs and scope
+  url: https://www.edf.fr/sites/groupe/files/2026-04/2026-04-02-edf-urd-2025.pdf
+specs: {}
+milestones:
+- date: '2026-06-12'
+  label: Unit 4 stops for its fourth ten-year review
+  status: completed
+- date: '2026-11-16'
+  label: Unit 4 reconnects after five months of work
+  status: completed
+- date: '2027'
+  label: Unit 2 review and steam generator replacement planned
+  status: upcoming
+description: >
+  <p>Almost 15,000 individual tasks went into the Unit 4 outage, with around 3,500 workers on site at the peak.
+  Unit 2 is the fourth and final reactor in this round at Cruas-Meysse. EDF plans to replace its steam generators
+  during the outage.</p>
+tags:
+- nuclear
+- edf
+- refurbishment
+- paluel
+- cruas-meysse
+- grand-carenage
+- france
+related:
+- paluel-fourth-outages

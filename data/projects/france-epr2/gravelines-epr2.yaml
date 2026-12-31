@@ -1,0 +1,53 @@
+name: Gravelines EPR2 · second reactor pair
+slug: gravelines-epr2
+programme: france-epr2
+country: france
+type: nuclear
+status: under-construction
+location: Gravelines, Nord, Hauts-de-France
+contractor: VINCI Construction Grands Projets leads for NEXEN-EPR2
+date: '2026-12-21'
+target_window: After Penly, subject to site approvals
+flagship: false
+rank: 2
+sources:
+- label: Gravelines can continue ground improvement studies, with performance still to be demonstrated
+  url: https://concertation-epr2.edf.fr/blog/epr2-de-gravelines-lasnr-a-rendu-son-avis-sur-la-nouvelle-solution-de-renforcement-du-sol-proposee-par-edf
+- label: Gravelines secures environmental authorisation for preparatory works
+  url: https://concertation-epr2.edf.fr/blog/obtention-du-decret-dautorisation-environnementale-pour-le-lancement-des-travaux-preparatoires
+- label: NEXEN-EPR2 signs the main civil works contract for three pairs of reactors
+  url: https://www.edf.fr/groupe-edf/espaces-dedies/journalistes/tous-les-communiques-de-presse/edf-confie-au-groupement-nexen-epr2-le-contrat-de-genie-civil-pour-la-construction-de-six-reacteurs-epr2-en-france
+- label: Board authorises the first six EPR2 units and separate studies for eight more
+  url: https://www.edf.fr/en/the-edf-group/dedicated-sections/journalists/all-press-releases/the-edf-board-of-directors-authorises-the-final-investment-decision-for-the-first-6-reactors-of-the-epr2-programme-and-the-launch-of-studies-for-8-additional-reactors
+- label: EDF and RTE · Bugey public debate brief and EPR2 capacity
+  url: https://www.debatpublic.fr/sites/default/files/2025-01/BUGEY-EDF-DMO-Synthese.pdf
+specs:
+  capacity_mw: 3340
+milestones:
+- date: '2026-06-30'
+  label: EDF submits its application for authorisation to create the nuclear installation
+  status: completed
+- date: '2026-08-24'
+  label: EDF announces environmental approval for enabling works
+  status: completed
+- date: '2026-12-18'
+  label: VINCI named as civil works lead at Gravelines
+  status: completed
+- date: '2026-12-21'
+  label: Ground treatment design advances to more detailed studies
+  status: in-progress
+description: >
+  <p>The ground at Gravelines can settle under the weight of the new buildings. EDF has to demonstrate how
+  its proposed ground treatment will perform. The environmental approval covers site preparation while the
+  reactor application follows a separate process.</p>
+tags:
+- nuclear
+- epr2
+- edf
+- penly
+- gravelines
+- bugey
+- france
+related:
+- penly-epr2
+- bugey-epr2

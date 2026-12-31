@@ -1,0 +1,47 @@
+name: Kozloduy AP1000 reactor pair
+slug: kozloduy-ap1000-units-7-8
+programme: kozloduy-new-build
+country: bulgaria
+type: nuclear
+status: planned
+location: Kozloduy, Vratsa Province
+contractor: Westinghouse and Hyundai E&C
+date: '2026-12-11'
+target_window: Unit 7 by end 2038, Unit 8 by end 2039
+flagship: true
+rank: 1
+sources:
+- label: Developer · new build scope
+  url: https://npp-nb.bg/en/?lang=en
+- label: Engineering agreement extended to turbine selection and site studies
+  url: https://npp-nb.bg/en/aets-kozloduy-novomoshtnoye-westinghouse-and-hyundai-ec-have-signed-a-supplementary-agreement-to-the-contract-for-engineering-services-for-blocks-7-and-8/
+- label: Bulgaria and the US confirm continued work on both AP1000 units
+  url: https://www.world-nuclear-news.org/articles/bulgarias-planned-ap1000s-strategic-bilateral-priority
+- label: Energy ministry seeks fixed prices for the new units
+  url: https://world-nuclear-news.org/articles/bulgarian-minister-wants-fixed-price-for-kozloduy-7-and-8
+- label: World Nuclear News · revised construction and operating dates
+  url: https://www.world-nuclear-news.org/articles/westinghouse-hyundai-ec-sign-kozloduy-contract-extension
+specs:
+  capacity_mw: 2300
+milestones:
+- date: 2024-11
+  label: Initial engineering services agreement signed
+  status: completed
+- date: '2026-12-11'
+  label: Additional agreement covers site investigations and turbine integration
+  status: completed
+- date: '2031'
+  label: Planned start of construction
+  status: upcoming
+- date: 2038–2039
+  label: Updated targets for the units to enter service
+  status: upcoming
+description: >
+  <p>The teams must select a turbine and adapt the turbine hall to European standards. The owner expects to
+  settle the main delivery contract before committing to the build.</p>
+tags:
+- nuclear
+- ap1000
+- westinghouse
+- hyundai
+- bulgaria

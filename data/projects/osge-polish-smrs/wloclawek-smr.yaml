@@ -1,0 +1,47 @@
+name: Włocławek small modular reactor station
+slug: wloclawek-smr
+programme: osge-polish-smrs
+country: poland
+type: nuclear
+status: planned
+location: Włocławek, Kuyavian-Pomeranian Voivodeship
+contractor: BWRX-300 Włocławek, led by ORLEN
+date: '2026-10-29'
+target_window: Mid-2030s for first unit
+flagship: true
+rank: 1
+sources:
+- label: Partners agree investment roles and a phased build at Włocławek
+  url: https://osge.com/en/orlen-sge-and-osge-have-entered-into-an-umbrella-understanding-on-cooperation-on-the-bwrx-300-smr-programme/
+- label: City of Włocławek signs cooperation agreement for the first plant
+  url: https://www.world-nuclear-news.org/articles/osge-signs-agreement-with-wloclawek-for-smr-plant
+- label: Developer seeks a contract for difference covering 14 reactors at three sites
+  url: https://osge.com/en/osge-applies-for-the-first-contract-for-difference-for-small-modular-reactors-in-the-eu/
+specs: {}
+milestones:
+- date: 2026-06
+  label: City and OSGE agree to cooperate on a site for up to six reactors
+  status: completed
+- date: '2026-06-29'
+  label: Site included in application for revenue support
+  status: completed
+- date: '2026-10-29'
+  label: ORLEN confirmed as lead investor
+  status: completed
+- date: Mid-2030s
+  label: Target for first unit in service
+  status: upcoming
+description: >
+  <p>The city agreement covers up to six reactors. Environmental and site investigations feed into the construction
+  licence application. The investors plan to release funding in stages as the project meets agreed milestones.</p>
+tags:
+- nuclear
+- smr
+- osge
+- bwrx-300
+- orlen
+- synthos
+- poland
+related:
+- stawy-monowskie-smr
+- stalowa-wola-smr

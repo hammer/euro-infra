@@ -64,7 +64,7 @@ export const JourneyTimeSchema = z.object({
 
 export const BudgetSchema = z.object({
   amount: z.string(),
-  currency: z.enum(['GBP', 'EUR', 'CHF', 'NOK', 'SEK', 'DKK', 'PLN', 'USD']).optional(),
+  currency: z.enum(['GBP', 'EUR', 'CHF', 'NOK', 'SEK', 'DKK', 'PLN', 'CZK', 'USD']).optional(),
   price_base: z.string().optional(), // e.g. "2019 prices", "2024 outturn", "Nominal"
   date: z.string().regex(/^\d{4}-\d{2}$/, 'Date must be YYYY-MM'),
   note: z.string().optional(),
@@ -175,6 +175,7 @@ export const ProjectTypeEnum = z.enum([
   'rail-systems',
   'rolling-stock',
   'power',
+  'nuclear',
   'offshore-wind',
   'solar',
   'battery-storage',

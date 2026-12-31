@@ -1,0 +1,50 @@
+name: Cernavodă Unit 1 life extension
+slug: cernavoda-unit-1-life-extension
+programme: cernavoda-unit-1-refurbishment
+country: romania
+type: nuclear
+status: under-construction
+location: Cernavodă, Constanța County
+contractor: KHNP, Candu Energy, Canadian Commercial Corporation and Ansaldo Nucleare
+date: '2026-11-17'
+target_window: Three-year reactor works programme from 2027
+flagship: true
+rank: 1
+sources:
+- label: EIB makes the first €400 million of refurbishment finance available
+  url: https://www.eib.org/en/press/all/2026-412-eib-unlocks-half-of-planned-eur800-million-in-financing-for-romania-s-cernavoda-nuclear-plant-refurbishment
+- label: Nuclearelectrica secures €540 million as infrastructure construction begins
+  url: https://www.world-nuclear-news.org/articles/nuclearelectrica-signs-financing-contracts-for-cernavoda-projects
+- label: Four partners sign the Unit 1 refurbishment contract
+  url: https://www.world-nuclear-news.org/articles/khnp-candu-energy-and-ansaldo-nucleare-sign-cernavoda-1-refurb-deal
+- label: Canada announces an agreement supporting reactor refurbishment
+  url: https://www.canada.ca/en/global-affairs/news/2023/11/canada-signs-deal-to-refurbish-candu-reactor-at-cernavoda-nuclear-power-plant-in-romania.html
+specs:
+  key_metrics:
+  - label: Capacity retained
+    value: 650 MW
+  - label: Objective
+    value: 30 additional years of operation, subject to approvals
+milestones:
+- date: '2024-12-19'
+  label: Main refurbishment agreement announced
+  status: completed
+- date: 2025-09
+  label: Supporting infrastructure work begins
+  status: completed
+- date: '2026-11-17'
+  label: EIB announces initial €400 million tranche
+  status: completed
+- date: 2027–2029
+  label: Planned outage, refurbishment and recommissioning programme
+  status: upcoming
+description: >
+  <p>The project includes equipment replacement and testing before the reactor can resume supply. Preparing
+  buildings and equipment in advance reduces the amount of work that has to wait for the shutdown.</p>
+tags:
+- nuclear
+- candu
+- refurbishment
+- romania
+related:
+- cernavoda-candu-units-3-4

@@ -1,0 +1,58 @@
+name: Jaslovské Bohunice new nuclear unit
+slug: bohunice-new-nuclear
+url: https://www.jess.sk/jess-a-westinghouse-odstartovali-pripravu-studie-feed-pre-novy-jadrovy-zdroj-v-jaslovskych-bohuniciach
+country: slovakia
+region: central-europe
+sector: energy
+status: planned
+sponsor: Slovak State through JAVYS
+operator: Jadrová energetická spoločnosť Slovenska (JESS)
+target_opening: 2040 completion ambition, design under study
+capacity_mw: 1200
+capacity_label: 1.2 GW project target
+map:
+  lon: 17.68
+  lat: 48.49
+  short_name: Bohunice
+  subtitle: Slovakia · 1.2 GW
+  accent: '#0f766e'
+  label_side: top
+  illustration: nuclear
+description: >
+  <p>Slovakia wants a new large generating unit at the existing Bohunice site. The state has acquired ČEZ’s
+  minority interest in JESS, the company preparing the project. Its initial capacity objective is about 1.2
+  GW.</p>
+
+  <p>JESS has asked Westinghouse to establish how an AP1000 would fit the site and what the project would cost.
+  The engineering study leaves the supplier choice and construction decision open.</p>
+contractors:
+- name: Westinghouse Electric Company
+  role: Front-end engineering and feasibility study
+  url: https://www.jess.sk/jess-a-westinghouse-podpisali-zmluvu-o-vypracovani-studie-feed
+people:
+- name: Tomáš Vavruška
+  role: Chief Executive, JESS
+  url: https://world-nuclear-news.org/articles/westinghouse-to-conduct-key-study-to-prepare-for-ap1000-in-slovakia
+news:
+- title: JESS and Westinghouse begin joint work on the site study
+  url: https://www.jess.sk/jess-a-westinghouse-odstartovali-pripravu-studie-feed-pre-novy-jadrovy-zdroj-v-jaslovskych-bohuniciach
+  source: JESS
+  date: '2026-11-25'
+- title: Westinghouse to assess an AP1000 at Bohunice
+  url: https://world-nuclear-news.org/articles/westinghouse-to-conduct-key-study-to-prepare-for-ap1000-in-slovakia
+  source: World Nuclear News
+  date: '2026-10-29'
+- title: Slovakia buys ČEZ’s 49% interest in JESS
+  url: https://www.world-nuclear-news.org/articles/slovakia-buys-out-czech-stake-in-new-nuclear-project
+  source: World Nuclear News
+  date: '2026-10-08'
+- title: Slovakia and the US sign a nuclear cooperation agreement
+  url: https://www.world-nuclear-news.org/articles/slovakia-and-usa-sign-nuclear-energy-agreement
+  source: World Nuclear News
+  date: '2026-01-19'
+tags:
+- nuclear
+- jess
+- bohunice
+- ap1000
+- slovakia

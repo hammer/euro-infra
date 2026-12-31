@@ -1,0 +1,40 @@
+name: Stalowa Wola small modular reactor station
+slug: stalowa-wola-smr
+programme: osge-polish-smrs
+country: poland
+type: nuclear
+status: planned
+location: Stalowa Wola, Subcarpathian Voivodeship
+contractor: OSGE
+date: '2026-06-30'
+target_window: Pending environmental studies and investment decision
+flagship: false
+rank: 3
+sources:
+- label: Developer seeks a contract for difference covering 14 reactors at three sites
+  url: https://osge.com/en/osge-applies-for-the-first-contract-for-difference-for-small-modular-reactors-in-the-eu/
+- label: World Nuclear News · grid and environmental approvals by site
+  url: https://www.world-nuclear-news.org/articles/polish-developer-applies-for-state-funding-for-three-smr-plants
+specs: {}
+milestones:
+- date: 2026-06
+  label: Application lodged to establish the scope of environmental studies
+  status: completed
+- date: '2026-06-29'
+  label: Stalowa Wola included in the support application
+  status: completed
+description: >
+  <p>Stalowa Wola is the third location covered by the joint request for price support. At the time of the
+  application, the developer had a decision in principle and was waiting for the environmental authority to
+  specify the studies required here.</p>
+tags:
+- nuclear
+- smr
+- osge
+- bwrx-300
+- orlen
+- synthos
+- poland
+related:
+- wloclawek-smr
+- stawy-monowskie-smr

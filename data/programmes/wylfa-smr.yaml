@@ -1,0 +1,74 @@
+name: Wylfa small modular reactors
+slug: wylfa-smr
+url: https://www.gov.uk/government/news/great-british-energy-nuclear-and-rolls-royce-smr-sign-contract
+country: uk
+region: uk-ireland
+sector: energy
+status: planned
+sponsor: UK Government
+operator: Great British Energy – Nuclear
+announced: 2025-11
+target_opening: Mid-2030s ambition for first power
+capacity_mw: 1410
+capacity_label: 3 × 470 MW · Rolls-Royce SMR
+funding:
+- source: UK Spending Review 2025
+  amount: £2.6B for the wider SMR programme
+  note: Supports the design contract and wider programme delivery.
+  url: https://www.gov.uk/government/news/great-british-energy-nuclear-and-rolls-royce-smr-sign-contract
+map:
+  lon: -4.49
+  lat: 53.42
+  short_name: Wylfa SMR
+  subtitle: Anglesey · 3 units
+  accent: '#0f766e'
+  label_side: left
+  illustration: nuclear
+description: >
+  <p>At <strong>Wylfa</strong> on Anglesey, Great British Energy – Nuclear is developing a fleet of three smaller
+  reactors at a former nuclear generating site. The proposal would bring at least 1.4 GW of generating capacity
+  to north Wales.</p>
+
+  <p>The technology contract starts design work. The developer still needs permission and a final investment
+  decision before the main build. The £2.6 billion spending allocation supports the wider UK programme, so
+  it cannot establish the construction cost of Wylfa.</p>
+contractors:
+- name: Rolls-Royce SMR
+  role: Reactor design and technology partner
+  url: https://www.gov.uk/government/news/great-british-energy-nuclear-and-rolls-royce-smr-sign-contract
+- name: Litmus Nuclear
+  role: Owner’s engineer
+  members:
+  - Amentum
+  - Cavendish Nuclear
+  url: https://www.gov.uk/government/news/gbe-n-continues-to-build-delivery-team-for-first-smrs
+- name: Arup
+  role: Foundation engineering
+  url: https://www.gov.uk/government/news/gbe-n-continues-to-build-delivery-team-for-first-smrs
+people:
+- name: Simon Roddy
+  role: Chief Executive, Great British Energy – Nuclear
+  url: https://www.gov.uk/government/news/uk-smr-programme-at-wylfa-hitting-target-for-british-contracts
+news:
+- title: Developer reports progress placing contracts for three Wylfa units
+  url: https://www.gov.uk/government/news/uk-smr-programme-at-wylfa-hitting-target-for-british-contracts
+  source: Great British Energy – Nuclear
+  date: '2026-06-24'
+- title: Rolls-Royce signs the contract to start technology design
+  url: https://www.gov.uk/government/news/great-british-energy-nuclear-and-rolls-royce-smr-sign-contract
+  source: Great British Energy – Nuclear
+  date: '2026-04-13'
+- title: Owner’s engineering, permitting and foundation studies awarded
+  url: https://www.gov.uk/government/news/gbe-n-continues-to-build-delivery-team-for-first-smrs
+  source: Great British Energy – Nuclear
+  date: '2026-04-02'
+- title: Government selects Wylfa for the first UK small modular reactors
+  url: https://www.gov.uk/government/news/north-wales-to-pioneer-uks-first-small-modular-reactors
+  source: UK Government
+  date: '2025-11-13'
+tags:
+- nuclear
+- smr
+- wales
+- rolls-royce
+- uk

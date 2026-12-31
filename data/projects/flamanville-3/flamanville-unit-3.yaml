@@ -1,0 +1,60 @@
+name: Flamanville Unit 3 and first full inspection
+slug: flamanville-unit-3
+programme: flamanville-3
+country: france
+type: nuclear
+status: testing
+location: Flamanville, Manche, Normandy
+contractor: EDF
+date: '2026-10-28'
+target_window: First electricity December 2024, first full inspection from September 2026
+flagship: true
+rank: 1
+sources:
+- label: EDF · Flamanville site and start-up sequence
+  url: https://www.edf.fr/centrale-nucleaire-flamanville
+- label: EDF reports on the first full inspection and plans for more than 300 modifications
+  url: https://www.edf.fr/centrale-nucleaire-flamanville/actualites/actualites-de-la-visite-complete-de-flamanville-3
+- label: First scheduled maintenance outage begins after the initial operating cycle
+  url: https://www.edf.fr/centrale-nucleaire-flamanville/actualites/debut-de-la-visite-complete-ndeg1-vc1
+- label: Unit 3 reaches full nuclear thermal power
+  url: https://www.edf.fr/en/the-edf-group/dedicated-sections/journalists/all-press-releases/update-on-the-flamanville-epr-the-reactor-has-reached-100-of-nuclear-thermal-power
+- label: Flamanville EPR supplies its first electricity to the French grid
+  url: https://www.edf.fr/en/the-edf-group/dedicated-sections/journalists/all-press-releases/update-on-the-flamanville-epr-the-reactor-produces-its-first-electrons-on-the-national-electricity-grid
+- label: World Nuclear Association · net capacity and construction dates
+  url: https://world-nuclear.org/nuclear-reactor-database/details/flamanville-3
+- label: Cour des comptes · January 2025 report on EPR delivery costs
+  url: https://www.ccomptes.fr/sites/default/files/2025-01/20250114-La-filiere-EPR%20-une-dynamique-nouvelle-des-risques-persistants.pdf
+specs:
+  capacity_mw: 1630
+  key_metrics:
+  - label: First outage
+    value: About 350 days planned
+  - label: Scope
+    value: Around 20,000 activities
+milestones:
+- date: '2007-12-03'
+  label: Construction starts
+  status: completed
+- date: '2024-09-03'
+  label: First sustained nuclear reaction
+  status: completed
+- date: '2024-12-21'
+  label: First grid connection
+  status: completed
+- date: '2025-12-14'
+  label: Full thermal power reached
+  status: completed
+- date: '2026-09-26'
+  label: First full inspection and testing programme begins
+  status: in-progress
+description: >
+  <p>The 1,630 MW figure measures net capacity after the unit’s own power needs. EDF reported 1,669 MW gross
+  when it reached the full thermal power test point. The first inspection brings together up to 2,500 specialists
+  from over 200 companies.</p>
+tags:
+- nuclear
+- epr
+- edf
+- normandy
+- france

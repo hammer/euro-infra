@@ -1,0 +1,78 @@
+name: Lubiatowo–Kopalino · Poland’s first nuclear power station
+slug: lubiatowo-kopalino
+url: https://pej.pl/en/press-center/news/polskie-elektrownie-jadrowe-applied-for-a-construction-license-to-build-a-nuclear-power-plant-in-pomerania/
+country: poland
+region: central-europe
+sector: energy
+status: under-construction
+sponsor: Polish State Treasury
+operator: Polskie Elektrownie Jądrowe (PEJ)
+target_opening: 2036–2038 commercial service targets
+capacity_mw: 3750
+capacity_label: 3.75 GW installed · three AP1000s
+budget:
+  amount: PLN 192B
+  currency: PLN
+  price_base: Nominal, state aid notification estimate
+  date: 2024-12
+  note: Early estimate submitted to the European Commission. EPC terms remain under negotiation.
+funding:
+- source: Polish State Treasury
+  amount: PLN 8B in Treasury bonds
+  note: December 2026 equity contribution for design, site preparation and long-lead orders.
+  url: https://www.gov.pl/web/energia/8-mld-zl-na-budowe-pierwszej-elektrowni-jadrowej-ogromne-wzmocnienie-finansowe-inwestycji
+map:
+  lon: 17.83
+  lat: 54.79
+  short_name: Lubiatowo
+  subtitle: Poland · 3 AP1000s
+  accent: '#0f766e'
+  label_side: right
+  illustration: nuclear
+description: >
+  <p>Poland’s first nuclear power station would add three reactors on the Baltic coast of Pomerania. Site preparation
+  is under way. PEJ still needs a nuclear construction licence and a separate building permit before it can
+  start the reactors.</p>
+
+  <p>The European Commission recorded a nominal <strong>PLN 192 billion</strong> estimate at notification.
+  The parties have agreed the main commercial terms but have yet to sign the full engineering and construction
+  contract. The state’s December 2026 contribution of PLN 8 billion in bonds pays for part of the work.</p>
+
+  <p>PEJ is targeting a 2028 start on the reactors and commercial operation in three annual steps from 2036.
+  The first licensing deadline to watch is February 2027, when PEJ is due to supplement its application.</p>
+contractors:
+- name: Westinghouse and Bechtel
+  role: AP1000 technology and engineering consortium, negotiating the full EPC contract
+  url: https://pej.pl/en/press-center/news/pej-and-the-westinghouse-bechtel-consortium-have-agreed-on-the-main-commercial-terms-of-the-contract-to-build-polands-first-nuclear-power-plant/
+people:
+- name: Marek Woszczyk
+  role: President of the Management Board, PEJ
+  url: https://pej.pl/en/press-center/news/polskie-elektrownie-jadrowe-applied-for-a-construction-license-to-build-a-nuclear-power-plant-in-pomerania/
+news:
+- title: Poland injects PLN 8 billion in Treasury bonds into PEJ
+  url: https://www.gov.pl/web/energia/8-mld-zl-na-budowe-pierwszej-elektrowni-jadrowej-ogromne-wzmocnienie-finansowe-inwestycji
+  source: Polish Ministry of Energy
+  date: '2026-12-23'
+- title: Regulator extends deadline to supplement the licence application to 27 February 2027
+  url: https://www.gov.pl/web/paa/termin-uzupelnienia-wniosku-o-wydanie-zezwolenia-na-budowe-elektrowni-jadrowej-w-lokalizacji-lubiatowo-kopalino-przedluzony-na-wniosek-spolki-polskie-elektrownie-jadrowe
+  source: National Atomic Energy Agency (PAA)
+  date: '2026-12-02'
+- title: Westinghouse instructed to start ordering long-lead components for Unit 1
+  url: https://pej.pl/dla-mediow/aktualnosc/pej-i-westinghouse-rozpoczynaja-proces-zamawiania-kluczowych-komponentow-dla-pierwszej-elektrowni-jadrowej-w-polsce/
+  source: PEJ
+  date: '2026-10-08'
+- title: PEJ and US consortium agree the main commercial terms
+  url: https://pej.pl/en/press-center/news/pej-and-the-westinghouse-bechtel-consortium-have-agreed-on-the-main-commercial-terms-of-the-contract-to-build-polands-first-nuclear-power-plant/
+  source: PEJ
+  date: '2026-09-23'
+- title: Poland submits its first nuclear power station construction licence application
+  url: https://pej.pl/en/press-center/news/polskie-elektrownie-jadrowe-applied-for-a-construction-license-to-build-a-nuclear-power-plant-in-pomerania/
+  source: PEJ
+  date: '2026-03-31'
+tags:
+- nuclear
+- ap1000
+- choczewo
+- pej
+- westinghouse
+- poland

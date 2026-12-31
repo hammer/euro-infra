@@ -1,0 +1,63 @@
+name: Paks II · Units 5 and 6
+slug: paks-ii
+url: https://paks2.hu/en/web/paks-2-en/w/concreting-of-the-common-foundation-slab-for-the-unit-5-nuclear-island-completed
+country: hungary
+region: central-europe
+sector: energy
+status: under-construction
+sponsor: Hungarian State
+operator: Paks II Ltd
+announced: '2014'
+construction_start: 2026-02
+target_opening: Commissioning dates under review
+capacity_mw: 2400
+capacity_label: 2.4 GW · two VVER-1200s
+budget:
+  amount: €12.5B
+  currency: EUR
+  price_base: Original financing envelope, price year unspecified
+  date: 2014-01
+  note: The original plan allowed for a Russian credit line of up to €10B and up to €2.5B from Hungary. The
+    current cost is under review.
+map:
+  lon: 18.86
+  lat: 46.58
+  short_name: Paks II
+  subtitle: Hungary · 2.4 GW
+  accent: '#0f766e'
+  label_side: left
+  illustration: nuclear
+description: >
+  <p>The expansion beside the existing four reactors at <strong>Paks</strong> would add 2.4 GW to Hungary’s
+  electricity system. The units are at different stages. The first has a completed foundation slab while crews
+  have finished the deep excavation for the second.</p>
+
+  <p>The original €12.5 billion financing envelope gives the scale of the 2014 agreement. A legal, financial
+  and technical review was still under way when the developer announced the November slab completion. The outcome
+  will determine the next work programme and the reliability of any opening forecast.</p>
+contractors:
+- name: Atomstroyexport (Rosatom)
+  role: General contractor for the two new units
+  url: https://www.paks2.hu/web/paks-2-en/w/the-foundation-work-of-unit-5-has-started
+people:
+- name: Attila Ságodi
+  role: Chairman and Chief Executive, Paks II
+  url: https://www.world-nuclear-news.org/articles/work-programme-being-planned-for-next-year-as-paks-ii-audit-continues
+news:
+- title: Unit 5 common foundation complete as investment review continues
+  url: https://paks2.hu/en/web/paks-2-en/w/concreting-of-the-common-foundation-slab-for-the-unit-5-nuclear-island-completed
+  source: Paks II
+  date: '2026-11-30'
+- title: Unit 6 excavation reaches its final level
+  url: https://www.paks2.hu/en/web/paks-2-en/w/soil-excavation-down-to-the-23-meter-level-has-been-completed
+  source: Paks II
+  date: '2026-10-27'
+- title: First structural concrete marks the start of Unit 5 construction
+  url: https://www.paks2.hu/web/paks-2-en/w/the-foundation-work-of-unit-5-has-started
+  source: Paks II
+  date: '2026-02-05'
+tags:
+- nuclear
+- rosatom
+- vver-1200
+- hungary

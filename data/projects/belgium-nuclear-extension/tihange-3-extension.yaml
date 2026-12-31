@@ -1,0 +1,51 @@
+name: Tihange 3 cooling tower and lifetime extension
+slug: tihange-3-extension
+programme: belgium-nuclear-extension
+country: belgium
+type: nuclear
+status: under-construction
+location: Tihange, Liège Province
+contractor: ENGIE Electrabel and John Cockerill
+date: '2026-12-04'
+target_window: September 2028 regulatory deadline
+flagship: false
+rank: 2
+sources:
+- label: ENGIE · two remaining reactors and capacity retained
+  url: https://corporate.engie.be/en/energy/nuclear-energy
+- label: ENGIE and Belgium sign the agreement for ten additional years of operation
+  url: https://corporate.press.engie.be/fr/presse/engie-signe-un-accord-final-avec-le-gouvernement-belge-sur-la-prolongation-des
+- label: Belgian reactors return to service after major 2026 works with further upgrades to follow
+  url: https://www.sfeninenglish.org/belgium-doel-4-tihange-3-lifetime-extension/
+- label: Belgian government and ENGIE close the extension agreement
+  url: https://www.world-nuclear-news.org/articles/deal-finalised-for-belgian-reactor-restarts-in-november
+specs: {}
+milestones:
+- date: 2025-03
+  label: Extension agreement takes effect
+  status: completed
+- date: '2026-10-13'
+  label: Reconnected to the grid after upgrades
+  status: completed
+- date: '2026-10-17'
+  label: Full power restored
+  status: completed
+- date: '2027'
+  label: Planned completion of cooling tower fill replacement
+  status: upcoming
+- date: 2028-09
+  label: Deadline for remaining measures
+  status: upcoming
+description: >
+  <p>The 2026 outage included new turbine controls and replacement of 40% of the material that distributes
+  water through the cooling tower. The remaining 60% is scheduled for 2027. The unit can generate while teams
+  prepare the next outage.</p>
+tags:
+- nuclear
+- doel
+- tihange
+- refurbishment
+- engie
+- belgium
+related:
+- doel-4-extension

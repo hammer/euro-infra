@@ -1,0 +1,41 @@
+name: Paks Unit 6
+slug: paks-unit-6
+programme: paks-ii
+country: hungary
+type: nuclear
+status: under-construction
+location: Paks, Tolna County
+contractor: Atomstroyexport
+date: '2026-10-27'
+target_window: First concrete and commissioning dates under review
+flagship: false
+rank: 2
+sources:
+- label: Unit 6 excavation reaches its final level
+  url: https://www.paks2.hu/en/web/paks-2-en/w/soil-excavation-down-to-the-23-meter-level-has-been-completed
+- label: First structural concrete marks the start of Unit 5 construction
+  url: https://www.paks2.hu/web/paks-2-en/w/the-foundation-work-of-unit-5-has-started
+- label: Unit 5 common foundation complete as investment review continues
+  url: https://paks2.hu/en/web/paks-2-en/w/concreting-of-the-common-foundation-slab-for-the-unit-5-nuclear-island-completed
+specs:
+  capacity_mw: 1200
+  key_metrics:
+  - label: Earthworks
+    value: Approximately 411,000 m³ of soil removed
+milestones:
+- date: 2026-03
+  label: Excavation begins on the second unit
+  status: completed
+- date: '2026-10-27'
+  label: Developer confirms the end of excavation
+  status: completed
+description: >
+  <p>The tracker counts the major excavation as civil works. Unit 6 still needs its own structural concrete
+  milestone before it can reach the same stage as Unit 5.</p>
+tags:
+- nuclear
+- rosatom
+- vver-1200
+- hungary
+related:
+- paks-unit-5

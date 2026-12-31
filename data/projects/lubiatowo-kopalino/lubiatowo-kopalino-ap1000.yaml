@@ -1,0 +1,65 @@
+name: Lubiatowo–Kopalino Units 1–3
+slug: lubiatowo-kopalino-ap1000
+programme: lubiatowo-kopalino
+country: poland
+type: nuclear
+status: planned
+location: Choczewo, Pomerania
+contractor: Westinghouse and Bechtel
+date: '2026-12-23'
+target_window: 2036–2038 commercial service targets
+flagship: true
+rank: 1
+sources:
+- label: Poland submits its first nuclear power station construction licence application
+  url: https://pej.pl/en/press-center/news/polskie-elektrownie-jadrowe-applied-for-a-construction-license-to-build-a-nuclear-power-plant-in-pomerania/
+- label: PEJ and US consortium agree the main commercial terms
+  url: https://pej.pl/en/press-center/news/pej-and-the-westinghouse-bechtel-consortium-have-agreed-on-the-main-commercial-terms-of-the-contract-to-build-polands-first-nuclear-power-plant/
+- label: Westinghouse instructed to start ordering long-lead components for Unit 1
+  url: https://pej.pl/dla-mediow/aktualnosc/pej-i-westinghouse-rozpoczynaja-proces-zamawiania-kluczowych-komponentow-dla-pierwszej-elektrowni-jadrowej-w-polsce/
+- label: Regulator extends deadline to supplement the licence application to 27 February 2027
+  url: https://www.gov.pl/web/paa/termin-uzupelnienia-wniosku-o-wydanie-zezwolenia-na-budowe-elektrowni-jadrowej-w-lokalizacji-lubiatowo-kopalino-przedluzony-na-wniosek-spolki-polskie-elektrownie-jadrowe
+- label: Poland injects PLN 8 billion in Treasury bonds into PEJ
+  url: https://www.gov.pl/web/energia/8-mld-zl-na-budowe-pierwszej-elektrowni-jadrowej-ogromne-wzmocnienie-finansowe-inwestycji
+- label: Polish government · nuclear programme, 2026 update
+  url: https://www.gov.pl/web/polski-atom/program-polskiej-energetyki-jadrowej---wersja-z-2026-r
+- label: European Commission · notified cost in paragraph 71
+  url: https://ec.europa.eu/competition/state_aid/cases1/20258/SA_109707_92.pdf
+specs:
+  capacity_mw: 3750
+  key_metrics:
+  - label: Design
+    value: Three Westinghouse AP1000 units
+  - label: Operating sequence
+    value: Unit 1 in 2036, Unit 2 in 2037, Unit 3 in 2038
+milestones:
+- date: '2026-03-31'
+  label: PEJ files for a nuclear construction licence
+  status: completed
+- date: '2026-09-23'
+  label: Key commercial terms agreed
+  status: completed
+- date: '2026-10-08'
+  label: Procurement starts on components with long manufacturing times
+  status: completed
+- date: '2027-02-27'
+  label: Deadline to supplement the application
+  status: upcoming
+- date: '2028'
+  label: Planned start of reactor construction, subject to permits
+  status: upcoming
+- date: 2036–2038
+  label: Commercial operation targeted in three annual stages
+  status: upcoming
+description: >
+  <p>PEJ allows about seven years to build each reactor, followed by around a year of testing. Ordering major
+  components before work starts on the buildings gives suppliers time to manufacture them.</p>
+tags:
+- nuclear
+- ap1000
+- choczewo
+- pej
+- westinghouse
+- poland
+related:
+- lubiatowo-coastal-works

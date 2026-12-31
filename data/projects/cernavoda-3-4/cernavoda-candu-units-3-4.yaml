@@ -1,0 +1,58 @@
+name: Cernavodă completion of Units 3 and 4
+slug: cernavoda-candu-units-3-4
+programme: cernavoda-3-4
+country: romania
+type: nuclear
+status: planned
+location: Cernavodă, Constanța County
+contractor: EnergoNuclear and FCSA
+date: '2026-11-19'
+target_window: Construction decision pending, operating dates to be confirmed
+flagship: true
+rank: 1
+sources:
+- label: Nuclearelectrica · scope of the two additional reactors
+  url: https://nuclearelectrica.ro/snn/en/investment-projects/reactors-3-and-4/
+- label: Developer secures €80 million for the next stage of Units 3 and 4
+  url: https://www.world-nuclear-news.org/articles/nuclearelectrica-signs-financing-contracts-for-cernavoda-projects
+- label: FCSA signs a two-stage engineering and construction management agreement
+  url: https://world-nuclear-news.org/articles/key-cernavoda-3-and-4-engineering-contract-signed
+- label: Romanian government and Nuclearelectrica sign the support agreement
+  url: https://nuclearelectrica.ro/snn/en/2023/06/09/signing-of-the-support-agreement-between-the-romanian-state-and-nuclearelectrica-for-the-development-of-the-national-strategic-project-units-3-and-4-cernavoda-npp/
+- label: Nuclearelectrica · Q3 2026 board report, investment decision timetable
+  url: https://nuclearelectrica.ro/ir/wp-content/uploads/sites/3/2026/11/SNN_EN_Raport-CA-30.09.2026.pdf
+- label: Bucharest Stock Exchange · publication of the third-quarter report
+  url: https://bvb.ro/infocont/infocont26/SNN_20261118125949_CR-Availability-Q3-2026.pdf
+specs:
+  capacity_mw: 1400
+  key_metrics:
+  - label: Initial engineering period
+    value: 24–30 months
+  - label: Engineering and construction management agreement
+    value: About €3.2B, part of the total project cost
+milestones:
+- date: '2023-06-09'
+  label: State support agreement announced
+  status: completed
+- date: '2024-11-15'
+  label: Engineering and construction management contract announced
+  status: completed
+- date: '2025-09-25'
+  label: Financing for the initial engineering stage reported
+  status: completed
+- date: '2026-11-19'
+  label: Board reports that project engineering and licensing are in progress
+  status: in-progress
+- date: '2027-06-30'
+  label: Deadline for deciding whether to proceed to construction
+  status: upcoming
+description: >
+  <p>The initial engineering phase is intended to make the construction scope and cost sufficiently clear for
+  an investment decision. A further notice to proceed would release the main build.</p>
+tags:
+- nuclear
+- candu
+- energonuclear
+- romania
+related:
+- cernavoda-unit-1-life-extension

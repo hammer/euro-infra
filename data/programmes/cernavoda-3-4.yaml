@@ -1,0 +1,67 @@
+name: Cernavodă Units 3 and 4
+slug: cernavoda-3-4
+url: https://nuclearelectrica.ro/snn/en/investment-projects/reactors-3-and-4/
+country: romania
+region: south-eastern-europe
+sector: energy
+status: planned
+sponsor: Romanian State and Nuclearelectrica
+operator: EnergoNuclear SA
+target_opening: Construction decision pending, operating dates to be confirmed
+capacity_mw: 1400
+capacity_label: Two 700 MW CANDU units
+funding:
+- source: Preparatory financing
+  amount: €80M loan
+  note: Supports project definition and engineering ahead of the main decision.
+  url: https://www.world-nuclear-news.org/articles/nuclearelectrica-signs-financing-contracts-for-cernavoda-projects
+map:
+  lon: 28.06
+  lat: 44.32
+  short_name: Cernavodă 3–4
+  subtitle: Romania · 1.4 GW
+  accent: '#0f766e'
+  label_side: right
+  illustration: nuclear
+description: >
+  <p>Two unfinished reactor buildings at <strong>Cernavodă</strong> could double the number of generating units
+  at Romania’s only nuclear power station. Candu Energy’s reassessment found that all the existing buildings
+  can be reused, with reinforcement needed in places.</p>
+
+  <p>The engineering and construction management agreement is worth an estimated €3.2 billion. It covers a
+  specific package. The developer still has to establish the full cost, secure the construction licence and
+  take a further investment decision. Its November 2026 report identifies 30 June 2027 as a decision deadline.</p>
+
+  <p>The additional 1.4 GW belongs to Units 3 and 4. The separate <a href="/programmes/cernavoda-unit-1-refurbishment">refurbishment
+  of Unit 1</a> preserves existing output.</p>
+contractors:
+- name: FCSA joint venture
+  role: Engineering, procurement and construction management
+  members:
+  - Fluor
+  - Candu Energy (AtkinsRéalis)
+  - Ansaldo Nucleare
+  - Sargent & Lundy
+  url: https://world-nuclear-news.org/articles/key-cernavoda-3-and-4-engineering-contract-signed
+news:
+- title: Board confirms existing buildings can be reused and sets out the 2027 investment deadline
+  url: https://nuclearelectrica.ro/ir/wp-content/uploads/sites/3/2026/11/SNN_EN_Raport-CA-30.09.2026.pdf
+  source: Nuclearelectrica
+  date: '2026-11-19'
+- title: Developer secures €80 million for the next stage of Units 3 and 4
+  url: https://www.world-nuclear-news.org/articles/nuclearelectrica-signs-financing-contracts-for-cernavoda-projects
+  source: World Nuclear News
+  date: '2025-09-25'
+- title: FCSA signs a two-stage engineering and construction management agreement
+  url: https://world-nuclear-news.org/articles/key-cernavoda-3-and-4-engineering-contract-signed
+  source: World Nuclear News
+  date: '2024-11-15'
+- title: Romanian government and Nuclearelectrica sign the support agreement
+  url: https://nuclearelectrica.ro/snn/en/2023/06/09/signing-of-the-support-agreement-between-the-romanian-state-and-nuclearelectrica-for-the-development-of-the-national-strategic-project-units-3-and-4-cernavoda-npp/
+  source: Nuclearelectrica
+  date: '2023-06-09'
+tags:
+- nuclear
+- candu
+- energonuclear
+- romania

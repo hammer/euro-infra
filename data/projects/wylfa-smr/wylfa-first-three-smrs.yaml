@@ -1,0 +1,53 @@
+name: Wylfa three-unit SMR station
+slug: wylfa-first-three-smrs
+programme: wylfa-smr
+country: uk
+type: nuclear
+status: planned
+location: Wylfa, Anglesey, Wales
+contractor: Rolls-Royce SMR with Great British Energy – Nuclear
+date: '2026-06-24'
+target_window: Mid-2030s ambition for first power
+flagship: true
+rank: 1
+sources:
+- label: Government selects Wylfa for the first UK small modular reactors
+  url: https://www.gov.uk/government/news/north-wales-to-pioneer-uks-first-small-modular-reactors
+- label: Owner’s engineering, permitting and foundation studies awarded
+  url: https://www.gov.uk/government/news/gbe-n-continues-to-build-delivery-team-for-first-smrs
+- label: Rolls-Royce signs the contract to start technology design
+  url: https://www.gov.uk/government/news/great-british-energy-nuclear-and-rolls-royce-smr-sign-contract
+- label: Developer reports progress placing contracts for three Wylfa units
+  url: https://www.gov.uk/government/news/uk-smr-programme-at-wylfa-hitting-target-for-british-contracts
+- label: World Nuclear News · reactor ratings and investment timetable
+  url: https://www.world-nuclear-news.org/Articles/Contract-signed-for-delivery-of-UKs-first-SMRs
+specs:
+  capacity_mw: 1410
+  key_metrics:
+  - label: Units
+    value: Three 470 MW pressurised water reactors
+milestones:
+- date: '2025-11-13'
+  label: Wylfa selected as the first UK site
+  status: completed
+- date: '2026-04-02'
+  label: Owner’s engineer and ground engineering appointments confirmed
+  status: completed
+- date: '2026-04-13'
+  label: GBE-N signs the technology partner agreement
+  status: completed
+- date: '2029'
+  label: Indicative investment decision, subject to project development
+  status: upcoming
+- date: Mid-2030s
+  label: Government ambition for first supply to the grid
+  status: upcoming
+description: >
+  <p>The three units would share a site and a common design. The immediate work is to relate that design to
+  ground conditions at Wylfa and prepare the environmental and planning applications.</p>
+tags:
+- nuclear
+- smr
+- wales
+- rolls-royce
+- uk

@@ -1,0 +1,49 @@
+name: Doicești small modular reactor project
+slug: doicesti-smr
+url: https://nuclearelectrica.ro/snn/en/2026/12/09/the-smr-investment-continues-with-usa-support/
+country: romania
+region: south-eastern-europe
+sector: energy
+status: planned
+sponsor: Nuclearelectrica
+operator: RoPower Nuclear
+target_opening: First power depends on the new technology selection
+capacity_label: Capacity under review
+map:
+  lon: 25.4
+  lat: 44.99
+  short_name: Doicești
+  subtitle: SMR design review
+  accent: '#0f766e'
+  label_side: left
+  illustration: nuclear
+description: >
+  <p>RoPower proposes reusing the site of the former coal station at Doicești for a nuclear plant. Shareholders
+  backed a conditional investment decision in February 2026 for a six-module NuScale proposal.</p>
+
+  <p>In December Nuclearelectrica announced that it would compare US reactor designs again. The earlier 462
+  MW design remains a reference point. Capacity and first power will depend on the choice of reactor and the
+  terms agreed with the supplier.</p>
+people:
+- name: Mihai Laurențiu Gioară
+  role: Chief Executive, Nuclearelectrica
+  url: https://nuclearelectrica.ro/snn/en/2026/12/09/the-smr-investment-continues-with-usa-support/
+news:
+- title: NuScale responds to the decision to reopen technology selection
+  url: https://www.world-nuclear-news.org/articles/nuscale-remains-committed-to-finding-path-forward-for-romania-smr-project
+  source: World Nuclear News
+  date: '2026-12-10'
+- title: Developer announces a new comparison of US reactor designs
+  url: https://nuclearelectrica.ro/snn/en/2026/12/09/the-smr-investment-continues-with-usa-support/
+  source: Nuclearelectrica
+  date: '2026-12-09'
+- title: Shareholders back a conditional investment decision for the original Doicești plan
+  url: https://nuclearelectrica.ro/snn/2026/02/12/proiectul-reactoarelor-modulare-mici-smr-doicesti-obtine-decizia-finala-de-investitie-si-intra-in-cea-de-a-treia-etapa-de-dezvoltare/
+  source: Nuclearelectrica
+  date: '2026-02-12'
+tags:
+- nuclear
+- smr
+- ropower
+- nuscale
+- romania

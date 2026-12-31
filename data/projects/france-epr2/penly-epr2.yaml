@@ -1,0 +1,52 @@
+name: Penly EPR2 · first reactor pair
+slug: penly-epr2
+programme: france-epr2
+country: france
+type: nuclear
+status: under-construction
+location: Petit-Caux, Seine-Maritime, Normandy
+contractor: Eiffage Génie Civil leads for NEXEN-EPR2
+date: '2026-12-18'
+target_window: First unit in 2038, second to follow
+flagship: true
+rank: 1
+sources:
+- label: Penly adds site facilities as the construction workforce grows
+  url: https://epr2-penly.edf.fr/actualites/32/la-preparation-du-site-du-futur-chantier-epr2-de-penly-se-poursuit
+- label: Board authorises the first six EPR2 units and separate studies for eight more
+  url: https://www.edf.fr/en/the-edf-group/dedicated-sections/journalists/all-press-releases/the-edf-board-of-directors-authorises-the-final-investment-decision-for-the-first-6-reactors-of-the-epr2-programme-and-the-launch-of-studies-for-8-additional-reactors
+- label: NEXEN-EPR2 signs the main civil works contract for three pairs of reactors
+  url: https://www.edf.fr/groupe-edf/espaces-dedies/journalistes/tous-les-communiques-de-presse/edf-confie-au-groupement-nexen-epr2-le-contrat-de-genie-civil-pour-la-construction-de-six-reacteurs-epr2-en-france
+- label: EDF and RTE · Bugey public debate brief and EPR2 capacity
+  url: https://www.debatpublic.fr/sites/default/files/2025-01/BUGEY-EDF-DMO-Synthese.pdf
+- label: World Nuclear News · construction sequence and cost history
+  url: https://www.world-nuclear-news.org/articles/edf-takes-epr2-programme-final-investment-decision
+specs:
+  capacity_mw: 3340
+milestones:
+- date: 2023-11
+  label: EDF awards Penly preparatory works to Eiffage
+  status: completed
+- date: '2026-09-29'
+  label: EDF reports expansion of the site infrastructure
+  status: completed
+- date: '2026-12-18'
+  label: Eiffage retains the lead at Penly under the three-site agreement
+  status: completed
+- date: '2038'
+  label: Target for the first EPR2 to enter service
+  status: upcoming
+description: >
+  <p>Penly is the reference site for the series. Eiffage will finish the preparatory works under a separate
+  contract and lead construction of the two new reactor buildings and turbine halls.</p>
+tags:
+- nuclear
+- epr2
+- edf
+- penly
+- gravelines
+- bugey
+- france
+related:
+- gravelines-epr2
+- bugey-epr2

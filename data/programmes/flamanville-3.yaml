@@ -1,0 +1,67 @@
+name: Flamanville 3 EPR
+slug: flamanville-3
+url: https://www.edf.fr/centrale-nucleaire-flamanville
+country: france
+region: western-europe
+sector: energy
+status: partial-operation
+sponsor: EDF
+operator: EDF
+construction_start: 2007-12
+target_opening: First electricity December 2024, first full inspection from September 2026
+capacity_mw: 1630
+capacity_label: 1,630 MW net · one EPR
+budget:
+  amount: €23.7B
+  currency: EUR
+  price_base: 2023 prices, including construction interest
+  date: 2025-01
+  note: French Court of Accounts estimate. The total includes financing during construction, which EDF excludes
+    from its overnight estimates.
+map:
+  lon: -1.88
+  lat: 49.54
+  short_name: Flamanville 3
+  subtitle: Normandy · EPR
+  accent: '#0f766e'
+  label_side: left
+  illustration: nuclear
+description: >
+  <p><strong>Flamanville 3</strong> is the first French EPR to supply the grid. Construction began in December
+  2007 and the first electricity reached the grid in December 2024. Another year of staged tests followed before
+  the reactor reached full thermal power.</p>
+
+  <p>In September 2026 EDF took the unit offline for its first full inspection. The programme includes testing
+  the containment building, inspecting the reactor vessel and replacing its head. EDF expects the outage to
+  take close to 350 days.</p>
+
+  <p>The French Court of Accounts estimates construction cost at €23.7 billion in 2023 prices including interest.
+  That financing cost matters when comparing a build lasting 17 years with the proposed <a href="/programmes/france-epr2">six
+  EPR2 reactors</a>.</p>
+people:
+- name: Sébastien Miossec
+  role: Director, Flamanville 3
+  url: https://www.edf.fr/centrale-nucleaire-flamanville/actualites/actualites-de-la-visite-complete-de-flamanville-3
+news:
+- title: EDF reports on the first full inspection and plans for more than 300 modifications
+  url: https://www.edf.fr/centrale-nucleaire-flamanville/actualites/actualites-de-la-visite-complete-de-flamanville-3
+  source: EDF
+  date: '2026-10-28'
+- title: First scheduled maintenance outage begins after the initial operating cycle
+  url: https://www.edf.fr/centrale-nucleaire-flamanville/actualites/debut-de-la-visite-complete-ndeg1-vc1
+  source: EDF
+  date: '2026-09-26'
+- title: Unit 3 reaches full nuclear thermal power
+  url: https://www.edf.fr/en/the-edf-group/dedicated-sections/journalists/all-press-releases/update-on-the-flamanville-epr-the-reactor-has-reached-100-of-nuclear-thermal-power
+  source: EDF
+  date: '2025-12-14'
+- title: Flamanville EPR supplies its first electricity to the French grid
+  url: https://www.edf.fr/en/the-edf-group/dedicated-sections/journalists/all-press-releases/update-on-the-flamanville-epr-the-reactor-produces-its-first-electrons-on-the-national-electricity-grid
+  source: EDF
+  date: '2024-12-21'
+tags:
+- nuclear
+- epr
+- edf
+- normandy
+- france

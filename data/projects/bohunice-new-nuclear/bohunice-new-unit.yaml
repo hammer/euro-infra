@@ -1,0 +1,47 @@
+name: Bohunice new generating unit
+slug: bohunice-new-unit
+programme: bohunice-new-nuclear
+country: slovakia
+type: nuclear
+status: planned
+location: Jaslovské Bohunice, Trnava Region
+contractor: JESS with Westinghouse for the site study
+date: '2026-11-25'
+target_window: 2040 completion ambition, design under study
+flagship: true
+rank: 1
+sources:
+- label: JESS and Westinghouse begin joint work on the site study
+  url: https://www.jess.sk/jess-a-westinghouse-odstartovali-pripravu-studie-feed-pre-novy-jadrovy-zdroj-v-jaslovskych-bohuniciach
+- label: Westinghouse to assess an AP1000 at Bohunice
+  url: https://world-nuclear-news.org/articles/westinghouse-to-conduct-key-study-to-prepare-for-ap1000-in-slovakia
+- label: Slovakia buys ČEZ’s 49% interest in JESS
+  url: https://www.world-nuclear-news.org/articles/slovakia-buys-out-czech-stake-in-new-nuclear-project
+- label: Slovakia and the US sign a nuclear cooperation agreement
+  url: https://www.world-nuclear-news.org/articles/slovakia-and-usa-sign-nuclear-energy-agreement
+- label: JESS · scope of the engineering contract
+  url: https://www.jess.sk/jess-a-westinghouse-podpisali-zmluvu-o-vypracovani-studie-feed
+specs:
+  capacity_mw: 1200
+milestones:
+- date: 2026-01
+  label: Slovakia and the US agree to cooperate on civil nuclear development
+  status: completed
+- date: '2026-10-28'
+  label: JESS signs a front-end engineering study contract
+  status: completed
+- date: '2026-11-18'
+  label: Joint project team starts the study
+  status: in-progress
+- date: '2040'
+  label: Indicative completion target
+  status: upcoming
+description: >
+  <p>The study will test a candidate design against the available land and existing infrastructure. A construction
+  contract would follow only after technology selection and financing.</p>
+tags:
+- nuclear
+- jess
+- bohunice
+- ap1000
+- slovakia

@@ -1,0 +1,47 @@
+name: Paluel 40-year reactor upgrades
+slug: paluel-fourth-outages
+programme: grand-carenage
+country: france
+type: nuclear
+status: under-construction
+location: Paluel, Seine-Maritime, Normandy
+contractor: EDF and site contractors
+date: '2026-11-21'
+target_window: Four-reactor inspection sequence through 2030
+flagship: true
+rank: 1
+sources:
+- label: Paluel takes its second reactor offline for its fourth ten-year inspection
+  url: https://www.edf.fr/la-centrale-nucleaire-de-paluel/les-actualites-de-la-centrale-nucleaire-de-paluel/deconnexion-de-l-unite-de-production-ndeg2-du-reseau-electrique-national-dans-le-cadre-de-sa-4e-visite-decennale
+- label: Paluel Unit 1 returns to the grid following more than 105 plant modifications
+  url: https://www.edf.fr/la-centrale-nucleaire-de-paluel/les-actualites-de-la-centrale-nucleaire-de-paluel/l-unite-de-production-ndeg1-a-ete-reconnectee-au-reseau-electrique-national-a-la-suite-de-sa-4e-visite-decennale
+- label: EDF · 2025 Universal Registration Document, Grand Carénage phase two costs and scope
+  url: https://www.edf.fr/sites/groupe/files/2026-04/2026-04-02-edf-urd-2025.pdf
+specs: {}
+milestones:
+- date: '2026-01-02'
+  label: Unit 1 comes offline for its fourth ten-year review
+  status: completed
+- date: '2026-09-12'
+  label: Unit 1 returns to the grid after modifications and testing
+  status: completed
+- date: '2026-11-20'
+  label: Unit 2 outage begins
+  status: in-progress
+- date: '2030'
+  label: Target to complete the sequence across all four units
+  status: upcoming
+description: >
+  <p>Paluel is the first French station to carry out the fourth ten-year inspections on the 1,300 MW design.
+  The first outage involved more than 130 industrial partners. Work included new water and power supplies and
+  modifications to help equipment cope with severe heat.</p>
+tags:
+- nuclear
+- edf
+- refurbishment
+- paluel
+- cruas-meysse
+- grand-carenage
+- france
+related:
+- cruas-meysse-fourth-outages

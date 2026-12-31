@@ -1,0 +1,42 @@
+name: Temelín first 470 MW SMR
+slug: temelin-rolls-royce-smr
+programme: temelin-smr
+country: czechia
+type: nuclear
+status: planned
+location: Temelín, South Bohemia
+contractor: ČEZ and Rolls-Royce SMR
+date: '2026-10-12'
+target_window: Second half of the 2030s
+flagship: true
+rank: 1
+sources:
+- label: ČEZ submits environmental assessment documentation for Temelín SMR
+  url: https://www.cez.cz/sustainability/en/news/smr-project-at-temelin-moves-to-the-next-phase.-cez-submits-key-eia-documentation-240570
+- label: Czech government and project partners agree to explore further sites after Temelín
+  url: https://www.cez.cz/sustainability/en/news/cez-will-work-with-the-government-and-the-british-company-rolls-royce-smr-to-identify-additional-sites-for-the-construction-of-small-modular-reactors-238341
+- label: Early works contract signed for the first Czech SMR
+  url: https://world-nuclear-news.org/articles/czech-smr-project---early-works-contract-signed
+- label: World Nuclear News · environmental review and technology
+  url: https://www.world-nuclear-news.org/articles/czech-smr-environmental-impact-assessment-submitted
+specs:
+  capacity_mw: 470
+milestones:
+- date: '2026-04-27'
+  label: Early works agreement announced
+  status: completed
+- date: '2026-10-12'
+  label: ČEZ reports submission of environmental documentation
+  status: completed
+- date: '2027'
+  label: Environmental impact process expected to conclude by year end
+  status: upcoming
+description: >
+  <p>The assessment covers the impact of a new generating unit at an existing power station. Public consultation
+  and the environmental opinion come before a construction decision.</p>
+tags:
+- nuclear
+- smr
+- rolls-royce
+- cez
+- czechia

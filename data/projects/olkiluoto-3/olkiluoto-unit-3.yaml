@@ -1,0 +1,59 @@
+name: Olkiluoto Unit 3
+slug: olkiluoto-unit-3
+programme: olkiluoto-3
+country: finland
+type: nuclear
+status: operational
+location: Olkiluoto island, Eurajoki
+contractor: Areva–Siemens consortium
+date: '2025-06-19'
+target_window: Commercial operation since 1 May 2023
+flagship: true
+rank: 1
+sources:
+- label: TVO accepts final handover after two years of operation
+  url: https://www.tvo.fi/en/index/news/pressreleasesstockexchangereleases/2025/finaltakeoverofolkiluoto3plantunitaccepted.html
+- label: TVO accepts provisional handover and confirms commercial start date
+  url: https://www.tvo.fi/en/index/news/pressreleasesstockexchangereleases/2023/tvoconfirmsacceptanceofolkiluoto3eprandstartofwarrantyperiod.html
+- label: Test programme ends and regular electricity production begins
+  url: https://www.tvo.fi/en/index/news/pressreleasesstockexchangereleases/2023/regularelectricityproductionhasstartedatolkiluoto3epr.html
+- label: Olkiluoto 3 connects to Finland’s electricity grid for the first time
+  url: https://yle.fi/a/3-12356596
+- label: TVO · original investment decision and construction dates
+  url: https://www.tvo.fi/uploads/File/2010/Pocket_guide_2010.pdf
+specs:
+  capacity_mw: 1600
+  key_metrics:
+  - label: Unit type
+    value: European pressurised reactor
+  - label: Peak site workforce
+    value: 4,500 people
+milestones:
+- date: '2003-12-18'
+  label: TVO approves investment and signs the plant contract
+  status: completed
+- date: '2005-08-12'
+  label: TVO records start of construction
+  status: completed
+- date: '2022-03-12'
+  label: First power supplied to the grid
+  status: completed
+- date: '2023-04-16'
+  label: Regular electricity production begins
+  status: completed
+- date: '2023-05-01'
+  label: Commercial service begins
+  status: completed
+- date: '2025-06-19'
+  label: Final handover accepted
+  status: completed
+description: >
+  <p>The test programme involved about 3,300 tests. TVO took provisional delivery once the test results were
+  analysed and assumed commercial operation the following month. The warranty period ran while the unit was
+  supplying customers.</p>
+tags:
+- nuclear
+- epr
+- tvo
+- eurajoki
+- finland

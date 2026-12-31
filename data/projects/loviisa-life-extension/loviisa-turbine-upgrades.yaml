@@ -1,0 +1,55 @@
+name: Loviisa Units 1 and 2 turbine upgrades
+slug: loviisa-turbine-upgrades
+programme: loviisa-life-extension
+country: finland
+type: nuclear
+status: under-construction
+location: Hästholmen, Loviisa
+contractor: Doosan Škoda Power
+date: '2026-10-27'
+target_window: Turbine upgrades by 2028, operation licensed to 2050
+flagship: true
+rank: 1
+sources:
+- label: Fortum · Loviisa investment programme and licensing period
+  url: https://www.fortum.com/energy-production/nuclear-power/plants/loviisa/lifetime-extension-loviisa-nuclear-power-plant
+- label: Both units return to service following the first turbine upgrades
+  url: https://www.fortum.com/en/media/2026/10/loviisa-nuclear-power-plants-annual-outages-2026-have-been-completed
+- label: Fortum details the three-year turbine works and expected output gain
+  url: https://www.fortum.com/energy-production/nuclear-power/plants/loviisa/lifetime-extension-loviisa-nuclear-power-plant/loviisa-power-plant-turbine-modernisation-increase-electricity-output-and-improve-safety
+- label: Doosan Škoda Power wins the low-pressure turbine modernisation contract
+  url: https://www.fortum.com/media/2024/05/fortums-loviisa-nuclear-power-plant-low-pressure-turbines-be-modernised-increasing-capacity-approximately-38-mw
+specs:
+  key_metrics:
+  - label: Additional output
+    value: About 38 MW across both units
+  - label: Lifetime gain
+    value: About 7 TWh
+  - label: Work phases
+    value: Annual outages from 2026 to 2028
+milestones:
+- date: 2023-02
+  label: Government grants licences through 2050
+  status: completed
+- date: '2024-05-29'
+  label: Supplier contract announced
+  status: completed
+- date: '2026-10-27'
+  label: Both units back in service after first phase
+  status: completed
+- date: 2026–2028
+  label: Installation during successive annual outages
+  status: in-progress
+- date: '2028'
+  label: Expected completion of turbine upgrades
+  status: upcoming
+description: >
+  <p>The project replaces ageing low-pressure turbine components. The extra 38 MW is the expected combined
+  increase across the station. Fortum estimates that the more efficient turbines will produce an additional
+  seven terawatt-hours over the plant’s remaining life.</p>
+tags:
+- nuclear
+- refurbishment
+- turbine
+- fortum
+- finland

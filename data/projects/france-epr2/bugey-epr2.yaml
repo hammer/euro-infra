@@ -1,0 +1,50 @@
+name: Bugey EPR2 · third reactor pair
+slug: bugey-epr2
+programme: france-epr2
+country: france
+type: nuclear
+status: planned
+location: Ain, Auvergne-Rhône-Alpes
+contractor: Bouygues Travaux Publics leads for NEXEN-EPR2
+date: '2026-12-18'
+target_window: Third pair, after Gravelines
+flagship: false
+rank: 3
+sources:
+- label: EDF and RTE · Bugey public debate brief and EPR2 capacity
+  url: https://www.debatpublic.fr/sites/default/files/2025-01/BUGEY-EDF-DMO-Synthese.pdf
+- label: NEXEN-EPR2 signs the main civil works contract for three pairs of reactors
+  url: https://www.edf.fr/groupe-edf/espaces-dedies/journalistes/tous-les-communiques-de-presse/edf-confie-au-groupement-nexen-epr2-le-contrat-de-genie-civil-pour-la-construction-de-six-reacteurs-epr2-en-france
+- label: Board authorises the first six EPR2 units and separate studies for eight more
+  url: https://www.edf.fr/en/the-edf-group/dedicated-sections/journalists/all-press-releases/the-edf-board-of-directors-authorises-the-final-investment-decision-for-the-first-6-reactors-of-the-epr2-programme-and-the-launch-of-studies-for-8-additional-reactors
+- label: World Nuclear News · construction sequence and cost history
+  url: https://www.world-nuclear-news.org/articles/edf-takes-epr2-programme-final-investment-decision
+specs:
+  capacity_mw: 3340
+milestones:
+- date: '2025-01-28'
+  label: Public debate begins on the Bugey proposal
+  status: completed
+- date: '2025-05-15'
+  label: Scheduled public debate period ends
+  status: completed
+- date: '2026-12-10'
+  label: Board authorises the pair within the first investment phase
+  status: completed
+- date: '2026-12-18'
+  label: Bouygues assigned the civil works lead for Bugey
+  status: completed
+description: >
+  <p>Bugey would host the third pair, inland on the Rhône. Its construction team can draw on work at the two
+  coastal sites. River cooling and the site layout require their own design and approvals.</p>
+tags:
+- nuclear
+- epr2
+- edf
+- penly
+- gravelines
+- bugey
+- france
+related:
+- penly-epr2
+- gravelines-epr2

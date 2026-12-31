@@ -1,0 +1,56 @@
+name: Dukovany Units 5 and 6
+slug: dukovany-units-5-6
+programme: dukovany-ii
+country: czechia
+type: nuclear
+status: planned
+location: Dukovany, Vysočina
+contractor: KHNP as lead contractor
+date: '2026-12-22'
+target_window: First unit completion targeted for 2037
+flagship: true
+rank: 1
+sources:
+- label: European Commission clears support for the two-unit project
+  url: https://mpo.gov.cz/en/guidepost/for-the-media/press-releases/czechia-succeeds-in-brussels-european-commission-approves-support-for-construction-of-two-new-nuclear-units-at-dukovany--295739/
+- label: Ministers reaffirm timetable as KHNP looks for a new construction partner
+  url: https://mpo.gov.cz/en/guidepost/for-the-media/press-releases/minister-havlicek-and-his-counterparts-in-seoul-discussed-compliance-with-the-construction-schedule-for-the-new-nuclear-power-plant-in-the-dukovany---295638/
+- label: EDU II and KHNP sign the contract for two new units
+  url: https://mpo.gov.cz/cz/rozcestnik/pro-media/tiskove-zpravy/historicky-milnik-pro-cesko-epc-smlouva-k-dostavbe-dukovan-podepsana--ministr-vlcek-znovu-navstivi-koreu-v-cervenci--287873/
+- label: World Nuclear News · replacement contractor and timetable
+  url: https://www.world-nuclear-news.org/articles/dukovany-project-remains-on-schedule-say-ministers
+- label: World Nuclear News · scope and value of the KHNP contract
+  url: https://www.world-nuclear-news.org/articles/khnp-sets-out-plans-for-usd186bn-czech-nuclear-project
+- label: Radio Prague International · price basis of the estimate
+  url: https://english.radio.cz/european-commission-approves-czech-state-funding-new-dukovany-nuclear-units-8905947
+specs:
+  capacity_mw: 2000
+  key_metrics:
+  - label: Procurement
+    value: One turnkey contract for the pair
+milestones:
+- date: '2025-06-04'
+  label: Two-unit delivery contract signed
+  status: completed
+- date: '2026-12-22'
+  label: Ministry confirms clearance of the financing package
+  status: completed
+- date: 2027-07
+  label: KHNP aims to contract a new construction partner
+  status: upcoming
+- date: '2029'
+  label: Target for the start of Unit 5 construction
+  status: upcoming
+- date: '2037'
+  label: Ministry target for completion of the first unit
+  status: upcoming
+description: >
+  <p>The two APR1000 reactors form a single procurement package. The immediate work is to settle responsibility
+  for construction, then prepare the site for the first unit. The construction target leaves a separate step
+  for commissioning.</p>
+tags:
+- nuclear
+- apr1000
+- khnp
+- edu-ii
+- czechia

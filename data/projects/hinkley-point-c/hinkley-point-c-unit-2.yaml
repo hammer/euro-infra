@@ -1,0 +1,57 @@
+name: Hinkley Point C Unit 2
+slug: hinkley-point-c-unit-2
+programme: hinkley-point-c
+country: uk
+type: nuclear
+status: fit-out
+location: West Somerset, England
+contractor: BYLOR for main civil works
+date: '2026-12-08'
+target_window: After Unit 1, separate commissioning date to be confirmed
+flagship: false
+rank: 2
+sources:
+- label: Second reactor vessel installed with the help of the site’s ring crane
+  url: https://www.edfenergy.com/media-centre/big-carl-lifts-hinkley-point-cs-second-nuclear-reactor-place
+- label: Steel dome closes the second reactor building
+  url: https://www.edfenergy.com/media-centre/big-carl-lifts-dome-hinkley-point-cs-second-reactor
+- label: Year-end film follows the installation of cables and pipework in Unit 1
+  url: https://www.edfenergy.com/energy/nuclear-new-build-projects/hinkley-point-c/news-views/new-video-hinkley-point-c-update
+- label: World Nuclear News · unit capacities and construction dates
+  url: https://www.world-nuclear-news.org/articles/second-hinkley-point-c-reactor-vessel-installed
+- label: Laing O’Rourke · BYLOR civil works
+  url: https://www.laingorourke.com/projects-and-sectors/united-kingdom/hinkley-point-c/
+specs:
+  capacity_mw: 1630
+  key_metrics:
+  - label: Dome
+    value: 245 tonnes
+  - label: Reactor pressure vessel
+    value: 500 tonnes
+milestones:
+- date: 2019-12
+  label: Construction begins on the second reactor
+  status: completed
+- date: '2025-07-17'
+  label: EDF reports completion of the dome lift
+  status: completed
+- date: '2026-06-01'
+  label: EDF confirms that the pressure vessel has been installed
+  status: completed
+- date: '2026-12-08'
+  label: Installation work continues on the second unit
+  status: in-progress
+description: >
+  <p>The second building repeats the first unit’s design. A large ring crane lifted the vessel into the building
+  before an internal crane put it into position. The crew avoided the temporary lifting structure used for
+  Unit 1.</p>
+tags:
+- nuclear
+- epr
+- hpc
+- somerset
+- edf
+- uk
+related:
+- hinkley-point-c-unit-1
+- hinkley-point-c-marine-tunnels

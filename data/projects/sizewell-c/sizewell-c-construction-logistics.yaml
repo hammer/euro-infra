@@ -1,0 +1,45 @@
+name: Sizewell C rail access and marine works
+slug: sizewell-c-construction-logistics
+programme: sizewell-c
+country: uk
+type: other
+status: under-construction
+location: Leiston and the Sizewell coast, Suffolk
+contractor: Civil Works Alliance for the marine and enabling works
+date: '2026-09-09'
+target_window: Staged deliveries through construction
+flagship: false
+rank: 2
+sources:
+- label: First commercial freight train brings construction materials to Sizewell
+  url: https://www.sizewellc.com/news-views/sizewell-c-hits-major-milestone-as-first-commercial-freight-train-arrives-on-site/
+- label: Sizewell C Harbour Authority · marine works
+  url: https://harbour.sizewellc.com/marine-works/
+- label: Sizewell C · half-year statement and common raft milestone
+  url: https://www.sizewellc.com/wp-content/uploads/2026/11/Sizewell-C-H1-2026-27-Financial-Statement.pdf
+- label: Sizewell brings three main contractors into a single civil works alliance
+  url: https://www.sizewellc.com/news-views/sizewell-c-forms-civils-alliance-with-three-construction-giants/
+specs:
+  key_metrics:
+  - label: Freight objective
+    value: 60% of construction materials by rail or sea
+  - label: Road journeys
+    value: Around 50 lorry trips displaced per freight train
+milestones:
+- date: '2025-06-30'
+  label: Alliance scope includes marine and tunnelling work
+  status: completed
+- date: '2026-09-09'
+  label: Sizewell confirms the first commercial train on the Green Rail Route
+  status: completed
+description: >
+  <p>The rail route can carry bulk materials to the construction area while marine works continue. The harbour
+  also has to accommodate the future intake and outfall tunnels.</p>
+tags:
+- nuclear
+- epr
+- suffolk
+- szc
+- uk
+related:
+- sizewell-c-reactor-islands

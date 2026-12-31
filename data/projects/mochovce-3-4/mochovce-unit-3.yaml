@@ -1,0 +1,48 @@
+name: Mochovce Unit 3
+slug: mochovce-unit-3
+programme: mochovce-3-4
+country: slovakia
+type: nuclear
+status: operational
+location: Mochovce, Nitra Region
+contractor: Slovenské elektrárne
+date: '2026-10-16'
+target_window: Commercial operation since October 2023
+flagship: true
+rank: 1
+sources:
+- label: Slovenské elektrárne · station history
+  url: https://www.seas.sk/elektraren/ae-mochovce/
+- label: World Nuclear News · construction history and estimate for both units
+  url: https://www.world-nuclear-news.org/Articles/Mochovce-4-connected-to-the-grid
+- label: Slovenské elektrárne · unit ratings and 2023 annual report
+  url: https://www.seas.sk/a4/b6/seas-2023-annual-report.pdf/
+specs:
+  capacity_mw: 471
+milestones:
+- date: '1986'
+  label: Work begins on Units 3 and 4
+  status: completed
+- date: '1992'
+  label: Construction suspended
+  status: deferred
+- date: '2008'
+  label: Completion programme begins
+  status: completed
+- date: '2023-01-31'
+  label: First grid connection
+  status: completed
+- date: 2023-10
+  label: Commercial operation begins
+  status: completed
+description: >
+  <p>Unit 3 was the first of the two unfinished reactors to return to construction and reach service. The gap
+  between its first electricity and commercial operation illustrates the commissioning period for the fourth
+  unit.</p>
+tags:
+- nuclear
+- vver-440
+- mochovce
+- slovakia
+related:
+- mochovce-unit-4

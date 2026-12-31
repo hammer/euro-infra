@@ -1,9 +1,17 @@
 import assert from 'node:assert/strict';
-import { getProgrammes } from '../src/data/loader';
+import { getProgrammes, getProjects } from '../src/data/loader';
 import { projectLonLat } from '../src/data/europeBaseMap';
 import { layoutAtlas, resolveMapSpecs } from '../src/data/mapData';
 
 const specs = resolveMapSpecs(getProgrammes());
+const nuclear = new Set(getProjects().filter((p) => p.type === 'nuclear').map((p) => p.primaryProgramme));
+assert(nuclear.has('hinkley-point-c'));
+for (const slug of nuclear) {
+  const site = specs.find((s) => s.slug === slug);
+  assert.equal(site?.domain, 'energy', slug);
+  assert.equal(site?.illustration, 'nuclear', slug);
+  assert.equal(site?.corridors.length, 0, slug);
+}
 const countries = new Set(['all', ...specs.flatMap((s) => s.countries ?? [])]);
 let views = 0;
 
@@ -26,6 +34,7 @@ for (const domain of ['transport', 'energy', 'data-centers', 'all'] as const) {
       const { slug } = spec;
       const pin = pins[slug]!;
       inside(...pin.anchor, slug);
+      for (const site of spec.sites ?? []) inside(...projectLonLat(site.lon, site.lat), site.label);
       const radius = 24 * scale;
       inside(pin.pinX - radius, pin.pinY - radius, slug);
       inside(pin.pinX + radius, pin.pinY + radius, slug);

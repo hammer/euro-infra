@@ -1,0 +1,39 @@
+name: Doicești coal station site conversion
+slug: doicesti-coal-site-smr
+programme: doicesti-smr
+country: romania
+type: nuclear
+status: planned
+location: Doicești, Dâmbovița County
+contractor: RoPower Nuclear, final technology supplier under review
+date: '2026-12-10'
+target_window: First power depends on the new technology selection
+flagship: true
+rank: 1
+sources:
+- label: Developer announces a new comparison of US reactor designs
+  url: https://nuclearelectrica.ro/snn/en/2026/12/09/the-smr-investment-continues-with-usa-support/
+- label: NuScale responds to the decision to reopen technology selection
+  url: https://www.world-nuclear-news.org/articles/nuscale-remains-committed-to-finding-path-forward-for-romania-smr-project
+- label: Shareholders back a conditional investment decision for the original Doicești plan
+  url: https://nuclearelectrica.ro/snn/2026/02/12/proiectul-reactoarelor-modulare-mici-smr-doicesti-obtine-decizia-finala-de-investitie-si-intra-in-cea-de-a-treia-etapa-de-dezvoltare/
+specs: {}
+milestones:
+- date: '2026-02-12'
+  label: Shareholders approve the original plan subject to conditions
+  status: completed
+- date: '2026-10-29'
+  label: Shareholders briefed on obstacles to the proposed delivery agreement
+  status: completed
+- date: '2026-12-09'
+  label: Developer announces reassessment of US technology options
+  status: in-progress
+description: >
+  <p>The former coal site offers an existing industrial location. A revised design would require a new check
+  of site requirements, project cost and licensing before construction could start.</p>
+tags:
+- nuclear
+- smr
+- ropower
+- nuscale
+- romania

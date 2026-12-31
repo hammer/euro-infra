@@ -1,0 +1,48 @@
+name: Terneuzen reactor site
+slug: terneuzen-power-station
+programme: terneuzen-nuclear
+country: netherlands
+type: nuclear
+status: planned
+location: Terneuzen, Zeeland, preferred area
+contractor: NEO NL with EDF and Westinghouse on design studies
+date: '2026-12-11'
+target_window: Pending site and investment decisions
+flagship: true
+rank: 1
+sources:
+- label: Cabinet chooses Terneuzen for further study and sets out the 2027 decisions
+  url: https://www.rijksoverheid.nl/actueel/nieuws/2026/12/11/kabinet-kiest-terneuzen-als-locatie-voor-nieuwe-kerncentrales
+- label: NEO NL commissions parallel design studies from EDF and Westinghouse
+  url: https://www.nucleairnederland.nl/nl/nieuwsbericht/neo-nl-zet-volgende-stap-in-voorbereiding-nieuwe-kerncentrales/
+- label: Three candidate locations remain in contention for large reactors
+  url: https://www.rijksoverheid.nl/actueel/nieuws/2026/06/19/kabinet-volgende-stap-in-onderzoek-naar-locaties-nieuwe-grote-kerncentrales-versterking-van-innovatie-voor-inzet-van-nieuwe-technologieen
+- label: World Nuclear News · site choice and earlier capacity assumptions
+  url: https://www.world-nuclear-news.org/articles/preferred-location-for-new-dutch-nuclear-power-plants-named
+specs:
+  key_metrics:
+  - label: Scope
+    value: Up to two large reactors
+milestones:
+- date: '2026-06-19'
+  label: Cabinet narrows the shortlist to three locations
+  status: completed
+- date: 2026-08
+  label: Parallel design studies commissioned
+  status: in-progress
+- date: '2026-12-11'
+  label: Terneuzen becomes the preferred location
+  status: completed
+- date: Second half of 2027
+  label: Draft location decision expected
+  status: upcoming
+description: >
+  <p>The initial engineering studies can proceed before a site is fixed. A second phase would test the shortlisted
+  designs against local conditions. The map marks the municipality while the site boundary and number of units
+  remain open.</p>
+tags:
+- nuclear
+- zeeland
+- neo-nl
+- terneuzen
+- netherlands

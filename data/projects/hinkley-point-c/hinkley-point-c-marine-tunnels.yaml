@@ -1,0 +1,48 @@
+name: Hinkley Point C cooling water and fish return tunnels
+slug: hinkley-point-c-marine-tunnels
+programme: hinkley-point-c
+country: uk
+type: tunnel
+status: under-construction
+location: Bristol Channel off Somerset
+contractor: Balfour Beatty for the cooling water tunnels
+date: '2026-10-01'
+target_window: Cooling system required before generation
+flagship: false
+rank: 3
+sources:
+- label: Crews finish boring the 620 m fish return tunnel under the Bristol Channel
+  url: https://www.edfenergy.com/media-centre/hinkley-point-c-tunnelling-machine-breaks-through-seabed
+- label: Balfour Beatty · offshore cooling system
+  url: https://www.balfourbeatty.com/what-we-do/projects/hinkley-point-c-tunnelling-and-marine-works/
+- label: EDF · first offshore tunnel breakthrough
+  url: https://www.edfenergy.com/energy/nuclear-new-build-projects/hinkley-point-c/news-views/nothing-boring-about-hinkley-point-c-latest-milestone-moment
+specs:
+  length_km: 9.42
+  structures_count: 4
+  key_metrics:
+  - label: Cooling water
+    value: Two 3.5 km intakes and a 1.8 km outfall
+  - label: Fish return
+    value: Separate 620 m bore
+milestones:
+- date: '2020-12-09'
+  label: The first intake tunnel reaches the end of its 3.5 km drive
+  status: completed
+- date: '2026-10-01'
+  label: EDF confirms completion of the separate fish return drive
+  status: completed
+description: >
+  <p>The three main bores supply both generating units. A fourth bore will carry fish back to sea. The combined
+  length sums the four drives. Completing excavation leaves the marine equipment and its connections to be
+  commissioned.</p>
+tags:
+- nuclear
+- epr
+- hpc
+- somerset
+- edf
+- uk
+related:
+- hinkley-point-c-unit-1
+- hinkley-point-c-unit-2

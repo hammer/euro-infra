@@ -1,0 +1,56 @@
+name: Ringhals · Videberg Kraft SMRs
+slug: ringhals-videberg
+url: https://videbergkraft.se/en/project
+country: sweden
+region: nordics
+sector: energy
+status: planned
+sponsor: Swedish State, Vattenfall and Industrikraft
+operator: Videberg Kraft AB
+announced: 2025-04
+target_opening: Mid-2030s at the earliest for the first unit
+capacity_mw: 1410
+capacity_label: 3 × 470 MW · Rolls-Royce SMR
+map:
+  lon: 12.11
+  lat: 57.26
+  short_name: Ringhals SMRs
+  subtitle: Sweden · 3 units
+  accent: '#0f766e'
+  label_side: right
+  illustration: nuclear
+description: >
+  <p>Videberg Kraft proposes three new reactors on the Värö peninsula beside the existing Ringhals station.
+  The developer estimates annual production at around 12 TWh. The proposal is separate from ongoing work on
+  the existing reactors.</p>
+
+  <p>In June 2026 the Swedish government announced a shareholders’ agreement giving the state 60% and Vattenfall
+  and Industrikraft 20% each. The project still requires financing arrangements, permissions and an investment
+  decision. The same reactor design is being developed at <a href="/programmes/wylfa-smr">Wylfa</a>.</p>
+contractors:
+- name: Rolls-Royce SMR
+  role: Selected technology supplier for detailed planning
+  url: https://group.vattenfall.com/press-and-media/pressreleases/2026/videberg-kraft-selects-rolls-royce-smr-as-supplier-for-new-nuclear-power-in-sweden/
+people:
+- name: Anna Borg
+  role: Vattenfall President and CEO, Videberg Kraft board member
+  url: https://group.vattenfall.com/press-and-media/pressreleases/2026/videberg-kraft-selects-rolls-royce-smr-as-supplier-for-new-nuclear-power-in-sweden/
+news:
+- title: Vattenfall announces the sale of a 60% stake in Videberg Kraft to the Swedish state
+  url: https://group.vattenfall.com/press-and-media/pressreleases/2026/vattenfall-sells-majority-stake-in-videberg-kraft-to-the-swedish-state/
+  source: Vattenfall
+  date: '2026-06-25'
+- title: Rolls-Royce selected for three reactors near Ringhals
+  url: https://group.vattenfall.com/press-and-media/pressreleases/2026/videberg-kraft-selects-rolls-royce-smr-as-supplier-for-new-nuclear-power-in-sweden/
+  source: Vattenfall
+  date: '2026-06-15'
+- title: Project company takes the lead on developing the new station
+  url: https://videbergkraft.se/en/news/videberg-power-enters-new-phase-continues-advancing-nuclear-power-project
+  source: Videberg Kraft
+  date: '2026-06-08'
+tags:
+- nuclear
+- smr
+- rolls-royce
+- varo
+- sweden

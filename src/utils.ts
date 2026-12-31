@@ -171,6 +171,7 @@ export const TYPE_LABELS: Record<string, string> = {
   'rail-systems': 'Rail Systems',
   'rolling-stock': 'Rolling Stock',
   power: 'Power & Grid',
+  nuclear: 'Nuclear Power',
   'offshore-wind': 'Offshore Wind',
   solar: 'Utility Solar',
   'battery-storage': 'Battery Storage (BESS)',
@@ -186,7 +187,7 @@ export const TYPE_LABELS: Record<string, string> = {
 
 export const TYPE_GROUPS: Array<{ label: string; types: string[] }> = [
   { label: 'Data Centers & Supercomputing', types: ['ai-data-center', 'hyperscale-dc', 'supercomputer'] },
-  { label: 'Clean Generation & Storage', types: ['offshore-wind', 'solar', 'battery-storage', 'pumped-hydro'] },
+  { label: 'Clean Generation & Storage', types: ['nuclear', 'offshore-wind', 'solar', 'battery-storage', 'pumped-hydro'] },
   { label: 'Transmission & Interconnectors', types: ['hvdc-link', 'interconnector', 'substation-ohl', 'power'] },
   { label: 'Major Civil Structures', types: ['tunnel', 'green-tunnel', 'viaduct', 'bridge'] },
   { label: 'Rail Stations, Corridors & Systems', types: ['station', 'junction', 'mainline', 'earthworks', 'freight-terminal', 'rail-systems', 'depot', 'rolling-stock', 'other'] },

@@ -1,0 +1,56 @@
+name: JEK2 reactor and cooling system
+slug: jek2-power-station
+programme: jek2-krsko
+country: slovenia
+type: nuclear
+status: planned
+location: Krško, Lower Sava Valley
+contractor: GEN energija with EDF and Westinghouse on feasibility studies
+date: '2026-09-18'
+target_window: 2041 indicative commercial operation
+flagship: true
+rank: 1
+sources:
+- label: GEN energija · JEK2 project overview
+  url: https://www.gen-energija.si/en/projects/jek2-project/
+- label: Cooling study favours one natural draught tower for JEK2
+  url: https://www.world-nuclear-news.org/articles/natural-draft-cooling-tower-is-preferred-jek2-option
+- label: GEN reports on heavy transport routes, cooling and cost assumptions
+  url: https://www.gen-energija.si/medijsko-sredisce/novice/jek2-za-nadaljnjo-obravnavo-najprimernejsa-trasa-iz-kopra-izbor-hladilnega-stolpa-predviden-v-okviru-umescanja-v-prostor
+- label: Slovenia moves ahead with the national spatial plan
+  url: https://www.world-nuclear-news.org/articles/slovenia-moves-ahead-with-new-nuclear-planning
+- label: EDF and Westinghouse complete feasibility studies for Krško
+  url: https://world-nuclear-news.org/articles/westinghouse-and-edf-reactors-both-suitable-for-slovenia-project
+specs:
+  key_metrics:
+  - label: Plant size
+    value: Options from 1,000 to 1,650 MW
+milestones:
+- date: 2025-09
+  label: Technical feasibility studies published
+  status: completed
+- date: 2026-02
+  label: National spatial planning advances
+  status: in-progress
+- date: '2026-09-17'
+  label: Developer sets out preferred cooling system and transport studies
+  status: completed
+- date: 2028–2029
+  label: Indicative window for investment decision
+  status: upcoming
+- date: '2033'
+  label: Indicative start of construction
+  status: upcoming
+- date: '2041'
+  label: Indicative start of commercial generation
+  status: upcoming
+description: >
+  <p>The cooling study compares a single natural draught tower with two lower towers assisted by fans. The
+  lower towers would reduce the height of the structure but increase running costs. The final layout depends
+  on the choice of reactor and the planning process.</p>
+tags:
+- nuclear
+- jek2
+- krsko
+- gen-energija
+- slovenia

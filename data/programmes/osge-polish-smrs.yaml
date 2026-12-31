@@ -1,0 +1,69 @@
+name: ORLEN Synthos Green Energy small modular reactors
+slug: osge-polish-smrs
+url: https://osge.com/en/orlen-sge-and-osge-have-entered-into-an-umbrella-understanding-on-cooperation-on-the-bwrx-300-smr-programme/
+country: poland
+region: central-europe
+sector: energy
+status: planned
+sponsor: ORLEN and Synthos Green Energy
+operator: ORLEN Synthos Green Energy (OSGE)
+target_opening: Mid-2030s target for Włocławek’s first unit
+capacity_label: 14 BWRX-300 units in support application
+map:
+  lon: 19.05
+  lat: 52.65
+  short_name: OSGE Poland
+  subtitle: Three SMR sites
+  accent: '#0f766e'
+  label_side: left
+  illustration: nuclear
+  sites:
+  - label: Włocławek
+    lon: 19.05
+    lat: 52.65
+  - label: Stawy Monowskie
+    lon: 19.25
+    lat: 50.04
+  - label: Stalowa Wola
+    lon: 22.06
+    lat: 50.57
+description: >
+  <p><strong>ORLEN Synthos Green Energy</strong> has applied for government price support for 14 small modular
+  reactors at three Polish sites. The partners propose using the same boiling water reactor design across the
+  fleet to share engineering and procurement costs. The number in the application could change before construction.</p>
+
+  <p>Włocławek is first in line. ORLEN will lead investment there and Synthos Green Energy expects to lead
+  at Stawy Monowskie. The October agreement sets a mid-2030s target for the first unit, later than the 2032
+  date in the June application. Each stage needs its own budget and approvals.</p>
+
+  <p>The work at the three inland sites is separate from the large reactors planned on the Baltic coast at
+  <a href="/programmes/lubiatowo-kopalino">Lubiatowo–Kopalino</a>.</p>
+contractors:
+- name: GE Vernova Hitachi Nuclear Energy
+  role: BWRX-300 reactor design
+  url: https://osge.com/en/osge-applies-for-the-first-contract-for-difference-for-small-modular-reactors-in-the-eu/
+people:
+- name: Rafał Kasprów
+  role: Chief Executive, OSGE
+  url: https://osge.com/en/osge-applies-for-the-first-contract-for-difference-for-small-modular-reactors-in-the-eu/
+news:
+- title: Partners agree investment roles and a phased build at Włocławek
+  url: https://osge.com/en/orlen-sge-and-osge-have-entered-into-an-umbrella-understanding-on-cooperation-on-the-bwrx-300-smr-programme/
+  source: OSGE
+  date: '2026-10-29'
+- title: Developer seeks a contract for difference covering 14 reactors at three sites
+  url: https://osge.com/en/osge-applies-for-the-first-contract-for-difference-for-small-modular-reactors-in-the-eu/
+  source: OSGE
+  date: '2026-06-29'
+- title: City of Włocławek signs cooperation agreement for the first plant
+  url: https://www.world-nuclear-news.org/articles/osge-signs-agreement-with-wloclawek-for-smr-plant
+  source: World Nuclear News
+  date: '2026-06-25'
+tags:
+- nuclear
+- smr
+- osge
+- bwrx-300
+- orlen
+- synthos
+- poland

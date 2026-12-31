@@ -1,0 +1,81 @@
+name: Doel 4 and Tihange 3 lifetime extensions
+slug: belgium-nuclear-extension
+url: https://corporate.engie.be/en/energy/nuclear-energy
+country: belgium
+region: western-europe
+sector: energy
+status: under-construction
+sponsor: Belgian State and ENGIE
+operator: ENGIE Electrabel
+announced: 2023-12
+construction_start: '2025'
+target_opening: Upgrade deadlines in 2028, extended operation to 2035
+capacity_mw: 2000
+capacity_label: 2 GW retained across two stations
+budget:
+  amount: €1.6B–€2B
+  currency: EUR
+  price_base: Original estimate, price year unspecified
+  date: 2023-12
+  note: ENGIE’s estimate for extending the two units. The agreement has a separate provision for legacy waste
+    liabilities.
+map:
+  lon: 4.26
+  lat: 51.33
+  short_name: Doel & Tihange
+  subtitle: Belgium · 2 GW retained
+  accent: '#0f766e'
+  label_side: right
+  illustration: nuclear
+  sites:
+  - label: Doel 4
+    lon: 4.26
+    lat: 51.33
+  - label: Tihange 3
+    lon: 5.27
+    lat: 50.53
+description: >
+  <p>Belgium is extending the lives of its last two operating nuclear reactors by ten years. Together <strong>Doel
+  4</strong> on the Scheldt and <strong>Tihange 3</strong> on the Meuse preserve about 2 GW of capacity until
+  2035.</p>
+
+  <p>Both reactors returned to service in October 2026 after extensive work. The remaining programme includes
+  adapting equipment previously shared with retired units. The Belgian regulator has set separate deadlines
+  in 2028 for the two sites. The tracker follows the upgrade works while the reactors continue to generate
+  between outages.</p>
+contractors:
+- name: John Cockerill
+  role: Tihange 3 cooling tower refurbishment
+  url: https://www.sfeninenglish.org/belgium-doel-4-tihange-3-lifetime-extension/
+people:
+- name: René Lauwers
+  role: Head of the long-term operation programme, ENGIE Nuclear
+  url: https://www.sfeninenglish.org/belgium-doel-4-tihange-3-lifetime-extension/
+news:
+- title: Talks on the future ownership of Belgian nuclear assets remain open
+  url: https://world-nuclear-news.org/articles/nuclear-agreement-still-pending-as-belgian-government-collapses
+  source: World Nuclear News
+  date: '2026-12-14'
+- title: Belgian reactors return to service after major 2026 works with further upgrades to follow
+  url: https://www.sfeninenglish.org/belgium-doel-4-tihange-3-lifetime-extension/
+  source: Sfen
+  date: '2026-12-04'
+- title: Regulator clears Doel 4 for restart and sets a July 2028 deadline for remaining measures
+  url: https://afcn.fgov.be/fr/system/files?file=2025-10-02-CP-approbation-plan-action-LTO-Doel4-FR.pdf
+  source: Belgian Federal Agency for Nuclear Control
+  date: '2025-10-02'
+- title: Belgian government and ENGIE close the extension agreement
+  url: https://www.world-nuclear-news.org/articles/deal-finalised-for-belgian-reactor-restarts-in-november
+  source: World Nuclear News
+  date: '2025-03-17'
+- title: ENGIE and Belgium sign the agreement for ten additional years of operation
+  url: https://corporate.press.engie.be/fr/presse/engie-signe-un-accord-final-avec-le-gouvernement-belge-sur-la-prolongation-des
+  source: ENGIE
+  date: '2023-12-13'
+tags:
+- nuclear
+- doel
+- tihange
+- refurbishment
+- engie
+- belgium

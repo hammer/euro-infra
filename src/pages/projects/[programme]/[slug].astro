@@ -52,7 +52,7 @@ const relatedProjects = (project.related ?? [])
   <section class="specs-grid">
     {project.contractor && (
       <div class="spec card">
-        <span class="spec-k">{isDataCenterWork ? 'Operator / Vendor / Developer' : 'Contractor / JV'}</span>
+        <span class="spec-k">{isDataCenterWork ? 'Operator / Vendor / Developer' : project.type === 'nuclear' ? 'Delivery team' : 'Contractor / JV'}</span>
         <strong class="spec-v">{project.contractor}</strong>
       </div>
     )}
@@ -63,7 +63,7 @@ const relatedProjects = (project.related ?? [])
             ? 'Power / Storage Capacity'
             : isDataCenterWork
               ? 'IT / Facility Power'
-              : 'Generation / Transfer Capacity'}
+              : project.type === 'nuclear' ? 'Generating capacity' : 'Generation / Transfer Capacity'}
         </span>
         <strong class="spec-v num">{formatCapacity(project.specs.capacity_mw, project.specs.storage_mwh)}</strong>
       </div>

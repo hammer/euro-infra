@@ -1,0 +1,71 @@
+name: Krško second nuclear station (JEK2)
+slug: jek2-krsko
+url: https://www.gen-energija.si/en/projects/jek2-project/
+country: slovenia
+region: central-europe
+sector: energy
+status: planned
+sponsor: GEN energija
+operator: GEN energija
+target_opening: 2041 indicative commercial operation
+capacity_label: 1,000–1,650 MW options
+budget:
+  amount: €9.8B–€15.4B
+  currency: EUR
+  price_base: 2024 prices, overnight cost
+  date: 2026-09
+  note: The low estimate covers a 1,000 MW unit and the high estimate a 1,650 MW unit. Both exclude financing
+    during construction.
+map:
+  lon: 15.51
+  lat: 45.94
+  short_name: Krško JEK2
+  subtitle: Slovenia · new build
+  accent: '#0f766e'
+  label_side: left
+  illustration: nuclear
+description: >
+  <p>Slovenia is studying a second nuclear power station next to the existing <strong>Krško</strong> plant
+  on the Sava. The existing reactor supplies about a third of Slovenia’s electricity. A new station would be
+  a separate investment, with its own cooling system and connection to the grid.</p>
+
+  <p>Two decisions will shape the cost. The reactor choice determines the amount of heat to remove, and the
+  cooling design affects how much land the plant needs. GEN energija prefers a natural draught cooling tower
+  and is investigating how to transport the heaviest components to Krško.</p>
+
+  <p>The indicative timetable assumes an investment decision in 2028 or 2029, construction starting in 2033
+  and commercial operation in 2041. Spatial planning and public approval still lie ahead.</p>
+contractors:
+- name: EDF
+  role: Reactor feasibility study
+  url: https://world-nuclear-news.org/articles/westinghouse-and-edf-reactors-both-suitable-for-slovenia-project
+- name: Westinghouse
+  role: Reactor feasibility study
+  url: https://world-nuclear-news.org/articles/westinghouse-and-edf-reactors-both-suitable-for-slovenia-project
+people:
+- name: Bruno Glaser
+  role: Technical Director, GEN energija
+  url: https://www.world-nuclear-news.org/articles/natural-draft-cooling-tower-is-preferred-jek2-option
+news:
+- title: Cooling study favours one natural draught tower for JEK2
+  url: https://www.world-nuclear-news.org/articles/natural-draft-cooling-tower-is-preferred-jek2-option
+  source: World Nuclear News
+  date: '2026-09-18'
+- title: GEN reports on heavy transport routes, cooling and cost assumptions
+  url: https://www.gen-energija.si/medijsko-sredisce/novice/jek2-za-nadaljnjo-obravnavo-najprimernejsa-trasa-iz-kopra-izbor-hladilnega-stolpa-predviden-v-okviru-umescanja-v-prostor
+  source: GEN energija
+  date: '2026-09-17'
+- title: Slovenia moves ahead with the national spatial plan
+  url: https://www.world-nuclear-news.org/articles/slovenia-moves-ahead-with-new-nuclear-planning
+  source: World Nuclear News
+  date: '2026-02-18'
+- title: EDF and Westinghouse complete feasibility studies for Krško
+  url: https://world-nuclear-news.org/articles/westinghouse-and-edf-reactors-both-suitable-for-slovenia-project
+  source: World Nuclear News
+  date: '2025-09-08'
+tags:
+- nuclear
+- jek2
+- krsko
+- gen-energija
+- slovenia

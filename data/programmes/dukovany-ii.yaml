@@ -1,0 +1,66 @@
+name: Dukovany II · Units 5 and 6
+slug: dukovany-ii
+url: https://mpo.gov.cz/en/guidepost/for-the-media/press-releases/czechia-succeeds-in-brussels-european-commission-approves-support-for-construction-of-two-new-nuclear-units-at-dukovany--295739/
+country: czechia
+region: central-europe
+sector: energy
+status: planned
+sponsor: Czech State (80%) and ČEZ (20%)
+operator: Elektrárna Dukovany II (EDU II)
+target_opening: First unit completion targeted for 2037
+capacity_mw: 2000
+capacity_label: Two APR1000 units · 2 GW class
+budget:
+  amount: CZK 407B
+  currency: CZK
+  price_base: 2025 prices, two-unit contract
+  date: 2025-06
+  note: Contract value for the pair. Excludes any further units at Temelín.
+map:
+  lon: 16.15
+  lat: 49.08
+  short_name: Dukovany II
+  subtitle: Two APR1000s
+  accent: '#0f766e'
+  label_side: left
+  illustration: nuclear
+description: >
+  <p>Two new units would replace part of the Czech Republic’s ageing generation fleet. The state owns 80% of
+  developer EDU II. ČEZ, the operator of the existing four reactors, holds the other 20%.</p>
+
+  <p>The <strong>CZK 407 billion</strong> contract places responsibility for delivery with Korea Hydro &amp;
+  Nuclear Power. Negotiations with its original construction partner broke down in 2026. Selecting a replacement
+  is an important test of the government’s 2029 start and 2037 first-unit completion targets.</p>
+
+  <p>The Czech government reported European approval for the financing package in December. That allows the
+  state to activate its loan to the project company while the contractor completes procurement.</p>
+contractors:
+- name: Korea Hydro & Nuclear Power (KHNP)
+  role: Engineering, procurement and construction contractor
+  url: https://mpo.gov.cz/cz/rozcestnik/pro-media/tiskove-zpravy/historicky-milnik-pro-cesko-epc-smlouva-k-dostavbe-dukovan-podepsana--ministr-vlcek-znovu-navstivi-koreu-v-cervenci--287873/
+people:
+- name: Karel Havlíček
+  role: First Deputy Prime Minister and Minister of Industry and Trade, Czechia
+  url: https://mpo.gov.cz/en/guidepost/for-the-media/press-releases/czechia-succeeds-in-brussels-european-commission-approves-support-for-construction-of-two-new-nuclear-units-at-dukovany--295739/
+- name: Kim Hoe-chun
+  role: President and CEO, KHNP
+  url: https://www.world-nuclear-news.org/articles/dukovany-project-remains-on-schedule-say-ministers
+news:
+- title: European Commission clears support for the two-unit project
+  url: https://mpo.gov.cz/en/guidepost/for-the-media/press-releases/czechia-succeeds-in-brussels-european-commission-approves-support-for-construction-of-two-new-nuclear-units-at-dukovany--295739/
+  source: Czech Ministry of Industry and Trade
+  date: '2026-12-22'
+- title: Ministers reaffirm timetable as KHNP looks for a new construction partner
+  url: https://mpo.gov.cz/en/guidepost/for-the-media/press-releases/minister-havlicek-and-his-counterparts-in-seoul-discussed-compliance-with-the-construction-schedule-for-the-new-nuclear-power-plant-in-the-dukovany---295638/
+  source: Czech Ministry of Industry and Trade
+  date: '2026-12-10'
+- title: EDU II and KHNP sign the contract for two new units
+  url: https://mpo.gov.cz/cz/rozcestnik/pro-media/tiskove-zpravy/historicky-milnik-pro-cesko-epc-smlouva-k-dostavbe-dukovan-podepsana--ministr-vlcek-znovu-navstivi-koreu-v-cervenci--287873/
+  source: Czech Ministry of Industry and Trade
+  date: '2025-06-04'
+tags:
+- nuclear
+- apr1000
+- khnp
+- edu-ii
+- czechia

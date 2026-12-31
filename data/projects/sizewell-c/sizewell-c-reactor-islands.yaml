@@ -1,0 +1,68 @@
+name: Sizewell C reactor buildings and foundations
+slug: sizewell-c-reactor-islands
+programme: sizewell-c
+country: uk
+type: nuclear
+status: under-construction
+location: Sizewell, Suffolk, England
+contractor: Sizewell C Civil Works Alliance and Geotechnical Sub-Alliance
+date: '2026-12-09'
+target_window: July 2039 for both units, project baseline
+flagship: true
+rank: 1
+sources:
+- label: Sizewell C · half-year statement and common raft milestone
+  url: https://www.sizewellc.com/wp-content/uploads/2026/11/Sizewell-C-H1-2026-27-Financial-Statement.pdf
+- label: Three ground engineering companies join forces on foundations and retaining walls
+  url: https://www.sizewellc.com/news-views/groundbreaking-alliance-creating-the-foundations-for-construction-of-sizewell-c/
+- label: Sizewell brings three main contractors into a single civil works alliance
+  url: https://www.sizewellc.com/news-views/sizewell-c-forms-civils-alliance-with-three-construction-giants/
+- label: Audit sets out the project baseline and the share of risk carried by consumers
+  url: https://www.nao.org.uk/wp-content/uploads/2026/05/sizewell-c.pdf
+- label: Government takes final investment decision for Sizewell C
+  url: https://www.gov.uk/government/news/sizewell-c-gets-green-light-with-final-investment-decision
+- label: Sizewell C · adapting the design for Suffolk
+  url: https://www.sizewellc.com/news-views/what-it-really-takes-to-build-a-nuclear-power-station-by-tilly-spencer/
+- label: Sizewell appoints Hinkley’s civils director to lead the next phase on site
+  url: https://www.sizewellc.com/news-views/sizewell-c-appoints-tom-moore-as-site-delivery-director/
+- label: Sizewell C · development consent order activated
+  url: https://www.sizewellc.com/news-views/green-light-for-construction-phase-as-sizewell-c-triggers-development-consent-order/
+specs:
+  capacity_mw: 3200
+  key_metrics:
+  - label: Foundation handover
+    value: 2029 target for the common raft
+  - label: Design reference
+    value: Hinkley Point C
+milestones:
+- date: '2024-01-15'
+  label: Sizewell announces the start of the construction phase under its development consent order
+  status: completed
+- date: '2025-06-30'
+  label: Sizewell announces its Civil Works Alliance
+  status: completed
+- date: '2025-07-22'
+  label: Government approves the investment
+  status: completed
+- date: '2026-07-17'
+  label: Specialist ground engineering alliance announced
+  status: completed
+- date: '2029'
+  label: Complete the common raft so the nuclear buildings can rise above ground
+  status: upcoming
+- date: 2039-07
+  label: Company baseline for full operation of the station
+  status: upcoming
+description: >
+  <p>Specialists will use piles, soil mixing and underground walls to prepare the site. The common raft distributes
+  the load of the nuclear buildings. Completing it gives the construction teams a fixed platform for the next
+  stage.</p>
+tags:
+- nuclear
+- epr
+- suffolk
+- szc
+- uk
+related:
+- sizewell-c-construction-logistics
+- hinkley-point-c-unit-1

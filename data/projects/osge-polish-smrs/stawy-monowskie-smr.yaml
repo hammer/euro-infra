@@ -1,0 +1,45 @@
+name: Stawy Monowskie small modular reactor station
+slug: stawy-monowskie-smr
+programme: osge-polish-smrs
+country: poland
+type: nuclear
+status: planned
+location: Stawy Monowskie, near Oświęcim, Lesser Poland
+contractor: OSGE with Synthos Green Energy
+date: '2026-10-29'
+target_window: Pending approvals and investment decision
+flagship: false
+rank: 2
+sources:
+- label: Developer seeks a contract for difference covering 14 reactors at three sites
+  url: https://osge.com/en/osge-applies-for-the-first-contract-for-difference-for-small-modular-reactors-in-the-eu/
+- label: Partners agree investment roles and a phased build at Włocławek
+  url: https://osge.com/en/orlen-sge-and-osge-have-entered-into-an-umbrella-understanding-on-cooperation-on-the-bwrx-300-smr-programme/
+- label: World Nuclear News · grid and environmental approvals by site
+  url: https://www.world-nuclear-news.org/articles/polish-developer-applies-for-state-funding-for-three-smr-plants
+specs: {}
+milestones:
+- date: 2026-06
+  label: Grid connection conditions and scope of environmental assessment secured
+  status: completed
+- date: '2026-06-29'
+  label: Site included in the three-site support application
+  status: completed
+- date: '2026-10-29'
+  label: Partners identify Synthos Green Energy as prospective lead investor
+  status: completed
+description: >
+  <p>The Polish transmission operator has set terms for connecting the Oświęcim area plant. OSGE also has a
+  defined scope for its environmental report. The partners still need to agree the investment stages for this
+  site.</p>
+tags:
+- nuclear
+- smr
+- osge
+- bwrx-300
+- orlen
+- synthos
+- poland
+related:
+- wloclawek-smr
+- stalowa-wola-smr

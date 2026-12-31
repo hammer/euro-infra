@@ -1,0 +1,68 @@
+name: Olkiluoto 3 EPR
+slug: olkiluoto-3
+url: https://www.tvo.fi/en/index/news/pressreleasesstockexchangereleases/2025/finaltakeoverofolkiluoto3plantunitaccepted.html
+country: finland
+region: nordics
+sector: energy
+status: operational
+sponsor: Teollisuuden Voima (TVO)
+operator: Teollisuuden Voima (TVO)
+announced: 2003-12
+construction_start: 2005-08
+target_opening: Commercial operation since 1 May 2023
+capacity_mw: 1600
+capacity_label: 1,600 MW · one EPR
+map:
+  lon: 21.44
+  lat: 61.24
+  short_name: Olkiluoto 3
+  subtitle: Finland · EPR
+  accent: '#0f766e'
+  label_side: left
+  illustration: nuclear
+description: >
+  <p>Finland’s <strong>Olkiluoto 3</strong> illustrates the time between first electricity and commercial service
+  for a large EPR. The reactor first supplied the grid in March 2022. Regular production followed in April
+  2023 and commercial operation began on 1 May 2023.</p>
+
+  <p>TVO had originally expected the unit in 2009. Yle reported a total project cost close to €11 billion in
+  2022. The estimate covers a different scope from the sum paid by TVO under its fixed-price supply contract.
+  The supplier carried part of the cost of the delays.</p>
+
+  <p>The 1,600 MW reactor reduced Finland’s reliance on imported electricity. Final handover came in June 2025,
+  more than two years after the unit entered service.</p>
+contractors:
+- name: Areva–Siemens consortium
+  role: Turnkey plant supply and construction
+  members:
+  - AREVA GmbH
+  - AREVA NP SAS
+  - Siemens AG
+  url: https://www.tvo.fi/en/index/news/pressreleasesstockexchangereleases/2025/finaltakeoverofolkiluoto3plantunitaccepted.html
+people:
+- name: Marjo Mustonen
+  role: Senior Vice President for Electricity Production, TVO
+  url: https://www.tvo.fi/en/index/news/pressreleasesstockexchangereleases/2025/finaltakeoverofolkiluoto3plantunitaccepted.html
+news:
+- title: TVO accepts final handover after two years of operation
+  url: https://www.tvo.fi/en/index/news/pressreleasesstockexchangereleases/2025/finaltakeoverofolkiluoto3plantunitaccepted.html
+  source: TVO
+  date: '2025-06-19'
+- title: TVO accepts provisional handover and confirms commercial start date
+  url: https://www.tvo.fi/en/index/news/pressreleasesstockexchangereleases/2023/tvoconfirmsacceptanceofolkiluoto3eprandstartofwarrantyperiod.html
+  source: TVO
+  date: '2023-04-20'
+- title: Test programme ends and regular electricity production begins
+  url: https://www.tvo.fi/en/index/news/pressreleasesstockexchangereleases/2023/regularelectricityproductionhasstartedatolkiluoto3epr.html
+  source: TVO
+  date: '2023-04-16'
+- title: Olkiluoto 3 connects to Finland’s electricity grid for the first time
+  url: https://yle.fi/a/3-12356596
+  source: Yle
+  date: '2022-03-12'
+tags:
+- nuclear
+- epr
+- tvo
+- eurajoki
+- finland

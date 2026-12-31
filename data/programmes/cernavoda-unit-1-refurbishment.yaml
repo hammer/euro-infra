@@ -1,0 +1,76 @@
+name: Cernavodă Unit 1 refurbishment
+slug: cernavoda-unit-1-refurbishment
+url: https://www.eib.org/en/press/all/2026-412-eib-unlocks-half-of-planned-eur800-million-in-financing-for-romania-s-cernavoda-nuclear-plant-refurbishment
+country: romania
+region: south-eastern-europe
+sector: energy
+status: under-construction
+sponsor: Romanian State
+operator: Nuclearelectrica
+announced: '2017'
+construction_start: 2025-09
+target_opening: Three-year reactor works programme from 2027
+capacity_mw: 650
+capacity_label: 650 MW retained · 30-year extension
+budget:
+  amount: €3.1B
+  currency: EUR
+  price_base: EIB total investment, price year unspecified
+  date: 2026-11
+  note: The overall investment includes more than the main refurbishment contract.
+funding:
+- source: European Investment Bank
+  amount: €400M initial tranche
+  note: Half of the proposed €800M in EIB financing.
+  url: https://www.eib.org/en/press/all/2026-412-eib-unlocks-half-of-planned-eur800-million-in-financing-for-romania-s-cernavoda-nuclear-plant-refurbishment
+map:
+  lon: 28.06
+  lat: 44.32
+  short_name: Cernavodă 1
+  subtitle: Life extension
+  accent: '#0f766e'
+  label_side: bottom
+  illustration: nuclear
+description: >
+  <p>Romania is preparing to take the first unit at Cernavodă out of service for major refurbishment. The objective
+  is to retain an existing source of electricity for a further 30 years. The <a href="/programmes/cernavoda-3-4">separate
+  completion programme</a> would add two reactors.</p>
+
+  <p>Infrastructure work began in 2025. The European Investment Bank puts the total investment at €3.1 billion.
+  Its initial €400 million loan is part of a planned €800 million contribution. The major outage, refurbishment
+  and return to service are expected to take three years from 2027.</p>
+contractors:
+- name: Unit 1 refurbishment consortium
+  role: Engineering, procurement and construction for the life extension
+  members:
+  - KHNP
+  - Candu Energy
+  - Canadian Commercial Corporation
+  - Ansaldo Nucleare
+  url: https://www.world-nuclear-news.org/articles/khnp-candu-energy-and-ansaldo-nucleare-sign-cernavoda-1-refurb-deal
+people:
+- name: Mihai Laurențiu Gioară
+  role: Chief Executive, Nuclearelectrica
+  url: https://nuclearelectrica.ro/snn/en/2026/12/09/the-smr-investment-continues-with-usa-support/
+news:
+- title: EIB makes the first €400 million of refurbishment finance available
+  url: https://www.eib.org/en/press/all/2026-412-eib-unlocks-half-of-planned-eur800-million-in-financing-for-romania-s-cernavoda-nuclear-plant-refurbishment
+  source: European Investment Bank
+  date: '2026-11-17'
+- title: Nuclearelectrica secures €540 million as infrastructure construction begins
+  url: https://www.world-nuclear-news.org/articles/nuclearelectrica-signs-financing-contracts-for-cernavoda-projects
+  source: World Nuclear News
+  date: '2025-09-25'
+- title: Four partners sign the Unit 1 refurbishment contract
+  url: https://www.world-nuclear-news.org/articles/khnp-candu-energy-and-ansaldo-nucleare-sign-cernavoda-1-refurb-deal
+  source: World Nuclear News
+  date: '2024-12-19'
+- title: Canada announces an agreement supporting reactor refurbishment
+  url: https://www.canada.ca/en/global-affairs/news/2023/11/canada-signs-deal-to-refurbish-candu-reactor-at-cernavoda-nuclear-power-plant-in-romania.html
+  source: Government of Canada
+  date: '2023-11-28'
+tags:
+- nuclear
+- candu
+- refurbishment
+- romania

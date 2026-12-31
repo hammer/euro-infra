@@ -1,0 +1,43 @@
+name: Lubiatowo–Kopalino site and cooling water works
+slug: lubiatowo-coastal-works
+programme: lubiatowo-kopalino
+country: poland
+type: earthworks
+status: under-construction
+location: Baltic coast, Choczewo
+contractor: Bechtel and PEJ
+date: '2026-12-23'
+target_window: Site preparation ahead of the planned 2028 reactor start
+flagship: false
+rank: 2
+sources:
+- label: PEJ and US consortium agree the main commercial terms
+  url: https://pej.pl/en/press-center/news/pej-and-the-westinghouse-bechtel-consortium-have-agreed-on-the-main-commercial-terms-of-the-contract-to-build-polands-first-nuclear-power-plant/
+- label: World Nuclear News · preparatory works and coastal pipelines
+  url: https://www.world-nuclear-news.org/articles/pej-applies-for-early-works-permit-for-nuclear-power-plant
+- label: Poland injects PLN 8 billion in Treasury bonds into PEJ
+  url: https://www.gov.pl/web/energia/8-mld-zl-na-budowe-pierwszej-elektrowni-jadrowej-ogromne-wzmocnienie-finansowe-inwestycji
+specs: {}
+milestones:
+- date: 2026-08
+  label: PEJ hands the site to Bechtel for preparatory works and surveys
+  status: completed
+- date: '2026-09-23'
+  label: PEJ confirms geological investigations are under way
+  status: in-progress
+- date: 2026-10
+  label: Application for early construction works submitted
+  status: completed
+description: >
+  <p>The early works application includes onshore cooling water infrastructure. The coastal crossing is designed
+  to pass below the beach. Geological surveys and site preparation can proceed while the separate permissions
+  are considered.</p>
+tags:
+- nuclear
+- ap1000
+- choczewo
+- pej
+- westinghouse
+- poland
+related:
+- lubiatowo-kopalino-ap1000

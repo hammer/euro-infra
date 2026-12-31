@@ -1,0 +1,54 @@
+name: Temelín small modular reactor
+slug: temelin-smr
+url: https://www.cez.cz/sustainability/en/news/smr-project-at-temelin-moves-to-the-next-phase.-cez-submits-key-eia-documentation-240570
+country: czechia
+region: central-europe
+sector: energy
+status: planned
+sponsor: ČEZ Group
+operator: ČEZ
+target_opening: Second half of the 2030s
+capacity_mw: 470
+capacity_label: 470 MW · first Rolls-Royce SMR
+map:
+  lon: 14.38
+  lat: 49.18
+  short_name: Temelín SMR
+  subtitle: Czechia · 470 MW
+  accent: '#0f766e'
+  label_side: left
+  illustration: nuclear
+description: >
+  <p>ČEZ has chosen Temelín for its first small modular reactor, alongside the two large units already in operation.
+  The proposal gives the Czech grid a smaller addition to capacity than the two-unit expansion at <a href="/programmes/dukovany-ii">Dukovany</a>.</p>
+
+  <p>An early works contract covers preparation for the site. A key issue for the environmental assessment
+  is whether there is enough water available alongside the existing station’s needs. Other potential sites
+  in the Czech programme are outside this capacity figure.</p>
+contractors:
+- name: Rolls-Royce SMR
+  role: Technology and early works partner
+  url: https://world-nuclear-news.org/articles/czech-smr-project---early-works-contract-signed
+people:
+- name: Daniel Beneš
+  role: Chairman and CEO, ČEZ
+  url: https://www.world-nuclear-news.org/articles/czech-smr-environmental-impact-assessment-submitted
+news:
+- title: ČEZ submits environmental assessment documentation for Temelín SMR
+  url: https://www.cez.cz/sustainability/en/news/smr-project-at-temelin-moves-to-the-next-phase.-cez-submits-key-eia-documentation-240570
+  source: ČEZ
+  date: '2026-10-12'
+- title: Czech government and project partners agree to explore further sites after Temelín
+  url: https://www.cez.cz/sustainability/en/news/cez-will-work-with-the-government-and-the-british-company-rolls-royce-smr-to-identify-additional-sites-for-the-construction-of-small-modular-reactors-238341
+  source: ČEZ
+  date: '2026-07-21'
+- title: Early works contract signed for the first Czech SMR
+  url: https://world-nuclear-news.org/articles/czech-smr-project---early-works-contract-signed
+  source: World Nuclear News
+  date: '2026-04-27'
+tags:
+- nuclear
+- smr
+- rolls-royce
+- cez
+- czechia

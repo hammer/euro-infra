@@ -1,0 +1,63 @@
+name: Loviisa lifetime extension
+slug: loviisa-life-extension
+url: https://www.fortum.com/energy-production/nuclear-power/plants/loviisa/lifetime-extension-loviisa-nuclear-power-plant
+country: finland
+region: nordics
+sector: energy
+status: under-construction
+sponsor: Fortum
+operator: Fortum
+announced: 2023-02
+target_opening: Turbine upgrades by 2028, operation licensed to 2050
+capacity_mw: 38
+capacity_label: 38 MW additional output from turbine upgrades
+budget:
+  amount: ~€1B
+  currency: EUR
+  price_base: Fortum estimate, price year unspecified
+  date: 2026-08
+  note: Lifetime extension investments through 2050, across more than 300 projects. Individual packages have
+    separate approvals.
+map:
+  lon: 26.35
+  lat: 60.37
+  short_name: Loviisa
+  subtitle: Finland · life extension
+  accent: '#0f766e'
+  label_side: right
+  illustration: nuclear
+description: >
+  <p>Finland renewed both <strong>Loviisa</strong> operating licences through 2050 in February 2023. Fortum
+  expects to invest about €1 billion over that period to keep the two reactors in service, with more than 300
+  individual projects planned.</p>
+
+  <p>The first major package replaces parts of the turbines that convert steam into electricity. Fortum expects
+  to gain 38 MW by improving efficiency while keeping reactor heat output unchanged. The work runs over three
+  outage seasons, so the plant can return to service between stages.</p>
+contractors:
+- name: Doosan Škoda Power
+  role: Low-pressure turbine modernisation
+  url: https://www.fortum.com/media/2024/05/fortums-loviisa-nuclear-power-plant-low-pressure-turbines-be-modernised-increasing-capacity-approximately-38-mw
+people:
+- name: Sasu Valkamo
+  role: Senior Vice President, Loviisa power plant
+  url: https://www.fortum.com/en/media/2026/10/loviisa-nuclear-power-plants-annual-outages-2026-have-been-completed
+news:
+- title: Both units return to service following the first turbine upgrades
+  url: https://www.fortum.com/en/media/2026/10/loviisa-nuclear-power-plants-annual-outages-2026-have-been-completed
+  source: Fortum
+  date: '2026-10-27'
+- title: Fortum details the three-year turbine works and expected output gain
+  url: https://www.fortum.com/energy-production/nuclear-power/plants/loviisa/lifetime-extension-loviisa-nuclear-power-plant/loviisa-power-plant-turbine-modernisation-increase-electricity-output-and-improve-safety
+  source: Fortum
+  date: '2026-08-11'
+- title: Doosan Škoda Power wins the low-pressure turbine modernisation contract
+  url: https://www.fortum.com/media/2024/05/fortums-loviisa-nuclear-power-plant-low-pressure-turbines-be-modernised-increasing-capacity-approximately-38-mw
+  source: Fortum
+  date: '2024-05-29'
+tags:
+- nuclear
+- refurbishment
+- turbine
+- fortum
+- finland

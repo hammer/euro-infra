@@ -1,0 +1,90 @@
+name: Hinkley Point C
+slug: hinkley-point-c
+url: https://www.edfenergy.com/energy/nuclear-new-build-projects/hinkley-point-c
+country: uk
+region: uk-ireland
+sector: energy
+status: under-construction
+sponsor: EDF and China General Nuclear (CGN)
+operator: NNB Generation Company (HPC) Ltd
+announced: 2016-09
+construction_start: 2018-12
+target_opening: 2030 for Unit 1, with a further year of schedule risk
+capacity_mw: 3260
+capacity_label: 3.26 GW · two EPRs
+budget:
+  amount: £35B
+  currency: GBP
+  price_base: 2015 prices, excluding interim interest
+  date: 2026-02
+  note: EDF’s estimate covers both reactors. A further year’s delay could add about £1B on the same basis.
+map:
+  lon: -3.14
+  lat: 51.21
+  short_name: Hinkley Point C
+  subtitle: Somerset · 2 EPRs
+  accent: '#0f766e'
+  label_side: left
+  illustration: nuclear
+description: >
+  <p><strong>Hinkley Point C</strong> is building two 1,630 MW reactors on the Bristol Channel in Somerset.
+  The UK approved the deal in 2016 with first electricity expected in 2025. EDF now plans for Unit 1 to generate
+  in 2030 and allows for a further year of risk. The second reactor follows its own commissioning programme.</p>
+
+  <p>EDF puts the cost of the pair at <strong>£35 billion in 2015 prices</strong>, excluding interim interest.
+  The latest estimate replaces a £31–34 billion range in the same prices. A further year of delay could add
+  about £1 billion.</p>
+
+  <p>The first reactor building is filling with cables, pipework and equipment. The second crew used a different
+  lifting method to install its reactor vessel. Those lessons will also inform construction at <a href="/programmes/sizewell-c">Sizewell
+  C</a> in Suffolk. Offshore, a separate team has bored the tunnels that bring seawater to the station and
+  carry it back out.</p>
+contractors:
+- name: BYLOR
+  role: Main civil engineering works
+  members:
+  - Bouygues Travaux Publics
+  - Laing O’Rourke
+  url: https://www.laingorourke.com/projects-and-sectors/united-kingdom/hinkley-point-c/
+- name: Balfour Beatty
+  role: Offshore cooling tunnels and associated marine works
+  url: https://www.balfourbeatty.com/what-we-do/projects/hinkley-point-c-tunnelling-and-marine-works/
+people:
+- name: Mark Hartley
+  role: Chief Executive, Hinkley Point C
+  url: https://www.edfenergy.com/energy/nuclear-new-build-projects/hinkley-point-c/news-views/new-video-hinkley-point-c-update
+- name: Simon Parsons
+  role: Delivery Director, Hinkley Point C
+  url: https://www.edfenergy.com/media-centre/under-lid-new-video-tour-takes-viewers-inside-hinkley-point-cs-first-reactor
+news:
+- title: Year-end film follows the installation of cables and pipework in Unit 1
+  url: https://www.edfenergy.com/energy/nuclear-new-build-projects/hinkley-point-c/news-views/new-video-hinkley-point-c-update
+  source: EDF
+  date: '2026-12-08'
+- title: Crews finish boring the 620 m fish return tunnel under the Bristol Channel
+  url: https://www.edfenergy.com/media-centre/hinkley-point-c-tunnelling-machine-breaks-through-seabed
+  source: EDF
+  date: '2026-10-01'
+- title: Second reactor vessel installed with the help of the site’s ring crane
+  url: https://www.edfenergy.com/media-centre/big-carl-lifts-hinkley-point-cs-second-nuclear-reactor-place
+  source: EDF
+  date: '2026-06-01'
+- title: EDF opens up the first reactor building for a tour of the fit-out
+  url: https://www.edfenergy.com/media-centre/under-lid-new-video-tour-takes-viewers-inside-hinkley-point-cs-first-reactor
+  source: EDF
+  date: '2026-05-06'
+- title: Annual results put Unit 1 on a 2030 timetable and construction at £35B in 2015 prices
+  url: https://www.edf.fr/sites/groupe/files/2026-02/annual-results-edf-2025-presentation-2026-02-20.pdf
+  source: EDF
+  date: '2026-02-20'
+- title: Steel dome closes the second reactor building
+  url: https://www.edfenergy.com/media-centre/big-carl-lifts-dome-hinkley-point-cs-second-reactor
+  source: EDF
+  date: '2025-07-17'
+tags:
+- nuclear
+- epr
+- hpc
+- somerset
+- edf
+- uk

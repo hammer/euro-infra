@@ -1,0 +1,69 @@
+name: Grand Carénage · French reactor modernisation
+slug: grand-carenage
+url: https://www.edf.fr/sites/groupe/files/2026-04/2026-04-02-edf-urd-2025.pdf
+country: france
+region: western-europe
+sector: energy
+status: under-construction
+sponsor: EDF
+operator: EDF
+target_opening: Phase two through 2028, inspections continue by site
+capacity_label: Existing French reactor fleet · life extensions
+budget:
+  amount: €36.3B
+  currency: EUR
+  price_base: Current prices, 2022–2028 phase
+  date: 2025-12
+  note: EDF’s end-2025 estimate for the second phase across France, equivalent to €32.6B in 2021 prices. Includes
+    stress corrosion work.
+map:
+  lon: 0.63
+  lat: 49.86
+  short_name: Grand Carénage
+  subtitle: France · life extensions
+  accent: '#0f766e'
+  label_side: left
+  illustration: nuclear
+  sites:
+  - label: Paluel
+    lon: 0.63
+    lat: 49.86
+  - label: Cruas-Meysse
+    lon: 4.76
+    lat: 44.63
+description: >
+  <p>EDF’s <strong>Grand Carénage</strong> programme renews equipment across France’s existing nuclear fleet.
+  Every ten years, each reactor comes offline for a major inspection. These outages give teams time to carry
+  out structural changes and replace heavy equipment while the reactor is shut down.</p>
+
+  <p>The €36.3 billion estimate covers the 2022–2028 phase nationwide. The two sites shown here illustrate
+  different stages of that work. Paluel has begun the first fourth-round inspections for the 1,300 MW series.
+  At Cruas-Meysse, three of the four units have already completed theirs.</p>
+
+  <p>Each unit returns to the grid on its own schedule. The French <a href="/programmes/france-epr2">new reactor
+  programme</a> has a separate budget and timetable.</p>
+people:
+- name: Silvère Roger
+  role: Unit Director, Paluel
+  url: https://www.edf.fr/la-centrale-nucleaire-de-paluel/les-actualites-de-la-centrale-nucleaire-de-paluel/l-unite-de-production-ndeg1-a-ete-reconnectee-au-reseau-electrique-national-a-la-suite-de-sa-4e-visite-decennale
+news:
+- title: Cruas-Meysse reports completion of its third major 40-year overhaul and plans for Unit 2
+  url: https://www.edf.fr/et-de-3-cruas-meysse-acheve-avec-succes-la-quatrieme-visite-decennale-de-son-unite-de-production-ndeg4
+  source: EDF
+  date: '2026-12-30'
+- title: Paluel takes its second reactor offline for its fourth ten-year inspection
+  url: https://www.edf.fr/la-centrale-nucleaire-de-paluel/les-actualites-de-la-centrale-nucleaire-de-paluel/deconnexion-de-l-unite-de-production-ndeg2-du-reseau-electrique-national-dans-le-cadre-de-sa-4e-visite-decennale
+  source: EDF
+  date: '2026-11-21'
+- title: Paluel Unit 1 returns to the grid following more than 105 plant modifications
+  url: https://www.edf.fr/la-centrale-nucleaire-de-paluel/les-actualites-de-la-centrale-nucleaire-de-paluel/l-unite-de-production-ndeg1-a-ete-reconnectee-au-reseau-electrique-national-a-la-suite-de-sa-4e-visite-decennale
+  source: EDF
+  date: '2026-09-12'
+tags:
+- nuclear
+- edf
+- refurbishment
+- paluel
+- cruas-meysse
+- grand-carenage
+- france
