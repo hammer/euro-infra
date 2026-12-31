@@ -10,6 +10,19 @@ const searchRaw = readFileSync('dist/search-data.json', 'utf-8');
 const searchItems = JSON.parse(searchRaw) as Array<{ kind: string; name: string; href: string }>;
 assert.ok(searchItems.length >= 18, `Expected >=18 search entries, got ${searchItems.length}`);
 
+// A name such as "Hinkley Point C" needs the work type to be discoverable in the atlas.
+const nuclearSites = new Set(searchItems
+  .filter((item) => item.kind === 'Nuclear Power')
+  .map((item) => item.href.split('/')[2]));
+assert(nuclearSites.has('hinkley-point-c'));
+const home = readFileSync('dist/index.html', 'utf-8');
+const directory = home.match(/<a\b[^>]*\bdata-dir-search="[^"]*"[^>]*>/g) ?? [];
+for (const slug of nuclearSites) {
+  const link = directory.find((tag) => tag.includes(`data-programme="${slug}"`));
+  assert(link && link.includes('data-domain="energy"'), `Missing energy atlas entry for ${slug}`);
+  assert.match(link, /data-dir-search="[^"]*nuclear power/, `Atlas search misses ${slug}`);
+}
+
 // Verify every internal link resolves to a built file in dist/
 let checkedLinks = 0;
 for (const file of htmlFiles) {

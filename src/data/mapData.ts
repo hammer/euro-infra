@@ -22,7 +22,7 @@ export type AtlasRegion = 'uk' | 'west' | 'alps-italy' | 'iberia' | 'north' | 's
 export const ATLAS_REGIONS: Array<{ id: 'all' | AtlasRegion; label: string }> = [
   { id: 'all', label: 'All Europe' },
   { id: 'uk', label: 'UK' },
-  { id: 'west', label: 'France & Germany' },
+  { id: 'west', label: 'West & Central Europe' },
   { id: 'alps-italy', label: 'Alps & Italy' },
   { id: 'iberia', label: 'Iberia' },
   { id: 'north', label: 'Nordics & Baltics' },
