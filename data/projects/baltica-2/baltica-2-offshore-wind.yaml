@@ -1,0 +1,70 @@
+name: Baltica 2 turbine foundations and four offshore substations
+slug: baltica-2-offshore-wind
+programme: baltica-2
+country: poland
+type: offshore-wind
+status: under-construction
+location: Baltic Sea, approximately 40 km off Ustka, Poland
+contractor: PGE and Ørsted with Van Oord, Seaway7, Semco Maritime, PTSC M&C and Siemens Gamesa
+date: '2026-12-21'
+target_window: First power in Q2 2027, full commissioning targeted in 2027
+flagship: true
+rank: 1
+sources:
+- label: Baltica 2 · All four offshore substation topsides are in place at Baltica 2
+  url: https://baltica.energy/en/news/2026/12/baltica-2-takes-shape-at-sea-all-four-offshore-substations-installed
+- label: Baltica 2 · Van Oord finishes secondary structures on Baltica 2 foundations
+  url: https://baltica.energy/en/news/2026/12/secondary-structures-installation-on-baltica-2-foundations-completed
+- label: Baltica 2 · PGE and Ørsted complete all 111 offshore monopiles
+  url: https://baltica.energy/en/news/2026/08/pge-i-orsted-zakonczyly-kampanie-instalacji-monopali
+- label: Baltica 2 · Partners set out financing arrangements for their respective shares
+  url: https://baltica.energy/en/news/2025/02/final-investment-decision
+- label: Ørsted · Ørsted and PGE take the final investment decision
+  url: https://orsted.com/en/media/news/2025/01/orsted-and-pge-take-final-investment-decision-on-b-1424240111
+specs:
+  capacity_mw: 1498
+  key_metrics:
+  - label: Turbines
+    value: 107 × 14 MW
+  - label: Monopiles
+    value: 107 for turbines and four for offshore substations
+  - label: Installation port
+    value: Gdańsk
+milestones:
+- date: '2025-01-29'
+  label: Partners commit to construction
+  status: completed
+- date: '2026-08-21'
+  label: Completion of all 111 monopiles announced
+  status: completed
+- date: '2026-12-01'
+  label: Van Oord completes the secondary structures campaign
+  status: completed
+- date: '2026-12-21'
+  label: Project confirms all four offshore substations are installed
+  status: completed
+- date: Early 2027
+  label: Install export and inter-array cables and begin offshore commissioning
+  status: upcoming
+- date: Q2 2027
+  label: Target for first power
+  status: upcoming
+- date: '2027'
+  label: Target for full commissioning
+  status: upcoming
+description: >
+  <p>The four substation topsides travelled from Vietnam to the Baltic. Seaway7 used the crane vessel <em>Seaway
+  Strashnov</em> to place them on support structures at sea. The electrical systems still need cables, testing
+  and energisation.</p>
+
+  <p>PGE and Ørsted’s Baltica 2 is distinct from <a href="/projects/baltyk-2-3/baltyk-2-3-offshore-wind">Bałtyk
+  2 and 3</a>, which Equinor and Polenergia are developing with two substations of their own.</p>
+tags:
+- offshore-wind
+- polish-baltic
+- orsted
+- pge
+- poland
+related:
+- baltyk-2-3-offshore-wind
+- baltic-power-offshore-wind

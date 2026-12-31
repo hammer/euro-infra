@@ -1,0 +1,75 @@
+name: Bałtyk 2 and 3 Offshore Wind Farms
+slug: baltyk-2-3
+url: https://baltyk123.pl/en/equinor-and-polenergia-take-final-investment-decisions-fids-for-baltyk-2-and-baltyk-3-offshore-wind-projects/
+country: poland
+region: central-europe
+sector: energy
+status: under-construction
+sponsor: Equinor and Polenergia, equal partners
+operator: Equinor
+target_opening: First power in 2027, full commercial output in 2028
+capacity_mw: 1440
+capacity_label: 1.44 GW · two 720 MW farms
+construction_start: '2025'
+budget:
+  amount: PLN 27B
+  currency: PLN
+  price_base: Investment decision estimate, price base unspecified
+  date: 2025-05
+  note: Combined investment in both wind farms, excluding financing costs.
+map:
+  lon: 17.25
+  lat: 54.91
+  short_name: Bałtyk 2 & 3
+  subtitle: Equinor and Polenergia · 1.44 GW
+  accent: '#0369a1'
+  label_side: right
+  illustration: offshore-wind
+description: >
+  <p>Equinor and Polenergia are building two wind farms off the Polish coast, one about 37 km offshore and
+  the other about 22 km out. Each will have its own 720 MW offshore substation. Together the sites will
+  use 100 turbines.</p>
+
+  <p>The partners estimated investment at <strong>PLN 27 billion</strong> in May 2025, excluding financing
+  costs. Equinor subsequently reported a wider figure of about €7.2 billion covering capital investment
+  and other expenses during construction.</p>
+
+  <p>In 2026 the installation fleet completed the foundations for the turbines and both substations. The
+  first substation went into place at Bałtyk 2 in December. Turbine installation and first generation are
+  planned for 2027.</p>
+contractors:
+- name: Heerema
+  role: Offshore foundation installation with the crane vessel Thialf
+  url: https://baltyk123.pl/en/baltyk-2-and-3-complete-foundation-installation-campaign/
+- name: Siemens Gamesa
+  role: Supply and service of 100 turbines
+  url: https://baltyk123.pl/en/siemens-gamesa-will-supply-offshore-wind-turbines-for-the-equinor-and-polenergia-projects-key-contracts-for-the-baltyk-ii-and-iii-wind-farms-have-been-signed/
+people:
+- name: Michał Jerzy Kołodziejczyk
+  role: Country Manager, Equinor in Poland
+  url: https://baltyk123.pl/en/baltyk-2-and-3-complete-foundation-installation-campaign/
+news:
+- title: First of the two offshore substations installed at Bałtyk 2
+  url: https://baltyk123.pl/en/baltyk-2-offshore-substation-installed-in-the-baltic-sea/
+  source: Bałtyk
+  date: '2026-12-08'
+- title: Partners report 120 km of export cables installed
+  url: https://baltyk123.pl/en/more-and-more-infrastructure-is-now-in-place-at-the-baltyk-2-and-3-offshore-wind-farms/
+  source: Bałtyk
+  date: '2026-10-28'
+- title: Fleet completes foundations for 100 turbines and two substations
+  url: https://baltyk123.pl/en/baltyk-2-and-3-complete-foundation-installation-campaign/
+  source: Bałtyk
+  date: '2026-09-02'
+- title: Equinor and Polenergia commit to both 720 MW projects
+  url: https://baltyk123.pl/en/equinor-and-polenergia-take-final-investment-decisions-fids-for-baltyk-2-and-baltyk-3-offshore-wind-projects/
+  source: Bałtyk
+  date: '2025-05-19'
+tags:
+- energy
+- offshore-wind
+- polish-baltic
+- baltyk
+- equinor
+- polenergia
+- poland

@@ -1,0 +1,62 @@
+name: West of Orkney array and Caithness connection
+slug: west-of-orkney-offshore-wind
+programme: west-of-orkney
+country: uk
+type: offshore-wind
+status: planned
+location: 30 km west of Orkney Mainland and 25 km north of Sutherland, Scotland
+contractor: Corio Generation, TotalEnergies and RIDG
+date: '2025-06-27'
+target_window: First power targeted by 2030
+flagship: true
+rank: 1
+sources:
+- label: West of Orkney · project scope, connection and first power
+  url: https://www.westoforkney.com/project
+- label: Scottish ministers · offshore consent decision and conditions
+  url: https://www.highland.gov.uk/download/meetings/id/85384/7_7_decision_under_section_36_of_the_electricity_act_1989_by_scottish_ministers
+- label: TotalEnergies · Scottish ministers grant consent for up to 125 offshore turbines
+  url: https://totalenergies.co.uk/news/west-orkney-windfarm-secures-offshore-consent
+- label: TotalEnergies · West of Orkney becomes the first ScotWind project to submit offshore plans
+  url: https://totalenergies.co.uk/west-orkney-windfarm-first-scotwind-project-submit-offshore-consent-application
+- label: TotalEnergies · Consortium secures ScotWind development rights west of Orkney
+  url: https://totalenergies.co.uk/news/offshore-wind-totalenergies-green-investment-group-and-ridg-secure-scotwind-leasing-rights
+specs:
+  capacity_mw: 2000
+  key_metrics:
+  - label: Foundation design
+    value: Fixed foundations for up to 125 turbines
+  - label: Grid connection
+    value: Caithness, mainland Scotland
+milestones:
+- date: '2022-01-17'
+  label: Partnership announces ScotWind leasing award
+  status: completed
+- date: '2023-09-18'
+  label: Developer submits offshore application to Scottish ministers
+  status: completed
+- date: 2024-06
+  label: Highland Council grants onshore permission in principle
+  status: completed
+- date: '2025-06-27'
+  label: Ministers grant offshore consent
+  status: completed
+- date: By 2030
+  label: Developer target for the first electricity delivered to the grid
+  status: upcoming
+description: >
+  <p>Two planning processes cover the route from the offshore foundations to the transmission system in
+  Caithness. Highland Council examined the mainland works while Scottish ministers considered the turbine
+  array and offshore infrastructure.</p>
+
+  <p>The array would stand on fixed supports. This makes foundation fabrication and installation an early
+  test of delivery, ahead of the turbine lifts and connection of the export cables.</p>
+tags:
+- offshore-wind
+- scotwind
+- orkney
+- scotland
+- uk
+related:
+- spittal-peterhead-hvdc-link
+- caledonia-offshore-wind

@@ -1,0 +1,74 @@
+name: Net Zero Teesside Power
+slug: net-zero-teesside
+url: https://www.netzeroteesside.co.uk/news/arrival-of-gas-turbine-marks-major-construction-milestone-for-nzt-power/
+country: uk
+region: uk-ireland
+sector: energy
+status: under-construction
+sponsor: bp and Equinor
+operator: Net Zero Teesside Power
+target_opening: 2028 start-up target
+capacity_mw: 742
+capacity_label: Up to 742 MW · gas with carbon capture
+construction_start: '2025'
+map:
+  lon: -1.14
+  lat: 54.61
+  short_name: NZT Power
+  subtitle: Teesside · 742 MW
+  accent: '#475569'
+  label_side: right
+  illustration: gas-ccs
+description: >
+  <p>At the former Redcar steelworks, <strong>Net Zero Teesside Power</strong> is building a gas station
+  that could supply up to 742 MW when the grid needs it. The plant will use heat from the gas turbine exhaust
+  to raise steam for a second turbine.</p>
+
+  <p>A capture plant will remove carbon dioxide from the exhaust. The Northern Endurance Partnership is
+  building the transport and storage system that will take that gas out under the North Sea. Both systems
+  must be ready for the plant to demonstrate its intended capture rate.</p>
+
+  <p>The partners committed to the project in December 2024. The gas turbine arrived in October 2026. The
+  often quoted £4 billion covers contracts across the power station and the separate transport and storage
+  project.</p>
+contractors:
+- name: Technip Energies and GE Vernova
+  role: Engineering, procurement and construction consortium
+  url: https://www.netzeroteesside.co.uk/news/arrival-of-gas-turbine-marks-major-construction-milestone-for-nzt-power/
+- name: Balfour Beatty
+  role: Main construction subcontractor
+  url: https://www.netzeroteesside.co.uk/news/nzt-power-marks-first-year-of-delivery-with-1billion-of-uk-subcontracts/
+- name: Shell Catalysts & Technologies
+  role: Carbon capture technology
+  url: https://www.netzeroteesside.co.uk/news/arrival-of-gas-turbine-marks-major-construction-milestone-for-nzt-power/
+people:
+- name: Ian Hunter
+  role: Managing Director, Net Zero Teesside Power
+  url: https://www.netzeroteesside.co.uk/news/arrival-of-gas-turbine-marks-major-construction-milestone-for-nzt-power/
+news:
+- title: East Coast Cluster reports progress on civil works at the Teesside power site
+  url: https://www.netzeroteesside.co.uk/news/east-coast-cluster-surpasses-2-25bn-in-uk-supply-chain-contracts-as-ccs-construction-maintains-momentum/
+  source: Net Zero Teesside
+  date: '2026-11-23'
+- title: The main gas turbine reaches Teesside via the upgraded heavy-lift quay
+  url: https://www.netzeroteesside.co.uk/news/arrival-of-gas-turbine-marks-major-construction-milestone-for-nzt-power/
+  source: Net Zero Teesside
+  date: '2026-10-12'
+- title: UK firms win £1 billion in power station subcontracts in the first year
+  url: https://www.netzeroteesside.co.uk/news/nzt-power-marks-first-year-of-delivery-with-1billion-of-uk-subcontracts/
+  source: Net Zero Teesside
+  date: '2025-12-10'
+- title: Power station and offshore carbon storage partners reach financial close
+  url: https://www.netzeroteesside.co.uk/news/greenlight-for-net-zero-teesside-power/
+  source: Net Zero Teesside
+  date: '2024-12-10'
+tags:
+- energy
+- gas-ccs
+- teesside
+- net-zero-teesside
+- ccus
+- carbon-capture
+- bp
+- equinor
+- uk

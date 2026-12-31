@@ -1,0 +1,71 @@
+name: Bałtyk 2 and 3 turbine arrays and twin substations
+slug: baltyk-2-3-offshore-wind
+programme: baltyk-2-3
+country: poland
+type: offshore-wind
+status: under-construction
+location: Polish Baltic Sea, 22 to 37 km offshore
+contractor: Equinor, Polenergia, Heerema and Siemens Gamesa
+date: '2026-12-08'
+target_window: First power in 2027, full commercial output in 2028
+flagship: true
+rank: 1
+sources:
+- label: Equinor · financial close and construction funding
+  url: https://www.equinor.com/news/20250522-financial-close-for-baltyk-2-and-baltyk-3
+- label: Equinor and Polenergia · Siemens Gamesa contracts
+  url: https://baltyk123.pl/en/siemens-gamesa-will-supply-offshore-wind-turbines-for-the-equinor-and-polenergia-projects-key-contracts-for-the-baltyk-ii-and-iii-wind-farms-have-been-signed/
+- label: Bałtyk · First of the two offshore substations installed at Bałtyk 2
+  url: https://baltyk123.pl/en/baltyk-2-offshore-substation-installed-in-the-baltic-sea/
+- label: Bałtyk · Partners report 120 km of export cables installed
+  url: https://baltyk123.pl/en/more-and-more-infrastructure-is-now-in-place-at-the-baltyk-2-and-3-offshore-wind-farms/
+- label: Bałtyk · Fleet completes foundations for 100 turbines and two substations
+  url: https://baltyk123.pl/en/baltyk-2-and-3-complete-foundation-installation-campaign/
+- label: Bałtyk · Equinor and Polenergia commit to both 720 MW projects
+  url: https://baltyk123.pl/en/equinor-and-polenergia-take-final-investment-decisions-fids-for-baltyk-2-and-baltyk-3-offshore-wind-projects/
+specs:
+  capacity_mw: 1440
+  cost: PLN 27 billion excluding financing costs, May 2025 estimate
+  key_metrics:
+  - label: Turbines
+    value: 100 × 14.4 MW
+  - label: Offshore substations
+    value: Two rated at 720 MW each
+  - label: Export cables
+    value: 120 km reported installed by October 2026
+milestones:
+- date: '2025-05-19'
+  label: Partners announce investment decisions for both sites
+  status: completed
+- date: May–August 2026
+  label: Fleet installs foundations for the 100 turbines and two substations
+  status: completed
+- date: '2026-10-28'
+  label: Project reports installation of the export cables
+  status: completed
+- date: '2026-12-08'
+  label: Partners confirm installation of the Bałtyk 2 substation
+  status: completed
+- date: '2027'
+  label: Install turbines, energise equipment and deliver first power
+  status: upcoming
+- date: '2028'
+  label: Full commercial operation targeted for both sites
+  status: upcoming
+description: >
+  <p>Each turbine tower will sit on a transition piece fitted to a steel pile. Heerema’s heavy-lift vessel
+  <em>Thialf</em> worked on the foundation campaign and returned for the Bałtyk 2 electrical platform.</p>
+
+  <p>Two transformers on that platform will raise the voltage for transmission to shore. The equipment must
+  pass tests before energisation in 2027. The neighbouring <a href="/projects/baltica-2/baltica-2-offshore-wind">Baltica
+  2 project</a> has different owners and a separate installation fleet.</p>
+tags:
+- offshore-wind
+- polish-baltic
+- baltyk
+- equinor
+- polenergia
+- poland
+related:
+- baltica-2-offshore-wind
+- baltic-power-offshore-wind

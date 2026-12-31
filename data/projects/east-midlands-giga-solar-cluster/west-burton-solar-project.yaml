@@ -1,0 +1,76 @@
+name: West Burton Solar Project
+slug: west-burton-solar-project
+programme: east-midlands-giga-solar-cluster
+country: uk
+type: solar
+status: planned
+location: Lincolnshire and Nottinghamshire, England
+contractor: Island Green Power and Foresight with Equans on sites 1 and 2
+date: '2026-12-14'
+target_window: Early 2027 construction, mid-2029 full export target
+flagship: true
+rank: 7
+sources:
+- label: Crédit Agricole CIB · financial close, export capacity and storage
+  url: https://www.ca-cib.com/en/news/island-green-power-reaches-financial-close-593-mwp-west-burton-set-become-uks-largest
+- label: Equans · construction scope and expected exports
+  url: https://www.equans.co.uk/news/equans-appointed-uks-largest-solar-farm
+- label: DNV · independent lender review and delivery dates
+  url: https://www.dnv.com/news/2026/dnv-supports-financial-close-of-west-burton-solar-project-in-uk/
+- label: Planning Inspectorate · development consent
+  url: https://www.gov.uk/government/news/west-burton-solar-project-development-consent-decision-announced
+- label: West Burton Solar · site preparation and test piling
+  url: https://www.westburtonsolar.co.uk/
+specs:
+  capacity_mw: 480
+  storage_mwh: 62.5
+  key_metrics:
+  - label: Solar panels
+    value: 593 MWp DC across three sites
+  - label: Grid connection
+    value: 480 MW AC at the existing 400 kV substation
+  - label: Co-located battery
+    value: 20 MW / 62.5 MWh
+  - label: Finance facilities
+    value: £476 million at financial close, December 2026
+milestones:
+- date: '2025-01-24'
+  label: Secretary of State grants development consent
+  status: completed
+- date: 2026-09
+  label: Developer reports test piling across the sites
+  status: completed
+- date: '2026-12-08'
+  label: Lender confirms financial close on £476 million of facilities
+  status: completed
+- date: '2026-12-14'
+  label: Equans announces its 334 MWp construction package for sites 1 and 2
+  status: completed
+- date: Early 2027
+  label: Planned start of main construction
+  status: upcoming
+- date: Mid-2029
+  label: Target for full exports to the grid
+  status: upcoming
+description: >
+  <p>Three solar sites will feed the existing 400 kV substation at the former West Burton coal station.
+  Island Green Power secured three Contracts for Difference covering the entire <strong>480 MW AC</strong>
+  connection.</p>
+
+  <p>The panels have a combined peak rating of 593 MW DC. Oversizing the panel array relative to the grid
+  connection helps it use more of the available export capacity in weaker sunlight. A separate 20 MW battery
+  can store 62.5 MWh.</p>
+
+  <p>Equans will design and build 334 MWp across the first two sites. That package forms part of the 593
+  MWp array. The financing announced in December covers facilities for the development as a whole.</p>
+tags:
+- solar
+- west-burton
+- lincolnshire
+- nottinghamshire
+- uk
+- battery-storage
+related:
+- cottam-solar-project
+- gate-burton-energy-park
+- tillbridge-solar-project

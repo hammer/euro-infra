@@ -1,0 +1,60 @@
+name: Muir Mhòr Floating Offshore Wind Farm
+slug: muir-mhor
+url: https://muirmhor.co.uk/muir-mhor-floating-offshore-wind-farm-gets-green-light-from-ministers/
+country: uk
+region: uk-ireland
+sector: energy
+status: planned
+sponsor: Fred. Olsen Seawind
+operator: Muir Mhòr Offshore Wind Farm
+target_opening: Early 2030s first power target
+capacity_mw: 1000
+capacity_label: Up to 1 GW · floating
+map:
+  lon: -0.76
+  lat: 57.58
+  short_name: Muir Mhòr
+  subtitle: Floating · up to 1 GW
+  accent: '#0369a1'
+  label_side: right
+  illustration: offshore-wind
+description: >
+  <p>Muir Mhòr would place up to 67 floating turbines around 63 km from Peterhead. Its onshore works include
+  a substation and underground cabling in Aberdeenshire.</p>
+
+  <p>Fred. Olsen Seawind took over Vattenfall’s half of the project in 2026. Offshore approval in November
+  followed the council’s in-principle decision on the land connection. The developer must address effects
+  on commercial fishing and compensate for impacts on seabirds before construction can proceed under the
+  consent conditions.</p>
+
+  <p>The developer reported £18.4 million of development contracts in November 2026. Those orders cover
+  preparation for the scheme. The full construction investment decision remains ahead.</p>
+contractors:
+- name: Fred. Olsen Seawind
+  role: Sole owner and lead developer since 2026
+  url: https://muirmhor.co.uk/muir-mhor-floating-offshore-wind-farm-gets-green-light-from-ministers/
+people:
+- name: Martha Lovatt
+  role: Deputy Project Director, Muir Mhòr
+  url: https://muirmhor.co.uk/muir-mhor-floating-offshore-wind-farm-gets-green-light-from-ministers/
+news:
+- title: Scottish ministers approve up to 67 floating wind turbines off Aberdeenshire
+  url: https://www.gov.scot/news/major-milestone-for-offshore-wind-ambition/
+  source: Scottish Government
+  date: '2026-11-19'
+- title: Fred. Olsen Seawind agrees to acquire Vattenfall’s half of Muir Mhòr
+  url: https://muirmhor.co.uk/fred-olsen-seawind-assumes-100-ownership-of-muir-mhor-floating-offshore-wind-farm-project/
+  source: Muir Mhòr
+  date: '2026-04-22'
+- title: Aberdeenshire Council grants planning permission in principle for the land connection
+  url: https://muirmhor.co.uk/cutting-edge-scottish-floating-offshore-wind-farm-project-passes-planning-milestone/
+  source: Muir Mhòr
+  date: '2025-06-19'
+tags:
+- energy
+- offshore-wind
+- scotwind
+- scotland
+- floating-wind
+- muir-mhor
+- uk

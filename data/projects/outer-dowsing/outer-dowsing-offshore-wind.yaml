@@ -1,0 +1,61 @@
+name: Outer Dowsing monopiles, turbines and export connection
+slug: outer-dowsing-offshore-wind
+programme: outer-dowsing
+country: uk
+type: offshore-wind
+status: planned
+location: Southern North Sea, 54 km off Lincolnshire, England
+contractor: Outer Dowsing Offshore Wind with Wood Thilsted on foundation design
+date: '2026-10-19'
+target_window: 2030 first power target
+flagship: true
+rank: 1
+sources:
+- label: Outer Dowsing · partners and grid agreement
+  url: https://www.outerdowsing.com/about/
+- label: Wood Thilsted · Wood Thilsted wins detailed design work for the turbine foundations
+  url: https://woodthilsted.com/news/wood-thilsted-awarded-detailed-design-for-outer-dowsing/
+- label: Marine Management Organisation · Marine Management Organisation sets out the consenting process
+    and 2030 first-power target
+  url: https://www.gov.uk/government/news/development-consent-granted-for-outer-dowsing-offshore-wind-farm
+- label: Outer Dowsing · UK approves Outer Dowsing and its buried connection across Lincolnshire
+  url: https://www.outerdowsing.com/news/uk-government-grants-consent-to-outer-dowsing-offshore-wind-farm-in-the-southern-north-sea/
+specs:
+  capacity_mw: 1500
+  key_metrics:
+  - label: Turbines
+    value: Up to 100 on monopiles
+  - label: Landfall
+    value: Anderby Marsh
+  - label: Onshore substation
+    value: Surfleet Marsh
+milestones:
+- date: 2023-08
+  label: Project secures a grid connection for November 2030
+  status: completed
+- date: '2026-02-10'
+  label: Secretary of State grants development consent
+  status: completed
+- date: '2026-10-19'
+  label: Wood Thilsted announces detailed foundation design award
+  status: completed
+- date: '2027'
+  label: Earliest construction start under the published timetable
+  status: upcoming
+- date: '2030'
+  label: Target for first exports to the grid
+  status: upcoming
+description: >
+  <p>A monopile carries the loads from a turbine into the seabed. The designers must account for ground
+  conditions, wind and waves across the array before the fabricators can produce the foundations.</p>
+
+  <p>The onshore route has its own critical path. Cable crews must connect the landfall north of Skegness
+  to Surfleet Marsh and commission the substation before the wind farm can export.</p>
+tags:
+- offshore-wind
+- lincolnshire
+- north-sea
+- uk
+related:
+- hornsea-3-offshore-wind
+- east-anglia-three-wind

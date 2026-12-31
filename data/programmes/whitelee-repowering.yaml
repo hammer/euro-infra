@@ -1,0 +1,64 @@
+name: Whitelee Windfarm Repowering
+slug: whitelee-repowering
+url: https://www.scottishpowerrenewables.com/onshore/scotland/wind-scotland/windfarms-in-development/whitelee-windfarm-repowering
+country: uk
+region: uk-ireland
+sector: energy
+status: planned
+sponsor: ScottishPower Renewables (Iberdrola)
+operator: ScottishPower Renewables
+target_opening: Scoping complete, commissioning date unconfirmed
+capacity_mw: 1000
+capacity_label: Around 1 GW proposed · 539 MW today
+announced: 2026-07
+budget:
+  amount: £1.5B
+  currency: GBP
+  price_base: July 2026 proposal, price base unspecified
+  date: 2026-07
+  note: ScottishPower’s estimate covers redevelopment of the existing site.
+map:
+  lon: -4.27
+  lat: 55.67
+  short_name: Whitelee
+  subtitle: Repowering · up to 1 GW
+  accent: '#15803d'
+  label_side: left
+  illustration: onshore-wind
+description: >
+  <p>ScottishPower proposes replacing Whitelee’s 215 existing turbines with about 124 larger machines. The
+  site south of Glasgow currently has 539 MW of generating capacity. Reaching 1 GW would add <strong>around
+  461 MW</strong> once the old turbines have gone.</p>
+
+  <p>The developer’s £1.5 billion proposal divides the work into three phases to maintain public access.
+  The Scottish Energy Consents Unit completed the environmental scoping case in October 2026. The developer
+  still needs permission to build.</p>
+contractors:
+- name: ScottishPower Renewables
+  role: Operator of the existing wind farm and developer of the replacement scheme
+  url: https://www.scottishpowerrenewables.com/onshore/scotland/wind-scotland/windfarms-in-development/whitelee-windfarm-repowering
+people:
+- name: Charlie Jordan
+  role: Chief Executive, ScottishPower Renewables
+  url: https://www.scottishpower.com/w/plans-to-repower-iconic-whitelee-the-uk-s-largest-onshore-windfarm
+news:
+- title: ScottishPower opens public information events on its proposed replacement layout
+  url: https://www.scottishpowerrenewables.com/onshore/scotland/wind-scotland/windfarms-in-development/whitelee-windfarm-repowering
+  source: ScottishPower Renewables
+  date: '2026-10-20'
+- title: Energy Consents Unit closes the environmental scoping case for Whitelee
+  url: https://energyconsents.scot/ApplicationDetails.aspx?cr=ECU00006441
+  source: Scottish Energy Consents Unit
+  date: '2026-10-15'
+- title: ScottishPower proposes a £1.5 billion replacement of Whitelee’s turbines
+  url: https://www.scottishpower.com/w/plans-to-repower-iconic-whitelee-the-uk-s-largest-onshore-windfarm
+  source: ScottishPower
+  date: '2026-07-22'
+tags:
+- energy
+- onshore-wind
+- whitelee
+- repowering
+- scotland
+- scottishpower
+- uk

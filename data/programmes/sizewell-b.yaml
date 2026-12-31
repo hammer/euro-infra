@@ -1,0 +1,72 @@
+name: Sizewell B Life Extension
+slug: sizewell-b
+url: https://www.edfenergy.com/energy/power-stations/sizewell-b
+country: uk
+region: uk-ireland
+sector: energy
+status: planned
+sponsor: EDF and the UK Department for Energy Security and Net Zero
+operator: EDF
+target_opening: Proposed extension from 2035 to 2055
+capacity_mw: 1198
+capacity_label: 1,198 MW retained · existing reactor
+announced: 2026-07
+budget:
+  amount: £800M
+  currency: GBP
+  price_base: EDF refurbishment estimate, price base unspecified
+  date: 2026-07
+  note: The estimate covers work during planned outages over 15 years. The proposed electricity price uses
+    a separate 2025 price base.
+map:
+  lon: 1.62
+  lat: 52.214
+  short_name: Sizewell B
+  subtitle: Life extension · 1,198 MW
+  accent: '#0f766e'
+  label_side: right
+  illustration: nuclear
+description: >
+  <p>Sizewell B first supplied electricity in February 1995. EDF plans to refurbish the existing pressurised
+  water reactor over successive maintenance outages to keep 1,198 MW available beyond 2035. The adjacent
+  <a href="/projects/sizewell-c/sizewell-c-reactor-islands">Sizewell C reactors</a> are a separate new build.</p>
+
+  <p>EDF and the UK government agreed heads of terms for a 20-year Contract for Difference in July 2026.
+  The proposed price is £70.50 per MWh in 2025 prices, indexed for inflation. The agreement would apply
+  from 2035.</p>
+
+  <p>EDF estimates the refurbishment at around £800 million over 15 years. Final contract terms, continuing
+  safety reviews and delivery of the outage work are the milestones to follow.</p>
+contractors:
+- name: EDF
+  role: Station operations and phased refurbishment
+  url: https://www.edfenergy.com/media-centre/milestone-moment-sizewell-b-life-extension-agreement
+people:
+- name: Robert Gunn
+  role: Station Director, Sizewell B
+  url: https://www.edfenergy.com/energy/power-stations/sizewell-b
+news:
+- title: EDF confirms the £800 million refurbishment plan in its UK fleet update
+  url: https://www.edfenergy.com/media-centre/address-edf-uk-chair-sir-alex-chisholm-nuclear-2026-conference
+  source: EDF
+  date: '2026-12-03'
+- title: EDF outlines the maintenance programme behind the proposed extension to 2055
+  url: https://www.edfenergy.com/media-centre/milestone-moment-sizewell-b-life-extension-agreement
+  source: EDF
+  date: '2026-07-09'
+- title: Government announces terms for 20 years of generation beyond 2035
+  url: https://www.gov.uk/government/news/sizewell-b-power-plant-given-lifetime-extension-to-2055
+  source: UK Government
+  date: '2026-07-08'
+- title: Sizewell B marks 30 years since its first grid export
+  url: https://www.edfenergy.com/media-centre/sizewell-b-turns-thirty
+  source: EDF
+  date: '2025-02-14'
+tags:
+- energy
+- nuclear
+- suffolk
+- refurbishment
+- lifetime-extension
+- edf
+- uk

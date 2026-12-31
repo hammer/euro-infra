@@ -1,0 +1,61 @@
+name: Caledonia turbines and Aberdeenshire export cables
+slug: caledonia-offshore-wind
+programme: caledonia-offshore-wind
+country: uk
+type: offshore-wind
+status: planned
+location: Moray Firth, about 40 km offshore, Scotland
+contractor: Ocean Winds
+date: '2026-07-17'
+target_window: Onshore works targeted for 2028, offshore construction from 2030
+flagship: true
+rank: 1
+sources:
+- label: Ocean Winds · Caledonia project overview
+  url: https://www.caledoniaoffshorewind.com/the-project/about-caledonia/
+- label: Ocean Winds · Scottish ministers approve Caledonia’s 2 GW offshore scheme
+  url: https://www.caledoniaoffshorewind.com/major-milestone-for-ocean-winds-as-caledonia-offshore-wind-farm-secures-scottish-government-consent/
+- label: Ocean Winds · Aberdeenshire Council approves the revised underground cable route
+  url: https://www.caledoniaoffshorewind.com/caledonia-offshore-wind-farm-receives-full-onshore-consent/
+- label: Ocean Winds · Ocean Winds submits offshore application for Caledonia
+  url: https://www.caledoniaoffshorewind.com/caledonia-offshore-wind-farm-submits-application-for-offshore-planning-consent/
+specs:
+  capacity_mw: 2000
+  key_metrics:
+  - label: Proposed landfall
+    value: Stake Ness, Aberdeenshire
+  - label: Offshore application
+    value: Up to four substation platforms and four export cables
+milestones:
+- date: '2024-11-20'
+  label: Developer announces offshore application
+  status: completed
+- date: '2026-05-14'
+  label: Council approves the final rerouted onshore cable section
+  status: completed
+- date: '2026-07-17'
+  label: Ocean Winds reports offshore consent
+  status: completed
+- date: '2028'
+  label: Planned start for onshore construction
+  status: upcoming
+- date: '2030'
+  label: Earliest offshore construction under the developer timetable, subject to financing
+  status: upcoming
+description: >
+  <p>The export system will take power from the Moray Firth to the Aberdeenshire coast. The 2024 offshore
+  application proposed up to four substation platforms to collect the output before transmission to Stake
+  Ness.</p>
+
+  <p>The cable route change illustrates how a short section on land can affect an entire offshore development.
+  With both consents in place, the next decisions concern the price for the electricity and funding for
+  construction.</p>
+tags:
+- offshore-wind
+- scotwind
+- scotland
+- moray-firth
+- uk
+related:
+- west-of-orkney-offshore-wind
+- muir-mhor-floating-wind

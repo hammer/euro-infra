@@ -1,0 +1,71 @@
+name: Baltic Power turbine installation and commissioning
+slug: baltic-power-offshore-wind
+programme: baltic-power
+country: poland
+type: offshore-wind
+status: testing
+location: Baltic Sea, about 23 km off northern Poland
+contractor: ORLEN, Northland Power, Vestas and Cadeler
+date: '2026-11-12'
+target_window: First exports in July 2026, commercial commissioning in progress
+flagship: true
+rank: 1
+sources:
+- label: ORLEN · turbine rating and manufacturing in Szczecin
+  url: https://www.orlen.pl/en/about-the-company/media/press-releases/current/2026/october-2026/all-baltic-power-turbines-installed-as-the-largest-offshore-campaign-ever-undertaken-in-polish-baltic-waters-draws-to-a-close
+- label: Northland Power · Northland reports more than 70% of turbines generating during commissioning
+  url: https://northlandpower.com/northland-power-reports-third-quarter-2026-results-value-accretive-growth-updates-and-reaffirms-2026-guidance/
+- label: Baltic Power · Baltic Power completes installation of the 76th turbine
+  url: https://balticpower.pl/news/baltic-power-project-completes-installation-of-all-76-turbines-the-first-polish-offshore-wind-farm-in-poland-enters-the-final-stage-before-commercial-operations
+- label: ORLEN · Poland receives its first electricity from an offshore wind farm
+  url: https://www.orlen.pl/en/about-the-company/media/press-releases/current/2026/July-2026/a-historic-milestone-the-wind-farm-in-the-Baltic-Sea-delivers-first-power-to-the-polish-grid
+- label: ORLEN · Installation fleet completes all Baltic Power foundations
+  url: https://www.orlen.pl/en/about-the-company/media/press-releases/current/2026/february-2026/All-foundations-installed-as-Baltic-Power-moves-closer-to-completion
+- label: Northland Power · Baltic Power reaches financial close
+  url: https://northlandpower.com/northland-power-announces-financial-close-of-the-1-1-gw-baltic-power-offshore-wind-project-in-poland/
+- label: ORLEN · ORLEN reports credit agreements and the scope of the financing plan
+  url: https://www.orlen.pl/en/investor-relations/reports-and-publications/regulatory-announcements/2023/03/Regulatory-announcement-no-41-2023
+specs:
+  capacity_mw: 1140
+  cost: €4.05 billion including contingency, September 2023 estimate
+  key_metrics:
+  - label: Installed turbines
+    value: 76 × 15 MW
+  - label: Commissioning
+    value: More than 70% generating as reported on 12 November 2026
+milestones:
+- date: '2023-09-22'
+  label: Financial close reached
+  status: completed
+- date: Early 2025
+  label: Offshore installation campaign begins
+  status: completed
+- date: '2026-02-18'
+  label: ORLEN reports completion of foundation installation
+  status: completed
+- date: '2026-07-10'
+  label: First turbine supplies the Polish grid
+  status: completed
+- date: '2026-10-07'
+  label: All 76 turbines reported installed
+  status: completed
+- date: '2026-11-12'
+  label: Northland reports more than 70% of machines generating during commissioning
+  status: in-progress
+description: >
+  <p>The Polish grid received the first electricity when crews had installed 54 turbines. In October they
+  finished the offshore lifts. The remaining electrical work and performance tests determine when the whole
+  wind farm can enter commercial service.</p>
+
+  <p>This is the ORLEN and Northland project. The <a href="/projects/baltica-2/baltica-2-offshore-wind">Baltica
+  2</a> and <a href="/projects/baltyk-2-3/baltyk-2-3-offshore-wind">Bałtyk 2 and 3</a> projects have separate
+  connections and commissioning schedules.</p>
+tags:
+- offshore-wind
+- polish-baltic
+- orlen
+- northland
+- poland
+related:
+- baltica-2-offshore-wind
+- baltyk-2-3-offshore-wind

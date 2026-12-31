@@ -1,0 +1,78 @@
+name: Nordseecluster A and B offshore turbine arrays
+slug: nordseecluster-a-b
+programme: nordseecluster
+country: germany
+type: offshore-wind
+status: testing
+location: German North Sea, about 50 km north of Juist
+contractor: RWE, Vestas and DEME
+date: '2026-11-23'
+target_window: A in early 2027 and B in early 2029
+flagship: true
+rank: 1
+sources:
+- label: RWE · construction progress and phase capacities
+  url: https://www.rwe.com/en/the-group/countries-and-locations/nordseecluster-offshore-wind-farm/
+- label: RWE · First monopiles for phase B arrive at the port of Eemshaven
+  url: https://www.rwe.com/en/press/rwe-offshore-wind-gmbh/2026-11-23-nordseecluster-b/
+- label: RWE · RWE installs the 22nd of 44 turbines at Nordseecluster A
+  url: https://www.rwe.com/en/investor-relations/financial-calendar-and-publications/news-and-ad-hoc-announcements/news/news-2026-08-31_a/
+- label: RWE · First turbine at Nordseecluster A supplies the German grid
+  url: https://www.rwe.com/en/press/rwe-offshore-wind-gmbh/2026-07-22-first-electricity-fed-into-grid-from-nordseecluster-a-offshore-wind-farm-off-german-coast/
+- label: RWE · DEME installs the first 15 MW turbine off Juist
+  url: https://www.rwe.com/en/investor-relations/financial-calendar-and-publications/news-and-ad-hoc-announcements/news/news-2026-06-11_a/
+- label: RWE · RWE commits to both Nordseecluster phases
+  url: https://www.rwe.com/en/investor-relations/financial-calendar-and-publications/news-and-ad-hoc-announcements/news/news-2024-05-27/
+specs:
+  capacity_mw: 1560
+  key_metrics:
+  - label: Phase A
+    value: 44 turbines × 15 MW = 660 MW
+  - label: Phase B
+    value: 60 turbines × 15 MW = 900 MW
+  - label: Expected annual output
+    value: Around 6.5 TWh across both phases
+milestones:
+- date: '2024-05-27'
+  label: RWE announces the investment decision
+  status: completed
+- date: '2026-06-11'
+  label: First turbine installation reported
+  status: completed
+- date: '2026-07-21'
+  label: First electricity enters the German grid
+  status: completed
+- date: '2026-08-31'
+  label: Half of phase A turbines installed
+  status: completed
+- date: '2026-11-23'
+  label: First foundations for phase B arrive at Eemshaven
+  status: completed
+- date: 2026–2027
+  label: Progressive commissioning of phase A
+  status: in-progress
+- date: Early 2027
+  label: Full grid connection targeted for phase A
+  status: upcoming
+- date: 2027–2028
+  label: Install phase B foundations, then turbines
+  status: upcoming
+- date: Early 2029
+  label: Target start of commercial operation for phase B
+  status: upcoming
+description: >
+  <p>The installation vessel <em>Norse Wind</em> can transport and install five sets of turbine components
+  per trip. The first turbine supplied the grid in July, before the installation campaign had reached its
+  halfway point.</p>
+
+  <p>The second set of 60 turbines will follow its own sequence. Arriving monopiles need storage space in
+  port, then installation offshore, before turbine lifts can begin in 2028.</p>
+tags:
+- offshore-wind
+- rwe
+- nordseecluster
+- north-sea
+- germany
+related:
+- sofia-1400mw-array-and-hvdc
+- norfolk-vanguard-east-and-west

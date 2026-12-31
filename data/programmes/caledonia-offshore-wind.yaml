@@ -1,0 +1,60 @@
+name: Caledonia Offshore Wind Farm
+slug: caledonia-offshore-wind
+url: https://www.caledoniaoffshorewind.com/the-project/about-caledonia/
+country: uk
+region: uk-ireland
+sector: energy
+status: planned
+sponsor: EDP Renewables and ENGIE
+operator: Ocean Winds
+target_opening: Onshore works targeted for 2028, offshore construction from 2030
+capacity_mw: 2000
+capacity_label: 2 GW · Moray Firth
+announced: '2022'
+map:
+  lon: -2.81
+  lat: 58.2
+  short_name: Caledonia
+  subtitle: Moray Firth · 2 GW
+  accent: '#0369a1'
+  label_side: right
+  illustration: offshore-wind
+description: >
+  <p>Caledonia would become Ocean Winds’ third wind farm in the Moray Firth, alongside Moray East and Moray
+  West. The 2 GW scheme would roughly double the generating capacity that the company has developed in this
+  part of Scotland.</p>
+
+  <p>A change in the onshore route required a separate planning decision for about three kilometres of buried
+  cables. Aberdeenshire Council approved that section in May 2026. Scottish ministers approved the offshore
+  works in July.</p>
+
+  <p>Ocean Winds expects to start on land in 2028 and at sea in 2030. A Contract for Difference and final
+  investment approval remain outstanding. The developer has yet to confirm a date for full grid exports.</p>
+contractors:
+- name: Ocean Winds
+  role: Joint development by EDP Renewables and ENGIE
+  url: https://www.caledoniaoffshorewind.com/major-milestone-for-ocean-winds-as-caledonia-offshore-wind-farm-secures-scottish-government-consent/
+people:
+- name: Mark Baxter
+  role: Project Director, Caledonia
+  url: https://www.caledoniaoffshorewind.com/caledonia-offshore-wind-farm-receives-full-onshore-consent/
+news:
+- title: Scottish ministers approve Caledonia’s 2 GW offshore scheme
+  url: https://www.caledoniaoffshorewind.com/major-milestone-for-ocean-winds-as-caledonia-offshore-wind-farm-secures-scottish-government-consent/
+  source: Ocean Winds
+  date: '2026-07-17'
+- title: Aberdeenshire Council approves the revised underground cable route
+  url: https://www.caledoniaoffshorewind.com/caledonia-offshore-wind-farm-receives-full-onshore-consent/
+  source: Ocean Winds
+  date: '2026-05-14'
+- title: Ocean Winds submits offshore application for Caledonia
+  url: https://www.caledoniaoffshorewind.com/caledonia-offshore-wind-farm-submits-application-for-offshore-planning-consent/
+  source: Ocean Winds
+  date: '2024-11-20'
+tags:
+- energy
+- offshore-wind
+- scotwind
+- scotland
+- moray-firth
+- uk

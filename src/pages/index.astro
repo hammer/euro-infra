@@ -104,7 +104,7 @@ const progNameMap = new Map(programmes.map((p) => [p.slug, p.name]));
   <details class="filter-disclosure" id="prog-filter-disclosure" open>
     <summary><span id="prog-filter-summary">Filters &amp; Search</span></summary>
     <div class="filter-bar">
-      <input type="search" id="prog-search" placeholder="Filter programmes by name, country, operator, tag…" />
+      <input type="search" id="prog-search" placeholder="Filter by programme, project, country, operator, tag…" />
       <select id="prog-domain" aria-label="Filter by domain">
         <option value="">All domains</option>
         <option value="transport">Transport</option>
@@ -148,7 +148,8 @@ const progNameMap = new Map(programmes.map((p) => [p.slug, p.name]));
     </thead>
     <tbody>
       {programmes.map((p) => {
-        const count = projects.filter((pr) => pr.programmeSlugs.includes(p.slug)).length;
+        const works = projects.filter((pr) => pr.programmeSlugs.includes(p.slug));
+        const count = works.length;
         const countryText = formatCountries(p.countries);
         const domain = getSectorDomain(p.sector);
         const scaleText =
@@ -167,7 +168,7 @@ const progNameMap = new Map(programmes.map((p) => [p.slug, p.name]));
             data-budget={parseBudgetBillions(p.budget?.amount)}
             data-length={p.capacity_mw ?? p.length_km ?? 0}
             data-works={count}
-            data-search={`${p.name} ${countryText} ${p.countries.join(' ')} ${p.sector} ${domain} ${p.capacity_label ?? ''} ${p.operator ?? ''} ${p.sponsor ?? ''} ${p.target_opening ?? ''} ${(p.tags ?? []).join(' ')}`.toLowerCase()}
+            data-search={`${p.name} ${countryText} ${p.countries.join(' ')} ${p.sector} ${domain} ${p.capacity_label ?? ''} ${p.operator ?? ''} ${p.sponsor ?? ''} ${p.target_opening ?? ''} ${(p.tags ?? []).join(' ')} ${works.map((w) => w.name).join(' ')}`.toLowerCase()}
           >
             <td>
               <a href={`/programmes/${p.slug}`} class="row-title">{p.name}</a>

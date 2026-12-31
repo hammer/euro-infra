@@ -4,7 +4,7 @@ import StatusBadge from '../../../components/StatusBadge.astro';
 import TypeBadge from '../../../components/TypeBadge.astro';
 import CountryBadges from '../../../components/CountryBadges.astro';
 import { getProjects, getProgrammeBySlug, getProjectBySlug } from '../../../data/loader';
-import { formatCapacity, formatDate } from '../../../utils';
+import { GENERATION_TYPES, formatCapacity, formatDate } from '../../../utils';
 
 export function getStaticPaths() {
   const paths = [];
@@ -21,6 +21,7 @@ export function getStaticPaths() {
 
 const { project, programmeSlug } = Astro.props;
 const programme = getProgrammeBySlug(programmeSlug);
+const isGeneration = GENERATION_TYPES.includes(project.type);
 const isDataCenterWork =
   project.type === 'ai-data-center' ||
   project.type === 'hyperscale-dc' ||
@@ -52,7 +53,7 @@ const relatedProjects = (project.related ?? [])
   <section class="specs-grid">
     {project.contractor && (
       <div class="spec card">
-        <span class="spec-k">{isDataCenterWork ? 'Operator / Vendor / Developer' : project.type === 'nuclear' ? 'Delivery team' : 'Contractor / JV'}</span>
+        <span class="spec-k">{isDataCenterWork ? 'Operator / Vendor / Developer' : isGeneration ? 'Delivery team' : 'Contractor / JV'}</span>
         <strong class="spec-v">{project.contractor}</strong>
       </div>
     )}
@@ -63,7 +64,7 @@ const relatedProjects = (project.related ?? [])
             ? 'Power / Storage Capacity'
             : isDataCenterWork
               ? 'IT / Facility Power'
-              : project.type === 'nuclear' ? 'Generating capacity' : 'Generation / Transfer Capacity'}
+              : isGeneration ? 'Generating capacity' : 'Generation / Transfer Capacity'}
         </span>
         <strong class="spec-v num">{formatCapacity(project.specs.capacity_mw, project.specs.storage_mwh)}</strong>
       </div>

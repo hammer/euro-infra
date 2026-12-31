@@ -1,6 +1,7 @@
 import assert from 'node:assert/strict';
 import { existsSync, readFileSync } from 'node:fs';
 import { globSync } from 'glob';
+import { GENERATION_TYPES, TYPE_LABELS } from '../src/utils';
 
 const htmlFiles = globSync('dist/**/*.html').sort();
 assert.ok(htmlFiles.length >= 20, `Expected >=20 built HTML pages, got ${htmlFiles.length}`);
@@ -10,18 +11,27 @@ const searchRaw = readFileSync('dist/search-data.json', 'utf-8');
 const searchItems = JSON.parse(searchRaw) as Array<{ kind: string; name: string; href: string }>;
 assert.ok(searchItems.length >= 18, `Expected >=18 search entries, got ${searchItems.length}`);
 
-// A name such as "Hinkley Point C" needs the work type to be discoverable in the atlas.
-const nuclearSites = new Set(searchItems
-  .filter((item) => item.kind === 'Nuclear Power')
-  .map((item) => item.href.split('/')[2]));
-assert(nuclearSites.has('hinkley-point-c'));
+// Check the routes from the type selector, programme pages and atlas to generating sites.
+const works = readFileSync('dist/projects/index.html', 'utf-8');
 const home = readFileSync('dist/index.html', 'utf-8');
 const directory = home.match(/<a\b[^>]*\bdata-dir-search="[^"]*"[^>]*>/g) ?? [];
-for (const slug of nuclearSites) {
-  const link = directory.find((tag) => tag.includes(`data-programme="${slug}"`));
-  assert(link && link.includes('data-domain="energy"'), `Missing energy atlas entry for ${slug}`);
-  assert.match(link, /data-dir-search="[^"]*nuclear power/, `Atlas search misses ${slug}`);
+for (const type of GENERATION_TYPES) {
+  const label = TYPE_LABELS[type]!;
+  assert(works.includes(`<option value="${type}">${label}</option>`), `Missing ${label} filter`);
+  const sites = new Set(searchItems.filter((item) => item.kind === label).map((item) => item.href.split('/')[2]));
+  assert(sites.size, `No search results for ${label}`);
+  if (type === 'nuclear') assert(sites.has('hinkley-point-c'));
+  for (const slug of sites) {
+    const link = directory.find((tag) => tag.includes(`data-programme="${slug}"`));
+    assert(link && link.includes('data-domain="energy"'), `Missing energy atlas entry for ${slug}`);
+    assert(link.includes(label.toLowerCase()), `Atlas type search misses ${slug}`);
+    const programme = readFileSync(`dist/programmes/${slug}/index.html`, 'utf-8');
+    assert(programme.includes(`href="/projects?type=${type}"`), `Missing type link on ${slug}`);
+  }
 }
+const solar = directory.find((tag) => tag.includes('data-programme="east-midlands-giga-solar-cluster"'));
+assert(solar?.includes('west burton solar'), 'Atlas should match individual projects inside a programme');
+assert(works.includes('480 MW / 62.5 MWh'), 'Preserve fractional storage capacity at West Burton');
 
 // Verify every internal link resolves to a built file in dist/
 let checkedLinks = 0;

@@ -1,0 +1,81 @@
+name: Baltic Power Offshore Wind Farm
+slug: baltic-power
+url: https://balticpower.pl/news/baltic-power-project-completes-installation-of-all-76-turbines-the-first-polish-offshore-wind-farm-in-poland-enters-the-final-stage-before-commercial-operations
+country: poland
+region: central-europe
+sector: energy
+status: partial-operation
+sponsor: ORLEN and Northland Power
+operator: Baltic Power sp. z o.o.
+target_opening: First exports in July 2026, commercial commissioning in progress
+capacity_mw: 1140
+capacity_label: 1.14 GW · 76 × 15 MW
+construction_start: '2025'
+budget:
+  amount: €4.05B
+  currency: EUR
+  price_base: 2023 capital estimate, price base unspecified
+  date: 2023-09
+  note: Includes contingency. The wider €4.73 billion financing plan also includes the cost of financing
+    and additional reserves.
+map:
+  lon: 17.8
+  lat: 54.995
+  short_name: Baltic Power
+  subtitle: ORLEN and Northland · 1.14 GW
+  accent: '#0369a1'
+  label_side: right
+  illustration: offshore-wind
+description: >
+  <p>Baltic Power became Poland’s first offshore wind farm to deliver electricity to the national grid on
+  10 July 2026. Power flowed from the first turbine while work continued on the remaining machines.</p>
+
+  <p>All 76 turbines were in place by October. Northland reported on 12 November that more than 70% were
+  generating during commissioning. A separate commercial operations milestone remains to be confirmed.</p>
+
+  <p>ORLEN describes the scheme as up to 1.2 GW. The installed turbines total <strong>1,140 MW</strong>.
+  The project’s September 2023 financing plan included €4.05 billion of capital expenditure and contingency,
+  rising to €4.73 billion with financing costs and an additional reserve.</p>
+contractors:
+- name: Vestas
+  role: Supplier of the 76 turbines, with nacelles also produced in Szczecin
+  url: https://www.orlen.pl/en/about-the-company/media/press-releases/current/2026/october-2026/all-baltic-power-turbines-installed-as-the-largest-offshore-campaign-ever-undertaken-in-polish-baltic-waters-draws-to-a-close
+- name: Cadeler
+  role: Offshore turbine installation
+  url: https://balticpower.pl/news/baltic-power-project-completes-installation-of-all-76-turbines-the-first-polish-offshore-wind-farm-in-poland-enters-the-final-stage-before-commercial-operations
+people:
+- name: Maciej Stryjecki
+  role: Chief Executive and President of the Management Board, Baltic Power
+  url: https://balticpower.pl/news/baltic-power-project-completes-installation-of-all-76-turbines-the-first-polish-offshore-wind-farm-in-poland-enters-the-final-stage-before-commercial-operations
+news:
+- title: Northland reports more than 70% of turbines generating during commissioning
+  url: https://northlandpower.com/northland-power-reports-third-quarter-2026-results-value-accretive-growth-updates-and-reaffirms-2026-guidance/
+  source: Northland Power
+  date: '2026-11-12'
+- title: Baltic Power completes installation of the 76th turbine
+  url: https://balticpower.pl/news/baltic-power-project-completes-installation-of-all-76-turbines-the-first-polish-offshore-wind-farm-in-poland-enters-the-final-stage-before-commercial-operations
+  source: Baltic Power
+  date: '2026-10-07'
+- title: Poland receives its first electricity from an offshore wind farm
+  url: https://www.orlen.pl/en/about-the-company/media/press-releases/current/2026/July-2026/a-historic-milestone-the-wind-farm-in-the-Baltic-Sea-delivers-first-power-to-the-polish-grid
+  source: ORLEN
+  date: '2026-07-10'
+- title: Installation fleet completes all Baltic Power foundations
+  url: https://www.orlen.pl/en/about-the-company/media/press-releases/current/2026/february-2026/All-foundations-installed-as-Baltic-Power-moves-closer-to-completion
+  source: ORLEN
+  date: '2026-02-18'
+- title: Baltic Power reaches financial close
+  url: https://northlandpower.com/northland-power-announces-financial-close-of-the-1-1-gw-baltic-power-offshore-wind-project-in-poland/
+  source: Northland Power
+  date: '2023-09-22'
+- title: ORLEN reports credit agreements and the scope of the financing plan
+  url: https://www.orlen.pl/en/investor-relations/reports-and-publications/regulatory-announcements/2023/03/Regulatory-announcement-no-41-2023
+  source: ORLEN
+  date: '2023-09-19'
+tags:
+- energy
+- offshore-wind
+- polish-baltic
+- orlen
+- northland
+- poland

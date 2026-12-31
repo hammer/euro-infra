@@ -1,0 +1,64 @@
+name: Net Zero Teesside gas turbine and carbon capture plant
+slug: teesside-power-and-carbon-capture
+programme: net-zero-teesside
+country: uk
+type: gas-ccs
+status: under-construction
+location: Redcar, Teesside, England
+contractor: Technip Energies, GE Vernova, Balfour Beatty and Shell Catalysts & Technologies
+date: '2026-11-23'
+target_window: 2028 start-up target
+flagship: true
+rank: 1
+sources:
+- label: Net Zero Teesside · East Coast Cluster reports progress on civil works at the Teesside power site
+  url: https://www.netzeroteesside.co.uk/news/east-coast-cluster-surpasses-2-25bn-in-uk-supply-chain-contracts-as-ccs-construction-maintains-momentum/
+- label: Net Zero Teesside · The main gas turbine reaches Teesside via the upgraded heavy-lift quay
+  url: https://www.netzeroteesside.co.uk/news/arrival-of-gas-turbine-marks-major-construction-milestone-for-nzt-power/
+- label: Net Zero Teesside · UK firms win £1 billion in power station subcontracts in the first year
+  url: https://www.netzeroteesside.co.uk/news/nzt-power-marks-first-year-of-delivery-with-1billion-of-uk-subcontracts/
+- label: Net Zero Teesside · Power station and offshore carbon storage partners reach financial close
+  url: https://www.netzeroteesside.co.uk/news/greenlight-for-net-zero-teesside-power/
+specs:
+  capacity_mw: 742
+  key_metrics:
+  - label: Gas turbine
+    value: GE Vernova 9HA.02
+  - label: Capture design
+    value: Around 95% of CO₂ from generation
+  - label: Capture capacity
+    value: Up to 2 million tonnes of CO₂ a year
+milestones:
+- date: '2024-12-10'
+  label: Financial close for the power plant and the Northern Endurance Partnership
+  status: completed
+- date: '2025'
+  label: Balfour Beatty takes the main construction package
+  status: completed
+- date: '2026-10-12'
+  label: Developer confirms delivery of the GE Vernova gas turbine
+  status: completed
+- date: '2026'
+  label: Construction of the generation and carbon capture facilities
+  status: in-progress
+- date: '2028'
+  label: Target start-up with the CO₂ transport and storage system
+  status: upcoming
+description: >
+  <p>The gas turbine came ashore at the Tees Bulk Terminal after work to strengthen the quay for heavy loads.
+  Installation, electrical testing and steam system commissioning follow delivery.</p>
+
+  <p>The station has a second commissioning task. Operators must test the system that separates CO₂ from
+  the exhaust and transfers it to the transport network. The 95% figure is a design target for emissions
+  at the plant.</p>
+tags:
+- gas-ccs
+- teesside
+- net-zero-teesside
+- ccus
+- carbon-capture
+- bp
+- equinor
+- uk
+related:
+- sofia-1400mw-array-and-hvdc

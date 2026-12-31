@@ -1,0 +1,66 @@
+name: Ossian floating turbine array and offshore platforms
+slug: ossian-floating-wind
+programme: ossian
+country: uk
+type: offshore-wind
+status: planned
+location: North Sea, about 84 km off Aberdeenshire, Scotland
+contractor: SSE, Marubeni and Copenhagen Offshore Partners for Copenhagen Infrastructure Partners
+date: '2026-12-03'
+target_window: Mid-2030s ambition, subject to export consents and investment
+flagship: true
+rank: 1
+sources:
+- label: Scottish Government · turbine limit and environmental conditions
+  url: https://www.gov.scot/news/wind-farm-milestone-for-scotlands-energy-ambitions/
+- label: Ossian · Scottish transmission proposal
+  url: https://www.ossianwindfarm.com/scottish-connection
+- label: Ossian · Lincolnshire transmission proposal
+  url: https://www.ossianwindfarm.com/english-connection
+- label: SSE Renewables · Scottish ministers approve the floating array and offshore platforms
+  url: https://www.sserenewables.com/news-and-views/2026/12/ossian-floating-offshore-wind-array-secures-consent/
+- label: Ossian · Ossian invites communities to discuss the proposed transmission works
+  url: https://www.ossianwindfarm.com/news/ossian-non-stat-consultation-transmission
+- label: Ossian · Ossian submits its offshore array application and environmental assessment
+  url: https://www.ossianwindfarm.com/news/ossian-floating-wind-farm-submits-consent-application
+specs:
+  capacity_mw: 3600
+  key_metrics:
+  - label: Consent envelope
+    value: Up to 265 turbines
+  - label: Array area
+    value: 858 km²
+  - label: Connections
+    value: Separate transmission proposals in Scotland and England
+milestones:
+- date: '2024-07-16'
+  label: Developer announces submission of the array consent application
+  status: completed
+- date: '2025-03-13'
+  label: Transmission consultation events announced
+  status: completed
+- date: '2026-12-03'
+  label: Scottish Government announces consent for the floating array and offshore platforms
+  status: completed
+- date: '2026'
+  label: Development of the export connections and their separate applications
+  status: in-progress
+- date: Mid-2030s
+  label: Possible operation subject to consents and financing
+  status: upcoming
+description: >
+  <p>Mooring systems keep each floating turbine in place. The electrical cables have to accommodate movement
+  as the platforms rise and fall with the sea. Offshore platforms will collect the power for export.</p>
+
+  <p>The project team is developing separate transmission proposals in Scotland and Lincolnshire. Consent
+  for the array leaves the landfalls, cable routes and grid connections to those processes.</p>
+tags:
+- offshore-wind
+- scotwind
+- scotland
+- floating-wind
+- ossian
+- uk
+related:
+- muir-mhor-floating-wind
+- berwick-bank-offshore-wind

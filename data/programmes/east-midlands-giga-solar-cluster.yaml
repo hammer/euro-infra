@@ -1,4 +1,4 @@
-name: East Midlands & Lincolnshire Giga-Solar Cluster (6 Consented NSIPs)
+name: East Midlands & Lincolnshire Giga-Solar Cluster (7 Consented NSIPs)
 slug: east-midlands-giga-solar-cluster
 url: https://www.springwellsolarfarm.co.uk/
 country: uk
@@ -11,38 +11,55 @@ operator: Elements Green, EDF Power Solutions / Luminous, Recurrent Energy / Tri
 announced: 2022-01
 construction_start: 2025-06
 target_opening: 2026–2030
-capacity_mw: 4000
-storage_mwh: 8420
-capacity_label: ~4.0 GW Solar + >2 GW BESS
+capacity_mw: 4511
+storage_mwh: 8482.5
+capacity_label: 4.51 GW solar · 8.48 GWh storage
 budget:
-  amount: £4.0B–£5.0B (combined 6 consented NSIPs)
+  amount: £4.0B–£5.0B
   currency: GBP
-  price_base: Nominal private solar + co-located BESS capex
+  price_base: Nominal capital cost for six sites, excluding West Burton
   date: 2026-11
-  note: 'Clusters Britain''s six largest consented solar NSIPs anchored on retired Trent Valley & Lincolnshire
-    400 kV coal substations: Great North Road (800 MW, Oct 2026), Springwell (800 MW, Apr 2026), Tillbridge
-    (800 MW, Oct 2025), Cottam (600 MW), Gate Burton (500–531 MW), and Heckington Fen (500 MW).'
+  note: The six-site estimate excludes West Burton. Its £476 million financing package is a separate
+    lending figure. A combined construction budget for all seven sites is unavailable.
 map:
   lon: -0.6
   lat: 53.24
   short_name: E. Midlands Solar
-  subtitle: ~4 GW Consented Solar NSIPs
+  subtitle: 4.51 GW · seven solar sites
   accent: '#d97706'
   label_side: left
   illustration: solar
   corridors: []
-description: <p>Reusing retired 400 kV coal-power substations along the Trent Valley and Lincolnshire
-  (Cottam, West Burton, Staythorpe, Navenby, and Bicker Fen), the <strong>East Midlands &amp; Lincolnshire
-  Giga-Solar Cluster</strong> is Europe's densest concentration of Nationally Significant Infrastructure
-  Project (NSIP) solar-plus-storage developments.</p><p>All six flagship schemes &mdash; <strong>Great
-  North Road</strong> (800 MW + 440 MW BESS, DCO Oct 2026), <strong>Springwell</strong> (800 MW solar + 400 MW battery,
-  DCO Apr 2026), <strong>Tillbridge</strong> (800 MW + 500 MW BESS, DCO
-  Oct 2025), <strong>Cottam</strong> (600 MW + 600 MW BESS), <strong>Gate Burton</strong> (500&ndash;531
-  MW, acquired by EDF Power Solutions), and <strong>Heckington Fen</strong> (500 MW) &mdash; have secured
-  Development Consent Orders from DESNZ, delivering ~4.0 GW of solar PV plus over 2 GW of co-located battery
-  storage before 2030. The storage total includes 4.44 GWh at Springwell, based on the 400 MW
-  and 11.1 hours in the December 2026 cap and floor award.</p>
+description: >
+  <p>Seven consented solar developments in the East Midlands and Lincolnshire use high-voltage connections
+  along the Trent Valley and across Lincolnshire. At <a href="/projects/east-midlands-giga-solar-cluster/west-burton-solar-project">West
+  Burton</a>, three sites will share a 480 MW connection at the former coal station. The developer reached
+  financial close in December 2026 and targets full exports by mid-2029.</p>
+
+  <p>Great North Road, Springwell and Tillbridge each account for 800 MW. Cottam adds 600 MW, Gate Burton
+  up to 531 MW and Heckington Fen 500 MW. With West Burton, the seven recorded capacities total around
+  4.51 GW. This uses West Burton’s grid connection in place of its higher 593 MWp panel rating.</p>
+
+  <p>The separate storage total includes 4.44 GWh at Springwell, based on the 400 MW and 11.1 hours in
+  its December 2026 award. West Burton adds a 20 MW battery with 62.5 MWh of storage.</p>
+funding:
+- source: West Burton Solar financing facilities
+  amount: £476M
+  note: Financial close in December 2026. Applies to West Burton only.
+  url: https://www.ca-cib.com/en/news/island-green-power-reaches-financial-close-593-mwp-west-burton-set-become-uks-largest
+contractors:
+- name: Equans
+  role: Engineering, procurement and construction of 334 MWp at West Burton sites 1 and 2
+  url: https://www.equans.co.uk/news/equans-appointed-uks-largest-solar-farm
 news:
+- title: Equans confirms its contract for the first two West Burton Solar sites
+  url: https://www.equans.co.uk/news/equans-appointed-uks-largest-solar-farm
+  source: Equans
+  date: '2026-12-14'
+- title: West Burton reaches financial close for a 480 MW grid connection at the former coal station
+  url: https://www.ca-cib.com/en/news/island-green-power-reaches-financial-close-593-mwp-west-burton-set-become-uks-largest
+  source: Crédit Agricole CIB
+  date: '2026-12-08'
 - title: "Springwell’s 400 MW battery selected for long-duration storage support alongside the 800 MW solar project"
   url: https://www.gov.uk/government/news/britain-backs-super-batteries-and-first-pumped-hydro-in-40-years
   source: UK Department for Energy Security and Net Zero
@@ -56,6 +73,7 @@ news:
   source: Elements Green
   date: '2026-10-27'
 tags:
+- west-burton
 - energy
 - solar
 - bess

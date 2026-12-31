@@ -1,0 +1,58 @@
+name: Awel y Môr Offshore Wind Farm
+slug: awel-y-mor
+url: https://awelymor.cymru/awel-y-mor-current-status/
+country: uk
+region: uk-ireland
+sector: energy
+status: planned
+sponsor: RWE, Stadtwerke München and Siemens Financial Services
+operator: RWE
+target_opening: 2031 earliest first generation
+capacity_mw: 775
+capacity_label: 775 MW contracted
+map:
+  lon: -3.72
+  lat: 53.45
+  short_name: Awel y Môr
+  subtitle: North Wales · 775 MW
+  accent: '#0369a1'
+  label_side: left
+  illustration: offshore-wind
+description: >
+  <p>Awel y Môr would extend offshore wind generation west of the existing Gwynt y Môr wind farm. A new
+  offshore cable and onshore connection would bring the electricity into north Wales.</p>
+
+  <p>The project obtained planning and marine approvals in 2023 and secured a 20-year Contract for Difference
+  in January 2026. The award covers <strong>775 MW</strong>. RWE rounds the scheme to 0.8 GW.</p>
+
+  <p>The project team is preparing for a final investment decision. Its timetable allows for onshore construction
+  from 2027 and offshore installation from 2029, subject to that decision.</p>
+contractors:
+- name: RWE
+  role: Lead developer for the three project partners
+  url: https://uk.rwe.com/press-and-news/2026-01-14-rwe-secures-contracts-for-difference-for-6-9-gigawatts-of-offshore-wind-capacity/
+people:
+- name: Tamsyn Rowe
+  role: Project lead at the marine licensing stage
+  url: https://awelymor.cymru/awel-y-mor-offshore-wind-farm-secures-approval-from-natural-resources-wales/
+news:
+- title: Awel y Môr wins a 20-year revenue contract in the seventh allocation round
+  url: https://uk.rwe.com/press-and-news/2026-01-14-rwe-secures-contracts-for-difference-for-6-9-gigawatts-of-offshore-wind-capacity/
+  source: RWE
+  date: '2026-01-14'
+- title: Developer confirms marine licences for the array and export cable
+  url: https://awelymor.cymru/awel-y-mor-offshore-wind-farm-secures-approval-from-natural-resources-wales/
+  source: Awel y Môr
+  date: '2023-12-07'
+- title: UK government grants development consent for Awel y Môr
+  url: https://www.gov.uk/government/news/awel-y-mor-offshore-wind-farm-development-consent-decision-announced
+  source: Planning Inspectorate
+  date: '2023-09-20'
+tags:
+- energy
+- offshore-wind
+- awel-y-mor
+- wales
+- rwe
+- irish-sea
+- uk

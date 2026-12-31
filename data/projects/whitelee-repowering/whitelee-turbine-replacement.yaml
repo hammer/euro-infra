@@ -1,0 +1,64 @@
+name: Whitelee onshore turbine replacement
+slug: whitelee-turbine-replacement
+programme: whitelee-repowering
+country: uk
+type: onshore-wind
+status: planned
+location: Whitelee, south of Glasgow, Scotland
+contractor: ScottishPower Renewables
+date: '2026-10-29'
+target_window: Scoping complete, commissioning date unconfirmed
+flagship: true
+rank: 1
+sources:
+- label: Public notice · dates of the three local exhibitions
+  url: https://publicnoticeportal.uk/notice/planning/6ac6089fe0d35843893b52ed
+- label: ScottishPower Renewables · existing capacity, scoping and public consultation
+  url: https://www.scottishpowerrenewables.com/onshore/scotland/wind-scotland/windfarms-in-development/whitelee-windfarm-repowering
+- label: Scottish Energy Consents Unit · Energy Consents Unit closes the environmental scoping case for
+    Whitelee
+  url: https://energyconsents.scot/ApplicationDetails.aspx?cr=ECU00006441
+- label: ScottishPower · ScottishPower proposes a £1.5 billion replacement of Whitelee’s turbines
+  url: https://www.scottishpower.com/w/plans-to-repower-iconic-whitelee-the-uk-s-largest-onshore-windfarm
+specs:
+  capacity_mw: 1000
+  cost: £1.5 billion developer proposal, July 2026
+  key_metrics:
+  - label: Existing station
+    value: 215 turbines totalling 539 MW
+  - label: Proposed replacement
+    value: Around 124 turbines up to 250 m tall
+  - label: Net increase
+    value: Around 461 MW at full replacement
+milestones:
+- date: '2026-07-17'
+  label: Energy Consents Unit receives the scoping request
+  status: completed
+- date: '2026-07-22'
+  label: Developer publishes the scale and investment proposal
+  status: completed
+- date: '2026-10-15'
+  label: Environmental scoping case completed ahead of an application for consent
+  status: completed
+- date: '2026-10-20'
+  label: First public information event at Strathaven
+  status: completed
+- date: '2026-10-29'
+  label: Final scheduled public information event at Eaglesham
+  status: completed
+description: >
+  <p>At Whitelee, the programme must coordinate the removal of operational turbines with the construction
+  of their replacements. Larger rotors and taller towers affect access tracks, crane positions and the area
+  needed to assemble each machine.</p>
+
+  <p>The proposed 1 GW is the size of the rebuilt station. During the three phases, actual capacity will
+  depend on how many existing machines are still producing and how many replacements have passed commissioning.</p>
+tags:
+- onshore-wind
+- whitelee
+- repowering
+- scotland
+- scottishpower
+- uk
+related:
+- denny-wishaw-tealing-kincardine-upgrades

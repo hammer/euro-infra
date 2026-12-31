@@ -1,0 +1,57 @@
+name: Ossian Floating Offshore Wind Farm
+slug: ossian
+url: https://www.sserenewables.com/news-and-views/2026/12/ossian-floating-offshore-wind-array-secures-consent/
+country: uk
+region: uk-ireland
+sector: energy
+status: planned
+sponsor: SSE, Marubeni and Copenhagen Infrastructure Partners
+operator: Ossian Offshore Wind Farm Limited
+target_opening: Mid-2030s ambition, subject to export consents and investment
+capacity_mw: 3600
+capacity_label: Up to 3.6 GW · floating
+map:
+  lon: -0.05
+  lat: 56.36
+  short_name: Ossian
+  subtitle: Floating · up to 3.6 GW
+  accent: '#0369a1'
+  label_side: right
+  illustration: offshore-wind
+description: >
+  <p>Ossian would put up to 265 floating turbines in an 858 km² area off Aberdeenshire. Floating foundations
+  allow wind farms to reach deeper water. At this scale, the ability of ports to assemble the units and
+  send them to sea could set the pace of construction.</p>
+
+  <p>The December 2026 decision covers the wind farm and offshore platforms. The developer must seek separate
+  permissions for the export connections. It also needs a route to market, financing and a plan to compensate
+  for impacts on seabirds.</p>
+contractors:
+- name: Copenhagen Offshore Partners
+  role: Development partner acting for Copenhagen Infrastructure Partners
+  url: https://www.sserenewables.com/news-and-views/2026/12/ossian-floating-offshore-wind-array-secures-consent/
+people:
+- name: David Willson
+  role: Ossian Project Director
+  url: https://www.sserenewables.com/news-and-views/2026/12/ossian-floating-offshore-wind-array-secures-consent/
+news:
+- title: Scottish ministers approve the floating array and offshore platforms
+  url: https://www.sserenewables.com/news-and-views/2026/12/ossian-floating-offshore-wind-array-secures-consent/
+  source: SSE Renewables
+  date: '2026-12-03'
+- title: Ossian invites communities to discuss the proposed transmission works
+  url: https://www.ossianwindfarm.com/news/ossian-non-stat-consultation-transmission
+  source: Ossian
+  date: '2025-03-13'
+- title: Ossian submits its offshore array application and environmental assessment
+  url: https://www.ossianwindfarm.com/news/ossian-floating-wind-farm-submits-consent-application
+  source: Ossian
+  date: '2024-07-16'
+tags:
+- energy
+- offshore-wind
+- scotwind
+- scotland
+- floating-wind
+- ossian
+- uk

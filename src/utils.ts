@@ -129,7 +129,7 @@ export const SECTOR_LABELS: Record<string, string> = {
   rail: 'High-Speed Rail',
   transit: 'Urban Transit',
   'bridge-tunnel': 'Bridge & Tunnel',
-  energy: 'Clean Generation & Storage',
+  energy: 'Generation & Storage',
   grid: 'Power Grid & HVDC',
   'data-centers': 'Hyperscale & AI Data Centers',
   supercomputing: 'Supercomputing & EuroHPC',
@@ -152,7 +152,7 @@ export function formatCapacity(mw?: number, mwh?: number): string {
     parts.push(mw >= 1000 ? `${(mw / 1000).toFixed(mw % 1000 === 0 ? 1 : 2).replace(/\.00$/, '.0').replace(/(\.\d)0$/, '$1')} GW` : `${Math.round(mw)} MW`);
   }
   if (mwh && mwh > 0) {
-    parts.push(mwh >= 1000 ? `${(mwh / 1000).toFixed(mwh % 1000 === 0 ? 1 : 2).replace(/\.00$/, '.0').replace(/(\.\d)0$/, '$1')} GWh` : `${Math.round(mwh)} MWh`);
+    parts.push(mwh >= 1000 ? `${(mwh / 1000).toFixed(mwh % 1000 === 0 ? 1 : 2).replace(/\.00$/, '.0').replace(/(\.\d)0$/, '$1')} GWh` : `${mwh} MWh`);
   }
   return parts.join(' / ');
 }
@@ -172,6 +172,8 @@ export const TYPE_LABELS: Record<string, string> = {
   'rolling-stock': 'Rolling Stock',
   power: 'Power & Grid',
   nuclear: 'Nuclear Power',
+  'gas-ccs': 'Gas with Carbon Capture',
+  'onshore-wind': 'Onshore Wind',
   'offshore-wind': 'Offshore Wind',
   solar: 'Utility Solar',
   'battery-storage': 'Battery Storage (BESS)',
@@ -185,9 +187,11 @@ export const TYPE_LABELS: Record<string, string> = {
   other: 'Other',
 };
 
+export const GENERATION_TYPES = ['nuclear', 'gas-ccs', 'onshore-wind', 'offshore-wind', 'solar'];
+
 export const TYPE_GROUPS: Array<{ label: string; types: string[] }> = [
   { label: 'Data Centers & Supercomputing', types: ['ai-data-center', 'hyperscale-dc', 'supercomputer'] },
-  { label: 'Clean Generation & Storage', types: ['nuclear', 'offshore-wind', 'solar', 'battery-storage', 'pumped-hydro'] },
+  { label: SECTOR_LABELS.energy, types: [...GENERATION_TYPES, 'battery-storage', 'pumped-hydro'] },
   { label: 'Transmission & Interconnectors', types: ['hvdc-link', 'interconnector', 'substation-ohl', 'power'] },
   { label: 'Major Civil Structures', types: ['tunnel', 'green-tunnel', 'viaduct', 'bridge'] },
   { label: 'Rail Stations, Corridors & Systems', types: ['station', 'junction', 'mainline', 'earthworks', 'freight-terminal', 'rail-systems', 'depot', 'rolling-stock', 'other'] },

@@ -1,0 +1,57 @@
+name: Outer Dowsing Offshore Wind
+slug: outer-dowsing
+url: https://www.outerdowsing.com/about/
+country: uk
+region: uk-ireland
+sector: energy
+status: planned
+sponsor: Macquarie and Broadhelm Renewables, TotalEnergies and Gulf Energy Development
+operator: Outer Dowsing Offshore Wind
+target_opening: 2030 first power target
+capacity_mw: 1500
+capacity_label: 1.5 GW · up to 100 turbines
+map:
+  lon: 1.24
+  lat: 53.25
+  short_name: Outer Dowsing
+  subtitle: Lincolnshire · 1.5 GW
+  accent: '#0369a1'
+  label_side: right
+  illustration: offshore-wind
+description: >
+  <p>Outer Dowsing would bring <strong>1.5 GW</strong> of wind power ashore in Lincolnshire. Its export
+  cables would reach the coast near Anderby Marsh and run underground to a new substation at Surfleet Marsh.</p>
+
+  <p>The UK granted development consent in February 2026. Wood Thilsted won the detailed design work for
+  the turbine foundations in October. The developer has a November 2030 grid connection agreement. Meeting
+  it will require offshore installation and onshore electrical works to finish in step.</p>
+contractors:
+- name: Wood Thilsted
+  role: Detailed design for up to 100 monopile foundations
+  url: https://woodthilsted.com/news/wood-thilsted-awarded-detailed-design-for-outer-dowsing/
+people:
+- name: David Few
+  role: Project Director, Outer Dowsing
+  url: https://www.outerdowsing.com/news/uk-government-grants-consent-to-outer-dowsing-offshore-wind-farm-in-the-southern-north-sea/
+- name: Matthew Simms
+  role: Project Director, Wood Thilsted
+  url: https://woodthilsted.com/news/wood-thilsted-awarded-detailed-design-for-outer-dowsing/
+news:
+- title: Wood Thilsted wins detailed design work for the turbine foundations
+  url: https://woodthilsted.com/news/wood-thilsted-awarded-detailed-design-for-outer-dowsing/
+  source: Wood Thilsted
+  date: '2026-10-19'
+- title: Marine Management Organisation sets out the consenting process and 2030 first-power target
+  url: https://www.gov.uk/government/news/development-consent-granted-for-outer-dowsing-offshore-wind-farm
+  source: Marine Management Organisation
+  date: '2026-04-15'
+- title: UK approves Outer Dowsing and its buried connection across Lincolnshire
+  url: https://www.outerdowsing.com/news/uk-government-grants-consent-to-outer-dowsing-offshore-wind-farm-in-the-southern-north-sea/
+  source: Outer Dowsing
+  date: '2026-02-10'
+tags:
+- energy
+- offshore-wind
+- lincolnshire
+- north-sea
+- uk

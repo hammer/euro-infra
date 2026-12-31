@@ -176,6 +176,8 @@ export const ProjectTypeEnum = z.enum([
   'rolling-stock',
   'power',
   'nuclear',
+  'gas-ccs',
+  'onshore-wind',
   'offshore-wind',
   'solar',
   'battery-storage',

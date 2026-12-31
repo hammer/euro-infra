@@ -24,8 +24,8 @@ milestones:
   label: Phased commissioning of Welsh and Humber 400 kV upgrades
   status: upcoming
 description: <p>Regional 400 kV reinforcements across <strong>North &amp; Mid-Wales</strong> and the <strong>Humber
-  estuary</strong> strengthen western and eastern grid resilience, enabling new Irish Sea wind (Awel y
-  Môr), MaresConnect, and East Midlands solar/storage connections.</p>
+  estuary</strong> support Irish Sea wind generation at <a href="/projects/awel-y-mor/awel-y-mor-offshore-wind">Awel
+  y Môr</a>, MaresConnect and East Midlands solar and storage connections.</p>
 tags:
 - 400kv
 - asti
@@ -33,5 +33,6 @@ tags:
 - humber
 - uk
 related:
+- awel-y-mor-offshore-wind
 - yorkshire-green-400kv
 - denny-wishaw-tealing-kincardine-upgrades

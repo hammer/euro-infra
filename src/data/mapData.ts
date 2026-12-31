@@ -46,6 +46,8 @@ export type IllustrationKey =
   | 'rail-baltica'
   | 'western-balkans-eastern-mediterranean'
   | 'nuclear'
+  | 'gas-ccs'
+  | 'onshore-wind'
   | 'offshore-wind'
   | 'solar'
   | 'battery-storage'

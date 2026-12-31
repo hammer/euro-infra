@@ -1,0 +1,71 @@
+name: Nordseecluster A and B
+slug: nordseecluster
+url: https://www.rwe.com/en/the-group/countries-and-locations/nordseecluster-offshore-wind-farm/
+country: germany
+region: western-europe
+sector: energy
+status: partial-operation
+sponsor: RWE (51%) and Norges Bank Investment Management (49%)
+operator: RWE
+target_opening: A in early 2027 and B in early 2029
+capacity_mw: 1560
+capacity_label: 1.56 GW · 660 MW + 900 MW
+construction_start: '2025'
+map:
+  lon: 6.91
+  lat: 54.15
+  short_name: Nordseecluster
+  subtitle: German North Sea · 1.56 GW
+  accent: '#0369a1'
+  label_side: right
+  illustration: offshore-wind
+description: >
+  <p>RWE is building two groups of turbines roughly 50 km north of Juist in the German North Sea. Phase
+  A began exporting power in July 2026 as technicians brought individual machines online. A further 900
+  MW will follow in a second construction campaign.</p>
+
+  <p>The two phases total <strong>1,560 MW</strong>, which RWE describes as a 1.6 GW project. Installation
+  vessels working from Eemshaven in the Netherlands carry components out to the German sites. The port received
+  the first foundation sections for phase B in November 2026.</p>
+
+  <p>RWE expects around 6.5 TWh of annual output once both phases operate. The next tests are full commissioning
+  of phase A and the start of foundation installation for B.</p>
+contractors:
+- name: Vestas
+  role: 15 MW turbine supplier for both phases
+  url: https://www.rwe.com/en/investor-relations/financial-calendar-and-publications/news-and-ad-hoc-announcements/news/news-2026-08-31_a/
+- name: DEME
+  role: Installation of phase A turbines with the vessel Norse Wind
+  url: https://www.rwe.com/en/investor-relations/financial-calendar-and-publications/news-and-ad-hoc-announcements/news/news-2026-06-11_a/
+people:
+- name: Tobias Keitel
+  role: Chief Executive, RWE Offshore Wind
+  url: https://www.rwe.com/en/press/rwe-offshore-wind-gmbh/2026-11-23-nordseecluster-b/
+news:
+- title: First monopiles for phase B arrive at the port of Eemshaven
+  url: https://www.rwe.com/en/press/rwe-offshore-wind-gmbh/2026-11-23-nordseecluster-b/
+  source: RWE
+  date: '2026-11-23'
+- title: RWE installs the 22nd of 44 turbines at Nordseecluster A
+  url: https://www.rwe.com/en/investor-relations/financial-calendar-and-publications/news-and-ad-hoc-announcements/news/news-2026-08-31_a/
+  source: RWE
+  date: '2026-08-31'
+- title: First turbine at Nordseecluster A supplies the German grid
+  url: https://www.rwe.com/en/press/rwe-offshore-wind-gmbh/2026-07-22-first-electricity-fed-into-grid-from-nordseecluster-a-offshore-wind-farm-off-german-coast/
+  source: RWE
+  date: '2026-07-22'
+- title: DEME installs the first 15 MW turbine off Juist
+  url: https://www.rwe.com/en/investor-relations/financial-calendar-and-publications/news-and-ad-hoc-announcements/news/news-2026-06-11_a/
+  source: RWE
+  date: '2026-06-11'
+- title: RWE commits to both Nordseecluster phases
+  url: https://www.rwe.com/en/investor-relations/financial-calendar-and-publications/news-and-ad-hoc-announcements/news/news-2024-05-27/
+  source: RWE
+  date: '2024-05-27'
+tags:
+- energy
+- offshore-wind
+- rwe
+- nordseecluster
+- north-sea
+- germany

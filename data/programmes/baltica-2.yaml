@@ -1,0 +1,88 @@
+name: Baltica 2 Offshore Wind Farm
+slug: baltica-2
+url: https://baltica.energy/en/news/2026/12/baltica-2-takes-shape-at-sea-all-four-offshore-substations-installed
+country: poland
+region: central-europe
+sector: energy
+status: under-construction
+sponsor: PGE and Ørsted, equal partners
+operator: Baltica 2 project company
+target_opening: First power in Q2 2027, full commissioning targeted in 2027
+capacity_mw: 1498
+capacity_label: 1.5 GW · 107 × 14 MW
+construction_start: '2025'
+funding:
+- source: Bank Gospodarstwa Krajowego
+  amount: About PLN 6B
+  url: https://baltica.energy/en/news/2025/02/final-investment-decision
+  note: Loans towards PGE’s share. The financing includes PLN 5.5 billion from Poland’s National Recovery
+    Plan.
+map:
+  lon: 16.97
+  lat: 54.94
+  short_name: Baltica 2
+  subtitle: PGE and Ørsted · 1.5 GW
+  accent: '#0369a1'
+  label_side: left
+  illustration: offshore-wind
+description: >
+  <p>PGE and Ørsted are building Baltica 2 around 40 km off Ustka. Its 107 turbines will send power to four
+  offshore substations. Their combined 1,498 MW rating is usually rounded to 1.5 GW.</p>
+
+  <p>The offshore team completed all 111 turbine and substation foundations in August 2026. By December
+  it had installed the four substation topsides. The next campaign involves export cables, links between
+  turbines and the first electrical tests. Gdańsk will handle the turbine components.</p>
+
+  <p>The project has a 25-year Contract for Difference. PGE raised financing through a group of 24 institutions
+  while Ørsted is funding its share from its own balance sheet.</p>
+contractors:
+- name: Van Oord
+  role: Monopile installation and secondary steelwork
+  url: https://baltica.energy/en/news/2026/12/secondary-structures-installation-on-baltica-2-foundations-completed
+- name: Semco Maritime and PTSC M&C
+  role: Fabrication of the four offshore substations
+  url: https://baltica.energy/en/news/2026/12/baltica-2-takes-shape-at-sea-all-four-offshore-substations-installed
+- name: Seaway7
+  role: Transport and installation of substation topsides
+  url: https://baltica.energy/en/news/2026/12/baltica-2-takes-shape-at-sea-all-four-offshore-substations-installed
+- name: Siemens Gamesa
+  role: 107 turbines rated at 14 MW each
+  url: https://orsted.com/en/media/news/2025/01/orsted-and-pge-take-final-investment-decision-on-b-1424240111
+- name: Cadeler and Fred. Olsen Windcarrier
+  role: Turbine installation
+  url: https://orsted.com/en/media/news/2025/01/orsted-and-pge-take-final-investment-decision-on-b-1424240111
+people:
+- name: Ulrik Lange
+  role: Managing Director of Baltica 2 at Ørsted
+  url: https://baltica.energy/en/news/2026/12/baltica-2-takes-shape-at-sea-all-four-offshore-substations-installed
+- name: Bartosz Fedurek
+  role: President of the Management Board, PGE Baltica
+  url: https://baltica.energy/en/news/2026/12/baltica-2-takes-shape-at-sea-all-four-offshore-substations-installed
+news:
+- title: All four offshore substation topsides are in place at Baltica 2
+  url: https://baltica.energy/en/news/2026/12/baltica-2-takes-shape-at-sea-all-four-offshore-substations-installed
+  source: Baltica 2
+  date: '2026-12-21'
+- title: Van Oord finishes secondary structures on Baltica 2 foundations
+  url: https://baltica.energy/en/news/2026/12/secondary-structures-installation-on-baltica-2-foundations-completed
+  source: Baltica 2
+  date: '2026-12-01'
+- title: PGE and Ørsted complete all 111 offshore monopiles
+  url: https://baltica.energy/en/news/2026/08/pge-i-orsted-zakonczyly-kampanie-instalacji-monopali
+  source: Baltica 2
+  date: '2026-08-21'
+- title: Partners set out financing arrangements for their respective shares
+  url: https://baltica.energy/en/news/2025/02/final-investment-decision
+  source: Baltica 2
+  date: '2025-02-06'
+- title: Ørsted and PGE take the final investment decision
+  url: https://orsted.com/en/media/news/2025/01/orsted-and-pge-take-final-investment-decision-on-b-1424240111
+  source: Ørsted
+  date: '2025-01-29'
+tags:
+- energy
+- offshore-wind
+- polish-baltic
+- orsted
+- pge
+- poland

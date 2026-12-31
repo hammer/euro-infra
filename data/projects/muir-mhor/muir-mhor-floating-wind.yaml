@@ -1,0 +1,58 @@
+name: Muir Mhòr floating array and onshore substation
+slug: muir-mhor-floating-wind
+programme: muir-mhor
+country: uk
+type: offshore-wind
+status: planned
+location: North Sea, 63 km off Peterhead, Scotland
+contractor: Fred. Olsen Seawind
+date: '2026-11-19'
+target_window: Early 2030s first power target
+flagship: true
+rank: 1
+sources:
+- label: Muir Mhòr · ownership, early development contracts and timetable
+  url: https://muirmhor.co.uk/muir-mhor-floating-offshore-wind-farm-gets-green-light-from-ministers/
+- label: Scottish Government · Scottish ministers approve up to 67 floating wind turbines off Aberdeenshire
+  url: https://www.gov.scot/news/major-milestone-for-offshore-wind-ambition/
+- label: Muir Mhòr · Fred. Olsen Seawind agrees to acquire Vattenfall’s half of Muir Mhòr
+  url: https://muirmhor.co.uk/fred-olsen-seawind-assumes-100-ownership-of-muir-mhor-floating-offshore-wind-farm-project/
+- label: Muir Mhòr · Aberdeenshire Council grants planning permission in principle for the land connection
+  url: https://muirmhor.co.uk/cutting-edge-scottish-floating-offshore-wind-farm-project-passes-planning-milestone/
+specs:
+  capacity_mw: 1000
+  key_metrics:
+  - label: Turbines
+    value: Up to 67 on floating platforms
+  - label: Onshore works
+    value: Buried cables and a substation in Aberdeenshire
+milestones:
+- date: '2025-06-19'
+  label: Council grants onshore permission in principle
+  status: completed
+- date: '2026-04-22'
+  label: Agreement for Fred. Olsen Seawind to take sole ownership
+  status: completed
+- date: '2026-11-19'
+  label: Scottish Government announces offshore consent with conditions
+  status: completed
+- date: Early 2030s
+  label: Developer target for initial electricity generation
+  status: upcoming
+description: >
+  <p>Floating foundations bring extra work for the ports that will assemble and launch the units. Mooring
+  lines must hold the platforms in position while flexible cables carry power from the moving structures.</p>
+
+  <p>The November consent limits the scale of the array. The next steps include meeting the environmental
+  conditions and securing the investment needed to manufacture the turbines and floating foundations.</p>
+tags:
+- offshore-wind
+- scotwind
+- scotland
+- floating-wind
+- muir-mhor
+- uk
+related:
+- ossian-floating-wind
+- caledonia-offshore-wind
+- beauly-peterhead-400kv-corridor

@@ -1,0 +1,62 @@
+name: Sizewell B reactor life extension and outage works
+slug: sizewell-b-refurbishment
+programme: sizewell-b
+country: uk
+type: nuclear
+status: planned
+location: Sizewell, Suffolk, England
+contractor: EDF Energy
+date: '2026-12-03'
+target_window: Proposed extension from 2035 to 2055
+flagship: true
+rank: 1
+sources:
+- label: EDF · station director, reactor type and net supply to the grid
+  url: https://www.edfenergy.com/energy/power-stations/sizewell-b
+- label: EDF · EDF confirms the £800 million refurbishment plan in its UK fleet update
+  url: https://www.edfenergy.com/media-centre/address-edf-uk-chair-sir-alex-chisholm-nuclear-2026-conference
+- label: EDF · EDF outlines the maintenance programme behind the proposed extension to 2055
+  url: https://www.edfenergy.com/media-centre/milestone-moment-sizewell-b-life-extension-agreement
+- label: UK Government · Government announces terms for 20 years of generation beyond 2035
+  url: https://www.gov.uk/government/news/sizewell-b-power-plant-given-lifetime-extension-to-2055
+- label: EDF · Sizewell B marks 30 years since its first grid export
+  url: https://www.edfenergy.com/media-centre/sizewell-b-turns-thirty
+specs:
+  capacity_mw: 1198
+  cost: About £800 million for refurbishment, EDF estimate of July 2026
+  key_metrics:
+  - label: Technology
+    value: One pressurised water reactor
+  - label: Capacity change
+    value: 1,198 MW retained, no additional units
+  - label: Proposed support period
+    value: 2035–2055
+milestones:
+- date: '1995-02-14'
+  label: Reactor synchronises with the grid for the first time
+  status: completed
+- date: '2026-07-09'
+  label: EDF confirms signed heads of terms for a 20-year extension
+  status: completed
+- date: '2035'
+  label: Proposed start of the new revenue contract
+  status: upcoming
+- date: '2055'
+  label: Proposed end of the extended operating period
+  status: upcoming
+description: >
+  <p>EDF plans to carry out major work during scheduled shutdowns. Fitting the refurbishment into those
+  windows would limit the extra time the reactor spends offline.</p>
+
+  <p>The station already supplies the grid. Capacity estimates for the 2030s should retain its output once
+  and record any new generating capacity separately at Sizewell C.</p>
+tags:
+- nuclear
+- suffolk
+- refurbishment
+- lifetime-extension
+- edf
+- uk
+related:
+- sizewell-c-reactor-islands
+- hinkley-point-c-unit-1

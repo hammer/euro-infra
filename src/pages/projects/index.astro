@@ -99,7 +99,7 @@ const statuses = [...new Set(projects.map((p) => p.status))].sort();
             data-type={w.type}
             data-status={w.status}
             data-window={(w.target_window ?? 'zzzz').toLowerCase()}
-            data-search={`${w.name} ${prog?.name ?? ''} ${countryText} ${w.countries.join(' ')} ${w.location} ${w.contractor ?? ''} ${w.target_window ?? ''} ${(w.specs?.tbms ?? []).join(' ')} ${(w.tags ?? []).join(' ')}`.toLowerCase()}
+            data-search={`${w.name} ${prog?.name ?? ''} ${countryText} ${w.countries.join(' ')} ${TYPE_LABELS[w.type]} ${w.location} ${w.contractor ?? ''} ${w.target_window ?? ''} ${(w.specs?.tbms ?? []).join(' ')} ${(w.tags ?? []).join(' ')}`.toLowerCase()}
           >
             <td>
               <a href={`/projects/${w.primaryProgramme}/${w.slug}`} class="work-link">{w.name}</a>

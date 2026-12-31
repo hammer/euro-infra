@@ -1,0 +1,70 @@
+name: Awel y Môr wind farm and export cable
+slug: awel-y-mor-offshore-wind
+programme: awel-y-mor
+country: uk
+type: offshore-wind
+status: planned
+location: Irish Sea, about 10.5 km off north Wales
+contractor: RWE with Stadtwerke München and Siemens Financial Services
+date: '2026-01-14'
+target_window: 2031 earliest first generation
+flagship: true
+rank: 1
+sources:
+- label: DESNZ · allocation round 7, contracted MW and delivery year
+  url: https://www.gov.uk/government/publications/contracts-for-difference-cfd-allocation-round-7-results/contracts-for-difference-allocation-round-7-results-accessible-webpage
+- label: Awel y Môr · current approvals and investment decision
+  url: https://awelymor.cymru/awel-y-mor-current-status/
+- label: Awel y Môr · indicative construction dates
+  url: https://awelymor.cymru/about-rwe-renewables/awel-y-mor-indicative-timeline/
+- label: RWE · Awel y Môr wins a 20-year revenue contract in the seventh allocation round
+  url: https://uk.rwe.com/press-and-news/2026-01-14-rwe-secures-contracts-for-difference-for-6-9-gigawatts-of-offshore-wind-capacity/
+- label: Awel y Môr · Developer confirms marine licences for the array and export cable
+  url: https://awelymor.cymru/awel-y-mor-offshore-wind-farm-secures-approval-from-natural-resources-wales/
+- label: Planning Inspectorate · UK government grants development consent for Awel y Môr
+  url: https://www.gov.uk/government/news/awel-y-mor-offshore-wind-farm-development-consent-decision-announced
+specs:
+  capacity_mw: 775
+  key_metrics:
+  - label: Revenue contract
+    value: 20 years, £91.20/MWh in 2024 prices
+  - label: Delivery year
+    value: 2030/31 under the UK auction contract
+milestones:
+- date: '2023-09-20'
+  label: Development consent granted
+  status: completed
+- date: 2023-11
+  label: Marine licences secured
+  status: completed
+- date: '2026-01-14'
+  label: Contract for Difference awarded
+  status: completed
+- date: 2026–2027
+  label: Site investigations and preparations for the investment decision
+  status: in-progress
+- date: '2027'
+  label: Earliest start for onshore works
+  status: upcoming
+- date: '2029'
+  label: Earliest offshore construction
+  status: upcoming
+- date: '2031'
+  label: Earliest first generation under the developer timetable
+  status: upcoming
+description: >
+  <p>The marine licences cover the turbine array and the cable through the Irish Sea. Construction on land
+  must also be ready to take the output inland. The wider <a href="/projects/uk-yorkshire-central-wales-grid/north-mid-wales-humber-asti">north
+  Wales grid upgrades</a> have their own delivery programme.</p>
+
+  <p>The auction sets a delivery year for the electricity contract. The developer’s schedule places the
+  earliest first export in 2031.</p>
+tags:
+- offshore-wind
+- awel-y-mor
+- wales
+- rwe
+- irish-sea
+- uk
+related:
+- north-mid-wales-humber-asti
