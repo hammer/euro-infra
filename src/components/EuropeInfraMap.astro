@@ -14,6 +14,7 @@ import {
   COUNTRY_LABELS,
   SECTOR_LABELS,
   STATUS_LABELS,
+  TYPE_LABELS,
   formatCountryCodes,
   getSectorDomain,
 } from '../utils';
@@ -329,7 +330,7 @@ const mapItems = resolvedSpecs.map((spec) => {
   if (!prog) return null;
   const progWorks = projects.filter((w) => w.programmeSlugs.includes(spec.slug));
   const topWorks = progWorks.filter((w) => w.flagship).slice(0, 3);
-  const displayWorks = topWorks.length > 0 ? topWorks : progWorks.slice(0, 3);
+  const displayWorks = progWorks.length > 3 && topWorks.length > 0 ? topWorks : progWorks.slice(0, 3);
   const topJourney = prog.journey_times?.[0];
   const countryCodes = formatCountryCodes(prog.countries);
   const domain = getSectorDomain(prog.sector);
@@ -341,6 +342,10 @@ const mapItems = resolvedSpecs.map((spec) => {
     prog,
     domain,
     workCount: progWorks.length,
+    directorySearch: [
+      spec.shortName, prog.name, spec.subtitle, ...(prog.tags ?? []),
+      ...new Set(progWorks.map((work) => TYPE_LABELS[work.type] ?? work.type)),
+    ].join(' ').toLowerCase(),
     countryCodes,
     sectorLabel: SECTOR_LABELS[prog.sector] ?? prog.sector,
     statusLabel: STATUS_LABELS[prog.status] ?? prog.status,
@@ -887,8 +892,8 @@ const inspectorPayload = Object.fromEntries(
       <div class="inspector-directory" id="inspector-strip">
         <div class="directory-head">
           <span class="strip-hint" id="strip-hint">
-            <span class="desktop-only-hint"><strong>Corridors</strong> (hover or click)</span>
-            <span class="mobile-only-hint"><strong>Tap</strong> a map emblem or corridor:</span>
+            <span class="desktop-only-hint"><strong>Programmes</strong> (hover or click)</span>
+            <span class="mobile-only-hint"><strong>Tap</strong> a map icon</span>
           </span>
           {mapItems.length > 10 && (
             <input
@@ -896,12 +901,12 @@ const inspectorPayload = Object.fromEntries(
               id="atlas-dir-search"
               class="directory-search"
               placeholder="Filter…"
-              aria-label="Filter corridors on map"
+              aria-label="Filter programmes by name, tag or type"
             />
           )}
         </div>
         <div class="inspector-pills" role="list" aria-label="Tracked programmes">
-          {mapItems.map(({ spec, prog, domain, workCount, capacityLabel }) => {
+          {mapItems.map(({ spec, prog, domain, workCount, capacityLabel, directorySearch }) => {
             const shortMeta =
               capacityLabel ??
               (prog.budget?.amount
@@ -916,7 +921,7 @@ const inspectorPayload = Object.fromEntries(
                 data-domain={domain}
                 data-countries={prog.countries.join(',')}
                 data-region={spec.regionGroup}
-                data-dir-search={`${spec.shortName} ${prog.name} ${spec.subtitle}`.toLowerCase()}
+                data-dir-search={directorySearch}
                 style={`--pill-accent: ${spec.accent};`}
               >
                 <span class="pill-dot" aria-hidden="true"></span>
@@ -1758,15 +1763,18 @@ const inspectorPayload = Object.fromEntries(
     padding-right: 0.15rem;
   }
 
+  @media (pointer: coarse) {
+    .directory-search {
+      font-size: 16px;
+    }
+  }
+
   @media (max-width: 1039px) {
     .inspector-pills {
       flex-direction: row;
       flex-wrap: wrap;
       gap: 0.36rem;
       overflow-y: visible;
-    }
-    .directory-search {
-      display: none;
     }
     .inspector-active {
       flex-direction: row;

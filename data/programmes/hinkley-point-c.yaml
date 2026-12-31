@@ -17,7 +17,7 @@ budget:
   currency: GBP
   price_base: 2015 prices, excluding interim interest
   date: 2026-02
-  note: EDF’s estimate covers both reactors. A further year’s delay could add about £1B on the same basis.
+  note: Construction of both units.
 map:
   lon: -3.14
   lat: 51.21
@@ -27,18 +27,23 @@ map:
   label_side: left
   illustration: nuclear
 description: >
-  <p><strong>Hinkley Point C</strong> is building two 1,630 MW reactors on the Bristol Channel in Somerset.
-  The UK approved the deal in 2016 with first electricity expected in 2025. EDF now plans for Unit 1 to generate
-  in 2030 and allows for a further year of risk. The second reactor follows its own commissioning programme.</p>
+  <p>EDF is building two 1,630 MW reactors at <strong>Hinkley Point C</strong> on the Bristol Channel in Somerset.
+  When the UK approved the deal in 2016, it expected first electricity in 2025. EDF now aims to start generating
+  from <a href="/projects/hinkley-point-c/hinkley-point-c-unit-1">Unit 1</a> in 2030. The second reactor will
+  go through a separate programme of tests before it supplies the grid.</p>
 
   <p>EDF puts the cost of the pair at <strong>£35 billion in 2015 prices</strong>, excluding interim interest.
   The latest estimate replaces a £31–34 billion range in the same prices. A further year of delay could add
   about £1 billion.</p>
 
-  <p>The first reactor building is filling with cables, pipework and equipment. The second crew used a different
-  lifting method to install its reactor vessel. Those lessons will also inform construction at <a href="/programmes/sizewell-c">Sizewell
-  C</a> in Suffolk. Offshore, a separate team has bored the tunnels that bring seawater to the station and
-  carry it back out.</p>
+  <p>Crews are installing cables and pipework inside the first reactor building. On
+  <a href="/projects/hinkley-point-c/hinkley-point-c-unit-2">Unit 2</a> they used a different crane arrangement
+  to install the reactor vessel. Lessons from both builds will inform work at
+  <a href="/programmes/sizewell-c">Sizewell C</a> in Suffolk.</p>
+
+  <p>Offshore, teams have finished boring the
+  <a href="/projects/hinkley-point-c/hinkley-point-c-marine-tunnels">cooling water and fish return tunnels</a>.
+  The station needs the seawater system working before either unit can generate.</p>
 contractors:
 - name: BYLOR
   role: Main civil engineering works

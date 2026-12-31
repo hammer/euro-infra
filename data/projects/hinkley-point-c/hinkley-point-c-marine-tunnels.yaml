@@ -3,11 +3,11 @@ slug: hinkley-point-c-marine-tunnels
 programme: hinkley-point-c
 country: uk
 type: tunnel
-status: under-construction
+status: structurally-complete
 location: Bristol Channel off Somerset
 contractor: Balfour Beatty for the cooling water tunnels
 date: '2026-10-01'
-target_window: Cooling system required before generation
+target_window: Tunnelling completed in October 2026, commissioning to follow
 flagship: false
 rank: 3
 sources:
@@ -17,25 +17,42 @@ sources:
   url: https://www.balfourbeatty.com/what-we-do/projects/hinkley-point-c-tunnelling-and-marine-works/
 - label: EDF · first offshore tunnel breakthrough
   url: https://www.edfenergy.com/energy/nuclear-new-build-projects/hinkley-point-c/news-views/nothing-boring-about-hinkley-point-c-latest-milestone-moment
+- label: EDF · installation of the six connecting shaft liners
+  url: https://www.edfenergy.com/energy/nuclear-new-build-projects/hinkley-point-c/news-views/tunnels-ready-for-connection-to-bristol-channel
+- label: EDF · names of the four tunnelling machines
+  url: https://www.edfenergy.com/energy/nuclear-new-build-projects/hinkley-point-c/local-community/plugged-in/article/machines-named-ahead-of-tunnelling
+- label: Balfour Beatty · start of offshore tunnelling
+  url: https://www.balfourbeatty.com/media-centre/latest/and-they-re-off-hinkley-point-c-reaches-another-key-milestone/
 specs:
   length_km: 9.42
   structures_count: 4
+  tbms: [Mary, Emmeline, Beatrice, Sarah Guppy]
   key_metrics:
   - label: Cooling water
     value: Two 3.5 km intakes and a 1.8 km outfall
   - label: Fish return
     value: Separate 620 m bore
 milestones:
+- date: '2019-09-19'
+  label: Balfour Beatty announces the start of tunnelling
+  status: completed
 - date: '2020-12-09'
   label: The first intake tunnel reaches the end of its 3.5 km drive
+  status: completed
+- date: '2022'
+  label: Intake and outfall structures lowered onto the seabed
+  status: completed
+- date: '2024-02-15'
+  label: EDF confirms installation of all six shaft liners
   status: completed
 - date: '2026-10-01'
   label: EDF confirms completion of the separate fish return drive
   status: completed
 description: >
-  <p>The three main bores supply both generating units. A fourth bore will carry fish back to sea. The combined
-  length sums the four drives. Completing excavation leaves the marine equipment and its connections to be
-  commissioned.</p>
+  <p>Two tunnels bring cooling water from the Bristol Channel to the station. A third carries it back to sea.
+  The fourth and shortest tunnel gives fish a separate route back to the channel. The four drives total
+  about 9.4 km. EDF confirmed the last breakthrough in October 2026. The cooling system still needs to be
+  tested before the reactors can use it.</p>
 tags:
 - nuclear
 - epr
