@@ -744,8 +744,16 @@ export interface PlacedPill {
 export function spaceAtlasPins(pins: ProgrammeMapSpec[], scale: number) {
   const spacing = 51 * scale; // Two 24-unit hit areas, plus a little breathing room.
   const inset = spacing / 2;
-  // Moving one pair can disturb its neighbours. Bound the build-time work for dense groups.
-  for (let pass = 0; pass < 40; pass++) {
+  // Pull displaced emblems back towards their starting positions while dense clusters form.
+  // Then let separation alone finish the layout so the hit areas remain disjoint.
+  const starts = pins.map(({ pinX, pinY }) => ({ pinX, pinY }));
+  for (let pass = 0; pass < 60; pass++) {
+    if (pass < 20) {
+      for (const [i, pin] of pins.entries()) {
+        pin.pinX += (starts[i]!.pinX - pin.pinX) * 0.15;
+        pin.pinY += (starts[i]!.pinY - pin.pinY) * 0.15;
+      }
+    }
     let moved = false;
     for (let i = 0; i < pins.length; i++) {
       const a = pins[i]!;
@@ -893,8 +901,7 @@ export function layoutAtlas(specs: ProgrammeMapSpec[], domain: AtlasDomain, coun
   const zoom = frame.width / MAP_VIEWBOX.width;
   let scale = 1;
   if (country !== 'all') scale = Math.max(0.42, Math.min(0.88, zoom * 1.02));
-  else if (domain === 'all') scale = 0.76;
-  else if (fitEnergy) scale = Math.min(0.9, Math.max(0.45, zoom * 1.05));
+  else if (domain === 'all' || fitEnergy) scale = Math.min(0.76, Math.max(0.45, zoom * 1.05));
   scale = Math.round(scale * 1000) / 1000;
   spaceAtlasPins(pins, scale);
   // Spacing can push an outer marker beyond the original country outline.

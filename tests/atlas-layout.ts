@@ -36,6 +36,10 @@ for (const domain of ['transport', 'energy', 'data-centers', 'all'] as const) {
       inside(...pin.anchor, slug);
       for (const site of spec.sites ?? []) inside(...projectLonLat(site.lon, site.lat), site.label);
       const radius = 24 * scale;
+      if (domain === 'energy' && country === 'all') {
+        const offset = Math.hypot(pin.pinX - pin.anchor[0], pin.pinY - pin.anchor[1]);
+        assert(offset <= 4 * radius, `${place} moves ${slug} more than two marker diameters from its site`);
+      }
       inside(pin.pinX - radius, pin.pinY - radius, slug);
       inside(pin.pinX + radius, pin.pinY + radius, slug);
       for (const seg of spec.corridors) {

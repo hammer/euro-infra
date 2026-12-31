@@ -13,11 +13,13 @@ assert.ok(searchItems.length >= 18, `Expected >=18 search entries, got ${searchI
 
 // Check the routes from the type selector, programme pages and atlas to generating sites.
 const works = readFileSync('dist/projects/index.html', 'utf-8');
+const typeOptions = new Map(Array.from(works.matchAll(/<option\b[^>]*\bvalue="([^"]+)"[^>]*>([^<]+)<\/option>/g),
+  (match) => [match[1], match[2]]));
 const home = readFileSync('dist/index.html', 'utf-8');
 const directory = home.match(/<a\b[^>]*\bdata-dir-search="[^"]*"[^>]*>/g) ?? [];
 for (const type of GENERATION_TYPES) {
   const label = TYPE_LABELS[type]!;
-  assert(works.includes(`<option value="${type}">${label}</option>`), `Missing ${label} filter`);
+  assert.equal(typeOptions.get(type), label, `Missing ${label} filter`);
   const sites = new Set(searchItems.filter((item) => item.kind === label).map((item) => item.href.split('/')[2]));
   assert(sites.size, `No search results for ${label}`);
   if (type === 'nuclear') assert(sites.has('hinkley-point-c'));
