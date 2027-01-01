@@ -1,6 +1,9 @@
+import { layoutAtlasPills, separatePins, type AtlasFrame, type AtlasLayout } from './atlasLayout';
 import { MAP_VIEWBOX, projectLonLat } from './europeBaseMap';
 import type { LoadedProgramme } from './loader';
 import { getSectorDomain, type InfraDomain } from '../utils';
+
+export type { AtlasLayout, PlacedPill } from './atlasLayout';
 
 export interface CorridorSegment {
   points: Array<[number, number]>; // [lon, lat] pairs
@@ -680,13 +683,6 @@ const COUNTRY_GEO_BOUNDS: Record<string, [number, number, number, number]> = {
   luxembourg: [2.5, 9.5, 48.0, 51.5],
 };
 
-interface AtlasFrame {
-  x: number;
-  y: number;
-  width: number;
-  height: number;
-}
-
 const fullFrame: AtlasFrame = { x: 0, y: 0, ...MAP_VIEWBOX };
 
 /** Fit the country and the visible programmes, including both ends of international routes. */
@@ -732,151 +728,16 @@ function atlasFrame(code: string, pins: ProgrammeMapSpec[], fitEnergy: boolean):
   return { x, y, width, height };
 }
 
-export interface PlacedPill {
-  x: number;
-  y: number;
-  w: number;
-  h: number;
-  compactOnly: boolean;
-}
-
-/** Separate crowded emblems before placing labels. Leader lines retain the geographic anchors. */
+/** Round only the fitted positions that will be embedded in the page. */
 export function spaceAtlasPins(pins: ProgrammeMapSpec[], scale: number) {
-  const spacing = 51 * scale; // Two 24-unit hit areas, plus a little breathing room.
-  const inset = spacing / 2;
-  // Pull displaced emblems back towards their starting positions while dense clusters form.
-  // Then let separation alone finish the layout so the hit areas remain disjoint.
-  const starts = pins.map(({ pinX, pinY }) => ({ pinX, pinY }));
-  for (let pass = 0; pass < 60; pass++) {
-    if (pass < 20) {
-      for (const [i, pin] of pins.entries()) {
-        pin.pinX += (starts[i]!.pinX - pin.pinX) * 0.15;
-        pin.pinY += (starts[i]!.pinY - pin.pinY) * 0.15;
-      }
-    }
-    let moved = false;
-    for (let i = 0; i < pins.length; i++) {
-      const a = pins[i]!;
-      for (let j = i + 1; j < pins.length; j++) {
-        const b = pins[j]!;
-        const dx = b.pinX - a.pinX;
-        const dy = b.pinY - a.pinY;
-        const distance = Math.hypot(dx, dy);
-        if (distance >= spacing - 0.1) continue;
-        const shift = (spacing - distance) / 2;
-        const x = distance ? shift * dx / distance : shift;
-        const y = distance ? shift * dy / distance : 0;
-        a.pinX = Math.max(inset, Math.min(MAP_VIEWBOX.width - inset, a.pinX - x));
-        a.pinY = Math.max(inset, Math.min(MAP_VIEWBOX.height - inset, a.pinY - y));
-        b.pinX = Math.max(inset, Math.min(MAP_VIEWBOX.width - inset, b.pinX + x));
-        b.pinY = Math.max(inset, Math.min(MAP_VIEWBOX.height - inset, b.pinY + y));
-        moved = true;
-      }
-    }
-    if (!moved) break;
-  }
+  separatePins(pins, scale, fullFrame);
   for (const pin of pins) {
     pin.pinX = Math.round(pin.pinX * 10) / 10;
     pin.pinY = Math.round(pin.pinY * 10) / 10;
   }
 }
 
-/**
- * Deterministic build-time collision pass for desktop SVG label pills.
- * Keeps preferred `labelSide` when free; tries alternate sides if colliding or out-of-bounds;
- * marks `compactOnly: true` (shown on hover/focus) when dense regions saturate at 40–100+ programmes.
- */
-function layoutAtlasPills(specs: ProgrammeMapSpec[], pinScale: number, frame: AtlasFrame): Map<string, PlacedPill> {
-  const placedBoxes: Array<{ x1: number; y1: number; x2: number; y2: number }> = [];
-  const result = new Map<string, PlacedPill>();
-  const pad = 3 * pinScale;
-
-  // Reserve circular emblem footprints scaled to the active map zoom
-  const emblemR = 23 * pinScale;
-  const emblems = specs.map((s) => ({
-    slug: s.slug,
-    x1: s.pinX - emblemR,
-    y1: s.pinY - emblemR,
-    x2: s.pinX + emblemR,
-    y2: s.pinY + emblemR,
-  }));
-
-  function overlaps(a: { x1: number; y1: number; x2: number; y2: number }, b: { x1: number; y1: number; x2: number; y2: number }) {
-    return !(a.x2 + pad <= b.x1 || a.x1 - pad >= b.x2 || a.y2 + pad <= b.y1 || a.y1 - pad >= b.y2);
-  }
-
-  function candidateRect(spec: ProgrammeMapSpec, side: 'left' | 'right' | 'top' | 'bottom', pillW: number, pillH: number) {
-    let x = 0;
-    let y = -11;
-    if (side === 'right') {
-      x = 26;
-      y = -11;
-    } else if (side === 'left') {
-      x = -(26 + pillW);
-      y = -11;
-    } else if (side === 'top') {
-      x = -pillW / 2;
-      y = -48;
-    } else {
-      x = -pillW / 2;
-      y = 26;
-    }
-    return {
-      x,
-      y,
-      abs: {
-        x1: spec.pinX + x * pinScale,
-        y1: spec.pinY + y * pinScale,
-        x2: spec.pinX + (x + pillW) * pinScale,
-        y2: spec.pinY + (y + pillH) * pinScale,
-      },
-    };
-  }
-
-  for (const spec of specs) {
-    const pillW = Math.round(spec.shortName.length * 6.4 + 28);
-    const pillH = 22;
-    const sides: Array<'left' | 'right' | 'top' | 'bottom'> = [
-      spec.labelSide,
-      ...(['right', 'left', 'top', 'bottom'] as const).filter((s) => s !== spec.labelSide),
-    ];
-
-    let chosen: PlacedPill | null = null;
-    let fallback: PlacedPill | null = null;
-    for (const side of sides) {
-      const cand = candidateRect(spec, side, pillW, pillH);
-      const inBounds =
-        cand.abs.x1 >= frame.x + pad &&
-        cand.abs.x2 <= frame.x + frame.width - pad &&
-        cand.abs.y1 >= frame.y + pad &&
-        cand.abs.y2 <= frame.y + frame.height - pad;
-      if (!inBounds) continue;
-      fallback ??= { x: cand.x, y: cand.y, w: pillW, h: pillH, compactOnly: true };
-
-      const hitsPill = placedBoxes.some((b) => overlaps(cand.abs, b));
-      const hitsEmblem = emblems.some((e) => e.slug !== spec.slug && overlaps(cand.abs, e));
-      if (!hitsPill && !hitsEmblem) {
-        placedBoxes.push(cand.abs);
-        chosen = { x: cand.x, y: cand.y, w: pillW, h: pillH, compactOnly: false };
-        break;
-      }
-    }
-
-    result.set(spec.slug, chosen ?? fallback ?? {
-      x: -pillW / 2, y: 26, w: pillW, h: pillH, compactOnly: true,
-    });
-  }
-
-  return result;
-}
-
 type AtlasDomain = InfraDomain | 'all';
-
-export interface AtlasLayout {
-  viewBox: string;
-  scale: number;
-  pins: Record<string, PlacedPill & { pinX: number; pinY: number; anchor: [number, number] }>;
-}
 
 function pinForCountry(spec: ProgrammeMapSpec, country: string): ProgrammeMapSpec {
   if (country === 'all') return { ...spec };
@@ -906,12 +767,16 @@ export function layoutAtlas(specs: ProgrammeMapSpec[], domain: AtlasDomain, coun
   spaceAtlasPins(pins, scale);
   // Spacing can push an outer marker beyond the original country outline.
   if (country !== 'all') frame = atlasFrame(country, pins, false);
-  const pills = layoutAtlasPills(pins, scale, frame);
+  const labels = pins.map((p) => ({ ...p, w: Math.round(p.shortName.length * 6.4 + 28) }));
+  const pills = layoutAtlasPills(labels, scale, frame);
   return {
     viewBox: `${frame.x} ${frame.y} ${frame.width} ${frame.height}`,
     scale,
-    pins: Object.fromEntries(pins.map((pin) => [
-      pin.slug, { pinX: pin.pinX, pinY: pin.pinY, anchor: atlasAnchor(pin), ...pills.get(pin.slug)! },
-    ])),
+    pins: Object.fromEntries(pins.map((pin) => [pin.slug, {
+      pinX: pin.pinX, pinY: pin.pinY,
+      anchor: atlasAnchor(pin),
+      route: pin.corridors.length > 0,
+      ...pills.get(pin.slug)!,
+    }])),
   };
 }

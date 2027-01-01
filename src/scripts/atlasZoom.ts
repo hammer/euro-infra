@@ -1,3 +1,5 @@
+import { zoomAtlasPins, type AtlasLayout } from '../data/atlasLayout';
+
 type Point = { x: number; y: number };
 type View = Point & { zoom: number };
 const steps = [1, 1.5, 2, 3, 4, 5];
@@ -5,7 +7,7 @@ const maximum = steps[steps.length - 1];
 const fit = { x: 0, y: 0, zoom: 1 };
 const centre = { x: 0.5, y: 0.5 };
 
-// Scale around each existing centre. The viewBox magnifies everything by zoom,
+// Scale around each marker's centre. The viewBox magnifies everything by zoom,
 // so a factor of 1 / zoom here would keep a marker fixed in screen pixels.
 export function markerScales(zoom: number, mapPixels: number, layoutScale: number) {
   const pinPixels = mapPixels * layoutScale; // CSS pixels per fitted emblem unit
@@ -52,25 +54,30 @@ export function initAtlasZoom(svg: SVGSVGElement) {
   let mapWidth = svg.getBoundingClientRect().width;
   let moved = false;
 
-  function sizeMarkers(zoom: number) {
+  function layoutMarkers(zoom: number) {
     const layoutScale = Number(svg.style.getPropertyValue('--map-zoom-scale')) || 1;
     const scales = markerScales(zoom, mapWidth / bounds[2], layoutScale);
     for (const [name, scale] of Object.entries(scales)) {
       svg.style.setProperty(`--atlas-${name}-scale`, String(scale));
     }
+    // The filter script owns the fitted layouts. Ask it to apply this zoom
+    // to its current selection without copying the full map dataset.
+    svg.dispatchEvent(new CustomEvent('atlas-zoom', {
+      detail: (layout: AtlasLayout) => zoomAtlasPins(layout, zoom, scales),
+    }));
   }
 
   new ResizeObserver(([entry]) => {
     if (entry.contentRect.width === mapWidth) return;
     mapWidth = entry.contentRect.width;
-    if (view.zoom > 1) sizeMarkers(view.zoom);
+    if (view.zoom > 1) layoutMarkers(view.zoom);
   }).observe(svg);
 
   function render(next: View) {
     const [left, top, width, height] = bounds;
     const { x, y, zoom } = next;
     if (zoom !== view.zoom) {
-      sizeMarkers(zoom);
+      layoutMarkers(zoom);
       stage.classList.toggle('is-zoomed', zoom > 1);
       level.value = Math.round(100 * zoom) + '%';
       const focused = document.activeElement;

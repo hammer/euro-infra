@@ -1,6 +1,7 @@
 import assert from 'node:assert/strict';
 import { getProgrammes, getProjects } from '../src/data/loader';
 import { projectLonLat } from '../src/data/europeBaseMap';
+import { zoomAtlasPins, type AtlasLayout } from '../src/data/atlasLayout';
 import { layoutAtlas, resolveMapSpecs } from '../src/data/mapData';
 import { markerScales, moveView } from '../src/scripts/atlasZoom';
 
@@ -67,11 +68,10 @@ for (const domain of ['transport', 'energy', 'data-centers', 'all'] as const) {
       (domain === 'all' || s.domain === domain) && (country === 'all' || s.countries?.includes(country)));
     if (!visible.length) continue;
     views++;
-    const { pins, scale, viewBox } = layoutAtlas(specs, domain, country);
+    const layout = layoutAtlas(specs, domain, country);
+    const { pins, scale, viewBox } = layout;
     const [left, top, width, height] = viewBox.split(' ').map(Number) as [number, number, number, number];
     const place = `${domain} / ${country}`;
-    for (const mapWidth of [286, 356, 720, 989]) checkMarkerSizes(place, mapWidth / width, scale);
-    const labels: Array<{ x: number; y: number; w: number; h: number }> = [];
     function inside(x: number, y: number, slug: string) {
       assert(x >= left && x <= left + width && y >= top && y <= top + height, `${place} clips ${slug}`);
     }
@@ -87,34 +87,76 @@ for (const domain of ['transport', 'energy', 'data-centers', 'all'] as const) {
         const offset = Math.hypot(pin.pinX - pin.anchor[0], pin.pinY - pin.anchor[1]);
         assert(offset <= 4 * radius, `${place} moves ${slug} more than two marker diameters from its site`);
       }
-      inside(pin.pinX - radius, pin.pinY - radius, slug);
-      inside(pin.pinX + radius, pin.pinY + radius, slug);
       for (const seg of spec.corridors) {
         if (country !== 'all' && seg.countries && !seg.countries.includes(country)) continue;
         for (const point of seg.points) inside(...projectLonLat(...point), slug);
       }
+    }
 
-      const x = pin.pinX + pin.x * scale, y = pin.pinY + pin.y * scale;
-      const w = pin.w * scale, h = pin.h * scale;
-      inside(x, y, slug);
-      inside(x + w, y + h, slug);
-      for (const [other, p] of Object.entries(pins)) {
-        if (slug === other) continue;
-        const reason = `${place} overlaps ${slug} and ${other}`;
-        assert(Math.hypot(pin.pinX - p.pinX, pin.pinY - p.pinY) >= 2 * radius, reason);
-        if (!pin.compactOnly) {
-          const dx = Math.max(x - p.pinX, 0, p.pinX - x - w);
-          const dy = Math.max(y - p.pinY, 0, p.pinY - y - h);
-          assert(Math.hypot(dx, dy) >= radius, reason);
+    function checkPositions(positions: AtlasLayout['pins'], radius: number, labelScale: number) {
+      const labels: Array<{ x: number; y: number; w: number; h: number }> = [];
+      const entries = Object.entries(positions);
+      for (const [slug, pin] of entries) {
+        assert.deepEqual(pin.anchor, pins[slug]!.anchor, `${place} moved the site of ${slug}`);
+        inside(pin.pinX - radius, pin.pinY - radius, slug);
+        inside(pin.pinX + radius, pin.pinY + radius, slug);
+        const x = pin.pinX + pin.x * labelScale, y = pin.pinY + pin.y * labelScale;
+        const w = pin.w * labelScale, h = pin.h * labelScale;
+        inside(x, y, slug);
+        inside(x + w, y + h, slug);
+        for (const [other, p] of entries) {
+          if (slug === other) continue;
+          const reason = `${place} overlaps ${slug} and ${other}`;
+          assert(Math.hypot(pin.pinX - p.pinX, pin.pinY - p.pinY) >= 2 * radius, reason);
+          if (!pin.compactOnly) {
+            const dx = Math.max(x - p.pinX, 0, p.pinX - x - w);
+            const dy = Math.max(y - p.pinY, 0, p.pinY - y - h);
+            assert(Math.hypot(dx, dy) >= radius, reason);
+          }
+        }
+        if (pin.compactOnly) continue;
+        for (const p of labels) {
+          assert(x + w <= p.x || p.x + p.w <= x || y + h <= p.y || p.y + p.h <= y,
+            `${place} overlaps the label for ${slug}`);
+        }
+        labels.push({ x, y, w, h });
+      }
+    }
+
+    const original = structuredClone(pins);
+    checkPositions(pins, 24 * scale, scale);
+    for (const mapWidth of [286, 356, 720, 989]) {
+      const pixels = mapWidth / width;
+      checkMarkerSizes(place, pixels, scale);
+      // In the most crowded view, a small pinch used to swap neighbouring
+      // projects in England and the North Sea by an entire tap width.
+      if (domain === 'all' && country === 'all') {
+        const at = (z: number) => zoomAtlasPins(layout, z, markerScales(z, pixels, scale));
+        for (const z of [1.68, 2.29, 3.62, 4.46, 4.62]) {
+          const before = at(z - 0.01);
+          for (const [slug, pin] of Object.entries(at(z))) {
+            const prior = before[slug]!;
+            const shift = Math.hypot(pin.pinX - prior.pinX, pin.pinY - prior.pinY) * pixels * z;
+            assert(shift < 12, `${slug} jumps ${shift}px during a pinch at ${z}×`);
+          }
         }
       }
-      if (pin.compactOnly) continue;
-      for (const p of labels) {
-        assert(x + w <= p.x || p.x + p.w <= x || y + h <= p.y || p.y + p.h <= y,
-          `${place} overlaps the label for ${slug}`);
+      for (const zoom of [1.01, 1.5, 2, 2.35, 3, 4, 4.62, 5]) {
+        const scales = markerScales(zoom, pixels, scale);
+        const positions = zoomAtlasPins(layout, zoom, scales);
+        checkPositions(positions, 24 * scale * scales.hit, scale * scales.label);
+
+        if (domain === 'transport' && (country === 'uk' || country === 'all') && zoom >= 3) {
+          for (const slug of ['transpennine-route-upgrade', 'hs2', 'east-west-rail']) {
+            const { pinX, pinY, anchor: [x, y] } = positions[slug]!;
+            const distance = Math.hypot(pinX - x, pinY - y) * zoom * pixels;
+            assert(distance < 80, `${slug} leader stretches to ${distance}px at ${zoom}×`);
+            assert(distance > 21 * scale * scales.art * zoom * pixels, `${slug} covers its route`);
+          }
+        }
       }
-      labels.push({ x, y, w, h });
     }
+    assert.deepEqual(zoomAtlasPins(layout, 1, markerScales(1, 1, scale)), original, place);
   }
 }
 

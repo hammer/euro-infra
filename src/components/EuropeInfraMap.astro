@@ -1023,32 +1023,69 @@ const inspectorPayload = Object.fromEntries(
       return activeRegion === 'all' || el.getAttribute('data-region') === activeRegion;
     }
 
+    // Cache the SVG nodes once. A pinch can update every visible programme
+    // several times per second, but a pan never needs to move the markers.
+    const markers = new Map();
+    atlasSvg.querySelectorAll('.map-pin').forEach((el) => {
+      const slug = el.dataset.programme;
+      const corridor = atlasSvg.querySelector('.map-corridor-group[data-programme="' + slug + '"]');
+      markers.set(slug, {
+        centre: el.querySelector('.pin-inner'),
+        scaler: el.querySelector('.pin-scaler'),
+        label: el.querySelector('.pin-label-pill'),
+        content: el.querySelector('.pill-content'),
+        line: corridor.querySelector('.leader-line'),
+        anchor: corridor.querySelector('.route-anchor'),
+        branches: corridor.querySelectorAll('g[data-countries]'),
+      });
+    });
+    let currentPins = {};
+
+    function updateActiveLabel() {
+      const pin = currentPins[activeSlug];
+      if (pin?.compactOnly) {
+        const { scale } = layouts[activeDomain][activeCountry];
+        activeLabel.setAttribute('href', `#atlas-label-${activeSlug}`);
+        activeLabel.setAttribute('transform', `translate(${pin.pinX}, ${pin.pinY}) scale(${scale})`);
+      } else {
+        activeLabel.removeAttribute('href');
+      }
+    }
+
+    function positionPins(pins) {
+      currentPins = pins;
+      for (const [slug, pin] of Object.entries(pins)) {
+        const { centre, line, content, label } = markers.get(slug);
+        centre.setAttribute('transform', `translate(${pin.pinX}, ${pin.pinY})`);
+        line.setAttribute('x1', pin.pinX);
+        line.setAttribute('y1', pin.pinY);
+        content.setAttribute('transform', `translate(${pin.x}, ${pin.y})`);
+        label.classList.toggle('pill-compact-only', pin.compactOnly);
+      }
+      if (activeSlug) updateActiveLabel();
+    }
+
+    atlasSvg.addEventListener('atlas-zoom', ({ detail: place }) => {
+      positionPins(place(layouts[activeDomain][activeCountry]));
+    });
+
     function updateViewBoxAndScale() {
-      if (!atlasSvg) return;
       const { viewBox, scale, pins } = layouts[activeDomain][activeCountry];
       atlasSvg.setAttribute('viewBox', viewBox);
       atlasSvg.style.setProperty('--map-zoom-scale', String(scale));
       atlasSvg.dispatchEvent(new Event('atlas-layout'));
-      atlasSvg.querySelectorAll('.map-programme-link:not(.layer-hidden)').forEach((group) => {
-        const { pinX, pinY, x, y, compactOnly, anchor: [ax, ay] } = pins[group.dataset.programme];
-        const line = group.querySelector('.leader-line');
-        if (line) {
-          line.setAttribute('x1', pinX);
-          line.setAttribute('y1', pinY);
-          line.setAttribute('x2', ax);
-          line.setAttribute('y2', ay);
-          group.querySelector('.route-anchor').setAttribute('transform', `translate(${ax}, ${ay})`);
-          group.querySelectorAll('g[data-countries]').forEach((branch) => {
-            branch.setAttribute('display', matchesCountry(branch) ? 'inline' : 'none');
-          });
-          return;
-        }
-        group.querySelector('.pin-inner').setAttribute('transform', `translate(${pinX}, ${pinY})`);
-        group.querySelector('.pin-scaler').setAttribute('transform', `scale(${scale})`);
-        const label = group.querySelector('.pin-label-pill');
-        label.querySelector('.pill-content').setAttribute('transform', `translate(${x}, ${y})`);
-        label.classList.toggle('pill-compact-only', compactOnly);
-      });
+      for (const [slug, pin] of Object.entries(pins)) {
+        const { line, anchor, scaler, branches } = markers.get(slug);
+        const [ax, ay] = pin.anchor;
+        line.setAttribute('x2', ax);
+        line.setAttribute('y2', ay);
+        anchor.setAttribute('transform', `translate(${ax}, ${ay})`);
+        scaler.setAttribute('transform', `scale(${scale})`);
+        branches.forEach((branch) => {
+          branch.setAttribute('display', matchesCountry(branch) ? 'inline' : 'none');
+        });
+      }
+      positionPins(pins);
     }
 
     function updateLegend() {
@@ -1232,14 +1269,7 @@ const inspectorPayload = Object.fromEntries(
       }
       activeSlug = slug;
 
-      const { pins, scale } = layouts[activeDomain][activeCountry];
-      const pin = pins[slug];
-      if (pin?.compactOnly) {
-        activeLabel.setAttribute('href', `#atlas-label-${slug}`);
-        activeLabel.setAttribute('transform', `translate(${pin.pinX}, ${pin.pinY}) scale(${scale})`);
-      } else {
-        activeLabel.removeAttribute('href');
-      }
+      updateActiveLabel();
 
       atlas.classList.toggle('has-active', Boolean(slug));
       atlas.querySelectorAll('[data-programme]').forEach((el) => {
