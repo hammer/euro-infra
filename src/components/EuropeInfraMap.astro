@@ -567,11 +567,32 @@ const inspectorPayload = Object.fromEntries(
 
   <div class="atlas-card" id="euro-atlas" data-domain={initialDomain} data-country="all">
     <div class="atlas-stage">
+      <div class="atlas-zoom" role="group" aria-label="Map zoom" hidden>
+        <div class="zoom-steps">
+          <button type="button" id="atlas-zoom-out" aria-label="Zoom out" title="Zoom out (−)" disabled>−</button>
+          <output id="atlas-zoom-level" aria-label="Map zoom level" class="num">100%</output>
+          <button type="button" id="atlas-zoom-in" aria-label="Zoom in" title="Zoom in (+)">+</button>
+        </div>
+        <button type="button" id="atlas-fit" title="Reset map to fit (0)" disabled>
+          <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+            <path d="M2 6V2h4m4 0h4v4m0 4v4h-4m-4 0H2v-4" />
+          </svg>
+          Fit map
+        </button>
+        <span class="zoom-hint" aria-hidden="true">
+          <span class="wheel-hint">Shift + scroll to zoom</span>
+          <span class="pinch-hint">Pinch to zoom</span>
+          <span class="pan-hint">Drag to pan</span>
+        </span>
+        <span id="atlas-keys" hidden>Use plus and minus to zoom, arrow keys to pan and zero to fit the map.</span>
+      </div>
       <svg
         id="atlas-svg"
         class="atlas-svg"
         viewBox={`0 0 ${MAP_VIEWBOX.width} ${MAP_VIEWBOX.height}`}
-        role="img"
+        role="group"
+        tabindex="0"
+        aria-describedby="atlas-keys"
         aria-label={mapAriaLabel}
       >
         <defs>
@@ -1005,6 +1026,7 @@ const inspectorPayload = Object.fromEntries(
       if (!atlasSvg) return;
       const { viewBox, scale, pins } = layouts[activeDomain][activeCountry];
       atlasSvg.setAttribute('viewBox', viewBox);
+      atlasSvg.dispatchEvent(new Event('atlas-layout'));
       atlasSvg.style.setProperty('--map-zoom-scale', String(scale));
       atlasSvg.querySelectorAll('.map-programme-link:not(.layer-hidden)').forEach((group) => {
         const { pinX, pinY, x, y, compactOnly, anchor: [ax, ay] } = pins[group.dataset.programme];
@@ -1106,8 +1128,11 @@ const inspectorPayload = Object.fromEntries(
 
       atlas.querySelectorAll('.map-programme-link').forEach((el) => {
         const visibleInLayer = matchesDomain(el) && matchesCountry(el);
+        const dimmed = visibleInLayer && !matchesRegion(el);
         el.classList.toggle('layer-hidden', !visibleInLayer);
-        el.classList.toggle('region-dimmed', visibleInLayer && !matchesRegion(el));
+        el.classList.toggle('region-dimmed', dimmed);
+        if (dimmed) el.setAttribute('tabindex', '-1');
+        else el.removeAttribute('tabindex');
       });
 
       updateLegend();
@@ -1291,6 +1316,12 @@ const inspectorPayload = Object.fromEntries(
   }
 </script>
 
+<script>
+  import { initAtlasZoom } from '../scripts/atlasZoom';
+  const map = document.querySelector<SVGSVGElement>('#atlas-svg');
+  if (map) initAtlasZoom(map);
+</script>
+
 <style>
   .atlas-section {
     margin-bottom: 1.5rem;
@@ -1453,7 +1484,91 @@ const inspectorPayload = Object.fromEntries(
     background: #e8f0f9;
     border-bottom: 1px solid var(--border);
     display: flex;
+    flex-direction: column;
+    min-width: 0;
+  }
+
+  .atlas-zoom:not([hidden]) {
+    display: flex;
     align-items: center;
+    gap: 0.5rem;
+    padding: 0.4rem 0.65rem;
+    background: var(--surface);
+    border-bottom: 1px solid var(--border);
+  }
+
+  .zoom-steps, #atlas-fit {
+    display: inline-flex;
+    align-items: center;
+    white-space: nowrap;
+    border: 1px solid var(--border-strong);
+    border-radius: 8px;
+  }
+
+  .atlas-zoom button {
+    background: var(--surface);
+    color: #1e3a8a;
+    border: 0;
+    border-radius: 7px;
+    font-size: 1.25rem;
+    min-width: 36px;
+    min-height: 34px;
+    cursor: pointer;
+    touch-action: manipulation;
+  }
+
+  .atlas-zoom button:disabled {
+    color: var(--text-muted);
+    cursor: default;
+    opacity: 0.62;
+  }
+
+  .atlas-zoom button:enabled:hover {
+    background: #eff6ff;
+  }
+
+  #atlas-fit {
+    padding: 0 0.65rem;
+    gap: 0.35rem;
+    font-size: 0.8rem;
+    font-weight: 600;
+    min-height: 36px;
+  }
+
+  #atlas-zoom-level {
+    width: 3.6rem;
+    text-align: center;
+    font-size: 0.82rem;
+    font-weight: 600;
+  }
+
+  .zoom-hint {
+    margin-left: auto;
+    font-size: 0.78rem;
+    color: var(--text-muted);
+  }
+
+  .pinch-hint, .pan-hint, .is-zoomed .zoom-hint span:not(.pan-hint) {
+    display: none;
+  }
+
+  .is-zoomed .pan-hint {
+    display: inline;
+  }
+
+  @media (pointer: coarse) {
+    .atlas-zoom button, #atlas-fit {
+      min-height: 44px;
+      min-width: 44px;
+      font-size: 1rem;
+    }
+    .wheel-hint { display: none; }
+    .pinch-hint { display: inline; }
+  }
+
+  @media (max-width: 460px) {
+    .zoom-hint { display: none; }
+    .atlas-zoom:not([hidden]) { justify-content: space-between; }
   }
 
   @media (min-width: 1040px) {
@@ -1467,7 +1582,35 @@ const inspectorPayload = Object.fromEntries(
     display: block;
     width: 100%;
     height: auto;
+    margin-block: auto;
+    overflow: hidden;
     user-select: none;
+  }
+
+  .atlas-svg:focus:not(:focus-visible) {
+    outline: none;
+  }
+
+  .atlas-svg:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: -2px;
+  }
+
+  .pin-ring {
+    scroll-margin-top: 56px; /* Clear the sticky site header on keyboard focus. */
+  }
+
+  .atlas-stage:not(.is-zoomed) .atlas-zoom:not([hidden]) + .atlas-svg {
+    touch-action: pan-y;
+  }
+
+  .is-zoomed .atlas-svg {
+    cursor: grab;
+    touch-action: none;
+  }
+
+  .atlas-svg.is-dragging, .atlas-svg.is-dragging .map-programme-link {
+    cursor: grabbing;
   }
 
   .sea-label {
@@ -1881,6 +2024,7 @@ const inspectorPayload = Object.fromEntries(
       display: none;
     }
 
+    .is-zoomed .pin-label-pill:not(.pill-compact-only),
     .map-pin.is-active .pin-label-pill:not(.pill-compact-only) {
       display: inline;
       pointer-events: none;

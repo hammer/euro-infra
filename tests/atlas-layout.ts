@@ -2,6 +2,29 @@ import assert from 'node:assert/strict';
 import { getProgrammes, getProjects } from '../src/data/loader';
 import { projectLonLat } from '../src/data/europeBaseMap';
 import { layoutAtlas, resolveMapSpecs } from '../src/data/mapData';
+import { moveView } from '../src/scripts/atlasZoom';
+
+// From the fitted view, zoom in at a point, then drag it down and left.
+const fitted = { x: 0, y: 0, zoom: 1 };
+const point = { x: 0.75, y: 0.25 };
+const closer = moveView(fitted, 2, point);
+assert.deepEqual(closer, { x: 0.375, y: 0.125, zoom: 2 });
+const dragged = moveView(closer, 2, point, { x: 0.5, y: 0.5 });
+assert.deepEqual(dragged, { x: 0.5, y: 0, zoom: 2 });
+
+// Pinching moves the midpoint and changes the zoom in the same gesture.
+const pinched = moveView(closer, 4, point, { x: 0.25, y: 0.75 });
+assert.equal(pinched.x + 0.25 / pinched.zoom, point.x);
+assert.equal(pinched.y + 0.75 / pinched.zoom, point.y);
+assert.deepEqual(moveView(pinched, 0.6), fitted);
+assert.deepEqual(moveView(pinched, 1.001), fitted);
+assert.deepEqual(moveView(fitted, 8), { x: 0.4, y: 0.4, zoom: 5 });
+for (const zoom of [1.5, 2, 3, 4, 5]) {
+  const edge = 1 - 1 / zoom;
+  const start = { x: 0.5, y: 0.5 };
+  assert.deepEqual(moveView(closer, zoom, start, { x: 10, y: -10 }), { x: 0, y: edge, zoom });
+  assert.deepEqual(moveView(closer, zoom, start, { x: -10, y: 10 }), { x: edge, y: 0, zoom });
+}
 
 const specs = resolveMapSpecs(getProgrammes());
 const nuclear = new Set(getProjects().filter((p) => p.type === 'nuclear').map((p) => p.primaryProgramme));

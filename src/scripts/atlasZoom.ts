@@ -1,0 +1,165 @@
+type Point = { x: number; y: number };
+type View = Point & { zoom: number };
+const steps = [1, 1.5, 2, 3, 4, 5];
+const maximum = steps[steps.length - 1];
+const fit = { x: 0, y: 0, zoom: 1 };
+const centre = { x: 0.5, y: 0.5 };
+
+// Store the top left as fractions of the fitted map. The two screen points
+// describe where the same piece of geography was and where it should move.
+export function moveView(view: View, requested: number, from = centre, to = from): View {
+  // Snap near the endpoints so a displayed 100% always restores page swiping.
+  const zoom = requested <= 1.005 ? 1 : requested >= maximum - 0.005 ? maximum : requested;
+  const limit = (n: number) => Math.max(0, Math.min(1 - 1 / zoom, n));
+  return {
+    zoom,
+    x: limit(view.x + from.x / view.zoom - to.x / zoom),
+    y: limit(view.y + from.y / view.zoom - to.y / zoom),
+  };
+}
+
+export function initAtlasZoom(svg: SVGSVGElement) {
+  const stage = svg.parentElement!;
+  const controls = stage.querySelector<HTMLElement>('.atlas-zoom')!;
+  const minus = controls.querySelector<HTMLButtonElement>('#atlas-zoom-out')!;
+  const plus = controls.querySelector<HTMLButtonElement>('#atlas-zoom-in')!;
+  const reset = controls.querySelector<HTMLButtonElement>('#atlas-fit')!;
+  const level = controls.querySelector<HTMLOutputElement>('#atlas-zoom-level')!;
+  const pointers = new Map<number, Point>();
+  let view = fit;
+  let bounds = svg.getAttribute('viewBox')!.split(' ').map(Number);
+  let moved = false;
+
+  function render(next: View) {
+    const [left, top, width, height] = bounds;
+    const { x, y, zoom } = next;
+    svg.setAttribute('viewBox', [left + x * width, top + y * height, width / zoom, height / zoom].join(' '));
+    if (zoom !== view.zoom) {
+      stage.classList.toggle('is-zoomed', zoom > 1);
+      level.value = Math.round(100 * zoom) + '%';
+      const focused = document.activeElement;
+      minus.disabled = reset.disabled = zoom === 1;
+      plus.disabled = zoom === maximum;
+      if (focused instanceof HTMLButtonElement && controls.contains(focused) && focused.disabled) {
+        svg.focus({ preventScroll: true });
+      }
+    }
+    view = next;
+  }
+
+  // The country and layer filters own the base layout, including the pin spacing.
+  svg.addEventListener('atlas-layout', () => {
+    pointers.clear();
+    svg.classList.remove('is-dragging');
+    bounds = svg.getAttribute('viewBox')!.split(' ').map(Number);
+    render(fit);
+  });
+
+  const zoomIn = () => render(moveView(view, steps.find(s => s > view.zoom) ?? maximum));
+  const zoomOut = () => render(moveView(view, steps.findLast(s => s < view.zoom) ?? 1));
+  plus.addEventListener('click', zoomIn);
+  minus.addEventListener('click', zoomOut);
+  reset.addEventListener('click', () => render(fit));
+
+  let tabScroll: number | undefined;
+  stage.addEventListener('keydown', (event) => {
+    if (event.altKey || event.ctrlKey || event.metaKey) return;
+    if (event.key === 'Tab' && view.zoom > 1) {
+      // Browsers can scroll the page to an offscreen SVG link before focusin.
+      tabScroll = window.scrollY;
+      requestAnimationFrame(() => { tabScroll = undefined; });
+      return;
+    }
+    switch (event.key) {
+      case '+': case '=': zoomIn(); break;
+      case '-': zoomOut(); break;
+      case '0': render(fit); break;
+      default: {
+        if (view.zoom === 1) return;
+        const dx = Number(event.key === 'ArrowRight') - Number(event.key === 'ArrowLeft');
+        const dy = Number(event.key === 'ArrowDown') - Number(event.key === 'ArrowUp');
+        if (!dx && !dy) return;
+        render(moveView(view, view.zoom, { x: dx / 5, y: dy / 5 }, { x: 0, y: 0 }));
+      }
+    }
+    event.preventDefault();
+  });
+
+  // Both routes and markers are links. Reveal the matching marker when tabbing.
+  svg.addEventListener('focusin', (event) => {
+    const link = event.target;
+    if (view.zoom === 1 || !(link instanceof SVGAElement) || !link.matches(':focus-visible')) return;
+    const ring = svg.querySelector('.map-pin[data-programme="' + link.dataset.programme + '"] .pin-ring');
+    if (!ring) return;
+    const rect = ring.getBoundingClientRect();
+    const box = svg.getBoundingClientRect();
+    if (rect.left < box.left || rect.right > box.right || rect.top < box.top || rect.bottom > box.bottom) {
+      render(moveView(view, view.zoom, relative({ x: rect.x + rect.width / 2, y: rect.y + rect.height / 2 }), centre));
+    }
+    if (tabScroll !== undefined && window.scrollY !== tabScroll) {
+      window.scrollTo({ top: tabScroll, behavior: 'instant' });
+    }
+    ring.scrollIntoView({ block: 'nearest', behavior: 'instant' });
+  });
+
+  function relative(point: Point) {
+    const rect = svg.getBoundingClientRect();
+    return { x: (point.x - rect.x) / rect.width, y: (point.y - rect.y) / rect.height };
+  }
+
+  svg.addEventListener('wheel', (event) => {
+    // Trackpad pinches arrive as Ctrl+wheel. Leave ordinary scrolling alone.
+    if (!event.shiftKey && !event.ctrlKey) return;
+    event.preventDefault();
+    const delta = (event.deltaY || event.deltaX) * (event.deltaMode === 1 ? 16 : event.deltaMode === 2 ? 100 : 1);
+    const factor = Math.exp(-delta * (event.ctrlKey ? 0.01 : 0.003));
+    render(moveView(view, view.zoom * factor, relative(event)));
+  }, { passive: false });
+
+  function gesture() {
+    const [a, b] = pointers.values();
+    if (!b) return { point: a, distance: 1 };
+    return {
+      point: { x: (a.x + b.x) / 2, y: (a.y + b.y) / 2 },
+      distance: Math.max(1, Math.hypot(a.x - b.x, a.y - b.y)),
+    };
+  }
+
+  svg.addEventListener('pointerdown', (event) => {
+    if (event.button !== 0 || pointers.size >= 2) return;
+    if (!pointers.size) moved = false;
+    pointers.set(event.pointerId, { x: event.clientX, y: event.clientY });
+    if (pointers.size === 2) moved = true;
+  });
+
+  svg.addEventListener('pointermove', (event) => {
+    const prev = pointers.get(event.pointerId);
+    if (!prev) return;
+    if (!moved && Math.hypot(event.clientX - prev.x, event.clientY - prev.y) < 5) return;
+    moved = true;
+    const before = gesture();
+    pointers.set(event.pointerId, { x: event.clientX, y: event.clientY });
+    if (pointers.size === 1 && view.zoom === 1) return;
+    if (!svg.hasPointerCapture(event.pointerId)) svg.setPointerCapture(event.pointerId);
+    svg.classList.add('is-dragging');
+    const after = gesture();
+    render(moveView(view, view.zoom * after.distance / before.distance, relative(before.point), relative(after.point)));
+  });
+
+  function release(event: PointerEvent) {
+    pointers.delete(event.pointerId);
+    if (!pointers.size) svg.classList.remove('is-dragging');
+  }
+  svg.addEventListener('pointerup', release);
+  svg.addEventListener('pointercancel', release);
+  svg.addEventListener('pointerleave', release);
+  svg.addEventListener('dragstart', event => event.preventDefault());
+  // Stop a drag ending over a programme before the touch preview or navigation runs.
+  svg.addEventListener('click', (event) => {
+    if (moved && event.detail > 0) {
+      event.preventDefault();
+      event.stopImmediatePropagation();
+    }
+  }, true);
+  controls.hidden = false;
+}
