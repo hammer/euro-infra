@@ -81,14 +81,38 @@ for (const domain of ['transport', 'energy', 'data-centers', 'all'] as const) {
       const { slug } = spec;
       const pin = pins[slug]!;
       inside(...pin.anchor, slug);
+      // The leader must end on a drawn segment, including after the country
+      // filter hides branches of an international programme.
+      const routes = spec.corridors.filter((seg) =>
+        country === 'all' || !seg.countries || seg.countries.includes(country));
+      if (routes.length) {
+        const [ax, ay] = pin.anchor;
+        const onRoute = routes.some(({ points }) => points.some((point, i) => {
+          if (!i) return false;
+          const [x, y] = projectLonLat(...points[i - 1]!);
+          const [u, v] = projectLonLat(...point);
+          const viaAnchor = Math.hypot(ax - x, ay - y) + Math.hypot(u - ax, v - ay);
+          return Math.abs(viaAnchor - Math.hypot(u - x, v - y)) < 1e-9;
+        }));
+        assert(onRoute, `${place} places the ${slug} circle off its route`);
+        if (country === 'all' && slug === 'east-west-rail') {
+          // The closest point is between waypoints on the Cambridge leg.
+          const [x, y] = projectLonLat(...spec.anchorLonLat);
+          for (const point of routes.flatMap((seg) => seg.points)) {
+            const [u, v] = projectLonLat(...point);
+            assert(Math.hypot(x - ax, y - ay) < Math.hypot(x - u, y - v), 'East West Rail snapped to a waypoint');
+          }
+        }
+      } else {
+        assert.deepEqual(pin.anchor, spec.anchorXY ?? projectLonLat(...spec.anchorLonLat), slug);
+      }
       for (const site of spec.sites ?? []) inside(...projectLonLat(site.lon, site.lat), site.label);
       const radius = 24 * scale;
       if (domain === 'energy' && country === 'all') {
         const offset = Math.hypot(pin.pinX - pin.anchor[0], pin.pinY - pin.anchor[1]);
         assert(offset <= 4 * radius, `${place} moves ${slug} more than two marker diameters from its site`);
       }
-      for (const seg of spec.corridors) {
-        if (country !== 'all' && seg.countries && !seg.countries.includes(country)) continue;
+      for (const seg of routes) {
         for (const point of seg.points) inside(...projectLonLat(...point), slug);
       }
     }

@@ -79,7 +79,7 @@ export interface ProgrammeMapSpec {
   pinY: number;
   /** Direction to place the compact desktop pill label relative to the circular emblem */
   labelSide: 'left' | 'right' | 'top' | 'bottom';
-  /** Geographic anchor [lon, lat] that the subtle leader tick points to */
+  /** Preferred leader endpoint [lon, lat], snapped to the visible route when present. */
   anchorLonLat: [number, number];
   /** Optional explicit SVG anchor [x, y] for inset territories such as Iceland */
   anchorXY?: [number, number];
@@ -499,17 +499,43 @@ export const PROGRAMME_MAP_SPECS: ProgrammeMapSpec[] = [
   },
 ];
 
-export function corridorToPath(points: Array<[number, number]>): string {
-  return points
-    .map(([lon, lat], i) => {
-      const [x, y] = projectLonLat(lon, lat);
-      return `${i === 0 ? 'M' : 'L'}${x},${y}`;
-    })
+function projectedCorridor(points: CorridorSegment['points']) {
+  return points.map(([lon, lat]) => projectLonLat(lon, lat));
+}
+
+export function corridorToPath(points: CorridorSegment['points']): string {
+  return projectedCorridor(points)
+    .map(([x, y], i) => `${i === 0 ? 'M' : 'L'}${x},${y}`)
     .join(' ');
 }
 
 function atlasAnchor(spec: ProgrammeMapSpec): [number, number] {
-  return spec.anchorXY ?? projectLonLat(...spec.anchorLonLat);
+  const preferred = spec.anchorXY ?? projectLonLat(...spec.anchorLonLat);
+  const [x, y] = preferred;
+  let closest = preferred;
+  let bestDistance = Infinity;
+
+  // Project onto the exact SVG segments left by pinForCountry. Interpolating
+  // in longitude/latitude or rounding the result introduces gaps at high zoom.
+  for (const route of spec.corridors) {
+    const points = projectedCorridor(route.points);
+    for (let i = 1; i < points.length; i++) {
+      const [ax, ay] = points[i - 1]!;
+      const [bx, by] = points[i]!;
+      const dx = bx - ax, dy = by - ay;
+      const lengthSquared = dx * dx + dy * dy;
+      // Adjacent waypoints can project to the same pixel.
+      const along = lengthSquared ? ((x - ax) * dx + (y - ay) * dy) / lengthSquared : 0;
+      const t = Math.max(0, Math.min(1, along));
+      const px = ax + t * dx, py = ay + t * dy;
+      const distance = Math.hypot(x - px, y - py);
+      if (distance < bestDistance) {
+        bestDistance = distance;
+        closest = [px, py];
+      }
+    }
+  }
+  return closest;
 }
 
 export const MOUNTAIN_RANGES: Array<{ label: string; peaks: Array<[number, number]>; labelLonLat: [number, number] }> = [
