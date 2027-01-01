@@ -665,15 +665,18 @@ const inspectorPayload = Object.fromEntries(
                 {m.peaks.map(([lon, lat]) => {
                   const [px, py] = projectLonLat(lon, lat);
                   return (
-                    <path
-                      d={`M${px - 5.5},${py + 3.5} L${px},${py - 3.5} L${px + 5.5},${py + 3.5}`}
-                      fill="none"
-                      stroke="#94a3b8"
-                      stroke-width="1.1"
-                      stroke-linecap="round"
-                      stroke-linejoin="round"
-                      opacity="0.52"
-                    />
+                    <g transform={`translate(${px}, ${py})`}>
+                      <path
+                        class="mountain-peak"
+                        d="M-5.5,3.5 L0,-3.5 L5.5,3.5"
+                        fill="none"
+                        stroke="#94a3b8"
+                        stroke-width="1.1"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                        opacity="0.52"
+                      />
+                    </g>
                   );
                 })}
                 <text x={lx} y={ly} text-anchor="middle" class="mountain-label">{m.label}</text>
@@ -739,7 +742,6 @@ const inspectorPayload = Object.fromEntries(
                 vector-effect="non-scaling-stroke"
                 opacity="0.65"
                 class="leader-line"
-                display={Math.hypot(ax - pill.pinX, ay - pill.pinY) > 21 * layouts[domain]!.all!.scale ? 'inline' : 'none'}
               />
 
               {spec.corridors.map((seg) => {
@@ -786,10 +788,10 @@ const inspectorPayload = Object.fromEntries(
                     const anchor = sx > MAP_VIEWBOX.width * 0.78 ? 'end' : 'start';
                     const dx = anchor === 'end' ? -7 : 7;
                     return (
-                      <g class="site-dot-node">
-                        <circle cx={sx} cy={sy} r="6.5" fill={spec.accent} opacity="0.22" />
-                        <circle cx={sx} cy={sy} r="3.2" fill="#ffffff" stroke={spec.accent} stroke-width="2" />
-                        <text x={sx + dx} y={sy + 3} text-anchor={anchor} class="city-label">
+                      <g class="site-dot-node" transform={`translate(${sx}, ${sy})`}>
+                        <circle r="6.5" fill={spec.accent} opacity="0.22" />
+                        <circle r="3.2" fill="#ffffff" stroke={spec.accent} stroke-width="2" />
+                        <text x={dx} y="3" text-anchor={anchor} class="city-label">
                           {site.label}
                         </text>
                       </g>
@@ -801,11 +803,11 @@ const inspectorPayload = Object.fromEntries(
               {spec.cities.map((city) => {
                 const [cx, cy] = projectLonLat(city.lon, city.lat);
                 return (
-                  <g class="city-node">
-                    <circle cx={cx} cy={cy} r="2.3" fill="#ffffff" stroke={spec.accent} stroke-width="1.4" />
+                  <g class="city-node" transform={`translate(${cx}, ${cy})`}>
+                    <circle r="2.3" fill="#ffffff" stroke={spec.accent} stroke-width="1.4" />
                     <text
-                      x={cx + (city.dx ?? 6)}
-                      y={cy + (city.dy ?? 3)}
+                      x={city.dx ?? 6}
+                      y={city.dy ?? 3}
                       text-anchor={city.anchor ?? 'start'}
                       class="city-label"
                     >
@@ -834,42 +836,41 @@ const inspectorPayload = Object.fromEntries(
 
               <g transform={`translate(${pill.pinX}, ${pill.pinY})`} class="pin-inner">
                 <g class="pin-scaler" transform={`scale(${layouts[domain]!.all!.scale})`}>
-                <!-- Generous invisible touch/click target -->
-                <circle cx="0" cy="0" r="24" fill="transparent" />
-
-                <!-- Circular illustrated emblem (r = 21) -->
-                <circle
-                  cx="0"
-                  cy="0"
-                  r="21"
-                  fill="#ffffff"
-                  stroke={spec.accent}
-                  stroke-width="2.4"
-                  filter="url(#pin-shadow)"
-                  class="pin-ring"
-                />
-                <g clip-path="url(#pin-circle-clip)">
-                  <g transform="translate(0, 7) scale(0.56)" set:html={vignetteMarkup} />
-                </g>
-                <circle cx="0" cy="0" r="18.5" fill="none" stroke="rgba(15,23,42,0.08)" stroke-width="0.9" />
-
-                <!-- Compact single-line desktop label pill (auto-hides on narrow phones or crowded clusters unless active) -->
-                <g class={`pin-label-pill ${pill.compactOnly ? 'pill-compact-only' : ''}`} transform={`translate(${pill.x}, ${pill.y})`}>
-                  <g id={`atlas-label-${spec.slug}`}>
-                    <rect
-                      width={pill.w}
-                      height={pill.h}
-                      rx="11"
-                      fill="rgba(255,255,255,0.95)"
-                      stroke="#cbd5e1"
-                      stroke-width="1"
-                      filter="url(#pill-shadow)"
-                      class="pill-bg"
+                  <circle class="pin-hit" r="24" fill="transparent" />
+                  <g class="pin-art">
+                    <circle
+                      r="21"
+                      fill="#ffffff"
+                      stroke={spec.accent}
+                      stroke-width="2.4"
+                      filter="url(#pin-shadow)"
+                      class="pin-ring"
                     />
-                    <circle cx="10.5" cy="11" r="3.4" fill={spec.accent} />
-                    <text x="18.5" y="14.5" class="pill-text">{spec.shortName}</text>
+                    <g clip-path="url(#pin-circle-clip)">
+                      <g transform="translate(0, 7) scale(0.56)" set:html={vignetteMarkup} />
+                    </g>
+                    <circle r="18.5" fill="none" stroke="rgba(15,23,42,0.08)" stroke-width="0.9" />
                   </g>
-                </g>
+
+                  <!-- The active label reuses both the scale and the offset. -->
+                  <g class={`pin-label-pill ${pill.compactOnly ? 'pill-compact-only' : ''}`}>
+                    <g id={`atlas-label-${spec.slug}`} class="pin-caption">
+                      <g class="pill-content" transform={`translate(${pill.x}, ${pill.y})`}>
+                        <rect
+                          width={pill.w}
+                          height={pill.h}
+                          rx="11"
+                          fill="rgba(255,255,255,0.95)"
+                          stroke="#cbd5e1"
+                          stroke-width="1"
+                          filter="url(#pill-shadow)"
+                          class="pill-bg"
+                        />
+                        <circle cx="10.5" cy="11" r="3.4" fill={spec.accent} />
+                        <text x="18.5" y="14.5" class="pill-text">{spec.shortName}</text>
+                      </g>
+                    </g>
+                  </g>
                 </g>
               </g>
             </a>
@@ -1026,8 +1027,8 @@ const inspectorPayload = Object.fromEntries(
       if (!atlasSvg) return;
       const { viewBox, scale, pins } = layouts[activeDomain][activeCountry];
       atlasSvg.setAttribute('viewBox', viewBox);
-      atlasSvg.dispatchEvent(new Event('atlas-layout'));
       atlasSvg.style.setProperty('--map-zoom-scale', String(scale));
+      atlasSvg.dispatchEvent(new Event('atlas-layout'));
       atlasSvg.querySelectorAll('.map-programme-link:not(.layer-hidden)').forEach((group) => {
         const { pinX, pinY, x, y, compactOnly, anchor: [ax, ay] } = pins[group.dataset.programme];
         const line = group.querySelector('.leader-line');
@@ -1036,8 +1037,6 @@ const inspectorPayload = Object.fromEntries(
           line.setAttribute('y1', pinY);
           line.setAttribute('x2', ax);
           line.setAttribute('y2', ay);
-          const distance = Math.hypot(ax - pinX, ay - pinY);
-          line.setAttribute('display', distance > 21 * scale ? 'inline' : 'none');
           group.querySelector('.route-anchor').setAttribute('transform', `translate(${ax}, ${ay})`);
           group.querySelectorAll('g[data-countries]').forEach((branch) => {
             branch.setAttribute('display', matchesCountry(branch) ? 'inline' : 'none');
@@ -1047,7 +1046,7 @@ const inspectorPayload = Object.fromEntries(
         group.querySelector('.pin-inner').setAttribute('transform', `translate(${pinX}, ${pinY})`);
         group.querySelector('.pin-scaler').setAttribute('transform', `scale(${scale})`);
         const label = group.querySelector('.pin-label-pill');
-        label.setAttribute('transform', `translate(${x}, ${y})`);
+        label.querySelector('.pill-content').setAttribute('transform', `translate(${x}, ${y})`);
         label.classList.toggle('pill-compact-only', compactOnly);
       });
     }
@@ -1237,8 +1236,7 @@ const inspectorPayload = Object.fromEntries(
       const pin = pins[slug];
       if (pin?.compactOnly) {
         activeLabel.setAttribute('href', `#atlas-label-${slug}`);
-        activeLabel.setAttribute('transform',
-          `translate(${pin.pinX}, ${pin.pinY}) scale(${scale}) translate(${pin.x}, ${pin.y})`);
+        activeLabel.setAttribute('transform', `translate(${pin.pinX}, ${pin.pinY}) scale(${scale})`);
       } else {
         activeLabel.removeAttribute('href');
       }
@@ -1596,8 +1594,21 @@ const inspectorPayload = Object.fromEntries(
     outline-offset: -2px;
   }
 
-  .pin-ring {
+  .pin-art {
+    transform: scale(var(--atlas-art-scale, 1));
+  }
+
+  .pin-hit {
+    transform: scale(var(--atlas-hit-scale, 1));
     scroll-margin-top: 56px; /* Clear the sticky site header on keyboard focus. */
+  }
+
+  .pin-caption, .city-label {
+    transform: scale(var(--atlas-label-scale, 1));
+  }
+
+  .route-anchor circle, .site-dot-node circle, .city-node circle, .mountain-peak {
+    transform: scale(var(--atlas-dot-scale, 1));
   }
 
   .atlas-stage:not(.is-zoomed) .atlas-zoom:not([hidden]) + .atlas-svg {
@@ -1614,21 +1625,21 @@ const inspectorPayload = Object.fromEntries(
   }
 
   .sea-label {
-    font-size: 9px;
+    font-size: calc(9px * var(--atlas-dot-scale, 1));
     font-weight: 600;
     letter-spacing: 0.16em;
     fill: rgba(30, 58, 138, 0.27);
   }
 
   .inset-label {
-    font-size: 7.5px;
+    font-size: calc(7.5px * var(--atlas-dot-scale, 1));
     font-weight: 700;
     letter-spacing: 0.14em;
     fill: rgba(30, 58, 138, 0.52);
   }
 
   .mountain-label {
-    font-size: 7.5px;
+    font-size: calc(7.5px * var(--atlas-dot-scale, 1));
     font-weight: 700;
     letter-spacing: 0.14em;
     fill: rgba(71, 85, 105, 0.45);

@@ -2,7 +2,7 @@ import assert from 'node:assert/strict';
 import { getProgrammes, getProjects } from '../src/data/loader';
 import { projectLonLat } from '../src/data/europeBaseMap';
 import { layoutAtlas, resolveMapSpecs } from '../src/data/mapData';
-import { moveView } from '../src/scripts/atlasZoom';
+import { markerScales, moveView } from '../src/scripts/atlasZoom';
 
 // From the fitted view, zoom in at a point, then drag it down and left.
 const fitted = { x: 0, y: 0, zoom: 1 };
@@ -38,6 +38,29 @@ for (const slug of nuclear) {
 const countries = new Set(['all', ...specs.flatMap((s) => s.countries ?? [])]);
 let views = 0;
 
+// Compare screen diameters, including the viewBox magnification. A constant
+// screen size would leave neighbouring illustrations too large at high zoom.
+function checkMarkerSizes(place: string, mapPixels: number, scale: number) {
+  assert.deepEqual(markerScales(1, mapPixels, scale), { art: 1, hit: 1, label: 1, dot: 1 });
+  const fitted = 42 * mapPixels * scale;
+  let previous = fitted;
+  for (const zoom of [1.5, 2, 2.35, 3, 4, 5]) {
+    const { art, hit, label, dot } = markerScales(zoom, mapPixels, scale);
+    const pixels = mapPixels * scale * zoom;
+    const diameter = 42 * pixels * art;
+    assert(diameter < previous, `${place} marker did not shrink at ${zoom}×`);
+    // Keep small illustrations recognisable, while freeing at least half of
+    // a full-size ring's area at 300% and above.
+    assert(diameter >= Math.min(fitted * 0.8, 18), `${place} shrank the artwork too far`);
+    if (fitted >= 42 && zoom >= 3) assert(diameter ** 2 <= fitted ** 2 / 2, place);
+    assert(art <= hit && hit <= label && label <= 1, `${place} exceeds the fitted layout`);
+    assert(48 * pixels * hit >= Math.min(44, 48 * pixels) - 1e-6, `${place} shrank a tap target`);
+    assert(10.6 * pixels * label >= Math.min(12, 10.6 * pixels) - 1e-6, `${place} shrank a label`);
+    assert(dot > 0 && dot <= 1 && dot * mapPixels * zoom <= Math.max(1, mapPixels) + 1e-6, place);
+    previous = diameter;
+  }
+}
+
 for (const domain of ['transport', 'energy', 'data-centers', 'all'] as const) {
   for (const country of countries) {
     const visible = specs.filter((s) =>
@@ -47,6 +70,7 @@ for (const domain of ['transport', 'energy', 'data-centers', 'all'] as const) {
     const { pins, scale, viewBox } = layoutAtlas(specs, domain, country);
     const [left, top, width, height] = viewBox.split(' ').map(Number) as [number, number, number, number];
     const place = `${domain} / ${country}`;
+    for (const mapWidth of [286, 356, 720, 989]) checkMarkerSizes(place, mapWidth / width, scale);
     const labels: Array<{ x: number; y: number; w: number; h: number }> = [];
     function inside(x: number, y: number, slug: string) {
       assert(x >= left && x <= left + width && y >= top && y <= top + height, `${place} clips ${slug}`);

@@ -5,6 +5,27 @@ const maximum = steps[steps.length - 1];
 const fit = { x: 0, y: 0, zoom: 1 };
 const centre = { x: 0.5, y: 0.5 };
 
+// Scale around each existing centre. The viewBox magnifies everything by zoom,
+// so a factor of 1 / zoom here would keep a marker fixed in screen pixels.
+export function markerScales(zoom: number, mapPixels: number, layoutScale: number) {
+  const pinPixels = mapPixels * layoutScale; // CSS pixels per fitted emblem unit
+  // A full-size illustration shrinks by the cube root of zoom. Ease off on
+  // small screens where even the fitted ring is already less than 42px wide.
+  const weight = Math.min(1, pinPixels) ** 2;
+  const art = 1 / (zoom * (1 + weight * (Math.cbrt(zoom) - 1)));
+
+  // Stay within the collision-tested layout. Let small targets and type grow
+  // with the map until they reach 44px and roughly 12px respectively.
+  const bounded = (pixels: number) => Math.min(1, Math.max(art, pixels / (pinPixels * zoom)));
+  return {
+    art,
+    hit: bounded(44 / 48),
+    label: bounded(12 / 10.6),
+    // Geographic dots are in map units, outside the emblem's layout scale.
+    dot: Math.min(1, Math.max(1 / zoom, 1 / mapPixels) / zoom),
+  };
+}
+
 // Store the top left as fractions of the fitted map. The two screen points
 // describe where the same piece of geography was and where it should move.
 export function moveView(view: View, requested: number, from = centre, to = from): View {
@@ -28,13 +49,28 @@ export function initAtlasZoom(svg: SVGSVGElement) {
   const pointers = new Map<number, Point>();
   let view = fit;
   let bounds = svg.getAttribute('viewBox')!.split(' ').map(Number);
+  let mapWidth = svg.getBoundingClientRect().width;
   let moved = false;
+
+  function sizeMarkers(zoom: number) {
+    const layoutScale = Number(svg.style.getPropertyValue('--map-zoom-scale')) || 1;
+    const scales = markerScales(zoom, mapWidth / bounds[2], layoutScale);
+    for (const [name, scale] of Object.entries(scales)) {
+      svg.style.setProperty(`--atlas-${name}-scale`, String(scale));
+    }
+  }
+
+  new ResizeObserver(([entry]) => {
+    if (entry.contentRect.width === mapWidth) return;
+    mapWidth = entry.contentRect.width;
+    if (view.zoom > 1) sizeMarkers(view.zoom);
+  }).observe(svg);
 
   function render(next: View) {
     const [left, top, width, height] = bounds;
     const { x, y, zoom } = next;
-    svg.setAttribute('viewBox', [left + x * width, top + y * height, width / zoom, height / zoom].join(' '));
     if (zoom !== view.zoom) {
+      sizeMarkers(zoom);
       stage.classList.toggle('is-zoomed', zoom > 1);
       level.value = Math.round(100 * zoom) + '%';
       const focused = document.activeElement;
@@ -44,6 +80,7 @@ export function initAtlasZoom(svg: SVGSVGElement) {
         svg.focus({ preventScroll: true });
       }
     }
+    svg.setAttribute('viewBox', [left + x * width, top + y * height, width / zoom, height / zoom].join(' '));
     view = next;
   }
 
@@ -89,17 +126,22 @@ export function initAtlasZoom(svg: SVGSVGElement) {
   svg.addEventListener('focusin', (event) => {
     const link = event.target;
     if (view.zoom === 1 || !(link instanceof SVGAElement) || !link.matches(':focus-visible')) return;
-    const ring = svg.querySelector('.map-pin[data-programme="' + link.dataset.programme + '"] .pin-ring');
-    if (!ring) return;
-    const rect = ring.getBoundingClientRect();
+    const pin = svg.querySelector('.map-pin[data-programme="' + link.dataset.programme + '"]');
+    if (!pin) return;
+    const hit = pin.querySelector('.pin-hit')!;
+    const rect = hit.getBoundingClientRect();
+    const label = svg.querySelector('#atlas-active-label[href]') ?? pin.querySelector('.pin-label-pill')!;
+    const caption = label.getBoundingClientRect();
+    const left = Math.min(rect.left, caption.left), right = Math.max(rect.right, caption.right);
+    const top = Math.min(rect.top, caption.top), bottom = Math.max(rect.bottom, caption.bottom);
     const box = svg.getBoundingClientRect();
-    if (rect.left < box.left || rect.right > box.right || rect.top < box.top || rect.bottom > box.bottom) {
-      render(moveView(view, view.zoom, relative({ x: rect.x + rect.width / 2, y: rect.y + rect.height / 2 }), centre));
+    if (left < box.left || right > box.right || top < box.top || bottom > box.bottom) {
+      render(moveView(view, view.zoom, relative({ x: (left + right) / 2, y: (top + bottom) / 2 }), centre));
     }
     if (tabScroll !== undefined && window.scrollY !== tabScroll) {
       window.scrollTo({ top: tabScroll, behavior: 'instant' });
     }
-    ring.scrollIntoView({ block: 'nearest', behavior: 'instant' });
+    hit.scrollIntoView({ block: 'nearest', behavior: 'instant' });
   });
 
   function relative(point: Point) {
