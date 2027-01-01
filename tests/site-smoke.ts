@@ -77,8 +77,11 @@ for (const [view, html, count] of [
 }
 assert.equal((updates.match(/data-kind="news"/g) ?? []).length, newsCount);
 assert.equal((updates.match(/data-kind="work"/g) ?? []).length, projects.length);
-for (const nav of home.matchAll(/<nav\b[^>]*>([\s\S]+?)<\/nav>/g)) {
-  assert(nav[1]!.includes('href="/milestones"'));
+const menus = [...home.matchAll(/<nav\b[^>]*aria-label="(?:Main|Mobile) navigation"[^>]*>([\s\S]+?)<\/nav>/g)];
+assert.equal(menus.length, 2);
+for (const nav of menus) {
+  assert.match(nav[1]!, /<a\b[^>]*href="\/"[^>]*>Atlas<\/a>/);
+  assert.match(nav[1]!, /<a\b[^>]*href="\/milestones"[^>]*>Projects<\/a>/);
   assert(!/href="\/(projects|timeline)"/.test(nav[1]!));
 }
 
