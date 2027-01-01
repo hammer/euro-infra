@@ -31,12 +31,14 @@ milestones:
   - date: "2026-07"
     label: Naples–Cancello section and new Acerra station enter commercial service, integrating directly with Naples Afragola HSL hub
     status: completed
+    significance: major
   - date: "2026–2028"
     label: TBM breakthroughs and fit-out across Cancello–Frasso Telesino, Telese–Vitulano, Apice–Hirpinia, and Orsara–Bovino mountain lots
     status: in-progress
   - date: "2028–2029"
     label: Full 145 km high-speed corridor operational, cutting Naples–Bari to 2 hours
     status: upcoming
+    significance: major
 description: >
   <p>The <strong>145 km, €6.2B+ Naples&ndash;Bari High-Speed Line</strong> is
   Southern Italy's flagship PNRR railway, replacing a winding single-track

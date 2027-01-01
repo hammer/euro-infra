@@ -40,6 +40,7 @@ milestones:
 - date: '2036'
   label: Developer target for commercial operation
   status: upcoming
+  significance: major
 description: >
   <p>The developer’s current plan allows 315 MW per reactor. The two units would share access and grid infrastructure.
   The state will assess these connections in greater detail once it selects a location.</p>

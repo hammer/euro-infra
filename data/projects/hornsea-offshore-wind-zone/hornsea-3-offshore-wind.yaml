@@ -38,6 +38,7 @@ milestones:
 - date: 2027-12
   label: Target commercial operation
   status: upcoming
+  significance: major
 description: <p><strong>Hornsea 3</strong> is a 2.9 GW single-phase offshore wind megaproject under active
   construction by Ørsted. The first turbines are supplying the grid. At full output the array
   will send power through two offshore converter stations and 160 km of export cables to Norfolk.</p>

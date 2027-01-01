@@ -23,6 +23,7 @@ milestones:
   - date: '2018-09'
     label: Clonee campus enters initial service in County Meath
     status: completed
+    significance: major
   - date: '2025-12'
     label: Multi-building campus operates at >100 MW scale with high-density AI infrastructure retrofits
     status: completed

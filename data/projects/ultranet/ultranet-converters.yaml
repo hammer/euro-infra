@@ -47,6 +47,7 @@ milestones:
 - date: '2027'
   label: Regular active power operation targeted
   status: upcoming
+  significance: major
 description: >
   <p>The Philippsburg converter could stabilise voltage locally while the line was still being built.
   The December 2026 tests added a different task, transferring active power between the two substations.

@@ -29,6 +29,7 @@ milestones:
   - date: "2025-03"
     label: Historic Fréjus/Maurienne railway reopens to TGV, Frecciarossa, and freight traffic after 19 months of slope stabilisation
     status: completed
+    significance: major
   - date: "2025–2033"
     label: Phased SNCF Réseau signalling, traction power, and capacity upgrades on Ambérieu–Chambéry–Saint-Jean-de-Maurienne ahead of base tunnel opening
     status: in-progress

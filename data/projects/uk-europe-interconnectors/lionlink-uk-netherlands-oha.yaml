@@ -32,6 +32,7 @@ milestones:
 - date: '2032'
   label: Target 1.8 GW commercial operation
   status: upcoming
+  significance: major
 description: <p><strong>LionLink</strong> (National Grid Ventures &amp; TenneT) will be Europe's largest
   multi-purpose interconnector at <strong>1.8 GW</strong>, connecting Suffolk and the Netherlands while
   simultaneously tying into Dutch North Sea offshore wind farms to cut subsea cable duplication and coastal

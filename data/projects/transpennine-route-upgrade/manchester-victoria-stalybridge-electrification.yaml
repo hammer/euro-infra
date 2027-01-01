@@ -38,6 +38,7 @@ milestones:
   - date: "2024-12"
     label: 25 kV AC overhead wires energised and first electric passenger trains enter regular service between Manchester Victoria and Stalybridge
     status: completed
+    significance: major
   - date: "2026–2030"
     label: Future ETCS Level 2 overlay integration from Ashton-under-Lyne / Guide Bridge North Junction east into Stalybridge Tunnel
     status: upcoming

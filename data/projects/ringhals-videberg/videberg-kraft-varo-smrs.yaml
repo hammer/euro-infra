@@ -37,6 +37,7 @@ milestones:
 - date: Mid-2030s
   label: Earliest ambition for the first reactor to enter service
   status: upcoming
+  significance: major
 description: >
   <p>The three units would produce a combined 1,410 MW of electrical power. The next phase develops the layout
   and environmental case for a station beside the existing plant.</p>

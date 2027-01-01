@@ -35,6 +35,7 @@ milestones:
   - date: "2030–2032"
     label: High-speed AVE trains begin serving central Bilbao Abando via the provisional surface configuration
     status: upcoming
+    significance: major
   - date: "2030s+"
     label: Definitive underground Abando station and urban redevelopment phased without delaying initial high-speed services
     status: upcoming

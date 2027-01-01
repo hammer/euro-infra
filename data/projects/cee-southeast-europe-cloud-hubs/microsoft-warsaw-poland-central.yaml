@@ -25,6 +25,7 @@ milestones:
   - date: '2023-04'
     label: Azure Poland Central opens in Greater Warsaw as Microsoft's first CEE cloud region
     status: completed
+    significance: major
   - date: '2026-02'
     label: Microsoft commits PLN 2.8B expansion for Polish AI, hyperscale compute & defense cybersecurity
     status: completed

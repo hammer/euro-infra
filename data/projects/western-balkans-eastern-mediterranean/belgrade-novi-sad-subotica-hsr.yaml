@@ -34,15 +34,21 @@ milestones:
   - date: "2022-03-19"
     label: 75 km Belgrade–Novi Sad 200 km/h Soko commercial high-speed service opens
     status: completed
+    significance: major
   - date: "2024-11-01"
     label: Tragic concrete canopy collapse at Novi Sad railway station halts planned late-2024 opening of northern extension for structural safety reviews
     status: completed
   - date: "2025-10-03"
-    label: 108.1 km Novi Sad–Subotica–Kelebija section formally inaugurated following safety re-evaluations; commercial 200 km/h passenger trains launch October 8, 2025
+    label: 108.1 km Novi Sad–Subotica–Kelebija section formally inaugurated following safety re-evaluations
     status: completed
+  - date: "2025-10-08"
+    label: Commercial 200 km/h passenger trains launch on the Novi Sad–Subotica section
+    status: completed
+    significance: major
   - date: "2027"
     label: Integration into direct cross-border Belgrade–Budapest and Vienna–Belgrade services once Hungarian ETCS certification completes
     status: upcoming
+    significance: major
 description: >
   <p>The <strong>183.1 km Serbian section of the Budapest&ndash;Belgrade
   high-speed railway</strong> is the first operational 200 km/h corridor in the

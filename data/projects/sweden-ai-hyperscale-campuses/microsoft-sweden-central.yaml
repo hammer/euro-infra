@@ -26,6 +26,7 @@ milestones:
   - date: '2021-11'
     label: Azure Sweden Central region opens across Gävle, Sandviken, and Staffanstorp
     status: completed
+    significance: major
   - date: '2024-06'
     label: Microsoft commits SEK 33.7B ($3.2B) to expand Swedish AI & cloud data centre capacity
     status: completed

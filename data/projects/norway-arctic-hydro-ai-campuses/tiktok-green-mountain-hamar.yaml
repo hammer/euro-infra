@@ -28,6 +28,7 @@ milestones:
   - date: '2024-11'
     label: Initial 90 MW phase (first 3 buildings) enters operation in Innlandet
     status: completed
+    significance: major
   - date: '2026–2027'
     label: Expansion phases advancing campus toward full 150 MW IT design capacity
     status: in-progress

@@ -32,6 +32,7 @@ milestones:
 - date: '2026-09-09'
   label: Sizewell confirms the first commercial train on the Green Rail Route
   status: completed
+  significance: major
 description: >
   <p>The rail route can carry bulk materials to the construction area while marine works continue. The harbour
   also has to accommodate the future intake and outfall tunnels.</p>

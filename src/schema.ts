@@ -202,11 +202,24 @@ export const ProjectStatusEnum = z.enum([
   'cancelled',
 ]);
 
-export const MilestoneSchema = z.object({
-  date: z.string(), // YYYY, YYYY-MM, YYYY-MM-DD, or window like "2027–2028"
-  label: z.string(),
-  status: z.enum(['completed', 'in-progress', 'upcoming', 'deferred']).optional(),
-});
+const MilestoneStatus = z.enum(['completed', 'in-progress', 'upcoming', 'deferred']);
+// Only explicitly classified service outcomes belong on /milestones.
+// Require a status and a sortable year for those, including forecast windows.
+export const MilestoneSchema = z.discriminatedUnion('significance', [
+  z.object({
+    significance: z.literal('incremental').optional().default('incremental'),
+    date: z.string(),
+    label: z.string(),
+    status: MilestoneStatus.optional(),
+  }).strict(),
+  z.object({
+    significance: z.literal('major'),
+    date: z.string().regex(/\d{4}/, 'Major milestones need a year or dated window'),
+    label: z.string().trim().min(1),
+    status: MilestoneStatus,
+  }).strict(),
+]);
+export type Milestone = z.infer<typeof MilestoneSchema>;
 
 export const KeyMetricSchema = z.object({
   label: z.string(),

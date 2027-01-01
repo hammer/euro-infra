@@ -37,6 +37,7 @@ milestones:
   - date: '2026-09'
     label: Epoch AI verifies operational status at 88 MW IT power, 124k H100e, and $3.3B estimated total capital cost
     status: completed
+    significance: major
 description: >-
   <p><strong>Google Waltham Cross</strong> (located in Cheshunt, Hertfordshire immediately north of London) is Britain's largest verified operational AI training and inference campus in Epoch AI's global tracker, hosting an estimated <strong>124k H100-equivalents</strong> of compute supported by <strong>88 MW of IT power</strong> at an estimated total capital cost (facility plus silicon) of <strong>$3.3 billion</strong>.</p>
   <p>Epoch AI estimates the campus deploys <strong>Google TPU v6e</strong> chips owned by Google and used by London-headquartered <strong>Google DeepMind</strong>, utilizing advanced air-cooling architecture engineered for off-site community waste-heat recovery.</p>

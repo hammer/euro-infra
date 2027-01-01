@@ -30,6 +30,7 @@ milestones:
 - date: '2026-10-17'
   label: Full power restored
   status: completed
+  significance: major
 - date: '2027'
   label: Planned completion of cooling tower fill replacement
   status: upcoming

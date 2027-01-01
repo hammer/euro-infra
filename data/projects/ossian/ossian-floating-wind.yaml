@@ -48,6 +48,7 @@ milestones:
 - date: Mid-2030s
   label: Possible operation subject to consents and financing
   status: upcoming
+  significance: major
 description: >
   <p>Mooring systems keep each floating turbine in place. The electrical cables have to accommodate movement
   as the platforms rise and fall with the sea. Offshore platforms will collect the power for export.</p>

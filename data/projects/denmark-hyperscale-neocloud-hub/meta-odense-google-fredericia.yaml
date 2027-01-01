@@ -25,6 +25,7 @@ milestones:
   - date: '2020-11'
     label: Google Fredericia and Meta Odense enter full hyperscale production in Denmark
     status: completed
+    significance: major
   - date: '2026-06'
     label: Ongoing high-density AI infrastructure retrofits and 100% renewable PPA matching
     status: completed

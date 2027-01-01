@@ -32,7 +32,11 @@ milestones:
     label: Amsterdam-headquartered Nebius launches major Finnish GPU expansion at Mäntsälä flagship facility
     status: completed
   - date: '2026-09'
-    label: Epoch AI tracks 75 MW operational IT load (49k H100e, $2.8B) and active expansion toward 145 MW
+    label: Epoch AI reports 75 MW of operational IT load (49k H100e, $2.8B)
+    status: completed
+    significance: major
+  - date: '2026-09'
+    label: Expansion towards 145 MW of IT power is under way
     status: in-progress
   - date: '2027-12'
     label: Projected Q4 2027 completion of 145 MW IT power, 226k H100e & $5.5B buildout

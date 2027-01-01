@@ -27,6 +27,7 @@ milestones:
   - date: '2026-06'
     label: Arrhenius enters EuroHPC production at Linköping University and debuts in global Top 50
     status: completed
+    significance: major
   - date: '2026-11'
     label: Ranked #45 on TOP500 and #24 on Green500 supporting Swedish & EU AI science workloads
     status: completed

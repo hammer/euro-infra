@@ -27,6 +27,7 @@ milestones:
   - date: '2023-10'
     label: Google opens Hanau data centre campus east of Frankfurt
     status: completed
+    significance: major
   - date: '2025-11'
     label: Google announces €5.5B (2026–2029) Germany investment led by new Dietzenbach data centre
     status: completed

@@ -58,6 +58,7 @@ milestones:
   - date: "2032"
     label: Regular 54-minute passenger service launches between Tallinn Ülemiste and Pärnu
     status: upcoming
+    significance: major
 description: >
   <p><strong>Tallinn Ülemiste ("Linda") International Terminal</strong> is the
   northern terminus ("kilometre zero") of the Rail Baltica corridor, designed

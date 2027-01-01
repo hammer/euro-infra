@@ -34,6 +34,7 @@ milestones:
   - date: '2026-08'
     label: Epoch AI verifies operational 42 MW IT load, 51k H100e NVIDIA B200 cluster & $1.6B capital cost
     status: completed
+    significance: major
 description: >-
   <p><strong>CoreWeave Norway</strong>, hosted at Bulk Infrastructure's N01 campus in Øvrebø, Agder (southern Norway), is tracked by Epoch AI as an operational <strong>42 MW IT power</strong> AI data centre hosting an estimated <strong>51k H100-equivalents</strong> of compute ($1.6B estimated capital cost) powered by <strong>NVIDIA B200</strong> GPUs.</p>
   <p>Owned by CoreWeave and estimated by Epoch AI to serve <strong>OpenAI</strong> workloads, the facility sits directly beside southern Norway's largest hydroelectric transmission corridor with subsea fibre links to Denmark, the UK, and continental Europe.</p>

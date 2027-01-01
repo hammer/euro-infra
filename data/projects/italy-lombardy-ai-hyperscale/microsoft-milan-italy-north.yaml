@@ -25,6 +25,7 @@ milestones:
   - date: '2023-06'
     label: Initial Azure Italy North region opens in Milan
     status: completed
+    significance: major
   - date: '2024-10'
     label: Microsoft announces €4.3B investment to expand Milan hyperscale & AI data centre capacity
     status: completed

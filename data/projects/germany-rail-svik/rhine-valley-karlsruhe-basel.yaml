@@ -49,6 +49,7 @@ milestones:
   - date: "2026-12-13"
     label: Long-distance passenger trains start using the 4.27 km twin-bore Rastatt Tunnel on the new Karlsruhe–Rastatt Süd line
     status: completed
+    significance: major
   - date: "2027–2040s"
     label: Phased construction of remaining four-track sections, Offenburg freight tunnel, Freiburg motorway-corridor freight bypass, and Müllheim–Basel final link
     status: upcoming

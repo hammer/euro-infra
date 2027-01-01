@@ -35,6 +35,7 @@ milestones:
   - date: '2027'
     label: Target system installation and entry into national scientific & AI research service
     status: upcoming
+    significance: major
 description: >-
   <p>The <strong>£750 million UK National Supercomputing Facility</strong> at the University of Edinburgh's Advanced Computing Facility (operated by EPCC) broke ground in <strong>June 2026</strong> to deliver the United Kingdom's next-generation national supercomputer succeeding ARCHER2.</p>
   <p>Representing a major upgrade to Britain's sovereign scientific and AI computing capacity alongside Bristol's Isambard-AI, the liquid-cooled facility is targeted to come online in <strong>2027</strong> to power climate science, drug discovery, fusion modelling, and large-scale AI research.</p>

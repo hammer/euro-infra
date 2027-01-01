@@ -42,8 +42,12 @@ milestones:
     label: Public consultations on Narbonne/Béziers stations, environmental dossier, and Declaration of Public Utility (DUP) inquiry
     status: upcoming
   - date: "2034–2045"
-    label: Heavy construction across Aude and the Corbières hills linking directly to the Perpignan–Figueres LGV (opening 2040–2045)
+    label: Heavy construction across Aude and the Corbières hills linking directly to the Perpignan–Figueres LGV
     status: upcoming
+  - date: "2040–2045"
+    label: Target opening of the Béziers–Perpignan high-speed line
+    status: upcoming
+    significance: major
 description: >
   <p><strong>LNMP Phase 2 (Béziers&ndash;Perpignan)</strong> is the final
   <strong>97.7 km</strong> link needed to create a continuous 300+ km/h

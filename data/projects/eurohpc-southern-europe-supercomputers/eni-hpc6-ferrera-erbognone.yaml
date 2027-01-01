@@ -28,6 +28,7 @@ milestones:
   - date: '2024-11'
     label: Eni HPC6 enters operation at Ferrera Erbognone Green Data Center as world's top industrial supercomputer
     status: completed
+    significance: major
   - date: '2026-06'
     label: Green Data Center continues industrial HPC6/HPC7 operations alongside 500 MW Blue Power AI campus development
     status: completed

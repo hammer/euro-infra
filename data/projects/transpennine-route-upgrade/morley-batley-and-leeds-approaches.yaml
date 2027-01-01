@@ -32,6 +32,7 @@ milestones:
   - date: "2023"
     label: Relocated accessible Morley Station opens with longer platforms and upgraded footbridge/lifts
     status: completed
+    significance: major
   - date: "2024–2026"
     label: Track lowering, bridge clearance modifications, and detailed design progress through Morley, Batley, and Leeds eastern approaches
     status: in-progress

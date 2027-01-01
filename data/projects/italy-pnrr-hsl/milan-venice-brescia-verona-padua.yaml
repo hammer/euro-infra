@@ -41,15 +41,18 @@ milestones:
   - date: "2027"
     label: RFI targets activation of the Brescia East–Verona section in the first half of 2027
     status: upcoming
+    significance: major
   - date: "2027"
     label: FS plans to bring the Verona–Bivio Vicenza section into use in the second half of the year
     status: upcoming
+    significance: major
   - date: "2029"
     label: Target for the western approach to the Verona high-speed rail node
     status: upcoming
   - date: "2033"
     label: "RFI targets activation of the high-speed railway through Vicenza"
     status: upcoming
+    significance: major
 description: >
   <p>Closing the Po Valley's high-speed gap between Milan and Venice, the
   <strong>Brescia&ndash;Verona&ndash;Vicenza&ndash;Padua</strong> programme

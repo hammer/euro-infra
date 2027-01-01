@@ -23,6 +23,7 @@ milestones:
   - date: '2025-10'
     label: ICE03 Akureyri enters production in northern Iceland alongside ICE02 Keflavík buildout
     status: completed
+    significance: major
   - date: '2026-05'
     label: atNorth advances +35 MW ICE02 and +16 MW ICE03 AI capacity expansions
     status: in-progress

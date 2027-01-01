@@ -2,6 +2,8 @@ import assert from 'node:assert/strict';
 import { existsSync, readFileSync } from 'node:fs';
 import { globSync } from 'glob';
 import { cadences, names } from '../src/data/roundups';
+import { getProgrammes, getProjects } from '../src/data/loader';
+import { majorMilestones } from '../src/data/milestones';
 import { GENERATION_TYPES, TYPE_LABELS } from '../src/utils';
 
 const htmlFiles = globSync('dist/**/*.html').sort();
@@ -45,6 +47,19 @@ for (const type of GENERATION_TYPES) {
 const solar = directory.find((tag) => tag.includes('data-programme="east-midlands-giga-solar-cluster"'));
 assert(solar?.includes('west burton solar'), 'Atlas should match individual projects inside a programme');
 assert(works.includes('480 MW / 62.5 MWh'), 'Preserve fractional storage capacity at West Burton');
+
+// Check the fragments as well as the files. The general link scan skips anchors.
+const timeline = readFileSync('dist/milestones/index.html', 'utf-8');
+const majorLinks = majorMilestones(getProjects(), getProgrammes()).map(i => i.href);
+assert.deepEqual([...timeline.matchAll(/href="(\/projects\/[^"]+#milestone-[^"]+)"/g)].map(m => m[1]), majorLinks);
+for (const href of majorLinks) {
+  const [path, anchor] = href.split('#');
+  const detail = readFileSync(`dist${path}/index.html`, 'utf8');
+  const marker = detail.match(new RegExp(`<li\\b[^>]*id="${anchor}"[^>]*>`));
+  assert(marker?.[0].includes('data-significance="major"'), `Missing major milestone at ${href}`);
+}
+assert(home.includes('href="/milestones"'));
+assert(timeline.includes('href="/timeline"'));
 
 // Verify every internal link resolves to a built file in dist/
 let checkedLinks = 0;

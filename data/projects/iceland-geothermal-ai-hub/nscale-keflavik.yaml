@@ -34,7 +34,11 @@ milestones:
     label: Nscale deploys initial liquid-cooled NVIDIA GPU cluster on Verne's Keflavík campus
     status: completed
   - date: '2026-09'
-    label: Epoch AI tracks 5 MW operational IT power (6k H100e) scaling to 10 MW / 12k H100e in Q4 2026
+    label: Epoch AI reports 5 MW of operational IT power (6k H100e)
+    status: completed
+    significance: major
+  - date: '2026-09'
+    label: Expansion targets 10 MW and 12k H100e in Q4 2026
     status: in-progress
 description: >-
   <p><strong>Nscale Keflavík</strong> in Reykjanesbær, Iceland is tracked in <strong>Epoch AI's AI data centre directory</strong> as an operational liquid-cooled neocloud cluster owned by British/European AI infrastructure provider <strong>Nscale</strong>, running on 100% geothermal and hydroelectric power at Verne's former NATO Keflavík campus.</p>

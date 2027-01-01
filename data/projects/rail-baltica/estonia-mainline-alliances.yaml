@@ -61,6 +61,7 @@ milestones:
   - date: "2032"
     label: Domestic 54-minute Tallinn–Pärnu passenger service enters operation
     status: upcoming
+    significance: major
   - date: "2034"
     label: Full Estonian mainline to Latvian border (Ikla) completed for cross-border traffic
     status: upcoming

@@ -44,6 +44,7 @@ milestones:
 - date: '2028'
   label: Commercial operation (1.4 GW bidirectional flow)
   status: upcoming
+  significance: major
 description: <p><strong>NeuConnect</strong> is a privately financed £2.4 billion, 725 km subsea HVDC interconnector
   linking Kent's Isle of Grain to Wilhelmshaven in northern Germany — the first direct power bridge between
   Europe's two largest North Sea wind markets, scheduled to enter service in <strong>2028</strong>.</p>

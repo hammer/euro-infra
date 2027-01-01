@@ -37,6 +37,7 @@ milestones:
   - date: '2025-11'
     label: JUPITER Booster reaches exascale threshold and enters production as Europe's first exascale system
     status: completed
+    significance: major
   - date: '2026-11'
     label: Ranked #5 globally on TOP500 and #16 on Green500 while anchoring JUPITER AI Factory
     status: completed

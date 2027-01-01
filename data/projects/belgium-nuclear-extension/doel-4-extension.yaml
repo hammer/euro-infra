@@ -30,6 +30,7 @@ milestones:
 - date: '2026-10-30'
   label: Full power restored
   status: completed
+  significance: major
 - date: '2027'
   label: Next major work period
   status: upcoming

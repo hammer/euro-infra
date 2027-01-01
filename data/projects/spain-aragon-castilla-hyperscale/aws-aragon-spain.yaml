@@ -33,6 +33,7 @@ milestones:
   - date: '2022-11'
     label: Initial AWS Europe (Spain) cloud region opens across Zaragoza and Huesca
     status: completed
+    significance: major
   - date: '2024-05'
     label: AWS announces €15.7B Aragón expansion plan across existing sites
     status: completed

@@ -27,12 +27,14 @@ milestones:
 - date: 2025-02
   label: Rebuilt Diebsteich S-Bahn platform enters passenger operation
   status: completed
+  significance: major
 - date: 2025–2029
   label: Construction of 6 long-distance/regional tracks, twin reception towers & track approaches
   status: in-progress
 - date: 2029-12
   label: Revised target full commissioning of long-distance & regional operations at Hamburg-Altona (Diebsteich)
   status: upcoming
+  significance: major
 description: <p>Relocating <strong>Hamburg-Altona</strong> 1.5 km north to <strong>Diebsteich</strong>
   replaces a cramped 19th-century dead-end ICE terminus with a modern <strong>8-track through-station</strong>
   (6 long-distance/regional + 2 S-Bahn tracks), boosting North German rail throughput toward Denmark's

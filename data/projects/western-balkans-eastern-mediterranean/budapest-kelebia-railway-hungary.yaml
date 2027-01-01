@@ -38,6 +38,7 @@ milestones:
   - date: "2026-02-27"
     label: First regular commercial freight train departs Budapest Ferencváros for Kelebia, opening the Hungarian section to cargo traffic
     status: completed
+    significance: major
   - date: "2026-10"
     label: Full-load dynamic runs and ÖBB/Srbijavoz 2027 timetable planning target December 13, 2026 cross-border passenger debut
     status: completed

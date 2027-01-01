@@ -39,6 +39,7 @@ milestones:
   - date: "2026-07"
     label: Reconstructed Skopje freight bypass railway opens ahead of schedule, diverting Corridor X cargo trains away from central Skopje
     status: completed
+    significance: major
   - date: "2026–2027"
     label: Completion of Corridor X feasibility reviews, UKEF/financier structuring, contractor selection and targeted initial groundbreaking
     status: in-progress

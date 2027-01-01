@@ -52,6 +52,7 @@ milestones:
 - date: '2027'
   label: Target for full commissioning
   status: upcoming
+  significance: major
 description: >
   <p>The four substation topsides travelled from Vietnam to the Baltic. Seaway7 used the crane vessel <em>Seaway
   Strashnov</em> to place them on support structures at sea. The electrical systems still need cables, testing

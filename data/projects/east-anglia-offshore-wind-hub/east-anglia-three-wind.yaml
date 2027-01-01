@@ -35,6 +35,7 @@ milestones:
 - date: 2027–2028
   label: Target for full 1.4 GW operation
   status: upcoming
+  significance: major
 description: <p><strong>East Anglia Three</strong> (1.4 GW) is Iberdrola's largest UK offshore wind build,
   with an HVDC export link to Bramford in Suffolk. When ScottishPower and Masdar reported first power,
   crews had installed 85 of 95 turbines, representing over 1.2 GW of installed capacity.</p>

@@ -23,6 +23,7 @@ milestones:
   - date: '2020-09'
     label: Apple Viborg enters operation in Central Jutland on 100% renewable power
     status: completed
+    significance: major
   - date: '2025-12'
     label: Multi-phase campus expansion supports Apple European cloud and Private Cloud Compute services
     status: completed

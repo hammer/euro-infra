@@ -24,6 +24,7 @@ milestones:
   - date: '2015-09'
     label: Initial Middenmeer campus enters Azure West Europe operation in North Holland
     status: completed
+    significance: major
   - date: '2026-06'
     label: Multi-building >200 MW campus operates at high density amid Dutch TenneT netcongestie constraints
     status: completed

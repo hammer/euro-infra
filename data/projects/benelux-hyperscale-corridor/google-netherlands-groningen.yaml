@@ -24,6 +24,7 @@ milestones:
   - date: '2020-12'
     label: Google Middenmeer opens alongside flagship Eemshaven coastal hyperscale campus
     status: completed
+    significance: major
   - date: '2025-11'
     label: Third Dutch campus in Winschoten (Groningen) advances with off-site waste-heat recovery
     status: in-progress

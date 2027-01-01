@@ -32,6 +32,7 @@ milestones:
   - date: "2026-08"
     label: New 1,040 m Galterud freight passing loop and Seterstøa overbridge entered service, boosting cross-border freight & passenger punctuality
     status: completed
+    significance: major
   - date: "2026-11-20"
     label: Bane NOR confirms operational commissioning of Seterstøa and Galterud packages
     status: completed

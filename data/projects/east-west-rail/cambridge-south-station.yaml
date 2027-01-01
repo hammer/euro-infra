@@ -36,6 +36,7 @@ milestones:
   - date: "2026-06"
     label: Office of Rail and Road (ORR) grants final safety authorisation; Cambridge South officially opens to passengers on June 28, 2026
     status: completed
+    significance: major
   - date: "2030s"
     label: East West Rail trains from Bedford, Tempsford, and Cambourne join West Anglia Main Line via Shepreth Branch Junction to serve Cambridge South
     status: upcoming

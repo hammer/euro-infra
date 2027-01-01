@@ -31,9 +31,11 @@ milestones:
   - date: "2000-07"
     label: Øresund Fixed Link opens, integrating Copenhagen and Malmö into a single cross-border rail corridor
     status: completed
+    significance: major
   - date: "2019-05"
     label: 60 km Copenhagen–Ringsted high-speed railway (via Køge Nord) opens as Denmark's first 250 km/h line
     status: completed
+    significance: major
   - date: "2023"
     label: ERTMS Level 2 digital signalling commissioned on Copenhagen–Ringsted, unlocking 200+ km/h operations
     status: completed

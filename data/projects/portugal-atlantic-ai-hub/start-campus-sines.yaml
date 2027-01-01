@@ -33,6 +33,7 @@ milestones:
   - date: '2024-11'
     label: First building SIN01 enters commercial service at Sines Atlantic gateway
     status: completed
+    significance: major
   - date: '2026-07'
     label: Epoch AI verifies 33 MW live IT power (32k H100e) for Nscale/Microsoft & projects 233 MW / 541k H100e by Q3 2027
     status: in-progress

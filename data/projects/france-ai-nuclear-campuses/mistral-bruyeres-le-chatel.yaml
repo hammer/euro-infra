@@ -34,6 +34,7 @@ milestones:
   - date: '2026-11'
     label: Epoch AI verifies operational status at 31 MW IT power, 35k H100e NVIDIA B300 & $1.2B est. capex
     status: completed
+    significance: major
 description: >-
   <p><strong>Mistral Bruyères-le-Châtel</strong> in Essonne south of Paris is Europe's premier operational frontier-lab AI training cluster, tracked by <strong>Epoch AI</strong> at <strong>31 MW of IT power</strong>, <strong>35k H100-equivalents</strong> of compute, and an estimated capital cost of <strong>$1.2 billion</strong> deploying next-generation NVIDIA B300 hardware.</p>
   <p>Powered by France's low-carbon nuclear grid right next to CEA's TGCC supercomputing centre (host of Europe's Alice Recoque exascale machine), the Essonne deployment forms Mistral AI's domestic anchor alongside its upcoming 48 MW <strong>EcoDataCenter 2</strong> expansion in Borlänge, Sweden.</p>

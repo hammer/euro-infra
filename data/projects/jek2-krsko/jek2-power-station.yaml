@@ -44,6 +44,7 @@ milestones:
 - date: '2041'
   label: Indicative start of commercial generation
   status: upcoming
+  significance: major
 description: >
   <p>The cooling study compares a single natural draught tower with two lower towers assisted by fans. The
   lower towers would reduce the height of the structure but increase running costs. The final layout depends

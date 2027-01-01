@@ -35,6 +35,7 @@ milestones:
   - date: "2027-Q4"
     label: Scheduled passenger opening of Line 15 South (Autumn 2027), cutting Pont de Sèvres–Noisy-Champs to 37 minutes
     status: upcoming
+    significance: major
 description: >
   <p><strong>Line 15 South</strong> is the operational backbone of the Grand
   Paris Express: a <strong>33 km, 16-station</strong> fully underground

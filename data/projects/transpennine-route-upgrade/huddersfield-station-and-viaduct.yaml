@@ -49,6 +49,7 @@ milestones:
   - date: "2027-02-01"
     label: "Scheduled reopening with six platforms and restored direct services to Bradford Interchange and other West Yorkshire stations"
     status: upcoming
+    significance: major
 description: >
   <p>The transformation of <strong>Grade I listed Huddersfield Station</strong>
   and the adjacent <strong>Huddersfield Viaduct</strong> is the architectural

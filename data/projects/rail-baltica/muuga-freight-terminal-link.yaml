@@ -35,6 +35,7 @@ milestones:
   - date: "2033"
     label: Scheduled opening of European standard-gauge (1,435 mm) freight connection to Muuga Port
     status: upcoming
+    significance: major
 description: >
   <p>The <strong>Muuga Freight Terminal &amp; Port Connection</strong> links
   the Port of Tallinn's deep-water cargo hub at Muuga Harbour directly onto

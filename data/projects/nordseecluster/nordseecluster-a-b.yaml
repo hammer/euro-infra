@@ -54,12 +54,14 @@ milestones:
 - date: Early 2027
   label: Full grid connection targeted for phase A
   status: upcoming
+  significance: major
 - date: 2027–2028
   label: Install phase B foundations, then turbines
   status: upcoming
 - date: Early 2029
   label: Target start of commercial operation for phase B
   status: upcoming
+  significance: major
 description: >
   <p>The installation vessel <em>Norse Wind</em> can transport and install five sets of turbine components
   per trip. The first turbine supplied the grid in July, before the installation campaign had reached its

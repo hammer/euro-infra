@@ -33,9 +33,11 @@ milestones:
   - date: "2010-12"
     label: 44.4 km Perpignan–Figueres standard-gauge cross-border line and 8.3 km Perthus Tunnel open to traffic
     status: completed
+    significance: major
   - date: "2013-12-15"
     label: Direct Paris–Barcelona through-running high-speed trains launch following Figueres–Barcelona AVE completion
     status: completed
+    significance: major
   - date: "2016-12"
     label: Binational public company LFP Perthus (50% SNCF Réseau / 50% Adif) assumes operation after TP Ferro concession insolvency
     status: completed

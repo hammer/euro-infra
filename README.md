@@ -8,7 +8,26 @@ Euro Infra Index tracks large-scale public and cross-border infrastructure progr
 
 Every **programme** has a profile with official budget (and price base), corridor length, target opening window, sponsor/operator, main works contractor joint ventures, leadership roster, and reverse-chronological news. Every **civil work / package** has structured technical specs (length, cost, TBMs, platforms, site area), delivery milestones, primary-source links, and cross-links to related structures along the corridor.
 
-The **Timeline** interleaves civil milestones with programme news, **Works** provides a multi-facet filterable index across structures and statuses, and **What's New** renders a structured git-backed changelog directly from YAML history.
+**Major milestones** tracks projects entering service. The **Timeline** combines each work's latest update with programme news, **Works** provides a filterable index of structures and statuses, and **What's New** renders a structured git-backed changelog directly from YAML history.
+
+### Recording major milestones
+
+Classify individual entries in a project's `milestones` list. Entries default to `significance: incremental`. Add `significance: major` when a project or distinct phase provides its intended service, or has an explicit target for doing so. For example, Olkiluoto 3 supplied its first power during testing and entered commercial service later.
+
+```yaml
+milestones:
+  - date: '2022-03-12'
+    label: First power supplied to the grid
+    status: completed
+  - date: '2023-05-01'
+    label: Commercial service begins
+    status: completed
+    significance: major
+```
+
+- Look for near-full generation or transmission, regular commercial power service, trains carrying paying passengers or freight, or a data centre serving users. Record a distinct opening once per project. A station and its line may open together. Keep tests, construction, first energisation, ceremonies and readiness announcements incremental.
+- Give each major milestone a source-backed date or window including a year, and a status of `completed`, `in-progress`, `upcoming` or `deferred`. Only `completed` confirms delivery. Split distinct dates for ceremonies and actual service. Preserve the precision of reports and update forecasts when confirmed.
+- The [major milestones timeline](https://euro-infra.pages.dev/milestones/) groups entries by the first reported year or decade. A project listed under multiple programmes appears once and matches any parent. Filters and sort order are shareable through the URL. Use **g m** to open the page.
 
 ### First Tracked Programme: HS2 (United Kingdom)
 
@@ -27,6 +46,7 @@ Common commands:
 npm run validate           # Zod-validate every programme and project YAML + cross-references
 npm run inventory          # Print counts and status breakdown by programme
 npm run test:changelog     # Unit + git-history regression check for /whats-new
+npm run test:milestones    # Classification, chronology and timeline data checks
 npm run test:sweep-ledger  # Candidate-ledger disposition gate tests
 npm run build              # Build static site -> dist/ (run AFTER git commit for /whats-new)
 npm run preview            # Preview the built static site locally
@@ -43,7 +63,7 @@ data/roundups/*.md                  Approved weekly, monthly, quarterly and annu
 src/schema.ts                       Zod schemas for programmes, projects, budgets, milestones, people, news
 src/data/loader.ts                  Typed YAML loader
 src/data/changelog.ts               Git-log structured diff engine powering /whats-new
-src/pages/                          Astro routes (/, /projects, /programmes/[slug], /projects/[programme]/[slug], /people/[slug], /timeline, /whats-new)
+src/pages/                          Astro routes (/, /projects, /programmes/[slug], /projects/[programme]/[slug], /people/[slug], /milestones, /timeline, /whats-new)
 scripts/                            Inventory and sweep-ledger tooling
 tests/                              Unit tests for changelog rendering and sweep-ledger checks
 .agents/skills/                     Reusable Agent Skills for adding/updating programmes, works, budgets, people, news, and sweeps

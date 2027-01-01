@@ -35,6 +35,7 @@ milestones:
   - date: "2025-11"
     label: First DSB Talgo 230 EuroCity trains enter commercial passenger service between Copenhagen and Hamburg
     status: completed
+    significance: major
   - date: "2026-01"
     label: Expanded Talgo 230 rollout across daytime Copenhagen–Hamburg EuroCity services (continuing through May 2026)
     status: completed

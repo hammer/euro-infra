@@ -29,6 +29,7 @@ milestones:
   - date: '2021-06'
     label: MeluXina enters operation at LuxConnect DC2 in Bissen, Luxembourg
     status: completed
+    significance: major
   - date: '2025-12'
     label: MeluXina-AI selected under EuroHPC AI Factories programme to add sovereign AI capacity
     status: completed

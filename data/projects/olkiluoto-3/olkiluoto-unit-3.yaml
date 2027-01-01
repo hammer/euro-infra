@@ -44,6 +44,7 @@ milestones:
 - date: '2023-05-01'
   label: Commercial service begins
   status: completed
+  significance: major
 - date: '2025-06-19'
   label: Final handover accepted
   status: completed

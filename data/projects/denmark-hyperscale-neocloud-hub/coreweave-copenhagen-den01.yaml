@@ -29,6 +29,7 @@ milestones:
   - date: '2026-07'
     label: Majority of 22.5 MW NVIDIA Blackwell deployment enters production with Copenhagen heat recovery
     status: completed
+    significance: major
 description: >-
   <p><strong>CoreWeave's Copenhagen AI deployment</strong> at <strong>atNorth's DEN01</strong> data centre in Ballerup brings <strong>22.5 MW of liquid-cooled NVIDIA Blackwell</strong> neocloud capacity online in Greater Copenhagen, coupled with a local municipal district-heating reuse agreement.</p>
 tags:

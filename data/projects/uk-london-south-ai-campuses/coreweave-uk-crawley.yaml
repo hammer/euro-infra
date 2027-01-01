@@ -29,6 +29,7 @@ milestones:
   - date: '2025-05'
     label: Crawley AI data centre (with Digital Realty) enters service with NVIDIA H200 clusters
     status: completed
+    significance: major
   - date: '2026-08'
     label: UK expansion extends northward via £1.5B+ DataVita Scotland partnership
     status: in-progress

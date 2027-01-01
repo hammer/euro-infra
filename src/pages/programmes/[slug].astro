@@ -61,6 +61,9 @@ const hasJourneyTimes = Boolean(programme.journey_times && programme.journey_tim
         <StatusBadge status={programme.status} />
         <CountryBadges countries={programme.countries} showCrossBorder />
         <span class="tag">{SECTOR_LABELS[programme.sector] ?? programme.sector}</span>
+        {works.some(w => w.milestones?.some(m => m.significance === 'major')) && (
+          <a href={`/milestones?prog=${programme.slug}`}>Major milestones</a>
+        )}
         {generationType && <a href={`/projects?type=${generationType}`}>All {TYPE_LABELS[generationType].toLowerCase()} projects</a>}
         {programme.url && <a href={programme.url} target="_blank" rel="noopener">Official site ↗</a>}
         {programme.wikipedia && <a href={programme.wikipedia} target="_blank" rel="noopener">Wikipedia ↗</a>}

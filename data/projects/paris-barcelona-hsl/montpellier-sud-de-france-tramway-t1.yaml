@@ -28,9 +28,11 @@ milestones:
   - date: "2018-07"
     label: Gare Montpellier Sud-de-France opens on the new Nîmes–Montpellier high-speed bypass (CNM), initially served only by bus shuttles
     status: completed
+    significance: major
   - date: "2025-10-18"
     label: 1.3 km extension of Montpellier Tramway Line 1 opens directly to Gare Sud-de-France, linking high-speed trains to central Montpellier in ~20 min
     status: completed
+    significance: major
 description: >
   <p>Located on the 300 km/h Nîmes&ndash;Montpellier high-speed bypass (CNM)
   and serving as the eastern launchpad for

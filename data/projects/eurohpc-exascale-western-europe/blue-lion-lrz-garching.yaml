@@ -31,6 +31,7 @@ milestones:
   - date: '2027'
     label: Delivery, commissioning, and production entry within Germany's Gauss Centre for Supercomputing
     status: upcoming
+    significance: major
 description: >-
   <p><strong>Blue Lion</strong> is the next-generation national flagship supercomputer under development at the Leibniz Supercomputing Centre (<strong>LRZ</strong>) in Garching near Munich, designed to succeed SuperMUC-NG with roughly 30 times greater performance for converged scientific simulation and frontier AI.</p>
   <p>Contracted to Hewlett Packard Enterprise and utilizing NVIDIA's next-generation <strong>Vera Rubin</strong> architecture with 100% direct warm-water liquid cooling, Blue Lion upgrades one of Germany's three Gauss Centre for Supercomputing (GCS) Tier-0 data centres for 2027 delivery.</p>

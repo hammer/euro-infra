@@ -25,9 +25,11 @@ milestones:
 - date: 2026-09
   label: Coalburn 1 (500 MW / 1 GWh) enters commercial operation
   status: completed
+  significance: major
 - date: '2027'
   label: Coalburn 2 (500 MW / 1 GWh) commissioning completes 1 GW / 2 GWh hub
   status: in-progress
+  significance: major
 description: <p><strong>Coalburn 1 &amp; 2</strong> (2 × 500 MW / 1 GWh) transforms a former South Lanarkshire
   opencast coal site into Britain's first operational gigawatt-scale battery complex, storing curtailed
   Scottish wind output at the heart of the Central Belt transmission corridor.</p>

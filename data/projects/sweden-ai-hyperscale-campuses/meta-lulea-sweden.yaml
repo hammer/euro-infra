@@ -23,6 +23,7 @@ milestones:
   - date: '2013-06'
     label: First Luleå data centre building enters service just south of the Arctic Circle
     status: completed
+    significance: major
   - date: '2025-12'
     label: Multi-building >120 MW campus operates with ongoing AI hardware modernisation
     status: completed

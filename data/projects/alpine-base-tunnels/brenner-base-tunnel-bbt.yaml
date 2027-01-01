@@ -52,6 +52,7 @@ milestones:
   - date: "2034"
     label: Target dynamic testing and commercial entry into service between Innsbruck and Fortezza
     status: upcoming
+    significance: major
 description: >
   <p>The <strong>64 km Brenner Base Tunnel (BBT)</strong> between Innsbruck
   and Fortezza (Franzensfeste) will be the <strong>world's longest underground

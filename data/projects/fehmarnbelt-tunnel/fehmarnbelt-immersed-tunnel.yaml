@@ -63,9 +63,11 @@ milestones:
   - date: "2031–2032"
     label: Stage 1 opening (road motorway tubes prioritised while German rail hinterland finishes)
     status: upcoming
+    significance: major
   - date: "2032–2035"
     label: Stage 2 opening — full 200 km/h international passenger and freight rail service once German Fehmarnsund & Lübeck–Puttgarden links open
     status: upcoming
+    significance: major
 description: >
   <p>The <strong>18 km Fehmarnbelt Immersed Tunnel</strong> will be the world's
   longest immersed rail-and-road tunnel, assembled from <strong>79 standard

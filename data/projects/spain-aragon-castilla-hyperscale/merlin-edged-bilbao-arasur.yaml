@@ -25,6 +25,7 @@ milestones:
   - date: '2024-06'
     label: Initial BIO01 waterless AI building enters operation at Arasur near Bilbao
     status: completed
+    significance: major
   - date: '2026–2030'
     label: Multi-building expansion scaling campus past 160 MW for hyperscale and AI tenants
     status: in-progress

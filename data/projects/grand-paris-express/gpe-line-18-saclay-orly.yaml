@@ -39,9 +39,15 @@ milestones:
   - date: "2027"
     label: First Massy-Palaiseau to Christ de Saclay passenger services expected early in the year, subject to clearance
     status: upcoming
+    significance: major
   - date: "2027-Q4"
-    label: Extension east to Paris-Orly Airport opens (Autumn 2027), followed by Versailles Chantiers in 2030
+    label: Extension east to Paris-Orly Airport opens (Autumn 2027)
     status: upcoming
+    significance: major
+  - date: "2030"
+    label: Line 18 extension to Versailles Chantiers opens
+    status: upcoming
+    significance: major
 description: >
   <p><strong>Line 18</strong> connects Paris-Orly Airport, the Massy-Palaiseau
   TGV hub, the Paris-Saclay research cluster, and Versailles across

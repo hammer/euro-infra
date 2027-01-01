@@ -41,6 +41,7 @@ milestones:
 - date: 2026–2027
   label: Commissioning of the remaining turbines for full 1.4 GW operation
   status: in-progress
+  significance: major
 description: <p>RWE's flagship 1.4 GW <strong>Sofia</strong> array deploys 100 giant 14 MW turbines across
   a 593 km² Dogger Bank site, exporting clean power 220 km to Teesside via dedicated HVDC infrastructure.</p>
 tags:

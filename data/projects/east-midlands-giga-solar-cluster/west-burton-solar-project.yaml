@@ -52,6 +52,7 @@ milestones:
 - date: Mid-2029
   label: Target for full exports to the grid
   status: upcoming
+  significance: major
 description: >
   <p>Three solar sites will feed the existing 400 kV substation at the former West Burton coal station.
   Island Green Power secured three Contracts for Difference covering the entire <strong>480 MW AC</strong>

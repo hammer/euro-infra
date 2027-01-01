@@ -28,6 +28,7 @@ milestones:
   - date: '2026-11'
     label: Active EuroHPC petascale operations supporting Iberian climate, ocean, and AI research
     status: completed
+    significance: major
 description: >-
   <p><strong>Deucalion</strong> is Portugal's EuroHPC petascale supercomputer hosted at the Minho Advanced Computing Centre (MACC) in Guimarães and managed by FCT/CNCA.</p>
   <p>Powered by green electricity and combining a 1,632-node Fujitsu A64FX ARM partition with Atos BullSequana AMD EPYC and NVIDIA A100 partitions (4.01 PFLOP/s sustained, #377 TOP500 and #142 Green500 in November 2026), Deucalion complements Portugal's booming commercial AI infrastructure at Sines and Lisbon.</p>

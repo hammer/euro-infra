@@ -35,15 +35,18 @@ milestones:
   - date: "2026-03"
     label: Queen Margrethe II's Bridge opens to road, pedestrian, and cycle traffic (March 23; formal inauguration June 6, 2026)
     status: completed
+    significance: major
   - date: "2026-12"
     label: Final train crosses the historic 1937 single-track Storstrøm Bridge (December 2); rail-bus replacement begins Dec 3 during ERTMS cutover
     status: completed
   - date: "2027-02"
     label: Scheduled rail opening (February 1, 2027) following Trafikstyrelsen safety & digital signalling approvals (initially single track)
     status: upcoming
+    significance: major
   - date: "2027"
     label: Full double-track 200 km/h electrified operation commissioned on the new bridge
     status: upcoming
+    significance: major
 description: >
   <p>The <strong>New Storstrøm Bridge</strong> — officially inaugurated as
   <strong>Queen Margrethe II's Bridge (<em>Dronning Margrethe II's Bro</em>)</strong>

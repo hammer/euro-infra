@@ -49,6 +49,7 @@ milestones:
   - date: "2031-12"
     label: Target full passenger opening of Stuttgart underground through-station, airport link, and Digital Node Stuttgart
     status: upcoming
+    significance: major
 description: >
   <p><strong>Stuttgart 21</strong> is the centrepiece of the
   Stuttgart&ndash;Ulm rail node reorganisation and Germany's single costliest

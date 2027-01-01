@@ -52,6 +52,7 @@ milestones:
 - date: '2028'
   label: Both links due to enter service by year end
   status: upcoming
+  significance: major
 description: >
   <p>The two circuits have different endpoints and cable suppliers. NKT supplies the line to Baden-Württemberg
   and Prysmian the link to Bavaria. The 700 km figure describes the route. Manufacturing requires much

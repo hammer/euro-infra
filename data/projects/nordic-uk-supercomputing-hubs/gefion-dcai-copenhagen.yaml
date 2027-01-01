@@ -31,6 +31,7 @@ milestones:
   - date: '2025-06'
     label: Sovereign AI projects enter production across healthcare, climate, and quantum simulation
     status: completed
+    significance: major
 description: >-
   <p><strong>Gefion</strong> is Denmark's flagship sovereign AI supercomputer, funded by the Novo Nordisk Foundation and Denmark's Export and Investment Fund (EIFO) and operated by the Danish Centre for AI Innovation (DCAI) inside a renewable-powered Digital Realty facility in Greater Copenhagen.</p>
   <p>Built as an NVIDIA DGX SuperPOD integrating 1,528 NVIDIA H100 GPUs over InfiniBand, Gefion anchors Denmark's national AI research ecosystem across life sciences, climate modelling, and quantum-hybrid workloads.</p>

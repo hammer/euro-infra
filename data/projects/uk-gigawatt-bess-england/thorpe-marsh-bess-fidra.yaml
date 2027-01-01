@@ -36,6 +36,7 @@ milestones:
 - date: 2027-09
   label: Scheduled commercial operation (Q3 2027)
   status: in-progress
+  significance: major
 description: <p><strong>Thorpe Marsh</strong> (1.45 GW / 3.1 GWh, Fidra Energy / EIG) is Europe's largest
   standalone grid battery in active construction, backed by ~£1B in financing including the UK National
   Wealth Fund and connected directly into South Yorkshire's 400 kV transmission hub for Q3 2027 operation.</p>

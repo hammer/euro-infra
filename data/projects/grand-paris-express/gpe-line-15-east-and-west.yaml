@@ -34,6 +34,7 @@ milestones:
   - date: "2031"
     label: Target completion closing Paris's 75 km full automated Line 15 orbital ring
     status: upcoming
+    significance: major
 description: >
   <p><strong>Line 15 West</strong> (Pont de Sèvres&ndash;La Défense&ndash;Saint-Denis
   Pleyel) and <strong>Line 15 East</strong> (Saint-Denis Pleyel&ndash;Bobigny&ndash;Champigny)

@@ -30,6 +30,7 @@ milestones:
   - date: '2026-05'
     label: Independent AWS European Sovereign Cloud enters general availability from Brandenburg
     status: completed
+    significance: major
   - date: '2027–2030'
     label: Multi-year availability-zone and AI compute capacity scaling across Brandenburg sites
     status: in-progress

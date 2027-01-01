@@ -39,9 +39,14 @@ milestones:
   - date: "2026-12-13"
     label: Regional and commuter services to Alingsås and Älvängen begin using underground tracks 21–24 at Gothenburg Central
     status: completed
+    significance: major
   - date: "2027–2030"
-    label: Completion of Haga and Korsvägen underground stations and full 8 km through-running tunnel commissioning in 2030
+    label: Completion of Haga and Korsvägen underground stations
     status: upcoming
+  - date: "2030"
+    label: Through service begins in the full 8 km Gothenburg West Link tunnel
+    status: upcoming
+    significance: major
 description: >
   <p><strong>Västlänken (the West Link)</strong> is an <strong>8 km</strong>
   double-track commuter and regional railway (6 km in tunnel) converting

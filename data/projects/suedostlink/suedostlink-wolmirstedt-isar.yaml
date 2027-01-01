@@ -44,6 +44,7 @@ milestones:
 - date: '2027'
   label: First 2 GW link due in service
   status: upcoming
+  significance: major
 description: >
   <p>The connection feeds electricity into Bavaria at Isar. South of Wolmirstedt, an overhead line reaches
   a transition station west of Magdeburg. Crews are installing ducts for the onward underground route

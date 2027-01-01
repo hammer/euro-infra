@@ -31,6 +31,7 @@ milestones:
   - date: '2025-11'
     label: Full multi-tenant virtual cluster (vCluster) production supporting Swiss AI foundation models
     status: completed
+    significance: major
 description: >-
   <p>Hosted at the Swiss National Supercomputing Centre (<strong>CSCS</strong>) in Lugano, <strong>Alps</strong> is a flagship HPE Cray EX supercomputer data centre built around more than 10,000 NVIDIA GH200 Grace Hopper Superchips for the Swiss AI Initiative, MeteoSwiss, and European scientific research.</p>
   <p>The CSCS facility draws cold water via a 2.8 km intake pipeline from 45 metres beneath <strong>Lake Lugano</strong> for high-efficiency direct liquid cooling, operating at 10–11 MW of steady IT load within a 25–27 MW total electrical facility envelope powered by Swiss hydroelectricity.</p>

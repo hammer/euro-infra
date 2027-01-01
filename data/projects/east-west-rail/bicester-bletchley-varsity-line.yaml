@@ -44,12 +44,15 @@ milestones:
   - date: "2025"
     label: Line enters regular commercial freight service; scheduled Chiltern Railways passenger opening delayed by union staffing disputes
     status: completed
+    significance: major
   - date: "2026-11"
     label: First fare-paying passenger trains traverse the line (Nov 28–29) via diverted Great Western Railway Paddington–Euston services
     status: completed
+    significance: major
   - date: "2026–2027"
     label: Launch of regular scheduled Chiltern Railways passenger services between Oxford and Milton Keynes via Winslow
     status: in-progress
+    significance: major
 description: >
   <p><strong>Connection Stage 1 (Bicester&ndash;Bletchley)</strong> reinstated
   roughly <strong>48 km (30 miles)</strong> of the long-closed Oxford&ndash;Cambridge

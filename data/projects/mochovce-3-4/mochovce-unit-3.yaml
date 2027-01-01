@@ -35,6 +35,7 @@ milestones:
 - date: 2023-10
   label: Commercial operation begins
   status: completed
+  significance: major
 description: >
   <p>Unit 3 was the first of the two unfinished reactors to return to construction and reach service. The gap
   between its first electricity and commercial operation illustrates the commissioning period for the fourth

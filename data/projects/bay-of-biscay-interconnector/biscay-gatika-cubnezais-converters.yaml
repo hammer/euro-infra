@@ -40,6 +40,7 @@ milestones:
 - date: '2028'
   label: Both terminals due for full service
   status: upcoming
+  significance: major
 description: >
   <p>At each end a converter station connects the paired DC links to the local AC network. The underground
   land cables terminate at the stations beside existing substations, allowing the operators to control
