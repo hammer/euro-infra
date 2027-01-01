@@ -3,40 +3,40 @@ import Layout from '../../../components/Layout.astro';
 import StatusBadge from '../../../components/StatusBadge.astro';
 import TypeBadge from '../../../components/TypeBadge.astro';
 import CountryBadges from '../../../components/CountryBadges.astro';
-import { getProjects, getProgrammeBySlug, getProjectBySlug } from '../../../data/loader';
+import { getProjects, getProgrammes } from '../../../data/loader';
 import { milestoneId, milestoneStatus } from '../../../data/milestones';
 import { GENERATION_TYPES, formatCapacity, formatDate } from '../../../utils';
 
 export function getStaticPaths() {
   const paths = [];
-  for (const project of getProjects()) {
+  const projects = getProjects();
+  const bySlug = new Map(projects.map(p => [p.slug, p]));
+  const programmes = new Map(getProgrammes().map(p => [p.slug, p]));
+  for (const project of projects) {
+    const relatedProjects = (project.related ?? []).flatMap(slug => bySlug.get(slug) ?? []);
     for (const progSlug of project.programmeSlugs) {
       paths.push({
         params: { programme: progSlug, slug: project.slug },
-        props: { project, programmeSlug: progSlug },
+        props: { project, programme: programmes.get(progSlug)!, relatedProjects },
       });
     }
   }
   return paths;
 }
 
-const { project, programmeSlug } = Astro.props;
-const programme = getProgrammeBySlug(programmeSlug);
+const { project, programme, relatedProjects } = Astro.props;
 const milestones = project.milestones ?? [];
 const isGeneration = GENERATION_TYPES.includes(project.type);
 const isDataCenterWork =
   project.type === 'ai-data-center' ||
   project.type === 'hyperscale-dc' ||
   project.type === 'supercomputer';
-const relatedProjects = (project.related ?? [])
-  .map((s) => getProjectBySlug(s))
-  .filter((p): p is NonNullable<typeof p> => Boolean(p));
 ---
 
-<Layout title={`${project.name} — ${programme?.name ?? programmeSlug}`}>
+<Layout title={`${project.name} — ${programme.name}`}>
   <div class="crumb">
     <a href="/">Programmes</a> /
-    <a href={`/programmes/${programmeSlug}`}>{programme?.name ?? programmeSlug}</a> /
+    <a href={`/programmes/${programme.slug}`}>{programme.name}</a> /
     {project.name}
   </div>
 
@@ -117,7 +117,7 @@ const relatedProjects = (project.related ?? [])
       <div class="section-header">
         <h2 id="milestones">Delivery Milestones</h2>
         {milestones.some(m => m.significance === 'major') && (
-          <a class="ms-link" href={`/milestones?prog=${programmeSlug}`}>Major milestones for this programme &rarr;</a>
+          <a class="ms-link" href={`/milestones?prog=${programme.slug}`}>Major milestones for this programme &rarr;</a>
         )}
       </div>
       <ol class="milestones card">

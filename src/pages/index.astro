@@ -260,9 +260,7 @@ const progNameMap = new Map(programmes.map((p) => [p.slug, p.name]));
   </table>
 
   <div class="highlights-footer">
-    <a href="/projects" class="btn-primary-link">Explore full works &amp; civil packages index ({projects.length} works) &rarr;</a>
-    <a href="/milestones" class="btn-secondary-link">Major milestones &rarr;</a>
-    <a href="/timeline" class="btn-secondary-link">All project updates &amp; news &rarr;</a>
+    <a href="/milestones" class="btn-primary-link">Explore past and future milestones &rarr;</a>
   </div>
 </Layout>
 
@@ -402,22 +400,6 @@ const progNameMap = new Map(programmes.map((p) => [p.slug, p.name]));
   }
   .btn-primary-link:hover {
     background: var(--accent-hover);
-    text-decoration: none;
-  }
-  .btn-secondary-link {
-    display: inline-flex;
-    align-items: center;
-    padding: 0.52rem 0.9rem;
-    border-radius: 8px;
-    background: var(--surface);
-    border: 1px solid var(--border-strong);
-    color: var(--text);
-    font-size: 0.86rem;
-    font-weight: 500;
-  }
-  .btn-secondary-link:hover {
-    border-color: var(--accent);
-    color: var(--accent);
     text-decoration: none;
   }
   @media (max-width: 600px) {

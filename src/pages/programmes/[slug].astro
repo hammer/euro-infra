@@ -3,7 +3,7 @@ import Layout from '../../components/Layout.astro';
 import StatusBadge from '../../components/StatusBadge.astro';
 import TypeBadge from '../../components/TypeBadge.astro';
 import CountryBadges from '../../components/CountryBadges.astro';
-import { getProgrammes, getProjectsForProgramme } from '../../data/loader';
+import { getProgrammes, getProjects } from '../../data/loader';
 import {
   COUNTRY_LABELS,
   GENERATION_TYPES,
@@ -17,14 +17,14 @@ import {
 } from '../../utils';
 
 export function getStaticPaths() {
+  const projects = getProjects();
   return getProgrammes().map((programme) => ({
     params: { slug: programme.slug },
-    props: { programme },
+    props: { programme, works: projects.filter(w => w.programmeSlugs.includes(programme.slug)) },
   }));
 }
 
-const { programme } = Astro.props;
-const works = getProjectsForProgramme(programme.slug);
+const { programme, works } = Astro.props;
 const generationType = works.find((work) => GENERATION_TYPES.includes(work.type))?.type;
 
 const workCountries = [...new Set(works.flatMap((w) => w.countries))].sort((a, b) => {
@@ -61,8 +61,10 @@ const hasJourneyTimes = Boolean(programme.journey_times && programme.journey_tim
         <StatusBadge status={programme.status} />
         <CountryBadges countries={programme.countries} showCrossBorder />
         <span class="tag">{SECTOR_LABELS[programme.sector] ?? programme.sector}</span>
-        {works.some(w => w.milestones?.some(m => m.significance === 'major')) && (
+        {works.some(w => w.milestones?.some(m => m.significance === 'major')) ? (
           <a href={`/milestones?prog=${programme.slug}`}>Major milestones</a>
+        ) : (
+          <a href={`/timeline?prog=${programme.slug}`}>Project updates</a>
         )}
         {generationType && <a href={`/projects?type=${generationType}`}>All {TYPE_LABELS[generationType].toLowerCase()} projects</a>}
         {programme.url && <a href={programme.url} target="_blank" rel="noopener">Official site ↗</a>}

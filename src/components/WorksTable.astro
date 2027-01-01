@@ -1,0 +1,124 @@
+---
+import StatusBadge from './StatusBadge.astro';
+import TypeBadge from './TypeBadge.astro';
+import type { LoadedProgramme, LoadedProject } from '../data/loader';
+import { TYPE_LABELS, formatCapacity, formatCountries } from '../utils';
+
+interface Props {
+  projects: LoadedProject[];
+  programmes: LoadedProgramme[];
+}
+
+const { projects, programmes } = Astro.props;
+const progMap = new Map(programmes.map(p => [p.slug, p]));
+---
+
+<table class="data-table works-index-table" id="all-works-table" aria-label="Tracked works">
+  <thead>
+    <tr>
+      <th scope="col" class="sortable col-w-name" data-sort="name"><button type="button">Work / Structure</button></th>
+      <th scope="col" class="col-hide-sm sortable col-w-type" data-sort="type"><button type="button">Type</button></th>
+      <th scope="col" class="col-hide-md sortable col-w-loc" data-sort="location"><button type="button">Location</button></th>
+      <th scope="col" class="sortable col-w-status" data-sort="status"><button type="button">Status</button></th>
+      <th scope="col" class="col-hide-sm sortable col-w-win" data-sort="window"><button type="button">Target Window</button></th>
+      <th scope="col" class="col-hide-md sortable col-w-contractor" data-sort="contractor"><button type="button">Contractor</button></th>
+    </tr>
+  </thead>
+  <tbody>
+    {projects.map(w => {
+      const countryText = formatCountries(w.countries);
+      const parents = w.programmeSlugs.map(slug => progMap.get(slug)!);
+      const search = [
+        w.name, w.slug, ...parents.map(p => p.name), countryText, ...w.countries,
+        TYPE_LABELS[w.type], w.location, w.contractor, w.target_window,
+        ...(w.specs?.tbms ?? []), ...(w.tags ?? []),
+      ].join(' ').toLowerCase();
+      return (
+        <tr
+          data-row
+          data-name={w.name.toLowerCase()}
+          data-prog={w.programmeSlugs.join(',')}
+          data-sector={[...new Set(parents.map(p => p.sector))].join(',')}
+          data-country={w.countries.join(',')}
+          data-multi={w.isMultiCountry ? '1' : '0'}
+          data-location={`${w.location} ${countryText}`.toLowerCase()}
+          data-type={w.type}
+          data-status={w.status}
+          data-window={(w.target_window ?? 'zzzz').toLowerCase()}
+          data-contractor={(w.contractor ?? 'zzzz').toLowerCase()}
+          data-search={search}
+        >
+          <td>
+            <a href={`/projects/${w.primaryProgramme}/${w.slug}`} class="work-link">{w.name}</a>
+            <div class="muted work-sub">
+              <a href={`/programmes/${w.primaryProgramme}`}>{parents[0]!.name}</a>
+              {w.specs?.capacity_mw || w.specs?.storage_mwh ? ` · ${formatCapacity(w.specs.capacity_mw, w.specs.storage_mwh)}` : ''}
+              {w.specs?.length_km ? ` · ${w.specs.length_km} km` : ''}
+              {w.specs?.cost ? ` · ${w.specs.cost}` : ''}
+            </div>
+            <div class="mobile-meta">
+              <TypeBadge type={w.type} />
+              <span>{countryText}</span>
+              {w.target_window && <span>{w.target_window}</span>}
+            </div>
+          </td>
+          <td class="col-hide-sm"><TypeBadge type={w.type} /></td>
+          <td class="col-hide-md">
+            <div>{w.location}</div>
+            <div class="muted country">{countryText}</div>
+          </td>
+          <td><StatusBadge status={w.status} /></td>
+          <td class="col-hide-sm win-cell">{w.target_window ?? '—'}</td>
+          <td class="col-hide-md contractor-cell">{w.contractor ?? '—'}</td>
+        </tr>
+      );
+    })}
+  </tbody>
+</table>
+
+<div class="table-pager" id="works-pager" hidden>
+  <span class="muted" id="works-pager-info"></span>
+  <div class="table-pager-actions">
+    <button type="button" class="btn-secondary" id="works-show-more">Show more</button>
+    <button type="button" class="btn-secondary" id="works-show-all">Show all</button>
+  </div>
+</div>
+
+<style>
+  .works-index-table thead th.sortable { padding-right: 1.25rem; }
+  .works-index-table th.sortable::after {
+    position: absolute;
+    right: 0.45rem;
+    top: 50%;
+    transform: translateY(-50%);
+  }
+  .works-index-table th button {
+    border: 0;
+    background: none;
+    padding: 0;
+    font: inherit;
+    color: inherit;
+    letter-spacing: inherit;
+    text-align: inherit;
+    text-transform: inherit;
+    cursor: pointer;
+  }
+  .col-w-name { width: 31%; min-width: 210px; }
+  .col-w-type { width: 11%; }
+  .col-w-loc { width: 19%; min-width: 150px; }
+  .col-w-status { width: 13%; }
+  .col-w-win { width: 14%; }
+  .col-w-contractor { width: 12%; }
+  .work-link { font-weight: 600; color: var(--text); }
+  .work-link:hover { color: var(--accent); }
+  .work-sub { font-size: 0.78rem; margin-top: 0.12rem; line-height: 1.4; }
+  .country { font-size: 0.74rem; }
+  .win-cell { font-size: 0.85rem; max-width: 220px; }
+  .contractor-cell { font-size: 0.82rem; max-width: 210px; overflow-wrap: anywhere; }
+  @media (max-width: 600px) {
+    .col-w-name { min-width: 0; width: auto; }
+    .col-w-status { min-width: 7rem; }
+    .works-index-table :global(.badge) { white-space: normal; }
+    .mobile-meta > span { min-width: 0; overflow-wrap: anywhere; }
+  }
+</style>

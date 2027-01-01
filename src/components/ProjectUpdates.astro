@@ -1,0 +1,138 @@
+---
+import StatusBadge from './StatusBadge.astro';
+import TypeBadge from './TypeBadge.astro';
+import type { LoadedProgramme, LoadedProject } from '../data/loader';
+import { formatCountries, formatDate, TYPE_LABELS } from '../utils';
+
+interface Props {
+  projects: LoadedProject[];
+  programmes: LoadedProgramme[];
+}
+
+const { projects, programmes } = Astro.props;
+const bySlug = new Map(programmes.map(p => [p.slug, p]));
+
+function newsLink(url: string) {
+  if (!['https:', 'http:'].includes(new URL(url).protocol)) throw new Error(`Invalid news link: ${url}`);
+  return url;
+}
+
+// One report per work at its latest update date, alongside dated programme news.
+const updates = [
+  ...projects.map(work => ({
+    date: work.date,
+    work,
+    title: work.name,
+    href: `/projects/${work.primaryProgramme}/${work.slug}`,
+    parents: work.programmeSlugs.map(slug => bySlug.get(slug)!),
+    countries: work.countries,
+    detail: [work.location, work.target_window].filter(Boolean).join(' · '),
+  })),
+  ...programmes.flatMap(p => (p.news ?? []).map(news => ({
+    date: news.date,
+    work: undefined,
+    title: news.title,
+    href: newsLink(news.url),
+    parents: [p],
+    countries: p.countries,
+    detail: news.source,
+  }))),
+].sort((a, b) => b.date.localeCompare(a.date));
+
+const months = new Map<string, typeof updates>();
+for (const item of updates) {
+  const month = item.date.slice(0, 7);
+  if (!months.has(month)) months.set(month, []);
+  months.get(month)!.push(item);
+}
+const heading = new Intl.DateTimeFormat('en-GB', { month: 'long', year: 'numeric', timeZone: 'UTC' });
+---
+
+{Array.from(months, ([month, rows]) => (
+  <section data-month={month} aria-labelledby={`updates-${month}`}>
+    <h2 id={`updates-${month}`}>{heading.format(new Date(month))} <span class="num">{rows.length}</span></h2>
+    <ul class="card" role="list">
+      {rows.map(({ date, work, title, href, parents, countries, detail }) => (
+        <li data-row data-kind={work ? 'work' : 'news'}
+            data-country={countries.join(',')}
+            data-prog={parents.map(p => p.slug).join(',')}
+            data-sector={parents.map(p => p.sector).join(',')}
+            data-multi={countries.length > 1 ? '1' : '0'}
+            data-search={[title, detail, date, formatCountries(countries), ...parents.map(p => p.name),
+              work?.contractor, work?.slug, work && TYPE_LABELS[work.type]].filter(Boolean).join(' ')}>
+          <div class="stamp">
+            <time class="num" datetime={date}>{formatDate(date)}</time>
+            <span>{work ? 'Project update' : 'News'}</span>
+          </div>
+          <div>
+            <a class="headline" href={href} target={work ? undefined : '_blank'} rel={work ? undefined : 'noopener noreferrer'}>
+              {title}{!work && <span role="img" aria-label="opens in a new tab"> ↗</span>}
+            </a>
+            {detail && <p>{detail}</p>}
+            {parents.map(p => <a class="parent" href={`/programmes/${p.slug}`}>{p.name}</a>)}
+          </div>
+          <div class="context">
+            {work && <div class="badges"><TypeBadge type={work.type} /><StatusBadge status={work.status} /></div>}
+            {formatCountries(countries)}
+          </div>
+        </li>
+      ))}
+    </ul>
+  </section>
+))}
+
+<style>
+  section[hidden], li[hidden] { display: none; }
+  section {
+    margin-bottom: 1.3rem;
+    content-visibility: auto;
+    contain-intrinsic-size: auto 420px;
+  }
+  h2 {
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+    margin-bottom: 0.48rem;
+    font-size: 1.22rem;
+    letter-spacing: -0.02em;
+    color: #172f64;
+  }
+  h2 span {
+    border-radius: 5px;
+    padding: 0 0.4rem;
+    background: #e9edf3;
+    color: #475569;
+    font-size: 0.75rem;
+  }
+  ul { list-style: none; padding: 0 1.2rem; }
+  li {
+    display: grid;
+    grid-template-columns: 9rem minmax(0, 1fr) minmax(10rem, 22%);
+    gap: 0.35rem 1.5rem;
+    padding: 0.85rem 0;
+    font-size: 0.9rem;
+    line-height: 1.45;
+    overflow-wrap: anywhere;
+  }
+  li:not([hidden]) ~ li { border-top: 1px solid var(--border); }
+  .stamp { font-size: 0.88rem; font-weight: 650; text-align: right; }
+  .stamp span { display: block; color: #475569; font-size: 0.78rem; }
+  [data-kind="news"] .stamp span { color: #0e7490; }
+  .headline { color: var(--text); font-size: 1rem; font-weight: 650; }
+  .headline:hover, .headline span { color: var(--accent); }
+  p { margin-top: 0.18rem; color: #334155; }
+  .parent { display: block; font-size: 0.81rem; margin-top: 0.25rem; }
+  .context { color: #475569; font-size: 0.82rem; }
+  .badges { display: flex; flex-wrap: wrap; gap: 0.3rem; margin-bottom: 0.25rem; }
+  @media (max-width: 880px) {
+    li { grid-template-columns: 7.2rem minmax(0, 1fr); gap: 0.35rem 1rem; }
+    .context { grid-column: 2; }
+  }
+  @media (max-width: 600px) {
+    ul { padding: 0 0.85rem; }
+    li { display: block; }
+    .stamp { display: flex; align-items: baseline; flex-wrap: wrap; gap: 0.55rem; margin-bottom: 0.3rem; }
+    .headline { font-size: 0.95rem; }
+    .context { margin-top: 0.35rem; }
+  }
+</style>

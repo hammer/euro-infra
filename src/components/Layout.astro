@@ -14,6 +14,7 @@ const {
   wide = false,
 } = Astro.props;
 const path = Astro.url.pathname;
+const inProjects = ['/projects', '/milestones', '/timeline'].some(prefix => path.startsWith(prefix));
 const containerClass = wide ? 'container container--wide' : 'container';
 ---
 
@@ -34,10 +35,8 @@ const containerClass = wide ? 'container container--wide' : 'container';
         </a>
         <nav class="nav-links" aria-label="Main navigation">
           <a href="/" class={path === '/' ? 'active' : ''}>Programmes</a>
-          <a href="/projects" class={path.startsWith('/projects') ? 'active' : ''}>Works</a>
+          <a href="/milestones" class={inProjects ? 'active' : ''}>Projects</a>
           <a href="/delivered" class={path.startsWith('/delivered') ? 'active' : ''}>Delivered</a>
-          <a href="/milestones" class={path.startsWith('/milestones') ? 'active' : ''}>Milestones</a>
-          <a href="/timeline" class={path.startsWith('/timeline') ? 'active' : ''}>Timeline</a>
           <a href="/roundups" class={path.startsWith('/roundups') ? 'active' : ''}>Roundups</a>
           <a href="/whats-new" class={path.startsWith('/whats-new') ? 'active' : ''}>What's New</a>
           <button id="nav-search-btn" class="nav-search-btn" type="button" title="Search (/)" aria-label="Search">
@@ -54,10 +53,8 @@ const containerClass = wide ? 'container container--wide' : 'container';
     <div id="nav-menu-backdrop" class="nav-menu-backdrop" hidden></div>
     <nav id="nav-menu-panel" class="nav-menu-panel" hidden aria-label="Mobile navigation">
       <a href="/">Programmes</a>
-      <a href="/projects">Works</a>
+      <a href="/milestones">Projects</a>
       <a href="/delivered">Delivered (2016–2026)</a>
-      <a href="/milestones">Major milestones</a>
-      <a href="/timeline">Timeline</a>
       <a href="/roundups">Roundups</a>
       <a href="/whats-new">What's New</a>
     </nav>
@@ -212,7 +209,7 @@ const containerClass = wide ? 'container container--wide' : 'container';
     justify-content: space-between;
     gap: 0.5rem;
   }
-  @media (min-width: 601px) and (max-width: 980px) {
+  @media (min-width: 601px) and (max-width: 880px) {
     .nav-inner,
     .nav-links {
       gap: 0.55rem;
@@ -224,7 +221,7 @@ const containerClass = wide ? 'container container--wide' : 'container';
       display: none;
     }
   }
-  @media (min-width: 601px) and (max-width: 780px) {
+  @media (min-width: 601px) and (max-width: 670px) {
     .nav-brand span:last-child {
       display: none;
     }

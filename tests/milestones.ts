@@ -2,6 +2,7 @@ import assert from 'node:assert/strict';
 import { test } from 'node:test';
 import { getProgrammes, getProjects } from '../src/data/loader';
 import { majorMilestones, milestoneDate, milestoneId } from '../src/data/milestones';
+import { projectViewUrl } from '../src/data/projectViews';
 import { MilestoneSchema } from '../src/schema';
 
 const projects = getProjects();
@@ -59,4 +60,20 @@ test('one link per major milestone, including shared projects and multiple entri
   assert.deepEqual(rows[0]!.programmes.map(p => p.slug), shared.programmeSlugs);
   assert.notEqual(milestoneId(project.milestones, 0), milestoneId(project.milestones, 1));
   assert.notEqual(rows[0]!.href, rows[1]!.href);
+});
+
+test('switching project views carries shared filters without mixing statuses, dates or sort keys', () => {
+  const params = new URLSearchParams({
+    sector: 'grid', prog: 'ultranet', country: '__cross-border', q: 'A & B',
+    status: 'completed', year: '2027', sort: 'desc',
+  });
+  const common = 'q=A+%26+B&sector=grid&country=__cross-border&prog=ultranet';
+  assert.equal(projectViewUrl('milestones', params), '/milestones/?' + common + '&year=2027&status=completed&sort=desc');
+  assert.equal(projectViewUrl('works', params, true), '/milestones/?view=works&' + common);
+  assert.equal(projectViewUrl('updates', params, true), '/milestones/?view=updates&' + common);
+  assert.equal(projectViewUrl('works', new URLSearchParams('type=nuclear&status=testing&sort=name:asc')),
+    '/milestones/?view=works&type=nuclear&status=testing&sort=name%3Aasc');
+  assert.equal(projectViewUrl('updates', new URLSearchParams('kind=news&status=testing&sort=asc')),
+    '/milestones/?view=updates&kind=news&sort=asc');
+  assert.equal(projectViewUrl('milestones', new URLSearchParams()), '/milestones/');
 });

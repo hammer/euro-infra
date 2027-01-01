@@ -8,7 +8,9 @@ Euro Infra Index tracks large-scale public and cross-border infrastructure progr
 
 Every **programme** has a profile with official budget (and price base), corridor length, target opening window, sponsor/operator, main works contractor joint ventures, leadership roster, and reverse-chronological news. Every **civil work / package** has structured technical specs (length, cost, TBMs, platforms, site area), delivery milestones, primary-source links, and cross-links to related structures along the corridor.
 
-**Major milestones** tracks projects entering service. The **Timeline** combines each work's latest update with programme news, **Works** provides a filterable index of structures and statuses, and **What's New** renders a structured git-backed changelog directly from YAML history.
+[Projects](https://euro-infra.pages.dev/milestones/) opens on **Major milestones**, covering past openings and future targets. Switch to **All works** for the sortable directory, including projects without a major milestone, or **Updates** for each project's latest report and programme news. Search, sector, country and programme carry across views. Date, status and sorting controls apply to the selected view. **What's New** tracks changes to the underlying records.
+
+The Projects page uses `/milestones/` with `?view=works` or `?view=updates` for sharing. The older `/projects/` and `/timeline/` links still render their respective views directly. All three entry points use the same Astro component, loading additional results only when requested. Keyboard shortcuts **g m**, **g w** and **g t** open milestones, works and updates.
 
 ### Recording major milestones
 
@@ -46,7 +48,7 @@ Common commands:
 npm run validate           # Zod-validate every programme and project YAML + cross-references
 npm run inventory          # Print counts and status breakdown by programme
 npm run test:changelog     # Unit + git-history regression check for /whats-new
-npm run test:milestones    # Classification, chronology and timeline data checks
+npm run test:milestones    # Classification, chronology and project view URLs
 npm run test:sweep-ledger  # Candidate-ledger disposition gate tests
 npm run build              # Build static site -> dist/ (run AFTER git commit for /whats-new)
 npm run preview            # Preview the built static site locally

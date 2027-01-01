@@ -50,7 +50,9 @@ assert(works.includes('480 MW / 62.5 MWh'), 'Preserve fractional storage capacit
 
 // Check the fragments as well as the files. The general link scan skips anchors.
 const timeline = readFileSync('dist/milestones/index.html', 'utf-8');
-const majorLinks = majorMilestones(getProjects(), getProgrammes()).map(i => i.href);
+const projects = getProjects();
+const programmes = getProgrammes();
+const majorLinks = majorMilestones(projects, programmes).map(i => i.href);
 assert.deepEqual([...timeline.matchAll(/href="(\/projects\/[^"]+#milestone-[^"]+)"/g)].map(m => m[1]), majorLinks);
 for (const href of majorLinks) {
   const [path, anchor] = href.split('#');
@@ -58,8 +60,27 @@ for (const href of majorLinks) {
   const marker = detail.match(new RegExp(`<li\\b[^>]*id="${anchor}"[^>]*>`));
   assert(marker?.[0].includes('data-significance="major"'), `Missing major milestone at ${href}`);
 }
-assert(home.includes('href="/milestones"'));
-assert(timeline.includes('href="/timeline"'));
+// All three static entry points share one switch and serve only the requested results.
+const updates = readFileSync('dist/timeline/index.html', 'utf-8');
+const newsCount = programmes.reduce((n, p) => n + (p.news?.length ?? 0), 0);
+for (const [view, html, count] of [
+  ['milestones', timeline, majorLinks.length],
+  ['works', works, projects.length],
+  ['updates', updates, projects.length + newsCount],
+] as const) {
+  assert(html.includes(`data-results="${view}"`));
+  assert.equal((html.match(/\bdata-row(?=[ >])/g) ?? []).length, count, view);
+  assert.equal((html.match(/<a\b[^>]*data-view="[^"]+"[^>]*aria-current="page"/g) ?? []).length, 1);
+  for (const path of ['/milestones', '/projects', '/timeline']) {
+    assert(html.includes(`href="${path}"`), `Missing view link to ${path}`);
+  }
+}
+assert.equal((updates.match(/data-kind="news"/g) ?? []).length, newsCount);
+assert.equal((updates.match(/data-kind="work"/g) ?? []).length, projects.length);
+for (const nav of home.matchAll(/<nav\b[^>]*>([\s\S]+?)<\/nav>/g)) {
+  assert(nav[1]!.includes('href="/milestones"'));
+  assert(!/href="\/(projects|timeline)"/.test(nav[1]!));
+}
 
 // Verify every internal link resolves to a built file in dist/
 let checkedLinks = 0;
