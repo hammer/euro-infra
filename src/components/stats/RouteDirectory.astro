@@ -1,0 +1,116 @@
+---
+import { getProgrammes } from '../../data/loader';
+
+const routes = getProgrammes()
+  .flatMap(({ name, slug, journey_times }) =>
+    (journey_times ?? []).map(({ route, before, after }) => ({ name, slug, route, before, after }))
+  )
+  .sort((a, b) => a.route.localeCompare(b.route, 'en'));
+---
+
+<details class="routes" data-route-directory>
+  <summary>Explore {routes.length} programme comparisons</summary>
+  <p>
+    These comparisons include published targets. Some routes compare different ways to travel,
+    such as ferry and rail. Open a programme for details.
+  </p>
+  <div class="route-search" hidden>
+    <input type="search" aria-label="Search by route or programme" placeholder="Route or programme" />
+    <output></output>
+  </div>
+  <dl>
+    {routes.map(({ name, slug, route, before, after }) => (
+      <div data-route={`${route} ${name}`}>
+        <dt>
+          <strong>{route}</strong>
+          <a href={`/programmes/${slug}`}>{name}</a>
+        </dt>
+        <dd><span>Before</span>{before}</dd>
+        <dd><span>After completion</span>{after}</dd>
+      </div>
+    ))}
+  </dl>
+</details>
+
+<script>
+  const normalise = (text: string) => text.toLowerCase().normalize('NFD')
+    .replace(/\p{M}/gu, '').replace(/ø/g, 'o').replace(/[^\p{L}\p{N}]+/gu, ' ').trim();
+
+  for (const directory of document.querySelectorAll('[data-route-directory]')) {
+    const search = directory.querySelector<HTMLElement>('.route-search')!;
+    const input = search.querySelector('input')!;
+    const count = search.querySelector('output')!;
+    const rows = Array.from(directory.querySelectorAll<HTMLElement>('[data-route]'), row => ({
+      row, key: normalise(row.dataset.route!),
+    }));
+    function filter() {
+      const words = normalise(input.value).split(' ');
+      let visible = 0;
+      for (const { row, key } of rows) {
+        row.hidden = !words.every(word => key.includes(word));
+        if (!row.hidden) visible++;
+      }
+      count.value = visible ? `${visible} of ${rows.length} comparisons` : 'No matches. Try another place or programme.';
+    }
+    search.hidden = false;
+    input.addEventListener('input', filter);
+    filter();
+  }
+</script>
+
+<style>
+  .routes {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 0 1rem;
+    overflow-wrap: anywhere;
+    font-size: 0.875rem;
+  }
+  summary {
+    padding: 0.9rem 0;
+    font-weight: 600;
+    cursor: pointer;
+    color: #1857ab;
+  }
+  p, output, dd span { color: var(--text-muted); }
+  p { margin-bottom: 0.85rem; }
+  .route-search:not([hidden]) {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 0.5rem 1rem;
+    margin-bottom: 0.9rem;
+  }
+  input {
+    flex: 1 1 18rem;
+    min-width: 0;
+    max-width: 100%;
+    border: 1px solid var(--border-strong);
+    border-radius: 7px;
+    padding: 0.55rem;
+    font: inherit;
+  }
+  dl > div:not([hidden]) {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr;
+    gap: 1rem;
+    padding: 0.85rem 0;
+    border-top: 1px solid var(--border);
+    line-height: 1.45;
+  }
+  dt a { display: block; font-size: 0.8rem; margin-top: 0.2rem; }
+  dd { font-variant-numeric: tabular-nums; }
+  dd span { display: block; font-size: 0.78rem; margin-bottom: 0.2rem; }
+  @media (max-width: 880px) {
+    dl > div:not([hidden]) { gap: 0.65rem; grid-template-columns: 1.5fr 1fr 1fr; }
+  }
+  @media (max-width: 600px) {
+    dl > div:not([hidden]) { grid-template-columns: 1fr 1fr; }
+    dt { grid-column: 1 / -1; }
+    input { font-size: 16px; }
+  }
+  @media (pointer: coarse) {
+    input { font-size: 16px; }
+  }
+</style>

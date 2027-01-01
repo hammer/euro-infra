@@ -118,7 +118,7 @@
 
 <script>
   interface RawSearchItem {
-    group?: 'programme' | 'delivered' | 'work' | 'person' | 'roundup';
+    group?: 'programme' | 'delivered' | 'work' | 'person' | 'roundup' | 'stats';
     kind: string;
     name: string;
     sub: string;
@@ -128,19 +128,20 @@
   }
 
   interface IndexedItem extends RawSearchItem {
-    groupKey: 'programme' | 'delivered' | 'work' | 'person' | 'roundup';
+    groupKey: 'programme' | 'delivered' | 'work' | 'person' | 'roundup' | 'stats';
     nameLc: string;
     hay: string;
   }
 
   const GROUP_ORDER: Array<{
-    key: 'programme' | 'delivered' | 'work' | 'person' | 'roundup';
+    key: 'programme' | 'delivered' | 'work' | 'person' | 'roundup' | 'stats';
     label: string;
     cap: number;
     allHref?: string;
   }> = [
     { key: 'programme', label: 'Programmes', cap: 5, allHref: '/' },
     { key: 'delivered', label: 'Delivered Benchmarks', cap: 4, allHref: '/delivered' },
+    { key: 'stats', label: 'Stats', cap: 5, allHref: '/stats' },
     { key: 'roundup', label: 'Roundups', cap: 4, allHref: '/roundups' },
     { key: 'work', label: 'Tracked Works', cap: 6, allHref: '/projects' },
     { key: 'person', label: 'Leadership & People', cap: 3 },
@@ -196,7 +197,7 @@
     if (items.length === 0) {
       const li = document.createElement('li');
       li.className = 'sr-empty';
-      li.textContent = 'No matching programmes, works, delivered benchmarks, roundups or people.';
+      li.textContent = 'No matching results.';
       list.appendChild(li);
       return;
     }

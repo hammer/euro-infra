@@ -1,0 +1,146 @@
+---
+import Layout from '../components/Layout.astro';
+import WindScenario from '../components/stats/WindScenario.astro';
+import ComparisonCards from '../components/stats/ComparisonCards.astro';
+import GenerationPipeline from '../components/stats/GenerationPipeline.astro';
+import TransportStats from '../components/stats/TransportStats.astro';
+import DataCentres from '../components/stats/DataCentres.astro';
+import { getStats, statsProject, topics } from '../data/stats';
+import { getProjects } from '../data/loader';
+import { formatCountries } from '../utils';
+
+const stats = getStats();
+const projects = getProjects();
+const battery = statsProject(projects, 'thorpe-marsh-bess-fidra');
+const hydro = statsProject(projects, 'coire-glas-pumped-storage-hydro');
+const hours = battery.specs!.storage_mwh! / battery.specs!.capacity_mw!;
+const hydroHours = 32; // Ofgem's assessed duration differs from the developer's minimum reservoir specification
+const systems = stats.hpl.systems.map(s => ({ ...s, work: statsProject(projects, s.project) }))
+  .sort((a, b) => b.pflops - a.pflops);
+---
+
+<Layout title="Stats" description="Compare the impact of European projects on power generation, grid capacity, journey times, rail service, data centre electricity use and computing performance.">
+  <div class="stats">
+    <header id="topics">
+      <h1>Infrastructure stats</h1>
+      <p>Compare power output, journey times and computing capacity across Europe. See what’s operating and what’s still a target.</p>
+      <nav aria-label="Stats topics">
+        {topics.map(t => <a href={`#${t.id}`}>{t.label}</a>)}
+      </nav>
+    </header>
+    <section id="generation" aria-label="Generation">
+      <WindScenario wind={stats.wind} projects={projects} />
+      <h2>Electricity generation</h2>
+      <ComparisonCards entries={stats.comparisons.filter(c => c.section === 'generation')} />
+      <GenerationPipeline projects={projects} />
+    </section>
+    <section id="grid">
+      <div class="head"><h2>Grid &amp; storage</h2><a href="#topics">All topics ↑</a></div>
+      <ComparisonCards entries={stats.comparisons.filter(c => c.section === 'grid')} />
+      <article class="panel">
+        <div class="head"><h3>Similar power, {Math.round(hydroHours / hours)} times the duration</h3><span class="tag">Design ratings</span></div>
+        <p class="intro">At full power the Scottish pumped hydro scheme could run through the night and into the next day. The Yorkshire battery could cover an evening peak.</p>
+        <div class="durations">
+          {[
+            { name: 'Thorpe Marsh', type: 'Battery', item: battery, duration: hours },
+            { name: 'Coire Glas', type: 'Pumped hydro', item: hydro, duration: hydroHours },
+          ].map(({name, type, item, duration}) => (
+            <div>
+              <span><a href={item.href}>{name}</a> · {type} · {item.specs!.capacity_mw! / 1000} GW</span>
+              <div class="duration" aria-hidden="true"><i style={`width:${duration / hydroHours * 100}%`}></i></div>
+              <b>{Number(duration.toFixed(1))} hours</b>
+            </div>
+          ))}
+        </div>
+        <details>
+          <summary>Discharge assumptions and sources</summary>
+          <p class="note">The Thorpe Marsh design stores {battery.specs!.storage_mwh! / 1000} GWh. Dividing by the battery’s {battery.specs!.capacity_mw! / 1000} GW rating gives {hours.toFixed(2)} hours. Ofgem assessed Coire Glas at {hydroHours} hours. Both assume a full store. Actual operation depends on dispatch and losses.</p>
+          <p class="sources"><a href="https://fidraenergy.com/our-projects/">Fidra Energy</a> · <a href="https://consult.ofgem.gov.uk/energy-generation/ldes-window-1-minded-to-decision/results/window1ldesfinaldecision.pdf#page=89">Ofgem decision</a></p>
+        </details>
+      </article>
+    </section>
+    <section id="transport">
+      <div class="head"><h2>Rail, transit &amp; crossings</h2><a href="#topics">All topics ↑</a></div>
+      <TransportStats journeys={stats.journeys} />
+    </section>
+    <section id="data-centres">
+      <div class="head"><h2>Data centres</h2><a href="#topics">All topics ↑</a></div>
+      <DataCentres series={stats.centres_2024} />
+    </section>
+    <section id="supercomputing">
+      <div class="head"><h2>Supercomputing</h2><a href="#topics">All topics ↑</a></div>
+      <article class="panel">
+        <div class="head"><h3>One test across {systems.length} European machines</h3><span class="tag actual">Measured · Nov 2026</span></div>
+        <p class="intro">Germany’s JUPITER Booster sustained one quintillion floating-point operations per second on the HPL test. That’s more than twice the throughput of Italy’s HPC6.</p>
+        <ol class="systems">
+          {systems.map(s => (
+            <li>
+              <span><a href={s.work.href}>{s.name}</a> · {formatCountries(s.work.countries)}</span>
+              <div aria-hidden="true"><i style={`width:${s.pflops / systems[0]!.pflops * 100}%`}></i></div>
+              <b>{s.pflops.toLocaleString('en-GB')} PFLOP/s</b>
+            </li>
+          ))}
+        </ol>
+        <p class="note">The <a href={stats.hpl.source}>November 2026 TOP500 list</a> reports measured double-precision performance on the same linear algebra benchmark. 1,000 petaflops equal one exaflop. Other workloads, including AI training, can rank these systems differently.</p>
+      </article>
+    </section>
+    <p class="note">These comparisons cover selected outcomes. Each service appears at the level where its effect can be measured, even when several <a href="/projects">individual works</a> contributed. See <a href="/milestones">Projects</a> for opening dates and future milestones.</p>
+  </div>
+</Layout>
+
+<style is:global>
+  .stats {
+    --ink:#112d4b; --blue:#225cb2; --sub:#536479;
+    color:var(--ink); overflow-wrap:anywhere; font-variant-numeric:tabular-nums;
+  }
+  .stats :is(header, section) { scroll-margin-top:68px; }
+  .stats a { color:#1857ab; }
+  .stats h1, .stats h2, .stats h3 { letter-spacing:-.025em; line-height:1.2; }
+  .stats h1 { font-size:clamp(1.7rem,3.6vw,2.05rem); }
+  .stats header p { margin:.35rem 0 .95rem; color:var(--sub); font-size:.96rem; }
+  .stats header nav { display:flex; flex-wrap:wrap; gap:.35rem 1.4rem; margin:0 0 1.1rem; font-size:.91rem; font-weight:600; }
+  .stats section { display:grid; grid-template-columns:minmax(0,1fr); gap:1rem; margin-bottom:2.35rem; }
+  .stats h2 { font-size:1.5rem; }
+  .stats #generation > h2 { margin-top:.65rem; }
+  .stats h3 { font-size:1.13rem; }
+  .stats .head { display:flex; gap:.5rem; flex-wrap:wrap; align-items:center; justify-content:space-between; }
+  .stats .head > a, .stats label, .stats .sources { font-size:.83rem; }
+  .stats .head > a { white-space:nowrap; }
+  .stats .panel { background:white; padding:1.2rem 1.35rem; border:1px solid #dbe3eb; border-radius:10px; min-width:0; }
+  .stats .duo { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:1rem; align-items:stretch; }
+  .stats .tag { display:inline-block; font-size:.71rem; font-weight:650; line-height:1.5; padding:.12rem .5rem; background:#fff3de; color:#894601; border-radius:5px; }
+  .stats .tag.actual { background:#e3f6ed; color:#06614a; }
+  .stats .intro { margin:.6rem 0; font-size:.97rem; }
+  .stats .note { color:var(--sub); font-size:.84rem; line-height:1.53; }
+  .stats summary { font-size:.85rem; font-weight:600; color:#1857ab; cursor:pointer; }
+  .stats summary + p, .stats .sources { margin-top:.5rem; }
+  .stats select { max-width:100%; background:white; color:var(--ink); padding:.4rem .55rem; border:1px solid #c7d4e2; border-radius:6px; font:inherit; font-size:.85rem; cursor:pointer; }
+  .stats .numbers { display:grid; gap:1.25rem; grid-template-columns:repeat(3,minmax(0,1fr)); }
+  .stats .numbers > div { border-left:3px solid #c6daf1; padding-left:.85rem; }
+  .stats .numbers strong { font-size:1.45rem; letter-spacing:-.035em; }
+  .stats .numbers :is(p,h4) { font-size:.85rem; color:var(--sub); }
+  .stats .systems, .stats .durations { display:grid; gap:.75rem; list-style:none; padding:0; margin:1.25rem 0; }
+  .stats .systems li, .stats .durations > div { display:grid; gap:.8rem; grid-template-columns:1fr 1.55fr 8.5rem; align-items:center; font-size:.9rem; }
+  .stats :is(.systems, .durations) a { font-weight:600; }
+  .stats :is(.systems, .durations) b { text-align:right; }
+  .stats .systems li div, .stats .duration { height:13px; background:#edf2f7; border-radius:3px; }
+  .stats :is(.systems, .duration) i { display:block; height:100%; background:var(--blue); border-radius:inherit; }
+  .stats .duration i { background:#117c82; }
+  @media(max-width:880px) {
+    .stats .panel { padding:1rem; }
+    .stats .duo, .stats section { gap:.8rem; }
+    .stats .numbers {gap:.7rem;}
+    .stats .numbers strong {font-size:1.1rem;}
+    .stats .systems li, .stats .durations > div { grid-template-columns:1.2fr 1fr 8.5rem; }
+  }
+  @media(max-width:600px) {
+    .stats .duo, .stats .numbers { grid-template-columns:minmax(0,1fr); }
+    .stats .panel { padding:.9rem; }
+    .stats h2 { font-size:1.28rem; }
+    .stats header nav { gap:.45rem 1rem; font-size:.87rem; }
+    .stats .systems li, .stats .durations > div { grid-template-columns:1fr auto; gap:.35rem; }
+    .stats .systems li div, .stats .duration { grid-row:2; grid-column:1/-1; }
+    .stats :is(.systems, .durations) b { font-size:.83rem; }
+  }
+  @media(pointer:coarse) { .stats select {font-size:16px;} }
+</style>

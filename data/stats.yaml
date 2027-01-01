@@ -1,0 +1,177 @@
+# Compare like periods within each series. Keep historical snapshots independent
+# of changes to the live project pipeline and commissioning dates.
+wind:
+  # Editorial scenario for a subset of new projects, not fleet-wide generation.
+  estimate_2026_twh: 3.7
+  scenario_2027_twh: 24
+  illustrative_uk_twh: 312
+  uk_2025_twh: 293.6
+  offshore_2025_twh: 52
+  solar_2025_twh: 20.1
+  national_source: https://assets.publishing.service.gov.uk/media/6a6cb5f00c36759b5ccaa2f5/UK_Energy_in_Brief_2026.pdf#page=29
+  renewables_source: https://assets.publishing.service.gov.uk/media/6a6a27478319ab05f7caa1ce/DUKES_2026_Chapter_6.pdf#page=4
+
+# Context behind each comparison is displayed next to the figures.
+comparisons:
+  - section: generation
+    title: Olkiluoto 3
+    location: Finland · Nuclear
+    evidence: Recorded
+    link: /programmes/olkiluoto-3
+    unit: TWh
+    before: { label: '2024', value: 9.690 }
+    after: { label: '2025', value: 10.375 }
+    summary: One reactor supplied 13.1% of Finland’s domestic generation in 2025, up from 12.1% in 2024.
+    note: Compare the unit’s net output with national generation of 79.874 TWh in 2024 and 79.447 TWh in 2025. Imports are excluded.
+    sources:
+      - { label: TVO annual report, url: 'https://www.tvo.fi/material/sites/tvo/sijoittajasivut/nzp4fois5/TVO_AnnualReport_2025.pdf#page=13' }
+      - { label: Statistics Finland, url: 'https://stat.fi/en/all-statistics/data-by-theme/finland-in-figures/energy' }
+  - section: generation
+    title: Whitelee
+    location: Scotland · Onshore wind
+    evidence: Proposed
+    link: /programmes/whitelee-repowering
+    unit: MW
+    before: { label: 215 turbines, value: 539 }
+    after: { label: 124 proposed, value: 1000 }
+    summary: Replacing the turbines could raise peak capacity by about 86% while reducing their number by 42%.
+    note: The developer’s proposal would replace the existing machines. Only the difference of about 461 MW would be additional capacity.
+    sources:
+      - { label: Existing turbines, url: 'https://www.scottishpowerrenewables.com/onshore/scotland/wind-scotland/windfarms-in-development/whitelee-windfarm-repowering' }
+      - { label: ScottishPower proposal, url: 'https://www.scottishpower.com/w/plans-to-repower-iconic-whitelee-the-uk-s-largest-onshore-windfarm' }
+  - section: generation
+    title: One Earth
+    location: England · Solar
+    evidence: Modelled
+    link: /projects/east-midlands-giga-solar-cluster/one-earth-solar-farm
+    unit: TWh
+    before: { label: UK solar 2025, value: 20.1 }
+    after: { label: First year, value: 1.08 }
+    summary: One solar farm could export the equivalent of 5.4% of all UK solar generation in 2025.
+    note: The planning model assumes 2030 as its first year. The comparison uses a historical benchmark. The UK solar fleet will change before the farm opens.
+    sources:
+      - { label: One Earth environmental statement, url: 'https://nsip-documents.planninginspectorate.gov.uk/published-documents/EN010159-000202-6.14%20Chapter%2014%20-%20Carbon%20and%20Climate%20Change.pdf#page=20' }
+      - { label: DESNZ, url: 'https://assets.publishing.service.gov.uk/media/6a6a27478319ab05f7caa1ce/DUKES_2026_Chapter_6.pdf#page=4' }
+  - section: generation
+    title: Net Zero Teesside
+    location: England · Gas with carbon capture
+    evidence: Target
+    link: /programmes/net-zero-teesside
+    unit: '%'
+    before: { label: Uncaptured, value: 5 }
+    after: { label: Captured, value: 95 }
+    summary: The 742 MW gas plant aims to capture about 95% of the CO₂ it produces when generating electricity.
+    note: The remaining 5% is the implied share of plant CO₂ that escapes capture. Upstream emissions, including methane from gas production, fall outside this target.
+    sources:
+      - { label: Net Zero Teesside Power, url: 'https://www.netzeroteesside.co.uk/news/arrival-of-gas-turbine-marks-major-construction-milestone-for-nzt-power/' }
+  - section: grid
+    title: Bay of Biscay
+    location: Spain – France · Interconnector
+    evidence: Target
+    link: /programmes/bay-of-biscay-interconnector
+    unit: GW
+    before: { label: Existing, value: 2.8 }
+    after: { label: With link, value: 5 }
+    summary: The new link could raise cross-border exchange capacity by up to 79%.
+    note: The two new cables are rated at 1 GW each. The figures compare the whole border’s transfer capability before and after the network upgrade. Actual flows vary with demand.
+    sources:
+      - { label: INELFE, url: 'https://www.inelfe.eu/en/projects/bay-biscay' }
+  - section: grid
+    title: NordSyd
+    location: Sweden · North–south grid
+    evidence: Target
+    link: /programmes/nordsyd
+    unit: GW
+    before: { label: Existing, value: 7.3 }
+    after: { label: Late 2030s, value: 10.5 }
+    summary: Upgrading the lines between central and northern Sweden could carry 44% more power across the boundary.
+    note: Svenska kraftnät estimates a 3.2 GW increase in transfer capability between the SE2 and SE3 electricity bidding zones.
+    sources:
+      - { label: Svenska kraftnät network plan, url: 'https://www.svk.se/4977e3/siteassets/om-oss/rapporter/natutvecklingsplanen-2026-2035/svk_natutveckling_nup_2026-2035.pdf#page=18' }
+
+journeys:
+  - route: Oslo S – Ski
+    context: Norway · Express train, December 2022
+    link: /delivered/follo-line-blix-tunnel
+    evidence: Delivered
+    before_min: 22
+    after_min: 11
+    sources:
+      - { label: Bane NOR, url: 'https://www.banenor.no/nyheter-og-aktuelt/hendelser/follobanen-i-2022/follobanen-er-apen-reisetiden-mellom-ski-og-oslo-er-halvert/' }
+  - route: Graz – Klagenfurt
+    context: Austria · Coach to train, December 2025
+    link: /delivered/koralm-railway
+    evidence: Delivered
+    before_min: 120
+    after_min: 41
+    sources: &obb
+      - { label: ÖBB, url: 'https://konzern.oebb.at/dam/jcr%3Aa1fdbef6-f1b8-4913-918d-f84f0e8f6600/oebb-zahlen-daten-fakten-2025.pdf#page=34' }
+  - route: Vienna – Graz
+    context: Austria · Semmering Base Tunnel
+    link: /projects/alpine-base-tunnels/semmering-base-tunnel
+    evidence: Target
+    before_min: 160
+    after_min: 110
+    sources: *obb
+  - route: Innsbruck – Fortezza
+    context: Austria – Italy · Brenner Base Tunnel
+    link: /projects/alpine-base-tunnels/brenner-base-tunnel-bbt
+    evidence: Target
+    before_min: 80
+    after_min: 25
+    sources:
+      - { label: BBT SE, url: 'https://www.bbt-se.com/en/newsroom/detail/why-the-name-brenner-base-tunnel/' }
+  - route: Arcueil–Cachan – Pont de Sèvres
+    context: France · Paris Métro Line 15 South
+    link: /projects/grand-paris-express/gpe-line-15-south-orbital
+    evidence: Target
+    before_min: 48
+    after_min: 11
+    sources:
+      - { label: Grand Paris Express, url: 'https://www.grandparisexpress.fr/ligne-15-Sud/gare-arcueil-cachan' }
+  - route: Rødby – Puttgarden
+    context: Denmark – Germany · Ferry to car tunnel, excluding boarding and waiting
+    link: /programmes/fehmarnbelt-tunnel
+    evidence: Target
+    before_min: 45
+    after_min: 10
+    sources:
+      - { label: Scandlines, url: 'https://www.scandlines.com/practical/crossing-times/' }
+      - { label: Femern, url: 'https://femern.com/media/rfdhimgi/2604_factsheet_fehmarnbelt-tunnel_april2026.pdf#page=1' }
+
+# Published national series have different scopes. A missing pair means no
+# comparable Eurostat electricity or CBS share, not zero demand.
+centres_2024:
+  sources:
+    - { label: EUDCA and Pb7 Research tables 3–4, url: 'https://www.eudca.org/documents/content/ZlZXb4bRSRefaEVqya2I_Aoea?download=0#page=22' }
+    - { label: Eurostat consumption, url: 'https://ec.europa.eu/eurostat/databrowser/view/isoc_env_ict_nrg/default/table?lang=en' }
+    - { label: Statistics Netherlands shares, url: 'https://www.cbs.nl/en-gb/news/2026/47/data-centres-consume-5-percent-of-the-netherlands-electricity' }
+  countries:
+    ireland:     { colocation_mw: 485, owned_mw: 1166, gwh: 6969, share: 21.3 }
+    netherlands: { colocation_mw: 915, owned_mw: 385, gwh: 5092.643, share: 4.6 }
+    germany:     { colocation_mw: 1458, owned_mw: 20, gwh: 20000, share: 4.2 }
+    finland:     { colocation_mw: 115, owned_mw: 175, gwh: 2347, share: 3.1 }
+    sweden:      { colocation_mw: 157, owned_mw: 325, gwh: 2640.097, share: 2.1 }
+    belgium:     { colocation_mw: 91, owned_mw: 143, gwh: 1561.5, share: 2.0 }
+    norway:      { colocation_mw: 352, owned_mw: 0, gwh: 2026.886, share: 1.6 }
+    france:      { colocation_mw: 760, owned_mw: 0, gwh: 4348.256, share: 1.1 }
+    austria:     { colocation_mw: 65, owned_mw: 10, gwh: 207.018, share: 0.3 }
+    spain:       { colocation_mw: 240, owned_mw: 79, gwh: 716.263, share: 0.3 }
+    poland:      { colocation_mw: 197, owned_mw: 15, gwh: 459.342, share: 0.3 }
+    portugal:    { colocation_mw: 35, owned_mw: 0, gwh: 79.597, share: 0.2 }
+    greece:      { colocation_mw: 28, owned_mw: 0, gwh: 39.8, share: 0.1 }
+    denmark:     { colocation_mw: 53, owned_mw: 359 }
+    iceland:     { colocation_mw: 190, owned_mw: 0 }
+    italy:       { colocation_mw: 267, owned_mw: 20 }
+    uk:          { colocation_mw: 1660, owned_mw: 30 }
+
+# TOP500, November 2026. Double precision HPL Rmax, PFLOP/s.
+hpl:
+  source: https://www.top500.org/lists/top500/list/2026/11/
+  systems:
+    - { name: JUPITER Booster, project: jupiter-exascale-fz-juelich, pflops: 1000 }
+    - { name: HPC6, project: eni-hpc6-ferrera-erbognone, pflops: 477.9 }
+    - { name: Alps, project: alps-cscs-lugano, pflops: 434.9 }
+    - { name: LUMI, project: lumi-csc-kajaani, pflops: 379.7 }
+    - { name: Leonardo, project: leonardo-bologna-technopole, pflops: 241.2 }
+    - { name: Isambard-AI phase 2, project: isambard-ai-bristol, pflops: 216.5 }

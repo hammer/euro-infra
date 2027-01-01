@@ -1,0 +1,173 @@
+---
+import { statsProject, type Stats } from '../../data/stats';
+import { annualTwh, generationShare } from '../../data/electricity';
+import type { LoadedProject } from '../../data/loader';
+
+interface Props { wind: Stats['wind']; projects: LoadedProject[] }
+const { wind, projects } = Astro.props;
+const farms = [
+  ['Dogger Bank A–C', 'dogger-bank-a-b-c'],
+  ['Sofia', 'sofia-1400mw-array-and-hvdc'],
+  ['Inch Cape', 'inch-cape-offshore-wind'],
+].map(([name, slug]) => {
+  const project = statsProject(projects, slug!);
+  return {name, href: project.href, mw: project.specs!.capacity_mw!};
+});
+const combined = farms.reduce((total, farm) => total + farm.mw, 0);
+const factor = 45;
+const { estimate_2026_twh: start, scenario_2027_twh: end, illustrative_uk_twh: base } = wind;
+const rows = [['2026 estimate', start], ['2027 scenario', end]] as const;
+---
+
+<article class="wind" aria-labelledby="wind-heading">
+  <div class="sea">
+    <span>UK · Offshore wind</span>
+    <h2 id="wind-heading">What if new wind farms generated {Number((end / start).toFixed(1))}× as much?</h2>
+    <p>The extra <strong>{(end - start).toFixed(1)} TWh</strong> in this scenario would roughly match the {wind.solar_2025_twh} TWh that all UK solar panels generated in 2025.</p>
+    <svg viewBox="0 0 460 144" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+      <defs>
+        <linearGradient id="horizon" x2="0" y2="1">
+          <stop stop-color="#e5f2fc"/><stop offset="1" stop-color="#fff2cb"/>
+        </linearGradient>
+        <g id="rotor">
+          <path fill="#225781" d="M-1 0 L-1.9 68 H1.9 L1 0Z"/>
+          <path fill="#f5b329" d="M-1.7 58H1.7L2 68H-2Z"/>
+        </g>
+        <path id="blade" d="M0 0 L-2 -12 Q-1 -24 0 -50 L1.8 -16 L1 0Z"/>
+      </defs>
+      <path fill="url(#horizon)" d="M0 0h460v120H0z"/>
+      <circle cx="302" cy="90" r="31" fill="#ffd065"/>
+      <path d="M0 108 Q130 104 180 108 T460 106 V144 H0Z" fill="#7fbcd5"/>
+      <path d="M0 118 Q120 114 200 119 T460 116 V144 H0Z" fill="#4297bb"/>
+      <path d="M0 131 Q120 127 215 133 T460 126 V144 H0Z" fill="#286496"/>
+      {[[14,108,.39,22],[56,108,.48,58],[112,110,.61,10],[204,118,.94,-19],[267,109,.44,-40],[340,109,.43,55],[407,115,.83,27],[454,108,.35,70]].map(([x,y,s,r]) => (
+        <g transform={`translate(${x} ${y - 68 * s}) scale(${s})`} opacity={s + .23}>
+          <use href="#rotor"/>
+          <g transform={`rotate(${r})`} fill="#194c73">
+            {[0,120,240].map(a => <use href="#blade" transform={`rotate(${a})`}/>)}
+            <circle r="2.8"/>
+          </g>
+        </g>
+      ))}
+      <path stroke="#d6f4fc" opacity=".75" d="M10 114h31m56 2h23m48 7h52m-25 4h18m50-14h68m-44 5h27m-38 6h45m-34 6h13m78-10h58m-45 3h23M56 136h33"/>
+      <path d="M64 34q5 0 7 3q1-4 6-5m12 12q4 0 6 2q1-3 5-4m199-8q5-2 9 1q2-4 6-5" stroke="#547b93" fill="none"/>
+    </svg>
+  </div>
+  <div class="forecast">
+    <h3>Share of UK electricity generation</h3>
+    <div class="chart" aria-live="polite" aria-atomic="true">
+      {rows.map(([label, value]) => (
+        <div class="year">
+          <div class="reading">
+            <span>{label}</span>
+            <b>{value} TWh</b>
+            <strong data-energy={value}>{generationShare(value, base).toFixed(1)}%</strong>
+          </div>
+          <div class="scale" aria-hidden="true"><div style={`width:${10 * generationShare(value, base)}%`}></div></div>
+        </div>
+      ))}
+      <div class="axis" aria-hidden="true"><span>0%</span><span>5%</span><span>10%</span></div>
+    </div>
+    <label>Annual UK generation
+      <select id="wind-base">
+        <option value={base}>{base} TWh · scenario</option>
+        <option value={wind.uk_2025_twh}>{wind.uk_2025_twh} TWh · 2025 actual</option>
+      </select>
+    </label>
+    <p>Both years use the same comparison total. The estimates cover a subset of projects. The full UK offshore fleet already generated {wind.offshore_2025_twh} TWh in 2025.</p>
+  </div>
+  <details>
+    <summary>How much energy could three wind farms produce?</summary>
+    <p>Try a separate calculation using three projects in the index. It assumes every selected turbine is available for a full year. Actual commissioning dates vary, so this exercise does not predict their 2027 output.</p>
+    <div id="wind-model">
+      <div class="farms">
+        {farms.map(f => (
+          <div><label><input type="checkbox" checked value={f.mw}/>{f.name}</label><a href={f.href}>{f.mw / 1000} GW</a></div>
+        ))}
+      </div>
+      <div>
+        <label for="factor">Capacity factor <span id="factor-value">{factor}%</span></label>
+        <input id="factor" type="range" min="0" max="100" value={factor} />
+        <output id="model-result">{combined / 1000} GW → {annualTwh(combined, factor).toFixed(1)} TWh/year</output>
+      </div>
+    </div>
+    <p>Multiply selected capacity by 8,760 hours and the capacity factor, the share of maximum possible annual output. Divide gigawatt-hours by 1,000 for TWh. The starting 45% is an illustrative assumption. <a href="/projects?type=offshore-wind">See all offshore wind projects</a>.</p>
+  </details>
+  <details>
+    <summary>Wind assumptions and sources</summary>
+    <p>The headline scenario takes {start} and {end} TWh as inputs. These are illustrative estimates. The individual farms and commissioning dates behind the figures are unspecified. We divide both by {base} TWh to reproduce the rounded national shares. This total is an assumption.</p>
+    <p>Compare with <a href={wind.national_source}>DESNZ’s 2025 generation total</a> and <a href={wind.renewables_source}>wind and solar output</a>. <a href="https://gridlive.uk/">Grid Live</a> estimates output at individual stations in Great Britain. Its live readings cover a different geography and time period.</p>
+    <p>More grid data · <a href="https://wattsonthegrid.com/live/great-britain">Watts on the Grid</a> · <a href="https://energycount.co.uk/tools/grid-mix/">Energycount</a> · <a href="https://ukelectricity.app/history">UK Electricity history</a></p>
+  </details>
+</article>
+
+<script>
+  import { annualTwh, generationShare } from '../../data/electricity';
+  const baseline = document.querySelector<HTMLSelectElement>('#wind-base')!;
+  function updateShares() {
+    for (const bar of document.querySelectorAll<HTMLElement>('[data-energy]')) {
+      const share = generationShare(Number(bar.dataset.energy), Number(baseline.value));
+      bar.textContent = share.toFixed(1) + '%';
+      bar.closest('.year')!.querySelector<HTMLElement>('.scale div')!.style.width = (share * 10) + '%';
+    }
+  }
+  baseline.addEventListener('change', updateShares);
+  updateShares();
+
+  const model = document.querySelector<HTMLElement>('#wind-model')!;
+  const factor = model.querySelector<HTMLInputElement>('#factor')!;
+  function estimate() {
+    const mw = Array.from(model.querySelectorAll<HTMLInputElement>('input:checked'))
+      .reduce((sum, farm) => sum + Number(farm.value), 0);
+    const energy = annualTwh(mw, Number(factor.value));
+    model.querySelector('#factor-value')!.textContent = factor.value + '%';
+    model.querySelector('output')!.value = `${mw / 1000} GW → ${energy.toFixed(1)} TWh/year`;
+  }
+  model.addEventListener('input', estimate);
+  estimate();
+</script>
+
+<style>
+  .wind { display:grid; grid-template-columns: .88fr 1.12fr; background:white; border:1px solid #cddcea; border-radius:12px; overflow:hidden; }
+  .sea { background:#e5f2fc; color:#113a60; display:flex; flex-direction:column; }
+  .sea > :not(svg) { margin:0 1.5rem; }
+  .sea span { margin-top:1.4rem; text-transform:uppercase; font-size:.75rem; font-weight:750; letter-spacing:.1em; color:#24587a; }
+  .sea h2 { margin-block:.45rem .6rem; font-size:clamp(1.5rem,2.5vw,2rem); letter-spacing:-.038em; line-height:1.09; text-wrap:balance; }
+  .sea p { font-size:.93rem; line-height:1.45; }
+  svg { display:block; width:100%; margin-top:auto; }
+  .forecast { display:flex; flex-direction:column; justify-content:center; padding:1.4rem 1.7rem; }
+  .forecast h3 { font-size:1.13rem; }
+  .chart { display:grid; gap:1rem; margin:1rem 0 1.35rem; }
+  .axis {display:flex; justify-content:space-between; color:var(--sub); margin-top:-.8rem; font-size:.72rem;}
+  #wind-model {display:grid; grid-template-columns:1fr 1fr; gap:1.25rem; margin-top:1rem; max-width:760px;}
+  .farms > div {display:flex; justify-content:space-between; align-items:center; font-size:.85rem; margin-bottom:.45rem;}
+  .farms label {cursor:pointer;}
+  #wind-model input {cursor:pointer; accent-color:var(--blue);}
+  #factor {width:100%; margin:.6rem 0;}
+  #model-result {display:block; color:var(--ink); font-weight:700;}
+  .reading { display:grid; grid-template-columns:1fr auto 5rem; align-items:baseline; font-size:.9rem; gap:.4rem; }
+  .reading b { font-size:1.03rem; }
+  .reading strong { font-size:1.65rem; color:#174890; text-align:right; letter-spacing:-.045em; }
+  .scale { height:13px; border-radius:3px; background:#edf2f8; }
+  .scale div { background:#2460bd; border-radius:inherit; height:100%; }
+  .chart > :first-child .scale div { background:#7797bb; }
+  label { display:flex; flex-wrap:wrap; align-items:center; gap:.35rem; justify-content:space-between; font-size:.85rem; font-weight:600; }
+  .forecast p, details p { margin-top:.75rem; font-size:.82rem; color:var(--sub); }
+  details { grid-column:1/-1; border-top:1px solid var(--border); padding:.75rem 1.4rem; }
+  @media(max-width:880px) {
+    .forecast {padding:1rem;}
+    .sea > :not(svg) { margin-inline:1rem; }
+    .reading {font-size:.8rem; grid-template-columns:1fr auto 4rem;}
+    .reading b {font-size:.9rem;}
+  }
+  @media(max-width:700px) {
+    #wind-model {grid-template-columns:1fr;}
+    .axis { margin-top:-.5rem; }
+    .wind { grid-template-columns:minmax(0,1fr); }
+    .sea span {margin-top:1rem;}
+
+    details { padding-inline:1rem; }
+    .chart {margin:.55rem 0 1rem; gap:.7rem;}
+    .reading strong {font-size:1.35rem;}
+  }
+</style>

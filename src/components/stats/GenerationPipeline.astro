@@ -1,0 +1,51 @@
+---
+import { generationPipeline } from '../../data/stats';
+import type { LoadedProject } from '../../data/loader';
+import { STATUS_LABELS, TYPE_LABELS } from '../../utils';
+
+interface Props { projects: LoadedProject[] }
+const rows = generationPipeline(Astro.props.projects);
+const scale = Math.max(...rows.map(row => row.planned + row.building));
+const gw = (mw: number) => (mw / 1000).toLocaleString('en-GB', { maximumFractionDigits: 3 });
+---
+<details class="pipeline panel">
+  <summary>Explore {rows.reduce((n, r) => n + r.sites.length, 0)} generation projects by capacity</summary>
+  <p class="note">Each row adds up the rated capacity of projects in the index. This is the size of the proposed and unfinished equipment in gigawatts. Output depends on commissioning dates, weather and operating hours.</p>
+  <p class="key"><span>Building or testing</span><span>Planned</span></p>
+  {rows.map(({type, sites, building, planned}) => (
+    <details>
+      <summary>
+        <span>{TYPE_LABELS[type]}</span>
+        <b>{gw(building + planned)} GW</b>
+        <span class="track" aria-hidden="true">
+          <i style={`width:${100 * building / scale}%`}></i>
+          <i style={`width:${100 * planned / scale}%`}></i>
+        </span>
+        <small>{gw(building)} GW building or testing · {gw(planned)} GW planned</small>
+      </summary>
+      <ul>
+        {sites.map(p => <li>
+          <a href={`/projects/${p.primaryProgramme}/${p.slug}`}>{p.name}</a>
+          <span>{STATUS_LABELS[p.status]} · {gw(p.specs!.capacity_mw!)} GW</span>
+        </li>)}
+      </ul>
+    </details>
+  ))}
+  <p class="note">Only individual works with a published rating count. Excludes operating, deferred and cancelled projects, Whitelee’s turbine replacement and Sizewell B’s life extension. Some figures are maximum designs. Plants in testing may already export power.</p>
+</details>
+
+<style>
+  .pipeline[open] > summary {margin-bottom:.7rem;}
+  .key {display:flex; flex-wrap:wrap; gap:.3rem 1rem; font-size:.8rem; margin:1rem 0;}
+  .key span::before {content:''; width:12px; height:12px; border-radius:2px; display:inline-block; vertical-align:middle; margin-right:.35rem;}
+  .key span:first-child::before, .track i:first-child {background:var(--blue);}
+  .key span:last-child::before, .track i:last-child {background:#a4beda;}
+  details details {padding:.7rem 0; border-top:1px solid var(--border);}
+  b {float:right; color:var(--text);}
+  .track {display:flex; border-radius:3px; background:#eff4f7; height:10px; margin:.4rem 0;}
+  small {font-weight:400; color:var(--sub);}
+  ul {padding:0; font-size:.86rem; list-style:none;}
+  li {display:flex; flex-wrap:wrap; gap:0 1rem; justify-content:space-between; margin-top:.6rem;}
+  li span {color:var(--sub);}
+  @media(max-width:600px) { b {float:none; display:block;} }
+</style>

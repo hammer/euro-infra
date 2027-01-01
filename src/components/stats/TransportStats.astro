@@ -1,0 +1,104 @@
+---
+import { journeySavings, type Stats } from '../../data/stats';
+import RouteDirectory from './RouteDirectory.astro';
+
+interface Props { journeys: Stats['journeys'] }
+const rows = Astro.props.journeys.map(j => ({...j, ...journeySavings(j)}))
+  .sort((a, b) => b.minutes - a.minutes);
+const max = Math.max(...rows.map(j => j.before_min));
+---
+<article class="panel">
+  <div class="head">
+    <h3>Time saved on a single trip</h3>
+    <label hidden>Sort by
+      <select id="time-sort">
+        <option value="minutes">Minutes saved</option>
+        <option value="percent">Percentage saved</option>
+      </select>
+    </label>
+  </div>
+  <p class="note">The full bar shows the original trip. The coloured part shows the new journey time. Targets assume the planned service opens.</p>
+  <ol id="journeys">
+    {rows.map(j => (
+      <li data-minutes={j.minutes} data-percent={j.percent}>
+        <div>
+          <a href={j.link}>{j.route}</a>
+          <p class="note">{j.context} · {j.sources.map((s,i) => <>{i > 0 && ' / '}<a href={s.url}>{s.label}</a></>)}</p>
+        </div>
+        <div>
+          <div class="caption">
+            <span>{j.before_min} → <b>{j.after_min} min</b></span>
+            <span class:list={['tag', {actual: j.evidence === 'Delivered'}]}>{j.evidence}</span>
+          </div>
+          <div class="rail" aria-hidden="true" style={`width:${100 * j.before_min / max}%`}>
+            <div style={`width:${100 * j.after_min / j.before_min}%`}></div>
+          </div>
+        </div>
+        <div class="saved"><b>{j.minutes} min</b><small>{Math.round(j.percent)}% shorter</small></div>
+      </li>
+    ))}
+  </ol>
+</article>
+<RouteDirectory />
+<article class="panel">
+  <div class="head">
+    <h3><a href="/delivered/elizabeth-line-crossrail">London’s Elizabeth line</a></h3>
+    <span class="tag actual">Recorded</span>
+  </div>
+  <p class="intro">The line carried about <strong>one in seven</strong> of Great Britain’s rail journeys in 2025/26. Ridership rose 6% in a year while punctuality slipped by 0.1 percentage points.</p>
+  <div class="numbers">
+    <div>
+      <h4>Passenger journeys</h4>
+      <strong>257.4 million</strong>
+      <p>Up from 242.9 million in 2024/25. The rail regulator counted 1.83 billion journeys across Great Britain in 2025/26.</p>
+    </div>
+    <div>
+      <h4>Peak frequency</h4>
+      <strong>12 → 24 trains/h</strong>
+      <p>From opening in May 2022 to May 2023, the average gap between peak trains in each direction through central London fell from 5 to 2½ minutes.</p>
+    </div>
+    <div>
+      <h4>Stops within 3 minutes</h4>
+      <strong>90.6%</strong>
+      <p>Across Great Britain, 84.8% of recorded stops met the same standard in 2025/26. Early arrivals count and cancellations are excluded.</p>
+    </div>
+  </div>
+  <details>
+    <summary>Counting journeys and punctuality</summary>
+    <p class="note">The Office of Rail and Road (ORR) reports April–March years. Trips with changes can count as multiple journeys. We use its series for both years because Transport for London counts journeys differently. ORR’s “Time to 3” measures station arrivals less than three minutes late.</p>
+    <p class="sources"><a href="https://dataportal.orr.gov.uk/media/irzbjpb3/elizabeth-line-key-stats.pdf#page=4">ORR 2024/25</a> · <a href="https://www.orr.gov.uk/search-news/orr-says-most-journeys-made-great-britains-rail-network-1920">ORR 2025/26</a> · <a href="https://dataportal.orr.gov.uk/media/4pmhex4x/performance-stats-release-jan-mar-2026.pdf#page=9">ORR punctuality</a> · <a href="https://content.tfl.gov.uk/elizabeth-line-post-opening-evaluation-full-report.pdf#page=9">TfL opening evaluation</a></p>
+  </details>
+</article>
+
+<script>
+  const sort = document.querySelector<HTMLSelectElement>('#time-sort')!;
+  const journeys = document.querySelector('#journeys')!;
+  const rows = Array.from(journeys.querySelectorAll('li'));
+  function sortTimes() {
+    rows.sort((a, b) => Number(b.dataset[sort.value]) - Number(a.dataset[sort.value]));
+    journeys.append(...rows);
+  }
+  sort.closest('label')!.hidden = false;
+  sort.addEventListener('change', sortTimes);
+  sortTimes();
+</script>
+
+<style>
+  .head + .note {margin-top:.5rem;}
+  ol {padding:0; list-style:none;}
+  li {display:grid; grid-template-columns: 1fr 1.15fr 6rem; gap:1.4rem; border-top:1px solid var(--border); margin-top:.9rem; padding-top:.9rem; align-items:center;}
+  li > div:first-child > a {font-size:.94rem; font-weight:650;}
+  .caption {display:flex; align-items:center; justify-content:space-between; gap:.4rem; font-size:.85rem;}
+  .rail {height:10px; margin-top:.4rem; background:#dce5f0; border-radius:3px;}
+  .rail div {height:100%; background:var(--blue); border-radius:inherit;}
+  .saved {text-align:right;}
+  .saved small {display:block; color:var(--sub); font-size:.78rem;}
+  .numbers {margin:1.2rem 0;}
+  @media(max-width:880px) { li {gap:.8rem; grid-template-columns:.95fr 1fr 5rem;} }
+  @media(max-width:600px) {
+    li {grid-template-columns:1fr auto; gap:.35rem .65rem;}
+    li > div:first-child {grid-column:1/-1;}
+    .saved small {font-size:.72rem;}
+    .caption {font-size:.78rem; flex-wrap:wrap;}
+  }
+</style>

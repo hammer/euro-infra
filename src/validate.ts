@@ -1,4 +1,5 @@
 import { readFileSync } from 'fs';
+import { getStats } from './data/stats.js';
 import { getRoundups } from './data/roundups.js';
 import { glob } from 'glob';
 import { parse } from 'yaml';
@@ -154,6 +155,25 @@ async function main() {
           errors++;
         }
       }
+    }
+  }
+
+  const stats = getStats();
+  const targets = new Set([
+    ...projectPaths,
+    ...Array.from(programmes.keys(), slug => '/programmes/' + slug),
+    ...Array.from(delivered.keys(), slug => '/delivered/' + slug),
+  ]);
+  for (const { link } of [...stats.comparisons, ...stats.journeys]) {
+    if (!targets.has(link)) {
+      console.error('❌ Unknown Stats link ' + link);
+      errors++;
+    }
+  }
+  for (const { project } of stats.hpl.systems) {
+    if (!projects.has(project)) {
+      console.error('❌ Unknown benchmark project ' + project);
+      errors++;
     }
   }
 

@@ -12,6 +12,12 @@ Every **programme** has a profile with official budget (and price base), corrido
 
 The Projects page uses `/milestones/` with `?view=works` or `?view=updates` for sharing. The older `/projects/` and `/timeline/` links still render their respective views directly. All three entry points use the same Astro component, loading additional results only when requested. Keyboard shortcuts **g m**, **g w** and **g t** open milestones, works and updates.
 
+### Infrastructure stats
+
+[Stats](https://euro-infra.pages.dev/stats/) or **g s** opens the comparison charts. The generation breakdown uses project ratings, excluding replacements and life extensions. The route directory reads each programme’s `journey_times` and preserves ranges and qualifications.
+
+Edit `data/stats.yaml` for the wind scenario, power and grid comparisons, selected journey savings, country series and supercomputer results. Keep each year, unit, source and evidence label together. Update the accompanying text when a baseline changes. The national electricity series and commercial IT capacity estimates cover different populations. Leave missing observations blank. Check any new repowering or refurbishment projects against `generationPipeline` in `src/data/stats.ts` before counting capacity.
+
 ### Recording major milestones
 
 Classify individual entries in a project's `milestones` list. Entries default to `significance: incremental`. Add `significance: major` when a project or distinct phase provides its intended service, or has an explicit target for doing so. For example, Olkiluoto 3 supplied its first power during testing and entered commercial service later.
@@ -48,6 +54,7 @@ Common commands:
 npm run validate           # Zod-validate every programme and project YAML + cross-references
 npm run inventory          # Print counts and status breakdown by programme
 npm run test:changelog     # Unit + git-history regression check for /whats-new
+npm run test:stats         # Energy calculations, national comparisons and time savings
 npm run test:milestones    # Classification, chronology and project view URLs
 npm run test:sweep-ledger  # Candidate-ledger disposition gate tests
 npm run build              # Build static site -> dist/ (run AFTER git commit for /whats-new)

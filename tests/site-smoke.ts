@@ -1,6 +1,7 @@
 import assert from 'node:assert/strict';
 import { existsSync, readFileSync } from 'node:fs';
 import { globSync } from 'glob';
+import { getStats, topics } from '../src/data/stats';
 import { cadences, names } from '../src/data/roundups';
 import { getProgrammes, getProjects } from '../src/data/loader';
 import { majorMilestones } from '../src/data/milestones';
@@ -82,8 +83,22 @@ assert.equal(menus.length, 2);
 for (const nav of menus) {
   assert.match(nav[1]!, /<a\b[^>]*href="\/"[^>]*>Atlas<\/a>/);
   assert.match(nav[1]!, /<a\b[^>]*href="\/milestones"[^>]*>Projects<\/a>/);
+  assert.match(nav[1]!, /<a\b[^>]*href="\/stats"[^>]*>Stats<\/a>/);
   assert(!/href="\/(projects|timeline)"/.test(nav[1]!));
 }
+
+const statsHtml = readFileSync('dist/stats/index.html', 'utf-8');
+for (const topic of topics) {
+  assert(statsHtml.includes(`id="${topic.id}"`));
+  assert(searchItems.some(s => s.kind === 'Stats' && s.href === '/stats#' + topic.id));
+}
+const stats = getStats();
+for (const row of [...stats.comparisons, ...stats.journeys]) {
+  assert(statsHtml.includes(`href="${row.link}"`));
+  for (const { url } of row.sources) assert(statsHtml.includes(`href="${url}"`), url);
+}
+assert.equal((statsHtml.match(/data-route="/g) ?? []).length,
+  programmes.reduce((n,p) => n + (p.journey_times?.length ?? 0), 0));
 
 // Verify every internal link resolves to a built file in dist/
 let checkedLinks = 0;

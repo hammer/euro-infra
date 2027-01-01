@@ -1,0 +1,47 @@
+---
+import type { Stats } from '../../data/stats';
+interface Props { entries: Stats['comparisons'] }
+---
+<div class="duo">
+  {Astro.props.entries.map(c => (
+    <article class="panel compare">
+      <div class="head">
+        <span class="place">{c.location}</span>
+        <span class:list={['tag', {actual: c.evidence === 'Recorded'}]}>{c.evidence}</span>
+      </div>
+      <h3><a href={c.link}>{c.title}</a></h3>
+      <p>{c.summary}</p>
+      <div class="bars">
+        {[c.before, c.after].map(({label, value}) => (
+          <div class="measure">
+            <span>{label}</span>
+            <div class="track" aria-hidden="true"><i style={`width:${100 * value / (c.unit === '%' ? 100 : Math.max(c.before.value,c.after.value))}%`}></i></div>
+            <b>{value.toLocaleString('en-GB')}{c.unit !== '%' && ' '}{c.unit}</b>
+          </div>
+        ))}
+      </div>
+      <details>
+        <summary>Method and sources</summary>
+        <p class="note">{c.note}</p>
+        <p class="sources">{c.sources.map((s,i) => <>{i > 0 && ' · '}<a href={s.url}>{s.label}</a></>)}</p>
+      </details>
+    </article>
+  ))}
+</div>
+<style>
+  .compare {display:flex; flex-direction:column; align-items:stretch;}
+  .place {font-size:.8rem; font-weight:600; color:var(--sub);}
+  h3 {margin:.5rem 0 .3rem;}
+  .compare > p {line-height:1.5; font-size:.95rem; margin-bottom:1rem;}
+  .bars {margin-top:auto;}
+  .measure {display:grid; grid-template-columns:6rem 1fr 6.4rem; gap:.65rem; align-items:center; font-size:.84rem;}
+  .measure + .measure {margin-top:.5rem;}
+  b {text-align:right; white-space:nowrap;}
+  .track {height:10px; background:#eff4f7; border-radius:3px;}
+  i {display:block; height:100%; background:var(--blue); border-radius:inherit;}
+  .measure:first-child i {background:#829ab8;}
+  details {margin-top:.9rem;}
+  @media(max-width:880px) {
+    .measure {grid-template-columns:5.8rem 1fr 5.8rem; gap:.4rem; font-size:.79rem;}
+  }
+</style>

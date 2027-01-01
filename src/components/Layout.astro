@@ -36,6 +36,7 @@ const containerClass = wide ? 'container container--wide' : 'container';
         <nav class="nav-links" aria-label="Main navigation">
           <a href="/" class={path === '/' ? 'active' : ''}>Atlas</a>
           <a href="/milestones" class={inProjects ? 'active' : ''}>Projects</a>
+          <a href="/stats" class={path.startsWith('/stats') ? 'active' : ''}>Stats</a>
           <a href="/delivered" class={path.startsWith('/delivered') ? 'active' : ''}>Delivered</a>
           <a href="/roundups" class={path.startsWith('/roundups') ? 'active' : ''}>Roundups</a>
           <a href="/whats-new" class={path.startsWith('/whats-new') ? 'active' : ''}>What's New</a>
@@ -54,6 +55,7 @@ const containerClass = wide ? 'container container--wide' : 'container';
     <nav id="nav-menu-panel" class="nav-menu-panel" hidden aria-label="Mobile navigation">
       <a href="/">Atlas</a>
       <a href="/milestones">Projects</a>
+      <a href="/stats">Stats</a>
       <a href="/delivered">Delivered (2016–2026)</a>
       <a href="/roundups">Roundups</a>
       <a href="/whats-new">What's New</a>
@@ -221,7 +223,7 @@ const containerClass = wide ? 'container container--wide' : 'container';
       display: none;
     }
   }
-  @media (min-width: 601px) and (max-width: 670px) {
+  @media (min-width: 601px) and (max-width: 730px) {
     .nav-brand span:last-child {
       display: none;
     }
@@ -265,7 +267,7 @@ const containerClass = wide ? 'container container--wide' : 'container';
   menuBackdrop?.addEventListener('click', closeMenu);
   window.addEventListener('open-global-search', closeMenu);
 
-  // Keyboard chord navigation: g h (home), g w (works), g m (milestones), g t (timeline), g r (roundups), g n (whats-new)
+  // Keyboard chord navigation: g h (home), g s (stats), g w (works), g m (milestones), g t (timeline), g r (roundups), g n (whats-new)
   let waitingG = false;
   let gTimer: ReturnType<typeof setTimeout> | null = null;
   document.addEventListener('keydown', (e) => {
@@ -281,6 +283,7 @@ const containerClass = wide ? 'container container--wide' : 'container';
       waitingG = false;
       if (gTimer) clearTimeout(gTimer);
       if (e.key === 'h') window.location.href = '/';
+      else if (e.key === 's') window.location.href = '/stats';
       else if (e.key === 'w') window.location.href = '/projects';
       else if (e.key === 'd') window.location.href = '/delivered';
       else if (e.key === 'm') window.location.href = '/milestones';
