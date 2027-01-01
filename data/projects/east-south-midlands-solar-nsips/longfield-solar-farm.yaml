@@ -1,0 +1,76 @@
+name: Longfield Solar Farm (400 MW Solar + BESS)
+slug: longfield-solar-farm
+programme: east-south-midlands-solar-nsips
+country: uk
+type: solar
+status: planned
+location: North-east of Chelmsford (Boreham & Hatfield Peverel, Essex), England
+contractor: EDF Power Solutions UK (developer) · METLEN Energy & Metals (EPC)
+date: '2025-12-18'
+target_window: 2027–2030 (completion targeted in 2030)
+flagship: true
+rank: 2
+sources:
+- label: EDF Power Solutions UK · METLEN appointed EPC contractor for 400 MW Longfield Solar Farm
+  url: https://www.edf-powersolutions.uk/news-and-views/edf-power-solutions-uk-appoint-metlen-to-lead-construction-of-longfield-solar-farm/
+- label: EDF Power Solutions UK · Longfield Solar Farm project page
+  url: https://www.edf-powersolutions.uk/our-sites/longfield/
+- label: Longfield Solar Farm · Official Website
+  url: https://www.longfieldsolarfarm.co.uk/
+- label: UK Government (DESNZ / PINS) · Development consent decision announced
+  url: https://www.gov.uk/government/news/longfield-solar-farm-development-consent-decision-announced
+- label: Planning Inspectorate · Longfield Solar Farm (EN010118)
+  url: https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/EN010118
+specs:
+  capacity_mw: 400
+  key_metrics:
+  - label: Solar generation capacity
+    value: 400 MW solar PV + co-located BESS
+  - label: Grid connection agreement
+    value: Up to 500 MW export/import at Bulls Lodge 400 kV substation
+  - label: EPC contractor
+    value: METLEN Energy & Metals (appointed Dec 2025)
+  - label: Estimated output
+    value: Powers ~130,000 UK households; avoids ~60,000 tonnes CO₂/yr
+milestones:
+- date: '2023-06-26'
+  label: Secretary of State grants Development Consent Order (EDF’s first UK solar DCO)
+  status: completed
+- date: '2025-07-15'
+  label: General Vesting Declaration made for Bulls Lodge grid connection land
+  status: completed
+- date: '2025-12-18'
+  label: EDF Power Solutions UK appoints METLEN Energy & Metals as EPC contractor
+  status: completed
+- date: 2026–early 2027
+  label: Light site preparation, highway widening and utility diversion enabling works
+  status: in-progress
+- date: '2027'
+  label: Planned start of main solar field construction
+  status: upcoming
+- date: '2030'
+  label: Target completion and full commercial operation into Bulls Lodge 400 kV
+  status: upcoming
+  significance: major
+description: >
+  <p><strong>Longfield Solar Farm</strong> is a consented <strong>400 MW</strong> utility-scale solar
+  photovoltaic and co-located battery storage NSIP north-east of Chelmsford in Essex, developed by
+  <strong>EDF Power Solutions UK</strong> (originally in partnership with Padero Solar). It holds a grid
+  connection agreement for up to 500 MW export/import at National Grid&rsquo;s <strong>Bulls Lodge</strong>
+  substation and was EDF&rsquo;s first solar scheme consented via the UK DCO process in June 2023.</p>
+
+  <p>In <strong>December 2025</strong>, EDF Power Solutions UK appointed <strong>METLEN Energy &amp;
+  Metals</strong> as EPC contractor covering full design, procurement, civil/mechanical/electrical works,
+  testing, and commissioning (excluding grid connection works). Following light enabling and access works
+  across 2026, main construction ramps up in 2027 toward a <strong>2030</strong> target completion,
+  generating enough clean electricity for roughly 130,000 households annually.</p>
+tags:
+- solar
+- bess
+- nsip
+- essex
+- uk
+related:
+- sunnica-energy-farm
+- rosefield-solar-farm
+- botley-west-solar-refused

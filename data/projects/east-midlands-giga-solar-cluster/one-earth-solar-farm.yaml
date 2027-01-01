@@ -1,0 +1,72 @@
+name: One Earth Solar Farm (740 MW + BESS)
+slug: one-earth-solar-farm
+programme: east-midlands-giga-solar-cluster
+country: uk
+type: solar
+status: planned
+location: Nottinghamshire and Lincolnshire border (High Marnham 400 kV), England
+contractor: PS Renewables & Perigus Energy (CIP-backed, formerly Ørsted onshore)
+date: '2026-07-08'
+target_window: Around 2029 (construction targeted from 2027)
+flagship: true
+rank: 4
+sources:
+- label: Perigus Energy · One Earth Solar Farm consented by UK government
+  url: https://www.perigusenergy.co.uk/media/one-earth-solar-farm-consented/
+- label: UK Government (DESNZ / PINS) · Development consent decision announced
+  url: https://www.gov.uk/government/news/one-earth-solar-farm-development-consent-decision-announced
+- label: Planning Inspectorate · One Earth Solar Farm (EN010159)
+  url: https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/EN010159
+specs:
+  capacity_mw: 740
+  key_metrics:
+  - label: Solar generation capacity
+    value: Up to 740 MW (plus co-located BESS)
+  - label: Grid connection
+    value: High Marnham 400 kV National Grid substation
+  - label: Estimated output
+    value: Powers >200,000 UK homes; avoids ~2.1M tonnes CO₂
+milestones:
+- date: '2025-02-27'
+  label: Development Consent Order application submitted to Planning Inspectorate
+  status: completed
+- date: '2025-03-27'
+  label: Application accepted for six-month statutory examination
+  status: completed
+- date: '2026-04-08'
+  label: Examining Authority submits recommendation report to Secretary of State
+  status: completed
+- date: '2026-07-08'
+  label: Secretary of State grants Development Consent Order (in force 30 July 2026)
+  status: completed
+- date: '2027'
+  label: Planned start of construction following post-consent discharge
+  status: upcoming
+- date: '2029'
+  label: Target commercial operation and grid export at High Marnham
+  status: upcoming
+  significance: major
+description: >
+  <p><strong>One Earth Solar Farm</strong> is a consented <strong>740 MW</strong> ground-mounted solar
+  photovoltaic and co-located battery energy storage NSIP straddling the River Trent along the
+  Nottinghamshire&ndash;Lincolnshire border. Developed jointly by <strong>PS Renewables</strong> and
+  <strong>Perigus Energy</strong> (the former Ørsted onshore renewables platform now backed by Copenhagen
+  Infrastructure Partners), it connects directly into the existing <strong>High Marnham 400 kV</strong>
+  National Grid substation at the retired coal power station site.</p>
+
+  <p>On <strong>8 July 2026</strong>, Lord Whitehead granted development consent on behalf of the
+  Secretary of State for Energy Security and Net Zero (coming into force on 30 July 2026), approving
+  one of Britain&rsquo;s largest consented onshore renewables investments. Once built, the project is
+  expected to generate enough clean electricity to power more than 200,000 UK homes.</p>
+tags:
+- solar
+- bess
+- nsip
+- nottinghamshire
+- lincolnshire
+- uk
+related:
+- great-north-road-solar-park
+- west-burton-solar-project
+- steeple-renewables-project
+- cottam-solar-project

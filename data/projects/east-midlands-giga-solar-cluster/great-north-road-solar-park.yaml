@@ -7,26 +7,53 @@ status: planned
 location: Newark-on-Trent (Nottinghamshire), UK
 contractor: Elements Green
 date: '2026-10-27'
-target_window: 2027–2029
+target_window: 2028–2029 (construction targeted from 2027)
 flagship: true
 rank: 1
 sources:
 - label: Great North Road Solar Park Official Site
   url: https://www.gnrsolarpark.co.uk/
+- label: UK Government (DESNZ / PINS) · Development consent decision announced
+  url: https://www.gov.uk/government/news/great-north-road-solar-and-biodiversity-park-development-consent-decision-announced
+- label: Planning Inspectorate · Great North Road Solar and Biodiversity Park (EN010162)
+  url: https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/EN010162
 specs:
   capacity_mw: 800
   storage_mwh: 880
+  area_ha: 1765
+  key_metrics:
+  - label: Solar generation capacity
+    value: Up to 800 MW AC (powers ~400,000 homes)
+  - label: Co-located battery storage
+    value: 440 MW / 880 MWh BESS
+  - label: Grid connection
+    value: Staythorpe 400 kV National Grid substation
 milestones:
-- date: 2026-10
-  label: Development Consent Order (DCO) granted / key post-consent milestone
+- date: '2025-06-27'
+  label: DCO application submitted to Planning Inspectorate by Elements Green Trent Limited
   status: completed
-- date: 2027–2029
-  label: Construction mobilization, 400 kV substation tie-in & commissioning
+- date: '2026-10-27'
+  label: Secretary of State grants Development Consent Order (EN010162)
+  status: completed
+- date: '2027'
+  label: Planned construction mobilisation following post-consent discharge
   status: upcoming
-description: '<p><strong>Great North Road Solar & Biodiversity Park (800 MW + 440 MW BESS)</strong>: Granted
-  DCO on 27 October 2026 by DESNZ; connects into Staythorpe 400 kV substation with 800 MW AC solar PV
-  plus 440 MW co-located BESS.</p>'
+- date: 2028–2029
+  label: Target commercial operation and full 800 MW export into Staythorpe 400 kV
+  status: upcoming
+  significance: major
+description: '<p><strong>Great North Road Solar &amp; Biodiversity Park (800 MW + 440 MW BESS)</strong>: Granted
+  a Development Consent Order on 27 October 2026 by DESNZ; connects into the existing Staythorpe 400 kV
+  substation north-west of Newark-on-Trent with up to 800 MW AC solar PV plus a 440 MW / 880 MWh
+  co-located battery storage facility across ~1,765 ha of Order limits, targeting construction from 2027
+  and power exports from 2028 onwards.</p>'
 tags:
 - solar
+- bess
 - nsip
+- nottinghamshire
 - uk
+related:
+- one-earth-solar-farm
+- springwell-solar-farm
+- west-burton-solar-project

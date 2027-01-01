@@ -1,4 +1,4 @@
-name: East Midlands & Lincolnshire Giga-Solar Cluster (7 Consented NSIPs)
+name: East Midlands & Lincolnshire Giga-Solar Cluster (9 Consented NSIPs)
 slug: east-midlands-giga-solar-cluster
 url: https://www.springwellsolarfarm.co.uk/
 country: uk
@@ -6,42 +6,60 @@ region: uk-ireland
 sector: energy
 status: under-construction
 sponsor: UK DESNZ (Development Consent Orders — NSIPs)
-operator: Elements Green, EDF Power Solutions / Luminous, Recurrent Energy / Tribus, Island Green Power
-  & Ecotricity
+operator: Elements Green, EDF Power Solutions / Luminous, Recurrent Energy / Tribus, PS Renewables / Perigus Energy, Island Green Power, RES & Ecotricity
 announced: 2022-01
 construction_start: 2025-06
 target_opening: 2026–2030
-capacity_mw: 4511
+capacity_mw: 5701
 storage_mwh: 8482.5
-capacity_label: 4.51 GW solar · 8.48 GWh storage
+capacity_label: 5.70 GW solar · 8.48+ GWh storage
 budget:
-  amount: £4.0B–£5.0B
+  amount: £4.0B–£5.0B (initial six sites)
   currency: GBP
-  price_base: Nominal capital cost for six sites, excluding West Burton
+  price_base: Nominal capital cost for initial six sites, excluding West Burton, One Earth and Steeple
   date: 2026-11
-  note: The six-site estimate excludes West Burton. Its £476 million financing package is a separate
-    lending figure. A combined construction budget for all seven sites is unavailable.
+  note: The £4.0B–£5.0B six-site estimate excludes West Burton (£476M financing package reached financial
+    close Dec 2026), One Earth (740 MW, DCO Jul 2026) and Steeple Renewables (450 MW, DCO Oct 2026). A
+    combined construction budget for all nine consented sites is unavailable.
 map:
   lon: -0.6
   lat: 53.24
   short_name: E. Midlands Solar
-  subtitle: 4.51 GW · seven solar sites
+  subtitle: 5.70 GW · nine solar sites
   accent: '#d97706'
   label_side: left
   illustration: solar
   corridors: []
+  sites:
+  - label: West Burton & Steeple
+    lon: -0.82
+    lat: 53.37
+  - label: GNR · One Earth
+    lon: -0.82
+    lat: 53.14
+  - label: Springwell · Heckington
+    lon: -0.26
+    lat: 53.00
 description: >
-  <p>Seven consented solar developments in the East Midlands and Lincolnshire use high-voltage connections
-  along the Trent Valley and across Lincolnshire. At <a href="/projects/east-midlands-giga-solar-cluster/west-burton-solar-project">West
-  Burton</a>, three sites will share a 480 MW connection at the former coal station. The developer reached
-  financial close in December 2026 and targets full exports by mid-2029.</p>
+  <p>Nine consented solar developments in the East Midlands and Lincolnshire reuse high-voltage 400 kV
+  connections along the Trent Valley and across Lincolnshire. At <a href="/projects/east-midlands-giga-solar-cluster/west-burton-solar-project">West
+  Burton</a>, three sites will share a 480 MW connection at the former coal station; the developer reached
+  financial close in December 2026 and targets full exports by mid-2029. Adjacent to West Burton, RES&rsquo;s
+  450 MW <a href="/projects/east-midlands-giga-solar-cluster/steeple-renewables-project">Steeple Renewables
+  Project</a> (plus 150 MW BESS) secured its DCO in October 2026, while PS Renewables and Perigus Energy&rsquo;s
+  740 MW <a href="/projects/east-midlands-giga-solar-cluster/one-earth-solar-farm">One Earth Solar Farm</a>
+  at High Marnham secured consent in July 2026.</p>
 
-  <p>Great North Road, Springwell and Tillbridge each account for 800 MW. Cottam adds 600 MW, Gate Burton
-  up to 531 MW and Heckington Fen 500 MW. With West Burton, the seven recorded capacities total around
-  4.51 GW. This uses West Burton’s grid connection in place of its higher 593 MWp panel rating.</p>
+  <p><a href="/projects/east-midlands-giga-solar-cluster/great-north-road-solar-park">Great North Road</a>,
+  <a href="/projects/east-midlands-giga-solar-cluster/springwell-solar-farm">Springwell</a> and
+  <a href="/projects/east-midlands-giga-solar-cluster/tillbridge-solar-project">Tillbridge</a> each account
+  for 800 MW, joined by One Earth at 740 MW, Cottam at 600 MW, Gate Burton at up to 531 MW, Heckington Fen
+  at 500 MW, West Burton at 480 MW AC (593 MWp DC panel rating) and Steeple at 450 MW &mdash; totaling
+  <strong>5.70 GW</strong> of consented solar capacity.</p>
 
-  <p>The separate storage total includes 4.44 GWh at Springwell, based on the 400 MW and 11.1 hours in
-  its December 2026 award. West Burton adds a 20 MW battery with 62.5 MWh of storage.</p>
+  <p>The tracked storage total of 8.48+ GWh includes 4.44 GWh at Springwell (400 MW / 11.1 hours in its
+  December 2026 Ofgem cap-and-floor award) and 62.5 MWh at West Burton, plus co-located BESS facilities
+  without published duration ratings at One Earth and Steeple (150 MW).</p>
 funding:
 - source: West Burton Solar financing facilities
   amount: £476M
@@ -72,6 +90,14 @@ news:
   url: https://www.gnrsolarpark.co.uk/
   source: Elements Green
   date: '2026-10-27'
+- title: 450 MW Steeple Renewables Project Granted Development Consent Order Near West Burton
+  url: https://www.gov.uk/government/news/steeple-renewables-project-development-consent-decision-announced
+  source: UK DESNZ / Planning Inspectorate
+  date: '2026-10-09'
+- title: 740 MW One Earth Solar Farm Granted Development Consent Order at High Marnham
+  url: https://www.perigusenergy.co.uk/media/one-earth-solar-farm-consented/
+  source: Perigus Energy / PS Renewables
+  date: '2026-07-08'
 tags:
 - west-burton
 - energy

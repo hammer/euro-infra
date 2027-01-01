@@ -6,33 +6,53 @@ type: solar
 status: planned
 location: Cambridgeshire & West Suffolk border (grid at Burwell 400 kV), UK
 contractor: Tribus Clean Energy & PS Renewables JV
-date: '2026-05-15'
-target_window: 2027–2029
+date: '2026-11-17'
+target_window: 2028–2030 (pre-construction surveys underway)
 flagship: true
 rank: 1
 sources:
 - label: Sunnica Energy Farm Official Site
   url: https://sunnica.co.uk/
+- label: Sunnica Energy Farm · Project Updates (trial trenching & pre-construction surveys)
+  url: https://sunnica.co.uk/updates/
+- label: UK Government (DESNZ / PINS) · Development consent decision announced
+  url: https://www.gov.uk/government/news/sunnica-energy-farm-development-consent-decision-announced
+- label: Planning Inspectorate · Sunnica Energy Farm (EN010106)
+  url: https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/EN010106
 specs:
   capacity_mw: 500
+  key_metrics:
+  - label: Solar generation capacity
+    value: 500 MW solar PV + co-located BESS
+  - label: Grid connection
+    value: Burwell 400 kV National Grid substation (~16 km underground cable)
 milestones:
-- date: 2024-07
-  label: Development Consent Order (DCO) granted by DESNZ
+- date: '2024-07-12'
+  label: Development Consent Order (DCO) granted by DESNZ (EN010106)
   status: completed
 - date: 2026-05
   label: Non-material change approved for Burwell substation cable access
   status: completed
-- date: 2027–2029
-  label: Construction & commissioning into Burwell 400 kV substation
+- date: '2026-11'
+  label: Pre-construction archaeological trial trenching and site surveys underway (main build not yet started)
+  status: in-progress
+- date: '2030'
+  label: Target full 500 MW commissioning into Burwell 400 kV substation
   status: upcoming
+  significance: major
 description: <p><strong>Sunnica Energy Farm</strong> (500 MW solar PV plus co-located battery storage)
-  was one of the first three mega-solar DCOs approved by DESNZ in July 2024 and is advancing pre-construction
-  works toward Burwell substation.</p>
+  on the Cambridgeshire&ndash;Suffolk border was granted its Development Consent Order by DESNZ in July
+  2024. As of late 2026, developer Sunnica Ltd (Tribus Clean Energy and PS Renewables) remains in the
+  pre-construction survey and detailed design phase &mdash; including archaeological trial trenching in
+  November 2026 following a May 2026 Burwell substation cable-access amendment &mdash; pointing toward
+  delivery through <strong>2028&ndash;2030</strong>.</p>
 tags:
 - flagship
 - solar
+- bess
 - nsip
 - uk
 related:
+- longfield-solar-farm
 - rosefield-solar-farm
 - botley-west-solar-refused

@@ -1,0 +1,71 @@
+name: Steeple Renewables Project (450 MW Solar + 150 MW BESS)
+slug: steeple-renewables-project
+programme: east-midlands-giga-solar-cluster
+country: uk
+type: solar
+status: planned
+location: Sturton-le-Steeple, Nottinghamshire (West Burton 400 kV), England
+contractor: RES (Steeple Solar Farm Limited)
+date: '2026-10-09'
+target_window: Around 2029
+flagship: true
+rank: 9
+sources:
+- label: Steeple Renewables Project · Official Website (RES)
+  url: https://www.steeplerenewablesproject.co.uk/
+- label: UK Government (DESNZ / PINS) · Development consent decision announced
+  url: https://www.gov.uk/government/news/steeple-renewables-project-development-consent-decision-announced
+- label: Planning Inspectorate · Steeple Renewables Project (EN010163)
+  url: https://national-infrastructure-consenting.planninginspectorate.gov.uk/projects/EN010163
+specs:
+  capacity_mw: 450
+  key_metrics:
+  - label: Solar generation capacity
+    value: ~450 MW solar PV
+  - label: Co-located battery storage
+    value: ~150 MW BESS (up to 600 MW combined export framework)
+  - label: Grid connection
+    value: Former West Burton Power Station 400 kV grid connection
+  - label: Estimated output
+    value: Powers ~180,000 homes (~50% of Nottinghamshire households)
+milestones:
+- date: '2025-05-14'
+  label: DCO application submitted to Planning Inspectorate by Steeple Solar Farm Limited
+  status: completed
+- date: '2025-06-11'
+  label: Application accepted for statutory examination
+  status: completed
+- date: '2026-07-10'
+  label: Examining Authority submits recommendation report to Secretary of State
+  status: completed
+- date: '2026-10-09'
+  label: Secretary of State grants Development Consent Order (EN010163)
+  status: completed
+- date: '2029'
+  label: Target commercial operation into West Burton 400 kV
+  status: upcoming
+  significance: major
+description: >
+  <p><strong>Steeple Renewables Project</strong> is a consented <strong>450 MW</strong> solar farm and
+  <strong>150 MW</strong> co-located battery energy storage system developed by <strong>RES</strong> near
+  Sturton-le-Steeple in Nottinghamshire, immediately adjacent to the decommissioned West Burton coal power
+  station. The consented scheme allows for up to <strong>600 MW</strong> of combined renewable energy
+  generation and export &mdash; enough to power roughly 180,000 homes, or half of all homes in
+  Nottinghamshire.</p>
+
+  <p>Following a six-month Planning Inspectorate examination and recommendation report submitted on
+  10 July 2026, Baroness Curran granted development consent on behalf of the Secretary of State for
+  Energy Security and Net Zero on <strong>9 October 2026</strong>, adding another flagship scheme to the
+  Trent Valley solar cluster alongside <a href="/projects/east-midlands-giga-solar-cluster/west-burton-solar-project">West
+  Burton Solar Project</a> and <a href="/projects/east-midlands-giga-solar-cluster/one-earth-solar-farm">One
+  Earth Solar Farm</a>.</p>
+tags:
+- solar
+- bess
+- nsip
+- nottinghamshire
+- uk
+related:
+- west-burton-solar-project
+- one-earth-solar-farm
+- cottam-solar-project

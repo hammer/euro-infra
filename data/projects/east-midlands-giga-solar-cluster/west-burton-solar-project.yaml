@@ -9,7 +9,7 @@ contractor: Island Green Power and Foresight with Equans on sites 1 and 2
 date: '2026-12-14'
 target_window: Early 2027 construction, mid-2029 full export target
 flagship: true
-rank: 7
+rank: 8
 sources:
 - label: Crédit Agricole CIB · financial close, export capacity and storage
   url: https://www.ca-cib.com/en/news/island-green-power-reaches-financial-close-593-mwp-west-burton-set-become-uks-largest
@@ -72,6 +72,8 @@ tags:
 - uk
 - battery-storage
 related:
+- steeple-renewables-project
+- one-earth-solar-farm
 - cottam-solar-project
 - gate-burton-energy-park
 - tillbridge-solar-project

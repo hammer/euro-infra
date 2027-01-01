@@ -1,4 +1,4 @@
-name: East of England & South Midlands Solar NSIPs (Sunnica, Rosefield & Botley West)
+name: East of England & South Midlands Solar NSIPs (Sunnica, Longfield, Rosefield & Botley West)
 slug: east-south-midlands-solar-nsips
 url: https://sunnica.co.uk/
 country: uk
@@ -6,48 +6,76 @@ region: uk-ireland
 sector: energy
 status: planned
 sponsor: UK DESNZ (NSIP Development Consent Regime)
-operator: Sunnica (Tribus / PS Renewables), Rosefield Solar Farm Ltd & Photovolt Development Partners
+operator: Sunnica (Tribus / PS Renewables), EDF Power Solutions UK, Rosefield Solar Farm Ltd & Photovolt Development Partners
 announced: 2021-01
-target_opening: 2027–2029 (Sunnica 500 MW); 2029–2031 (Rosefield 500 MW); Botley West Refused Nov 2026
-capacity_mw: 1000
-capacity_label: 1.0 GW Active (+840 MW Refused)
+target_opening: 2028–2030 (Sunnica 500 MW & Longfield 400 MW); 2029–2031 (Rosefield 500 MW); Botley West Refused Nov 2026
+capacity_mw: 1400
+capacity_label: 1.40 GW Active (+840 MW Refused)
 budget:
-  amount: £1.1B+ (active Sunnica & Rosefield)
+  amount: £1.5B+ (active Sunnica, Longfield & Rosefield)
   currency: GBP
   price_base: Nominal private solar + BESS capex
-  date: 2026-11
-  note: 'Tracks major southern/eastern English solar NSIPs: Sunnica (500 MW, DCO Jul 2024), Rosefield
-    (500 MW, DCO examination 2026), and Botley West (840 MW — refused DCO on 10 Nov 2026, tracked as cancelled
-    for planning accountability).'
+  date: 2026-12
+  note: 'Tracks major southern/eastern English solar NSIPs: Sunnica (500 MW, DCO Jul 2024), Longfield
+    (400 MW, DCO Jun 2023, METLEN EPC Dec 2025), Rosefield (500 MW, DCO examination 2026), and Botley
+    West (840 MW — refused DCO on 10 Nov 2026, tracked as cancelled for planning accountability).'
 map:
   lon: -1.02
   lat: 51.92
   short_name: E. & S. England Solar
-  subtitle: Sunnica · Rosefield (Botley Refused)
+  subtitle: Sunnica · Longfield · Rosefield
   accent: '#b45309'
   label_side: left
   illustration: solar
   corridors: []
-description: '<p>Southern and eastern England''s utility solar NSIP wave combines rapid consent approvals
-  with landmark planning boundaries. <strong>Sunnica Energy Farm (500 MW + BESS)</strong> on the Cambridgeshire&ndash;Suffolk
-  border secured its DCO in July 2024 (with a Burwell substation cable access update approved May 2026),
-  while <strong>Rosefield Solar Farm (500 MW + BESS)</strong> in Buckinghamshire completed Planning Inspectorate
-  Examination in 2026 ahead of a Secretary of State decision.</p><p>Crucially, on <strong>10 November
-  2026</strong>, DESNZ <strong>refused consent for the 840 MW Botley West Solar Project</strong> in Oxfordshire
-  &mdash; Britain''s first-ever rejection of a solar NSIP, citing substantial harm to the Blenheim Palace
-  World Heritage setting, Green Belt impacts, and Oxford Airport aviation safety. Botley West is retained
-  here with <code>status: cancelled</code> as a planning accountability record.</p>'
+  sites:
+  - label: Sunnica
+    lon: 0.43
+    lat: 52.28
+  - label: Longfield
+    lon: 0.56
+    lat: 51.77
+  - label: Rosefield
+    lon: -0.89
+    lat: 51.96
+description: '<p>Southern and eastern England''s utility solar NSIP wave combines consented mega-arrays
+  moving toward construction with landmark planning boundaries. <strong><a href="/projects/east-south-midlands-solar-nsips/sunnica-energy-farm">Sunnica
+  Energy Farm</a> (500 MW + BESS)</strong> on the Cambridgeshire&ndash;Suffolk border secured its DCO in
+  July 2024 and carried out pre-construction archaeological trial trenching in late 2026 ahead of delivery
+  towards 2030. In Essex, EDF Power Solutions UK''s consented <strong><a href="/projects/east-south-midlands-solar-nsips/longfield-solar-farm">Longfield
+  Solar Farm</a> (400 MW + BESS)</strong> appointed METLEN as EPC contractor in December 2025 and began
+  enabling works ahead of main construction in 2027 toward a 2030 target, while <strong>Rosefield Solar
+  Farm (500 MW + BESS)</strong> in Buckinghamshire completed Planning Inspectorate Examination in 2026.</p><p>Crucially,
+  on <strong>10 November 2026</strong>, DESNZ <strong>refused consent for the 840 MW Botley West Solar
+  Project</strong> in Oxfordshire &mdash; Britain''s first-ever rejection of a solar NSIP, citing substantial
+  harm to the Blenheim Palace World Heritage setting, Green Belt impacts, and Oxford Airport aviation
+  safety. Botley West is retained here with <code>status: cancelled</code> as a planning accountability
+  record.</p>'
+contractors:
+- name: METLEN Energy & Metals
+  role: Engineering, procurement and construction (EPC) contractor for 400 MW Longfield Solar Farm (Essex)
+  url: https://www.edf-powersolutions.uk/news-and-views/edf-power-solutions-uk-appoint-metlen-to-lead-construction-of-longfield-solar-farm/
 news:
 - title: UK Government Refuses Consent for 840 MW Botley West Solar Project — First-Ever Solar NSIP Refusal
   url: https://botleywest.co.uk/Home-Botley-West.html
   source: Botley West / DESNZ
   date: '2026-11-10'
+- title: Sunnica Energy Farm Commences Pre-Construction Archaeological Trial Trenching Surveys
+  url: https://sunnica.co.uk/updates/
+  source: Sunnica Energy Farm
+  date: '2026-10-20'
 - title: Sunnica Energy Farm Secures Burwell Substation Non-Material DCO Change Ahead of Construction
   url: https://sunnica.co.uk/
   source: Sunnica Energy Farm
   date: '2026-05-15'
+- title: EDF Power Solutions UK Appoints METLEN as EPC Contractor for 400 MW Longfield Solar Farm
+  url: https://www.edf-powersolutions.uk/news-and-views/edf-power-solutions-uk-appoint-metlen-to-lead-construction-of-longfield-solar-farm/
+  source: EDF Power Solutions UK
+  date: '2025-12-18'
 tags:
 - energy
 - solar
+- bess
 - nsip
+- essex
 - uk
