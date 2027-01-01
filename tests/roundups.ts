@@ -8,7 +8,7 @@ import {
 } from '../src/data/roundups.js';
 import { getProgrammes, getProjects } from '../src/data/loader.js';
 
-test('London calendar handles clock changes, leap years and all three year boundaries', () => {
+test('London calendar handles clock changes, leap years and year boundaries', () => {
   assert.equal(londonDay(new Date('2026-03-29T23:30Z')), '2026-03-30');
   assert.equal(londonDay(new Date('2026-10-25T23:30Z')), '2026-10-25');
   const week = previousPeriod('weekly', '2027-01-04');
@@ -17,10 +17,19 @@ test('London calendar handles clock changes, leap years and all three year bound
   assert.equal(previousPeriod('monthly', '2027-01-01').slug, 'monthly-2026-12');
   assert.equal(previousPeriod('quarterly', '2027-01-01').slug, 'quarterly-2026-q4');
   assert.equal(previousPeriod('quarterly', '2027-04-01').start, '2027-01-01');
+  assert.deepEqual(previousPeriod('annual', '2027-01-01'), {
+    cadence: 'annual', slug: 'annual-2026', start: '2026-01-01', end: '2026-12-31', label: '2026',
+  });
+  assert.deepEqual(periodFor('annual', '2028-02-29'), previousPeriod('annual', '2029-08-31'));
   assert.throws(() => periodFor('weekly', '2026-02-29'));
 });
 
-test('coverage is inclusive, requires complete months for imprecise dates and excludes forecasts', () => {
+test('coverage is inclusive, requires complete periods for imprecise dates and excludes forecasts', () => {
+  const year = { start: '2026-01-01', through: '2026-12-31' };
+  for (const d of ['2026', '2026-01', '2026-12', year.start, year.through]) assert.ok(withinEdition(d, year));
+  for (const d of ['2025', '2027-01-01', '2026–2027']) assert.ok(!withinEdition(d, year));
+  assert.ok(!withinEdition('2026', { ...year, through: '2026-12-30' }));
+  assert.ok(!withinEdition('2026', { ...year, start: '2026-01-02' }));
   const window = { start: '2026-10-01', through: '2026-12-20' };
   for (const d of ['2026-10-01', '2026-11', '2026-12-20']) assert.ok(withinEdition(d, window));
   for (const d of ['2026', '2026-09-30', '2026-12', '2026-12-21', '2027–2028']) {
@@ -99,6 +108,17 @@ test('archive covers every calendar interval overlapping 20 September to 20 Dece
   }
   assert.equal(backfill.size, 20);
   assert.equal(new Set(editions.filter(r => backfill.has(r.slug)).map(r => r.title)).size, 20);
+});
+
+test('the four completed editions for New Year 2027 include the first annual review', () => {
+  const editions = getRoundups();
+  for (const cadence of ['weekly', 'monthly', 'quarterly', 'annual'] as const) {
+    const period = previousPeriod(cadence, '2027-01-01');
+    const issue = editions.find(r => r.slug === period.slug);
+    assert.ok(issue, period.slug);
+    assert.equal(issue.through, period.end);
+    assert.equal(issue.partial, false);
+  }
 });
 
 test('sector sections contain sourced country stories followed by an outlook', () => {

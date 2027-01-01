@@ -8,7 +8,7 @@ if (filter === 'check') {
   console.log(`Checked ${issue.slug} (${issue.range})${issue.partial ? ' · partial' : ''}`);
   process.exit(0);
 }
-if (filter && !cadences.some(c => c === filter)) throw new Error('Expected weekly, monthly or quarterly');
+if (filter && !cadences.some(c => c === filter)) throw new Error(`Expected one of ${cadences.join(', ')}`);
 const programmes = getProgrammes();
 const works = getProjects();
 for (const cadence of cadences) {

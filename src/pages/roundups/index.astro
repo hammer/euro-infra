@@ -4,7 +4,7 @@ import { cadences, getRoundups, names } from '../../data/roundups';
 
 const editions = getRoundups();
 const latest = cadences.flatMap(c => editions.filter(r => r.cadence === c).slice(0, 1));
-const description = 'News and analysis of European transport, power and computing infrastructure. Read the week in detail, the month in context or the quarter in review.';
+const description = 'Weekly, monthly, quarterly and annual reviews of European transport, power and computing infrastructure.';
 ---
 
 <Layout title="Infrastructure roundups" description={description}>
@@ -99,7 +99,8 @@ const description = 'News and analysis of European transport, power and computin
   [data-kind="weekly"] { --ink: #1d4ed8; }
   [data-kind="monthly"] { --ink: #086259; }
   [data-kind="quarterly"] { --ink: #65329b; }
-  .feature:first-child { grid-row: span 2; background: #eef4ff; padding: 1.5rem; gap: 1rem; }
+  [data-kind="annual"] { --ink: #9a4010; }
+  .feature:first-child { grid-row: span 3; background: #eef4ff; padding: 1.5rem; gap: 1rem; }
   .dateline { display: flex; gap: 0.35rem 0.75rem; flex-wrap: wrap; align-items: baseline; color: #475569; font-size: 0.8rem; }
   .dateline strong { color: var(--ink); font-size: 0.69rem; letter-spacing: 0.1em; text-transform: uppercase; }
   .partial { color: #86400a; font-weight: 600; }
@@ -122,7 +123,7 @@ const description = 'News and analysis of European transport, power and computin
   .length, .results { font-size: 0.8rem; color: #526175; }
   .results { margin: 0.8rem 0; }
   @media (max-width: 880px) {
-    .latest { grid-template-columns: 1fr 1fr; }
+    .latest { grid-template-columns: repeat(3, 1fr); gap: 1rem; }
     .feature:first-child { grid-column: 1/-1; grid-row: auto; }
     .entry { grid-template-columns: 9rem 1fr; }
     .length { display: none; }

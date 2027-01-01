@@ -5,9 +5,9 @@ import { parse } from 'yaml';
 import { z } from 'zod';
 import { getProjects, type LoadedProgramme, type LoadedProject } from './loader.js';
 
-export const cadences = ['weekly', 'monthly', 'quarterly'] as const;
+export const cadences = ['weekly', 'monthly', 'quarterly', 'annual'] as const;
 export type Cadence = (typeof cadences)[number];
-export const names = { weekly: 'Weekly', monthly: 'Monthly', quarterly: 'Quarterly' };
+export const names = { weekly: 'Weekly', monthly: 'Monthly', quarterly: 'Quarterly', annual: 'Annual' };
 
 const iso = (date: Date) => date.toISOString().slice(0, 10);
 const dateOf = (value: string) => new Date(value + 'T00:00:00Z');
@@ -25,19 +25,23 @@ export function periodFor(cadence: Cadence, on: string) {
   const date = dateOf(day.parse(on));
   const year = date.getUTCFullYear();
   const month = date.getUTCMonth();
-  const quarter = Math.floor(month / 3);
-  const weekly = cadence === 'weekly';
-  const start = weekly
-    ? new Date(Date.UTC(year, month, date.getUTCDate() - (date.getUTCDay() + 6) % 7))
-    : new Date(Date.UTC(year, cadence === 'monthly' ? month : quarter * 3, 1));
-  const end = weekly
-    ? new Date(Date.UTC(start.getUTCFullYear(), start.getUTCMonth(), start.getUTCDate() + 6))
-    : new Date(Date.UTC(year, cadence === 'monthly' ? month + 1 : quarter * 3 + 3, 0));
-  const key = weekly ? iso(start) : cadence === 'monthly' ? iso(start).slice(0, 7) : `${year}-q${quarter + 1}`;
-  const label = weekly ? dates.formatRange(start, end)
-    : cadence === 'monthly' ? start.toLocaleDateString('en-GB', { month: 'long', year: 'numeric', timeZone: 'UTC' })
-    : `Q${quarter + 1} ${year}`;
-  return { slug: `${cadence}-${key}`, cadence, start: iso(start), end: iso(end), label };
+  function period(start: Date, end: Date, key: string, label: string) {
+    return { slug: `${cadence}-${key}`, cadence, start: iso(start), end: iso(end), label };
+  }
+  if (cadence === 'weekly') {
+    const monday = date.getUTCDate() - (date.getUTCDay() + 6) % 7;
+    const start = new Date(Date.UTC(year, month, monday));
+    const end = new Date(Date.UTC(year, month, monday + 6));
+    return period(start, end, iso(start), dates.formatRange(start, end));
+  }
+  const months = { monthly: 1, quarterly: 3, annual: 12 }[cadence];
+  const index = Math.floor(month / months);
+  const start = new Date(Date.UTC(year, index * months, 1));
+  const end = new Date(Date.UTC(year, (index + 1) * months, 0));
+  if (cadence === 'annual') return period(start, end, String(year), String(year));
+  if (cadence === 'quarterly') return period(start, end, `${year}-q${index + 1}`, `Q${index + 1} ${year}`);
+  const label = start.toLocaleDateString('en-GB', { month: 'long', year: 'numeric', timeZone: 'UTC' });
+  return period(start, end, iso(start).slice(0, 7), label);
 }
 
 export function previousPeriod(cadence: Cadence, today: string) {
@@ -113,8 +117,9 @@ type Window = { start: string; through: string };
 
 export function withinEdition(date: string, { start, through }: Window) {
   if (/^\d{4}-\d{2}-\d{2}$/.test(date)) return start <= date && date <= through;
+  // Imprecise milestones belong only to editions covering the entire year or month.
+  if (/^\d{4}$/.test(date)) return start <= date + '-01-01' && date + '-12-31' <= through;
   if (!/^\d{4}-(0[1-9]|1[0-2])$/.test(date)) return false;
-  // A month-only milestone can be placed only when the entire month is covered.
   const month = periodFor('monthly', date + '-01');
   return start <= month.start && month.end <= through;
 }

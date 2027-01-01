@@ -39,7 +39,7 @@ Static-first [Astro 5](https://astro.build/) site with TypeScript and [Zod](http
 ```text
 data/programmes/*.yaml              One file per megaproject programme (profile, budget, contractors, people, news)
 data/projects/<programme>/*.yaml    One file per civil structure, station, depot, or work package
-data/roundups/*.md                  Approved weekly, monthly and quarterly articles at /roundups
+data/roundups/*.md                  Approved weekly, monthly, quarterly and annual articles at /roundups
 src/schema.ts                       Zod schemas for programmes, projects, budgets, milestones, people, news
 src/data/loader.ts                  Typed YAML loader
 src/data/changelog.ts               Git-log structured diff engine powering /whats-new
@@ -51,9 +51,9 @@ tests/                              Unit tests for changelog rendering and sweep
 
 ## Infrastructure roundups
 
-The calendar uses London time. Monday covers the preceding Monday to Sunday. The first day of each month covers the previous calendar month. The first of January, April, July and October also covers the previous quarter. Scheduled tasks prepare drafts for review. The static build only publishes articles under `data/roundups/`.
+The calendar uses London time. Monday covers the preceding Monday to Sunday. The first day of each month covers the previous calendar month. The first of January, April, July and October also covers the previous quarter. On 1 January the annual review covers the previous calendar year. Scheduled tasks prepare drafts for review. The static build only publishes articles under `data/roundups/`.
 
-1. Run `npm run roundups -- weekly`, `monthly` or `quarterly` for the previous period. An optional second argument sets the London run date, for example `npm run roundups -- monthly 2027-01-01`. This gathers dated programme reports and work milestones. A month-only milestone needs a complete month. Forecasts need separate verification.
+1. Run `npm run roundups -- weekly`, `monthly`, `quarterly` or `annual` for the previous period. An optional second argument sets the London run date, for example `npm run roundups -- annual 2027-01-01` for `annual-2026`. This gathers dated programme reports and work milestones. Milestones dated only by month or year need the whole month or year to be covered. Forecasts need separate verification.
 2. Search for developments missing from the index and check the primary reporting, including dates, scope, costs and whether a project is in service. Use the editorial format below. Set `through` to the last day covered and `prepared` to the actual London drafting date. Follow an existing article’s Markdown front matter.
 3. Save the draft in the ignored `drafts/roundups/` folder. Run `npm run roundups -- check drafts/roundups/<slug>.md` to check its structure. A partial edition keeps its URL when completed. Review the changes against any existing edition before replacing it.
 4. After editorial approval, place the reviewed file in `data/roundups/`, run `npm run validate` and `npm run test:roundups`, then commit. Build after the commit and run `npm run test:smoke`. Pushing and deploying require explicit approval.
@@ -64,7 +64,7 @@ Open with a concrete development and its effect on readers. Group related projec
 
 For each news item, link the first mention of each tracked project to its specific page, for example `[Rastatt Tunnel](/projects/germany-rail-svik/rhine-valley-karlsruhe-basel)`. Use the `projects` and `milestones` in the roundup report and verify the scope in `data/projects/`. Keep the external link on the publisher or reported finding. The draft check verifies project destinations and requires a project link and source in every country section. Review every item in a shared section individually, including projects in the conclusion. If the story covers a wider policy or a separate site, make the relationship to the tracked work explicit.
 
-Explain what preceded the event, who gains or has to wait, and what the reported number measures. Name the source in the text. Link directly to primary material and useful independent or local coverage. When a video adds context, check its uploader, date and subject, then explain what to look for. Distinguish earlier footage and later confirmations from events inside the period. Identify each project's next test, decision or likely date and who is responsible. Use the monthly and quarterly editions to trace changes over time.
+Explain what preceded the event, who gains or has to wait, and what the reported number measures. Name the source in the text. Link directly to primary material and useful independent or local coverage. When a video adds context, check its uploader, date and subject, then explain what to look for. Distinguish earlier footage and later confirmations from events inside the period. Identify each project's next test, decision or likely date and who is responsible. Use the monthly, quarterly and annual editions to trace changes over time.
 
 ## Contributing & Agent Workflow
 

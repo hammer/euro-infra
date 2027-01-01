@@ -68,7 +68,7 @@ const prepared = new Date(edition.prepared).toLocaleDateString('en-GB', {
     {related.length > 0 && (
       <details>
         <summary>Explore the {related.length} {related.length === 1 ? 'programme' : 'programmes'} with dated updates</summary>
-        <p>These links cover all reports and work milestones the index records for {edition.range}, including projects outside this story. Milestones dated only by month appear when the whole month is covered.</p>
+        <p>These links cover all reports and work milestones the index records for {edition.range}, including projects outside this story. Milestones dated only by month or year appear when the edition covers that entire period.</p>
         <ul>
           {related.map(item => (
             <li>

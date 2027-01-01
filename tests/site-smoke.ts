@@ -1,6 +1,7 @@
 import assert from 'node:assert/strict';
 import { existsSync, readFileSync } from 'node:fs';
 import { globSync } from 'glob';
+import { cadences, names } from '../src/data/roundups';
 import { GENERATION_TYPES, TYPE_LABELS } from '../src/utils';
 
 const htmlFiles = globSync('dist/**/*.html').sort();
@@ -10,6 +11,16 @@ assert.ok(htmlFiles.length >= 20, `Expected >=20 built HTML pages, got ${htmlFil
 const searchRaw = readFileSync('dist/search-data.json', 'utf-8');
 const searchItems = JSON.parse(searchRaw) as Array<{ kind: string; name: string; href: string }>;
 assert.ok(searchItems.length >= 18, `Expected >=18 search entries, got ${searchItems.length}`);
+
+const archive = readFileSync('dist/roundups/index.html', 'utf-8');
+for (const cadence of cadences) {
+  assert(archive.includes(`data-filter="${cadence}"`), `Missing ${cadence} archive filter`);
+  const issues = searchItems.filter(item => item.kind === names[cadence] && item.href.startsWith('/roundups/'));
+  assert(issues.length, `No ${cadence} roundup in search`);
+  for (const issue of issues) {
+    assert(archive.includes(`href="${issue.href}"`), `Missing archive link for ${issue.href}`);
+  }
+}
 
 // Check the routes from the type selector, programme pages and atlas to generating sites.
 const works = readFileSync('dist/projects/index.html', 'utf-8');
